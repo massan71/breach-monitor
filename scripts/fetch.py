@@ -662,7 +662,77 @@ TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "u
                "cz": "Czechia", "hu": "Hungary", "br": "Brazil", "ar": "Argentina", "cl": "Chile", "co": "Colombia",
                "mx": "Mexico", "ca": "Canada", "au": "Australia", "nz": "New Zealand", "jp": "Japan", "kr": "South Korea",
                "in": "India", "sg": "Singapore", "my": "Malaysia", "id": "Indonesia", "th": "Thailand", "za": "South Africa",
-               "tr": "Turkey", "il": "Israel", "sa": "Saudi Arabia", "ae": "UAE", "pk": "Pakistan", "tw": "Taiwan", "cn": "China"}
+               "tr": "Turkey", "il": "Israel", "sa": "Saudi Arabia", "ae": "UAE", "pk": "Pakistan", "tw": "Taiwan", "cn": "China",
+               "ng": "Nigeria", "ke": "Kenya", "eg": "Egypt", "ma": "Morocco", "qa": "Qatar", "kw": "Kuwait", "bh": "Bahrain",
+               "om": "Oman", "jo": "Jordan", "lb": "Lebanon", "pe": "Peru", "ec": "Ecuador", "ve": "Venezuela", "uy": "Uruguay",
+               "py": "Paraguay", "bo": "Bolivia", "cr": "Costa Rica", "pa": "Panama", "do": "Dominican Republic", "gt": "Guatemala",
+               "vn": "Vietnam", "ph": "Philippines", "hk": "Hong Kong", "bd": "Bangladesh", "lk": "Sri Lanka", "np": "Nepal",
+               "ua": "Ukraine", "ru": "Russia", "by": "Belarus", "kz": "Kazakhstan", "rs": "Serbia", "hr": "Croatia", "si": "Slovenia",
+               "sk": "Slovakia", "bg": "Bulgaria", "lt": "Lithuania", "lv": "Latvia", "ee": "Estonia", "is": "Iceland", "lu": "Luxembourg",
+               "mt": "Malta", "cy": "Cyprus", "ir": "Iran", "iq": "Iraq", "dz": "Algeria", "tn": "Tunisia", "gh": "Ghana",
+               "tz": "Tanzania", "ug": "Uganda", "zw": "Zimbabwe", "zm": "Zambia", "na": "Namibia", "bw": "Botswana", "mu": "Mauritius",
+               "pr": "Puerto Rico", "jm": "Jamaica", "tt": "Trinidad and Tobago", "ba": "Bosnia and Herzegovina", "mk": "North Macedonia",
+               "al": "Albania", "md": "Moldova", "ge": "Georgia", "am": "Armenia", "az": "Azerbaijan", "uz": "Uzbekistan", "mn": "Mongolia",
+               "kh": "Cambodia", "mm": "Myanmar", "la": "Laos", "sn": "Senegal", "ci": "Côte d'Ivoire", "cm": "Cameroon", "ao": "Angola"}
+# second-level domains such as .com.sa, .co.uk, .com.br
+TLD_COUNTRY_RE = re.compile(r"\.(?:com|co|org|net|gov|edu|ac|gob|gouv)\.([a-z]{2})$")
+COUNTRY_WORDS = sorted(set(TLD_COUNTRY.values()) | {"United States", "USA", "U.S.", "Dubai", "Abu Dhabi", "Riyadh", "Jeddah", "Lagos", "Abuja"},
+                       key=len, reverse=True)
+CITY_COUNTRY = {"Dubai": "UAE", "Abu Dhabi": "UAE", "Riyadh": "Saudi Arabia", "Jeddah": "Saudi Arabia", "Lagos": "Nigeria",
+                "Abuja": "Nigeria", "USA": "United States", "U.S.": "United States"}
+COUNTRY_TEXT_RE = re.compile(r"(?<![\w])(" + "|".join(re.escape(c) for c in COUNTRY_WORDS) + r")(?![\w])")
+
+def _nkey(n):
+    return re.sub(r"[^a-z0-9]", "", (n or "").lower().replace("www.", ""))
+
+@source("ransomware.live monthly victims")
+def rl_month_index():
+    """All victims of this and last month (ransomware.live API v2), indexed by name and domain."""
+    idx = {}
+    first = NOW.replace(day=1)
+    for d in (NOW, first - dt.timedelta(days=1)):
+        rows = get_json(f"https://api.ransomware.live/v2/victims/{d.year}/{d.month:02d}")
+        for v in rows if isinstance(rows, list) else []:
+            info = {"country": v.get("country") or "", "sector": v.get("activity") or "", "domain": v.get("domain") or ""}
+            for k in (_nkey(v.get("victim") or v.get("post_title")), _nkey(v.get("domain"))):
+                if k and len(k) > 3:
+                    idx[k] = info
+    return idx
+
+def geo_enrich(victims):
+    """Fill in missing countries: domain-like names, country TLDs, ransomware.live lookups, then text mentions."""
+    for v in victims:
+        name = (v.get("victim") or "").strip().lower()
+        if not v.get("domain") and re.fullmatch(r"(?:www\.)?[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,}", name):
+            v["domain"] = name.replace("www.", "")
+    def tld(v):
+        d = (v.get("domain") or "").lower()
+        m = TLD_COUNTRY_RE.search(d)
+        return TLD_COUNTRY.get(m.group(1) if m else d.rsplit(".", 1)[-1])
+    for v in victims:
+        if not v.get("country") and tld(v):
+            v["country"], v["country_src"] = tld(v), "domain"
+    idx = rl_month_index() if any(not v.get("country") for v in victims) else {}
+    idx = idx if isinstance(idx, dict) else {}
+    for v in victims:
+        if v.get("country"):
+            continue
+        info = idx.get(_nkey(v.get("victim"))) or idx.get(_nkey(v.get("domain")))
+        if info and info["country"]:
+            v["country"], v["country_src"] = norm_country(info["country"]), "ransomware.live"
+            v["sector"] = v.get("sector") or info["sector"]
+            v["domain"] = v.get("domain") or info["domain"]
+    for v in victims:
+        if v.get("country"):
+            continue
+        found = {CITY_COUNTRY.get(m, m) for m in COUNTRY_TEXT_RE.findall(v.get("victim") or "")}
+        if not found:
+            found = {CITY_COUNTRY.get(m, m) for m in COUNTRY_TEXT_RE.findall(v.get("description") or "")}
+        if len(found) == 1:
+            v["country"], v["country_src"] = found.pop(), "text"
+    n = sum(1 for v in victims if v.get("country"))
+    print(f"[ok] Countries known for {n}/{len(victims)} victims", file=sys.stderr)
+    return victims
 
 def extract_facts(text):
     """Extract revenue, employees, data size and deadline from the leak description."""
@@ -1030,7 +1100,7 @@ def stats(victims):
     sc = Counter((v["sector"], v["country"]) for v in victims if v.get("sector") in sectors and v.get("country") in ctry)
     return {"days": sorted(days.items()), "groups": top("group"), "countries": top("country"),
             "sectors": top("sector"), "total": len(victims),
-            "all_countries": all_countries,
+            "all_countries": all_countries, "unknown_country": sum(1 for v in victims if not v.get("country")),
             "group_days": {"groups": groups, "days": sorted(d for d in days if d),
                            "counts": [[g, d, n] for (g, d), n in gd.items()]},
             "sector_country": {"sectors": sectors, "countries": ctry,
@@ -1217,7 +1287,7 @@ def main(outpath):
     import os
     hist = load_history(HISTORY)
     dedup = merge_victims(hist + ransomware_live() + ransomfeed() + ransomlook())
-    dedup = enrich(recent(dedup, 30))
+    dedup = enrich(geo_enrich(recent(dedup, 30)))
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(dedup, f, ensure_ascii=False, indent=0)

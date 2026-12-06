@@ -200,7 +200,7 @@ const RX=[
 [/^No watched domains yet\. Add your domains to$/,"Nessun dominio monitorato. Aggiungi i tuoi domini a"],
 [/^ in the repository \(one per line\) to monitor new certificates from crt\.sh\.$/," nel repository (uno per riga) per monitorare i nuovi certificati da crt.sh."],
 [/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
-[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Last (\d+)h ✕$/,"Ultime $1h ✕"],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
+[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Last (\d+)h ✕$/,"Ultime $1h ✕"],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries · (\d+) without a known country$/,"$1 vittime · $2 paesi · $3 senza paese noto"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
 ];
 const SKIP=".ttl,.desc,.t,.mono,.src,.raw,#drawer h2,textarea,script,style";
 function tr(s){if(LANG!=="it"||!s)return s;const k=s.trim();if(!k)return s;
@@ -224,15 +224,17 @@ function heat(n,max){if(!n)return"var(--line)";const t=Math.log(1+n)/Math.log(1+
   const a=[[254,229,217],[252,174,145],[251,106,74],[222,45,38],[165,15,21]];const f=t*(a.length-1),i=Math.min(a.length-2,Math.floor(f)),r=f-i;
   return `rgb(${a[i].map((v,k)=>Math.round(v+(a[i+1][k]-v)*r)).join(",")})`}
 function legend(max){return `<div class="legend">0 <i style="background:var(--line)"></i>${[1,.25,.5,.75,1].map((t,i)=>`<i style="background:${heat(i?Math.max(1,Math.round(Math.exp(t*Math.log(1+max))-1)):1,max)}"></i>`).join("")} ${max}</div>`}
-function hmCounts(){const ref=new Date(D.generated).getTime();
-  if(HM_H<=48){const from=new Date(ref-HM_H*36e5).toISOString().replace(/\.\d+Z$/,"Z");const c={};D.ransomware.filter(v=>(v.date||"")>=from).forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1});return c}
-  if(HM_H===168){const c={};D.ransomware.forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1});return c}
+let HM_UNK=0;
+function hmCounts(){const ref=new Date(D.generated).getTime();HM_UNK=0;
+  if(HM_H<=48){const from=new Date(ref-HM_H*36e5).toISOString().replace(/\.\d+Z$/,"Z");const c={};D.ransomware.filter(v=>(v.date||"")>=from).forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1;else HM_UNK++});return c}
+  if(HM_H===168){const c={};D.ransomware.forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1;else HM_UNK++});return c}
+  HM_UNK=D.stats?.unknown_country||0;
   return Object.fromEntries((D.stats?.all_countries||[]).map(([k,n])=>[cKey(k),n]))}
 function hmLabel(){return HM_H<=48?`Last ${HM_H} hours`:HM_H===168?"Last 7 days":"Last 30 days"}
 function drawMap(){const c=hmCounts(),vals=Object.values(c),max=Math.max(1,...vals),tot=vals.reduce((a,b)=>a+b,0);
   const known=new Set([...WORLD.countries.map(x=>x[0]),...WORLD.dots.map(x=>x[0])]);
   const other=Object.entries(c).filter(([k])=>!known.has(k)).sort((a,b)=>b[1]-a[1]);
-  $("#hm-lbl").textContent=hmLabel();$("#hm-tot").textContent=`${tot} victims · ${Object.keys(c).length} countries`;
+  $("#hm-lbl").textContent=hmLabel();$("#hm-tot").textContent=`${tot} victims · ${Object.keys(c).length} countries`+(HM_UNK?` · ${HM_UNK} without a known country`:"");
   $("#hm-map").innerHTML=`<svg viewBox="0 0 ${WORLD.w} ${WORLD.h}" role="img" aria-label="Ransomware victims by country">${WORLD.countries.map(([n,d])=>`<path d="${d}" fill="${heat(c[n]||0,max)}"${c[n]?` class="on" data-c="${esc(n)}"`:""}><title>${esc(n)}: ${c[n]||0}</title></path>`).join("")}${WORLD.dots.filter(([n])=>c[n]).map(([n,x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="${heat(c[n],max)}" stroke="var(--text)" stroke-width=".6" data-c="${esc(n)}" style="cursor:pointer"><title>${esc(n)}: ${c[n]}</title></circle>`).join("")}</svg>${legend(max)}`;
   const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,15);
   $("#hm-top").innerHTML=top.map(([k,n])=>`<a class="tag ND" href="#" data-c="${esc(k)}">${esc(k)} ${n}</a>`).join("")+(other.length?` <span class="muted small">Not on map: ${other.map(([k,n])=>esc(k)+" "+n).join(", ")}</span>`:"")}
