@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Scarica ogni giorno breach ransomware, CVE e notizie di sicurezza
 e genera site/data.json per la dashboard. Solo libreria standard."""
-import json, sys, time, datetime as dt, urllib.request, urllib.parse
+import json, os, re, sys, time, gzip, io, csv, smtplib, datetime as dt, urllib.request, urllib.parse
+from email.message import EmailMessage
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
@@ -10,8 +11,10 @@ NOW = dt.datetime.now(dt.timezone.utc)
 DAYS = 7  # finestra mostrata nella dashboard
 errors = []
 
-def get(url, timeout=60):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+def get(url, timeout=60, headers=None, data=None):
+    h = {"User-Agent": UA, "Accept": "*/*"}
+    h.update(headers or {})
+    req = urllib.request.Request(url, headers=h, data=data)
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
@@ -183,6 +186,155 @@ def news(feeds=FEEDS):
         out += source(name)(lambda n=name, u=url: parse_feed(n, get(u)))()
     return out
 
+# ---------- EPSS ----------
+@source("EPSS")
+def epss_scores():
+    raw = gzip.decompress(get("https://epss.empiricalsecurity.com/epss_scores-current.csv.gz", timeout=120))
+    lines = [l for l in raw.decode().splitlines() if not l.startswith("#")]
+    out = {}
+    for row in csv.DictReader(lines):
+        out[row["cve"]] = (round(float(row["epss"]), 4), round(float(row["percentile"]), 4))
+    return out
+
+# ---------- Advisory (CSIRT Italia / ACN e vendor) ----------
+ADVISORIES = {
+    "CSIRT Italia (ACN)": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
+    "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
+    "Fortinet PSIRT": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
+    "Cisco PSIRT": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+    "Palo Alto Networks": "https://security.paloaltonetworks.com/rss.xml",
+    "Ivanti": "https://www.ivanti.com/blog/topics/security-advisory/rss",
+}
+
+# ---------- IoC (abuse.ch) ----------
+ABUSE_KEY = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
+
+@source("Feodo Tracker")
+def feodo():
+    hdr = {"Auth-Key": ABUSE_KEY} if ABUSE_KEY else {}
+    out = []
+    for r in json.loads(get("https://feodotracker.abuse.ch/downloads/ipblocklist.json", headers=hdr)):
+        out.append({"type": "ip:port", "ioc": f"{r.get('ip_address')}:{r.get('port')}", "malware": r.get("malware") or "",
+                    "date": iso(r.get("last_online") or r.get("first_seen")), "country": r.get("country") or "",
+                    "status": r.get("status") or "", "source": "Feodo Tracker",
+                    "url": f"https://feodotracker.abuse.ch/browse/host/{r.get('ip_address')}/"})
+    return out
+
+@source("ThreatFox")
+def threatfox():
+    if not ABUSE_KEY:
+        return []
+    body = json.dumps({"query": "get_iocs", "days": 1}).encode()
+    d = json.loads(get("https://threatfox-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY, "Content-Type": "application/json"}, data=body))
+    out = []
+    for r in (d.get("data") or [])[:500]:
+        out.append({"type": r.get("ioc_type") or "", "ioc": r.get("ioc") or "", "malware": r.get("malware_printable") or "",
+                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("threat_type") or "",
+                    "source": "ThreatFox", "url": f"https://threatfox.abuse.ch/ioc/{r.get('id')}/"})
+    return out
+
+@source("URLhaus")
+def urlhaus():
+    if not ABUSE_KEY:
+        return []
+    d = json.loads(get("https://urlhaus-api.abuse.ch/v1/urls/recent/limit/300/", headers={"Auth-Key": ABUSE_KEY}))
+    out = []
+    for r in d.get("urls") or []:
+        out.append({"type": "url", "ioc": r.get("url") or "", "malware": ", ".join(r.get("tags") or []),
+                    "date": iso(r.get("date_added")), "country": "", "status": r.get("url_status") or "",
+                    "source": "URLhaus", "url": r.get("urlhaus_reference") or ""})
+    return out
+
+# ---------- Data breach (Have I Been Pwned) ----------
+@source("Have I Been Pwned")
+def hibp():
+    out = []
+    for b in get_json("https://haveibeenpwned.com/api/v3/breaches"):
+        out.append({"name": b.get("Title") or b.get("Name"), "domain": b.get("Domain") or "",
+                    "date": iso(b.get("AddedDate")), "breach_date": b.get("BreachDate") or "",
+                    "count": b.get("PwnCount") or 0, "data": b.get("DataClasses") or [],
+                    "verified": bool(b.get("IsVerified")),
+                    "url": f"https://haveibeenpwned.com/Breach/{b.get('Name')}"})
+    out.sort(key=lambda x: x["date"] or "", reverse=True)
+    return out
+
+# ---------- Statistiche ----------
+def stats(victims):
+    from collections import Counter
+    def top(field, n=12):
+        return Counter(v[field] or "N/D" for v in victims).most_common(n)
+    days = Counter((v["date"] or "")[:10] for v in victims)
+    return {"days": sorted(days.items()), "groups": top("group"), "countries": top("country"),
+            "sectors": top("sector"), "total": len(victims)}
+
+# ---------- Watchlist e alert ----------
+def load_watchlist(path="watchlist.txt"):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return [l.strip() for l in f if l.strip() and not l.lstrip().startswith("#")]
+    except FileNotFoundError:
+        return []
+
+def watch_matches(terms, data):
+    pats = [(t, re.compile(r"(?<![\w])" + re.escape(t) + r"(?![\w])", re.I)) for t in terms]
+    out = []
+    def check(kind, item, text, title, key):
+        for t, p in pats:
+            if p.search(text or ""):
+                out.append({"term": t, "kind": kind, "title": title, "date": item.get("date"),
+                            "url": item.get("url") or (item.get("sources") or [{}])[0].get("url", ""), "key": key})
+                break
+    for v in data["ransomware"]:
+        check("Ransomware", v, " ".join([v["victim"], v.get("domain", ""), v.get("description", "")]),
+              f'{v["victim"]} ({v["group"]})', "r:" + v["victim"] + v["group"])
+    for c in data["cves"]:
+        check("CVE", c, c["description"], f'{c["id"]} {c["severity"]}', "c:" + c["id"])
+    for k in data["kev"]:
+        check("KEV", k, " ".join([k["vendor"] or "", k["product"] or "", k["title"] or ""]), f'{k["id"]} {k["vendor"]} {k["product"]}', "k:" + k["id"])
+    for kind in ("advisories", "news", "intel"):
+        for n in data[kind]:
+            check(kind.capitalize(), n, n["title"], n["title"], "n:" + (n.get("url") or n["title"]))
+    for b in data["breaches"]:
+        check("Data breach", b, b["name"] + " " + b["domain"], b["name"], "b:" + b["name"])
+    out.sort(key=lambda x: x["date"] or "", reverse=True)
+    return out
+
+def send_alerts(matches, path="data/alerted.json"):
+    tg_token, tg_chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    smtp_host, mail_to = os.environ.get("SMTP_HOST"), os.environ.get("ALERT_EMAIL_TO")
+    if not ((tg_token and tg_chat) or (smtp_host and mail_to)):
+        return
+    try:
+        seen = set(json.load(open(path)))
+    except Exception:
+        seen = set()
+    new = [m for m in matches if m["key"] not in seen]
+    if new:
+        lines = [f'• [{m["kind"]}] {m["title"]} (watch: {m["term"]})\n  {m["url"]}' for m in new[:40]]
+        text = f"Breach Monitor: {len(new)} nuove corrispondenze nella watchlist\n\n" + "\n".join(lines)
+        if tg_token and tg_chat:
+            try:
+                get(f"https://api.telegram.org/bot{tg_token}/sendMessage",
+                    data=urllib.parse.urlencode({"chat_id": tg_chat, "text": text[:4000], "disable_web_page_preview": "true"}).encode())
+            except Exception as e:
+                errors.append(f"Telegram: {e}")
+        if smtp_host and mail_to:
+            try:
+                msg = EmailMessage()
+                msg["Subject"] = f"Breach Monitor: {len(new)} nuove corrispondenze"
+                msg["From"] = os.environ.get("SMTP_FROM") or os.environ.get("SMTP_USER")
+                msg["To"] = mail_to
+                msg.set_content(text)
+                with smtplib.SMTP(smtp_host, int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as s:
+                    s.starttls()
+                    if os.environ.get("SMTP_USER"):
+                        s.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASS", ""))
+                    s.send_message(msg)
+            except Exception as e:
+                errors.append(f"Email: {e}")
+    with open(path, "w") as f:
+        json.dump(sorted(seen | {m["key"] for m in matches}), f)
+
 # ---------- Normalizzazione ----------
 COUNTRIES = {
     "US": "United States", "USA": "United States", "UNITED STATES OF AMERICA": "United States",
@@ -289,15 +441,27 @@ def main(outpath):
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(dedup, f, ensure_ascii=False, indent=0)
+    epss = epss_scores() or {}
+    cves, kev = nvd(), recent(cisa_kev(), 30)
+    for c in cves + kev:
+        if c["id"] in epss:
+            c["epss"], c["epss_pct"] = epss[c["id"]]
     data = {
         "generated": NOW.isoformat().replace("+00:00", "Z"),
         "ransomware": recent(dedup),
-        "kev": recent(cisa_kev(), 30),
-        "cves": nvd(),
+        "stats": stats(dedup),
+        "kev": kev,
+        "cves": cves,
+        "advisories": sorted(recent(news(ADVISORIES), 30), key=lambda x: x.get("date") or "", reverse=True),
+        "iocs": sorted(feodo() + threatfox() + urlhaus(), key=lambda x: x.get("date") or "", reverse=True),
+        "breaches": hibp()[:40],
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
         "intel": sorted(recent(news(INTEL), 30), key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
+    data["watch"] = watch_matches(load_watchlist(), data)
+    send_alerts(data["watch"])
+    data["errors"] = errors
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Scritto {outpath}: " + ", ".join(f"{k}={len(v)}" for k, v in data.items() if isinstance(v, list)), file=sys.stderr)

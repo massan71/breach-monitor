@@ -1,0 +1,12 @@
+# Watchlist: un termine per riga (vendor, prodotto o azienda). Le righe con # sono ignorate.
+# Le corrispondenze compaiono in alto nella dashboard e, se configurato, arrivano via email.
+Microsoft
+Fortinet
+Cisco
+Ivanti
+Palo Alto Networks
+VMware
+Citrix
+Apple
+Oracle
+SonicWall

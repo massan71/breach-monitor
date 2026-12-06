@@ -17,3 +17,28 @@ Una GitHub Action (`.github/workflows/update.yml`) gira ogni mattina alle 06:00 
 Attivazione: Settings → Pages → Source: **GitHub Actions**. Per un aggiornamento manuale: Actions → "Aggiornamento giornaliero" → Run workflow.
 
 In locale: `python3 scripts/fetch.py site/data.json && python3 -m http.server -d site`
+
+## Sezioni
+
+Ransomware, Nuove CVE (con punteggio EPSS), CVE sfruttate (KEV, con EPSS), Advisory (CSIRT Italia/ACN, Microsoft, Fortinet, Cisco, Palo Alto, Ivanti), IoC (Feodo Tracker; ThreatFox e URLhaus con chiave), Data breach (Have I Been Pwned), Threat intel, Notizie, Statistiche.
+
+## Watchlist e alert email
+
+Modifica `watchlist.txt` (un termine per riga). Le corrispondenze appaiono in alto nella dashboard.
+
+Per ricevere un'email solo con le **nuove** corrispondenze, aggiungi in Settings → Secrets and variables → Actions:
+
+| Secret | Esempio |
+|---|---|
+| `SMTP_HOST` | `smtp.gmail.com` |
+| `SMTP_PORT` | `587` (facoltativo) |
+| `SMTP_USER` | il tuo indirizzo |
+| `SMTP_PASS` | password per app (per Gmail: myaccount.google.com/apppasswords) |
+| `ALERT_EMAIL_TO` | destinatario |
+| `SMTP_FROM` | mittente (facoltativo) |
+
+In alternativa Telegram: `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`.
+
+## IoC abuse.ch
+
+ThreatFox e URLhaus richiedono una chiave gratuita da https://auth.abuse.ch/ : salvala come secret `ABUSECH_AUTH_KEY`.
