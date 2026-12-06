@@ -12,7 +12,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Antonyan Miranda",
@@ -27,7 +28,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Sunland RV Resorts",
@@ -42,7 +44,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Duckor Metzger & Wynne",
@@ -57,7 +60,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Centext Legal Services",
@@ -72,7 +76,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Casey Gerry",
@@ -87,7 +92,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Mount Sinai Health System",
@@ -102,7 +108,19 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl"
 }
-]
+],
+"attack_date": "2026-12-06T04:30:45.483643Z",
+"screenshot": "https://images.ransomware.live/victims/3a2768bbfda752e54441b5f596497b4b.png",
+"facts": {
+"revenue": "$12.8B+",
+"deadline": "2026-12-08"
+},
+"infostealer": {
+"employees": 80,
+"users": 1534,
+"third_parties": 54,
+"total": 1668
+}
 },
 {
 "victim": "Estes Express Lines",
@@ -121,7 +139,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
 }
-]
+],
+"attack_date": "2026-12-06T00:47:00Z",
+"screenshot": "https://images.ransomware.live/victims/00d37964ed23f65355e6ecb23d8733c2.png",
+"facts": {}
 },
 {
 "victim": "Mudajaya Group Berhad",
@@ -136,7 +157,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Mudajaya Group Berhad",
@@ -151,7 +173,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1"
 }
-]
+],
+"attack_date": "2026-12-05T19:40:12.047829Z",
+"screenshot": "https://images.ransomware.live/victims/7d6177176a5bab25c42b4b0ad9d41a27.png",
+"facts": {},
+"infostealer": {
+"employees": 6,
+"users": 0,
+"third_parties": 11,
+"total": 17
+}
 },
 {
 "victim": "Cleveland Independent School District",
@@ -166,7 +197,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hunza Group",
@@ -181,7 +213,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "UNKNOWN - United States",
@@ -200,7 +233,9 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
 }
-]
+],
+"attack_date": "2026-12-05T16:40:46Z",
+"facts": {}
 },
 {
 "victim": "Hunza Group",
@@ -215,7 +250,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU="
 }
-]
+],
+"attack_date": "2026-12-05T16:36:04.016062Z",
+"screenshot": "https://images.ransomware.live/victims/2a71d662c0c73887779699db38f1ed34.png",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "iDocket",
@@ -234,7 +278,9 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
 }
-]
+],
+"attack_date": "2026-12-05T15:08:12Z",
+"facts": {}
 },
 {
 "victim": "Enteracloud",
@@ -249,7 +295,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Enteracloud",
@@ -264,7 +311,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4="
 }
-]
+],
+"attack_date": "2026-12-05T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ea7c003d161d8c52b2972e8aee022bdc.png",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 2,
+"total": 3
+}
 },
 {
 "victim": "ZYCA (Zamsky Yao Chartered Accountants)",
@@ -279,7 +335,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "NCM Engineering",
@@ -294,7 +351,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "bloomapp.com",
@@ -309,7 +367,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Leware Construction Company of Florida",
@@ -324,7 +383,11 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE="
 }
-]
+],
+"attack_date": "2026-12-05T12:27:12.204159Z",
+"facts": {
+"data": "30 GB"
+}
 },
 {
 "victim": "bloomapp.com",
@@ -339,7 +402,18 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Ymxvb21hcHAuY29tQEtvdGlr"
 }
-]
+],
+"attack_date": "2026-12-05T12:21:40.772464Z",
+"screenshot": "https://images.ransomware.live/victims/a89803dd28f5102d98daeab03f97f0a1.png",
+"facts": {
+"deadline": "2026-12-06"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ZYCA (Zamsky Yao Chartered Accountants)",
@@ -354,7 +428,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/WllDQSAoWmFtc2t5IFlhbyBDaGFydGVyZWQgQWNjb3VudGFudHMpQHFpbGlu"
 }
-]
+],
+"attack_date": "2026-12-05T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/18284e095699f1dbb09a5474de3a59ff.png",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "NCM Engineering",
@@ -369,7 +452,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu"
 }
-]
+],
+"attack_date": "2026-12-05T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/4d01e726e3a8b542d2dfd90b79f292aa.png",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Torres Martinez Desert Cahuilla Indians",
@@ -384,7 +476,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Turkish Airlines Business Class Services",
@@ -399,7 +492,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/soul"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "specialty-hospital.com",
@@ -414,7 +508,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "University of Rochester Medical Center LEAK DATE: 2026-12-04",
@@ -429,7 +524,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "UChicago Medicine LEAK DATE: 2026-12-04",
@@ -444,7 +540,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Liberty Mutual LEAK DATE: 2026-12-04",
@@ -459,7 +556,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Turkish Airlines Business Class Services",
@@ -474,7 +572,14 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA="
 }
-]
+],
+"attack_date": "2026-12-05T04:26:38.170672Z",
+"screenshot": "https://images.ransomware.live/victims/4ee7c4654992b788501235af6bdb6a91.png",
+"facts": {
+"revenue": "$9.8 million",
+"employees": "183",
+"deadline": "2026-12-06"
+}
 },
 {
 "victim": "specialty-hospital.com",
@@ -489,7 +594,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c3BlY2lhbHR5LWhvc3BpdGFsLmNvbUBTY2FybGV0dGdyb3Vw"
 }
-]
+],
+"attack_date": "2026-12-04T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/0b9bf44c1aa663dd9ca35d96c5a591a8.png",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 46,
+"third_parties": 1,
+"total": 47
+}
 },
 {
 "victim": "Ochsner Health",
@@ -504,7 +618,19 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ=="
 }
-]
+],
+"attack_date": "2026-12-05T04:25:08.639989Z",
+"screenshot": "https://images.ransomware.live/victims/78973aef5fd92e634bbe5baac651b3c6.png",
+"facts": {
+"revenue": "$8.4B",
+"deadline": "2026-12-07"
+},
+"infostealer": {
+"employees": 61,
+"users": 1100,
+"third_parties": 47,
+"total": 1208
+}
 },
 {
 "victim": "Graphic Packaging International",
@@ -519,7 +645,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Graphic Packaging International",
@@ -534,7 +661,19 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk="
 }
-]
+],
+"attack_date": "2026-12-05T03:43:09.030931Z",
+"screenshot": "https://images.ransomware.live/victims/79992ff986e491d6dd77a04b63b5cf30.png",
+"facts": {
+"employees": "31,745",
+"deadline": "2026-12-20"
+},
+"infostealer": {
+"employees": 9,
+"users": 0,
+"third_parties": 15,
+"total": 24
+}
 },
 {
 "victim": "Certificate Retrieval System | Nexent Innovations",
@@ -549,7 +688,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/spirals"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Certificate Retrieval System | Nexent Innovations",
@@ -564,7 +704,15 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz"
 }
-]
+],
+"attack_date": "2026-12-05T01:36:08.116587Z",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "River Island Clothing Co. Ltd",
@@ -579,7 +727,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "L... G...",
@@ -594,7 +743,10 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw"
 }
-]
+],
+"attack_date": "2026-12-04T21:29:23.739254Z",
+"screenshot": "https://images.ransomware.live/victims/d8e0e6a102ae3353d36ed40a832126d1.png",
+"facts": {}
 },
 {
 "victim": "L... G...",
@@ -609,7 +761,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "dubapp.com",
@@ -624,7 +777,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Consolidated Electrical Distributors",
@@ -643,7 +797,13 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"attack_date": "2026-12-04T20:25:29.307887Z",
+"screenshot": "https://images.ransomware.live/victims/6cb9c4fc0eeca6daee2feda261040ea7.png",
+"facts": {
+"employees": "37,966",
+"deadline": "2026-12-20"
+}
 },
 {
 "victim": "Jasper County Remc",
@@ -658,7 +818,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "dubapp.com",
@@ -673,7 +834,18 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZHViYXBwLmNvbUBLb3Rpaw=="
 }
-]
+],
+"attack_date": "2026-12-04T19:51:58.334060Z",
+"screenshot": "https://images.ransomware.live/victims/19dc30077eb2efff982b8533d79e9f88.png",
+"facts": {
+"deadline": "2026-12-05"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Jasper County Remc",
@@ -688,7 +860,16 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk="
 }
-]
+],
+"attack_date": "2026-12-04T19:51:36.356890Z",
+"screenshot": "https://images.ransomware.live/victims/1676bf3b70e82cbf8f582dc290ee39c8.png",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Bauer Engineering India Private",
@@ -703,7 +884,20 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmF1ZXIgRW5naW5lZXJpbmcgSW5kaWEgUHJpdmF0ZUBHbG9iYWwgU2VjcmV0IEdyb3Vw"
 }
-]
+],
+"attack_date": "2026-12-04T19:22:03.409391Z",
+"screenshot": "https://images.ransomware.live/victims/397760064d1ae9c0535ecf8394804e80.png",
+"facts": {
+"revenue": "$17.9 Million",
+"employees": "201",
+"data": "704 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "marinercapital.com",
@@ -718,7 +912,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #346",
@@ -733,7 +928,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #317",
@@ -748,7 +944,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Jackson-Madison County Schools",
@@ -763,7 +960,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Bauer Engineering India Private",
@@ -778,7 +976,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #356",
@@ -797,7 +996,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:09:02.849138Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #355",
@@ -816,7 +1018,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:08:26.081929Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #354",
@@ -835,7 +1040,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:07:49.206527Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #353",
@@ -854,7 +1062,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:07:12.445074Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #352",
@@ -873,7 +1084,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:06:35.399654Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #351",
@@ -892,7 +1106,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:05:58.162911Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #350",
@@ -911,7 +1128,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:05:19.446527Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #349",
@@ -930,7 +1150,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:04:32.694079Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #348",
@@ -949,7 +1172,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:03:56.856580Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #347",
@@ -968,7 +1194,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:03:19.624992Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #345",
@@ -987,7 +1216,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:02:07.082046Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #344",
@@ -1006,7 +1238,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:01:30.818985Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #343",
@@ -1025,7 +1260,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:00:54.452145Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #342",
@@ -1044,7 +1282,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T19:00:17.057708Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #341",
@@ -1063,7 +1304,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:59:40.742779Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #340",
@@ -1082,7 +1326,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:59:04.475124Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #339",
@@ -1101,7 +1348,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:58:28.563842Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #338",
@@ -1120,7 +1370,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:57:52.193509Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #337",
@@ -1139,7 +1392,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:57:13.367340Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #336",
@@ -1158,7 +1414,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:56:37.080506Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #335",
@@ -1177,7 +1436,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:56:00.963831Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #334",
@@ -1196,7 +1458,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:55:24.897810Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #333",
@@ -1215,7 +1480,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:54:47.825646Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #332",
@@ -1234,7 +1502,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:53:57.052836Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #331",
@@ -1253,7 +1524,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:53:18.813758Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #330",
@@ -1272,7 +1546,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:52:42.241912Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #329",
@@ -1291,7 +1568,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:52:05.800878Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #328",
@@ -1310,7 +1590,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:51:28.863309Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #327",
@@ -1329,7 +1612,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:50:52.142613Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #326",
@@ -1348,7 +1634,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:50:15.703745Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #325",
@@ -1367,7 +1656,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:49:39.404574Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #324",
@@ -1386,7 +1678,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:49:02.358697Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #323",
@@ -1405,7 +1700,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:48:25.813028Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #322",
@@ -1424,7 +1722,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:47:28.603697Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #321",
@@ -1443,7 +1744,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:46:51.910721Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #320",
@@ -1462,7 +1766,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:46:15.219212Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #319",
@@ -1481,7 +1788,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:45:38.570384Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #318",
@@ -1500,7 +1810,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:45:01.094737Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #316",
@@ -1519,7 +1832,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:43:41.443709Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #315",
@@ -1538,7 +1854,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:43:04.849636Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Company #314",
@@ -1557,7 +1876,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"attack_date": "2026-12-04T18:42:25.517775Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"facts": {}
 },
 {
 "victim": "Mooney S.P.A. - MyMooney",
@@ -1572,7 +1894,17 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW9vbmV5IFMuUC5BLiAtIE15TW9vbmV5QGg0eDByIExBYUI="
 }
-]
+],
+"attack_date": "2026-12-04T18:34:42.021577Z",
+"facts": {
+"deadline": "2026-12-03"
+},
+"infostealer": {
+"employees": 0,
+"users": 450,
+"third_parties": 0,
+"total": 450
+}
 },
 {
 "victim": "MUFON",
@@ -1587,7 +1919,15 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TVVGT05AaDR4MHIgTEFhQg=="
 }
-]
+],
+"attack_date": "2026-12-04T18:34:21.007560Z",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 1,
+"total": 6
+}
 },
 {
 "victim": "Burgess Yachts",
@@ -1602,7 +1942,17 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QnVyZ2VzcyBZYWNodHNAaDR4MHIgTEFhQg=="
 }
-]
+],
+"attack_date": "2026-12-04T18:34:00.059158Z",
+"facts": {
+"deadline": "2026-12-03"
+},
+"infostealer": {
+"employees": 0,
+"users": 59,
+"third_parties": 0,
+"total": 59
+}
 },
 {
 "victim": "Pantaenius Yacht Insurance",
@@ -1617,7 +1967,17 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGFudGFlbml1cyBZYWNodCBJbnN1cmFuY2VAaDR4MHIgTEFhQg=="
 }
-]
+],
+"attack_date": "2026-12-04T18:33:39.040353Z",
+"facts": {
+"deadline": "2026-12-03"
+},
+"infostealer": {
+"employees": 0,
+"users": 106,
+"third_parties": 0,
+"total": 106
+}
 },
 {
 "victim": "Marinescence",
@@ -1632,7 +1992,17 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWFyaW5lc2NlbmNlQGg0eDByIExBYUI="
 }
-]
+],
+"attack_date": "2026-12-04T18:33:18.035309Z",
+"facts": {
+"deadline": "2026-11-27"
+},
+"infostealer": {
+"employees": 0,
+"users": 212,
+"third_parties": 0,
+"total": 212
+}
 },
 {
 "victim": "SUPERYACHTSCREW",
@@ -1647,7 +2017,17 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U1VQRVJZQUNIVFNDUkVXQGg0eDByIExBYUI="
 }
-]
+],
+"attack_date": "2026-12-05T09:09:21.439356Z",
+"facts": {
+"deadline": "2026-11-27"
+},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
 },
 {
 "victim": "Schmidt and Schmidt",
@@ -1662,7 +2042,13 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2NobWlkdCBhbmQgU2NobWlkdEBoNHgwciBMQWFC"
 }
-]
+],
+"attack_date": "2026-12-04T18:32:35.799782Z",
+"facts": {
+"data": "172 MB",
+"deadline": "2026-12-03"
+},
+"infostealer": {}
 },
 {
 "victim": "IYC",
@@ -1677,7 +2063,13 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SVlDQGg0eDByIExBYUI="
 }
-]
+],
+"attack_date": "2026-12-04T18:32:14.942378Z",
+"facts": {
+"data": "120 GB",
+"deadline": "2026-12-01"
+},
+"infostealer": {}
 },
 {
 "victim": "FRASERYACHTS",
@@ -1692,7 +2084,12 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RlJBU0VSWUFDSFRTQGg0eDByIExBYUI="
 }
-]
+],
+"attack_date": "2026-12-04T18:31:53.454947Z",
+"facts": {
+"deadline": "2026-12-04"
+},
+"infostealer": {}
 },
 {
 "victim": "NXTDIGITAL Limited",
@@ -1707,7 +2104,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/osiris2026"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "DentalRay",
@@ -1726,7 +2124,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"attack_date": "2026-12-04T16:31:45.685355Z",
+"screenshot": "https://images.ransomware.live/victims/c7967af72bf4dc974adf1fd31c6b9924.png",
+"facts": {}
 },
 {
 "victim": "marinercapital.com",
@@ -1741,7 +2142,11 @@
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWFyaW5lcmNhcGl0YWwuY29tQFNjYXJsZXR0Z3JvdXA="
 }
-]
+],
+"attack_date": "2026-12-04T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/f8d6ecd229c836a0be60aae690eea714.png",
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Bell Canada",
@@ -1756,7 +2161,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20cabal"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Komatsu",
@@ -1771,7 +2177,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20cabal"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Doordash - Sample",
@@ -1786,7 +2193,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20cabal"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "FIFA (Fédération Internationale de Football Association)",
@@ -1801,7 +2209,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ConnorGP",
@@ -1816,7 +2225,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Infor",
@@ -1835,7 +2245,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"attack_date": "2026-12-04T15:30:35.618846Z",
+"screenshot": "https://images.ransomware.live/victims/39894e9e387eff4b3b483518f0be17e5.png",
+"facts": {}
 },
 {
 "victim": "LifeStance Health LEAK DATE: 2026-12-01",
@@ -1850,7 +2263,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "logangrowth.com",
@@ -1865,7 +2279,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Fly Timber Company",
@@ -1884,7 +2299,12 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/doommageddon"
 }
-]
+],
+"attack_date": "2026-12-04T14:21:45.924507Z",
+"screenshot": "https://images.ransomware.live/victims/e8bef9a8caba0e01159dff34a9da26e9.png",
+"facts": {
+"deadline": "2026-12-14"
+}
 },
 {
 "victim": "Makro Supermayorista S.A.S.",
@@ -1899,7 +2319,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39712"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Makro Supermayorista S.A.S.",
@@ -1914,7 +2336,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "INNER-TITE",
@@ -1929,7 +2352,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39713"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "INNER-TITE",
@@ -1944,7 +2369,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Toyota",
@@ -1959,7 +2385,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39714"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "T2MC Group - 26GB",
@@ -1974,7 +2402,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39716"
 }
-]
+],
+"facts": {
+"data": "26 GB"
+},
+"infostealer": {}
 },
 {
 "victim": "T2MC Group - 26GB",
@@ -1989,7 +2421,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ZEYI - 72K",
@@ -2004,7 +2437,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39717"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "ZEYI - 72K",
@@ -2019,7 +2454,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "FrenchInnov - 1.6K",
@@ -2034,7 +2470,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39718"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "FrenchInnov - 1.6K",
@@ -2049,7 +2487,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "UFeed - 27K",
@@ -2064,7 +2503,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39719"
 }
-]
+],
+"facts": {
+"data": "7.2 MB"
+},
+"infostealer": {}
 },
 {
 "victim": "UFeed - 27K",
@@ -2079,7 +2522,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Journaux.fr - 270K",
@@ -2094,7 +2538,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39720"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Journaux.fr - 270K",
@@ -2109,7 +2555,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Carte De Pêche",
@@ -2124,7 +2571,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39721"
 }
-]
+],
+"facts": {
+"data": "6.8 MB"
+},
+"infostealer": {}
 },
 {
 "victim": "Carte De Pêche",
@@ -2139,7 +2590,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "l’Association des maires de France - 114K",
@@ -2154,7 +2606,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39722"
 }
-]
+],
+"facts": {
+"data": "35.8 MB"
+},
+"infostealer": {}
 },
 {
 "victim": "l’Association des maires de France - 114K",
@@ -2169,7 +2625,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "BumFot - 1.3K",
@@ -2184,7 +2641,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39723"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "BumFot - 1.3K",
@@ -2199,7 +2658,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Veepee - 378K",
@@ -2214,7 +2674,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39724"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Veepee - 378K",
@@ -2229,7 +2691,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Greffe du Tribunal des Activités Économiques de Paris",
@@ -2244,7 +2707,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39725"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Greffe du Tribunal des Activités Économiques de Paris",
@@ -2259,7 +2724,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Zenfirst - 4.4K",
@@ -2274,7 +2740,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39726"
 }
-]
+],
+"facts": {
+"data": "1.8 MB"
+},
+"infostealer": {}
 },
 {
 "victim": "Zenfirst - 4.4K",
@@ -2289,7 +2759,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GeoNat’ÎdF - 3.4K",
@@ -2304,7 +2775,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39727"
 }
-]
+],
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "GeoNat’ÎdF - 3.4K",
@@ -2319,7 +2792,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Pharmaland - 6.8K",
@@ -2334,7 +2808,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39728"
 }
-]
+],
+"facts": {
+"data": "3.7 MB"
+},
+"infostealer": {}
 },
 {
 "victim": "Pharmaland - 6.8K",
@@ -2349,7 +2827,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Reserver.fr - 34K (BACKUP)",
@@ -2364,7 +2843,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39729"
 }
-]
+],
+"facts": {
+"data": "288 MB"
+}
 },
 {
 "victim": "Reserver.fr - 34K (BACKUP)",
@@ -2379,7 +2861,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Cours Thalès - 40K",
@@ -2394,7 +2877,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39730"
 }
-]
+],
+"facts": {
+"data": "13.6 MB"
+}
 },
 {
 "victim": "Cours Thalès - 40K",
@@ -2409,7 +2895,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "VD2E - 86K",
@@ -2424,7 +2911,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39731"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "VD2E - 86K",
@@ -2439,7 +2927,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Climb Up - 151K",
@@ -2454,7 +2943,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39732"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Climb Up - 151K",
@@ -2469,7 +2959,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "PortaleCo - 103K",
@@ -2484,7 +2975,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39733"
 }
-]
+],
+"facts": {
+"data": "14.3 MB"
+}
 },
 {
 "victim": "PortaleCo - 103K",
@@ -2499,7 +2993,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ACF Assurances - 23K",
@@ -2514,7 +3009,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39734"
 }
-]
+],
+"facts": {
+"data": "6.8 MB"
+}
 },
 {
 "victim": "ACF Assurances - 23K",
@@ -2529,7 +3027,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "HelloDepann - 4.6K",
@@ -2544,7 +3043,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39735"
 }
-]
+],
+"facts": {
+"data": "2 MB"
+}
 },
 {
 "victim": "HelloDepann - 4.6K",
@@ -2559,7 +3061,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "L’Association française des intermédiaires en bancassurance - 3.8K",
@@ -2574,7 +3077,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39736"
 }
-]
+],
+"facts": {
+"data": "1.2 MB"
+}
 },
 {
 "victim": "L’Association française des intermédiaires en bancassurance - 3.8K",
@@ -2589,7 +3095,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "La Rez - 3K",
@@ -2604,7 +3111,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39737"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "La Rez - 3K",
@@ -2619,7 +3127,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Grand Est Automobiles - 2.5K",
@@ -2634,7 +3143,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39738"
 }
-]
+],
+"facts": {
+"data": "2 MB"
+}
 },
 {
 "victim": "Grand Est Automobiles - 2.5K",
@@ -2649,7 +3161,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "FIC Expertise - 2.5K",
@@ -2664,7 +3177,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39739"
 }
-]
+],
+"facts": {
+"data": "1.5 MB"
+}
 },
 {
 "victim": "FIC Expertise - 2.5K",
@@ -2679,7 +3195,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Laboratoire pour la Santé Animale LAPSA - 80K",
@@ -2694,7 +3211,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39740"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Laboratoire pour la Santé Animale LAPSA - 80K",
@@ -2709,7 +3227,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "StoragePal - 1.9K",
@@ -2724,7 +3243,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39741"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "StoragePal - 1.9K",
@@ -2739,7 +3259,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Ligue Nationale de Basket - 40K",
@@ -2754,7 +3275,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39742"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Ligue Nationale de Basket - 40K",
@@ -2769,7 +3291,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "COM Network (Région Sud) - 488K",
@@ -2784,7 +3307,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39743"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "COM Network (Région Sud) - 488K",
@@ -2799,7 +3323,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Toyota FR | B2B DATA - 15K",
@@ -2814,7 +3339,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39744"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Toyota FR | B2B DATA - 15K",
@@ -2829,7 +3355,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Crystal Claire Cosmetics",
@@ -2844,7 +3371,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39745"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Crystal Claire Cosmetics",
@@ -2859,7 +3387,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/securotrop"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "DK & CK Management Co.",
@@ -2874,7 +3403,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Longstead at The Corcoran Group",
@@ -2889,7 +3419,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "am*****s.com",
@@ -2908,7 +3439,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everstake"
 }
-]
+],
+"attack_date": "2026-12-04T12:35:39.315964Z",
+"screenshot": "https://images.ransomware.live/victims/e2bbe0f32b3ffd09c3ee5a318bcb2536.png",
+"facts": {}
 },
 {
 "victim": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company",
@@ -2931,7 +3465,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"attack_date": "2026-12-04T12:35:03.972382Z",
+"screenshot": "https://images.ransomware.live/victims/34e8ec84875e9f13ee831128c52e7a88.png",
+"facts": {}
 },
 {
 "victim": "Toyota",
@@ -2950,7 +3487,10 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"attack_date": "2026-12-04T11:30:56.435121Z",
+"screenshot": "https://images.ransomware.live/victims/db5d4839a11ef2a74eaf8e35658e8ba0.png",
+"facts": {}
 },
 {
 "victim": "Banco de San Juan",
@@ -2969,7 +3509,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39707"
 }
-]
+],
+"attack_date": "2026-12-04T08:34:00Z",
+"facts": {}
 },
 {
 "victim": "Banco de San Juan",
@@ -2984,7 +3526,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Jure Law Firm",
@@ -3003,7 +3546,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39708"
 }
-]
+],
+"attack_date": "2026-12-04T08:38:21Z",
+"facts": {
+"data": "5 TB"
+}
 },
 {
 "victim": "Jure Law Firm",
@@ -3018,7 +3565,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "MailMak",
@@ -3037,7 +3585,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39709"
 }
-]
+],
+"attack_date": "2026-12-04T08:47:14Z",
+"facts": {}
 },
 {
 "victim": "MailMak",
@@ -3052,7 +3602,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Best 3C",
@@ -3071,7 +3622,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39710"
 }
-]
+],
+"attack_date": "2026-12-04T07:53:05Z",
+"facts": {
+"employees": "100"
+}
 },
 {
 "victim": "The Best 3C",
@@ -3086,7 +3641,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Jacobi Group",
@@ -3105,7 +3661,9 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39711"
 }
-]
+],
+"attack_date": "2026-12-04T07:56:47Z",
+"facts": {}
 },
 {
 "victim": "Jacobi Group",
@@ -3120,7 +3678,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Bazaarvoice, Inc.",
@@ -3135,7 +3694,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39674"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Bazaarvoice, Inc.",
@@ -3150,7 +3710,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "fluegel-klement.com",
@@ -3165,7 +3726,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "progas.com.au",
@@ -3180,7 +3742,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "noahsplay.com",
@@ -3195,7 +3758,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "northpoint-inc.com",
@@ -3210,7 +3774,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "bluelogic.ro",
@@ -3225,7 +3790,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "5stransportes.com.br",
@@ -3240,7 +3806,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "sagresinformatica.com.br",
@@ -3255,7 +3822,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "socalpay.com",
@@ -3270,7 +3838,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "gmto.nl",
@@ -3285,7 +3854,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "bambacomputers.com",
@@ -3300,7 +3870,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "levrum.com",
@@ -3315,7 +3886,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "arshisoft.com",
@@ -3330,7 +3902,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "barloso.com",
@@ -3345,7 +3918,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "santex.com.pk",
@@ -3360,7 +3934,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "cavsolutions.co.uk",
@@ -3375,7 +3950,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "zogg-ag.ch",
@@ -3390,7 +3966,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "lafuente.es",
@@ -3405,7 +3982,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39691"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "lafuente.es",
@@ -3420,7 +3998,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "4technology.net",
@@ -3435,7 +4014,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39692"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "4technology.net",
@@ -3450,7 +4030,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "sunvalleycyprus.com",
@@ -3465,7 +4046,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39694"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "cantorrandell.com",
@@ -3480,7 +4062,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39693"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "cantorrandell.com",
@@ -3495,7 +4078,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "sunvalleycyprus.com",
@@ -3510,7 +4094,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "sunways.com",
@@ -3525,7 +4110,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39695"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "sunways.com",
@@ -3540,7 +4126,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "kwanpen.com",
@@ -3555,7 +4142,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39696"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "kwanpen.com",
@@ -3570,7 +4158,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "kureharita.com.tr",
@@ -3585,7 +4174,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39697"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "kureharita.com.tr",
@@ -3600,7 +4190,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "pascongroup.com.au",
@@ -3615,7 +4206,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39698"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "pascongroup.com.au",
@@ -3630,7 +4222,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "vervaecke-nollet.be",
@@ -3645,7 +4238,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39699"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "vervaecke-nollet.be",
@@ -3660,7 +4254,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "chareiter.com",
@@ -3675,7 +4270,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39701"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "rbmelectricite.ch",
@@ -3690,7 +4286,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39700"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "rbmelectricite.ch",
@@ -3705,7 +4302,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "chareiter.com",
@@ -3720,7 +4318,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "wktecnologia.com.br",
@@ -3735,7 +4334,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39702"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "wktecnologia.com.br",
@@ -3750,7 +4350,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "fitg.co.za",
@@ -3765,7 +4366,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39703"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "fitg.co.za",
@@ -3780,7 +4382,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "frigorificoforteboi.com.br",
@@ -3795,7 +4398,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39704"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "frigorificoforteboi.com.br",
@@ -3810,7 +4414,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "thele.de",
@@ -3825,7 +4430,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39705"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "thele.de",
@@ -3840,7 +4446,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "lax.it",
@@ -3855,7 +4462,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39706"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "lax.it",
@@ -3870,7 +4478,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "fluegel-klement.com",
@@ -3889,7 +4498,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39675"
 }
-]
+],
+"attack_date": "2026-12-04T02:40:32.397027Z",
+"screenshot": "https://images.ransomware.live/victims/7ab4e5b21826caa4eb28aa49b8cce1e7.png",
+"facts": {}
 },
 {
 "victim": "progas.com.au",
@@ -3908,7 +4520,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39676"
 }
-]
+],
+"attack_date": "2026-12-04T02:39:30.037955Z",
+"screenshot": "https://images.ransomware.live/victims/4839b5f392d6b056a15748977650baa4.png",
+"facts": {}
 },
 {
 "victim": "noahsplay.com",
@@ -3927,7 +4542,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39677"
 }
-]
+],
+"attack_date": "2026-12-04T02:38:29.596128Z",
+"screenshot": "https://images.ransomware.live/victims/ac29258354e378168b57bbd591d79d48.png",
+"facts": {}
 },
 {
 "victim": "northpoint-inc.com",
@@ -3946,7 +4564,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39678"
 }
-]
+],
+"attack_date": "2026-12-04T02:37:29.164451Z",
+"screenshot": "https://images.ransomware.live/victims/896d3a36b8423511ce55d183447aa40c.png",
+"facts": {}
 },
 {
 "victim": "bluelogic.ro",
@@ -3965,7 +4586,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39679"
 }
-]
+],
+"attack_date": "2026-12-04T02:36:29.258144Z",
+"screenshot": "https://images.ransomware.live/victims/6bb16be82df03d66f56bea29000b4169.png",
+"facts": {}
 },
 {
 "victim": "5stransportes.com.br",
@@ -3984,7 +4608,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39680"
 }
-]
+],
+"attack_date": "2026-12-04T02:35:28.643802Z",
+"screenshot": "https://images.ransomware.live/victims/c129d6d5b52859a5d7a60fc33938bd41.png",
+"facts": {}
 },
 {
 "victim": "sagresinformatica.com.br",
@@ -4003,7 +4630,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39681"
 }
-]
+],
+"attack_date": "2026-12-04T02:34:28.415819Z",
+"screenshot": "https://images.ransomware.live/victims/014b0dadefb20a8ff3f9825ca70fbe4b.png",
+"facts": {}
 },
 {
 "victim": "socalpay.com",
@@ -4022,7 +4652,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39682"
 }
-]
+],
+"attack_date": "2026-12-04T02:33:27.708468Z",
+"screenshot": "https://images.ransomware.live/victims/ac6f9ec1672d5916dbb0f769f6f24054.png",
+"facts": {}
 },
 {
 "victim": "gmto.nl",
@@ -4041,7 +4674,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39683"
 }
-]
+],
+"attack_date": "2026-12-04T02:32:27.512991Z",
+"screenshot": "https://images.ransomware.live/victims/cce2820f089f026b1d9cf928a4cf4104.png",
+"facts": {}
 },
 {
 "victim": "bambacomputers.com",
@@ -4060,7 +4696,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39684"
 }
-]
+],
+"attack_date": "2026-12-04T02:31:28.198233Z",
+"screenshot": "https://images.ransomware.live/victims/698d92d566eaeb1fec17f66105b658c4.png",
+"facts": {}
 },
 {
 "victim": "levrum.com",
@@ -4079,7 +4718,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39685"
 }
-]
+],
+"attack_date": "2026-12-04T02:30:26.888515Z",
+"screenshot": "https://images.ransomware.live/victims/d9e31e8a1bf7195203fd40c11b8de066.png",
+"facts": {}
 },
 {
 "victim": "arshisoft.com",
@@ -4098,7 +4740,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39686"
 }
-]
+],
+"attack_date": "2026-12-04T02:29:19.651505Z",
+"screenshot": "https://images.ransomware.live/victims/bba45bfd2e1db37f02f2f924f2545ef9.png",
+"facts": {}
 },
 {
 "victim": "barloso.com",
@@ -4117,7 +4762,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39687"
 }
-]
+],
+"attack_date": "2026-12-04T02:28:19.923891Z",
+"screenshot": "https://images.ransomware.live/victims/6edc03811c83c59b955b804258c8ecef.png",
+"facts": {}
 },
 {
 "victim": "santex.com.pk",
@@ -4136,7 +4784,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39688"
 }
-]
+],
+"attack_date": "2026-12-04T02:27:20.189380Z",
+"screenshot": "https://images.ransomware.live/victims/f34f91ebfa55eeab8be9db1ee1eafcb7.png",
+"facts": {}
 },
 {
 "victim": "cavsolutions.co.uk",
@@ -4155,7 +4806,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39689"
 }
-]
+],
+"attack_date": "2026-12-04T02:26:20.213195Z",
+"screenshot": "https://images.ransomware.live/victims/35f64e085b34fca6b50b9b7df139957d.png",
+"facts": {}
 },
 {
 "victim": "zogg-ag.ch",
@@ -4174,7 +4828,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39690"
 }
-]
+],
+"attack_date": "2026-12-04T02:25:08.481226Z",
+"screenshot": "https://images.ransomware.live/victims/fdd01674532bfd408362cbaf53943054.png",
+"facts": {}
 },
 {
 "victim": "AstraZeneca PLC",
@@ -4189,7 +4846,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39659"
 }
-]
+],
+"facts": {
+"data": "35 GB",
+"deadline": "2026-12-05"
+}
 },
 {
 "victim": "AstraZeneca PLC",
@@ -4204,7 +4865,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "AbbVie Inc.",
@@ -4219,7 +4881,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39660"
 }
-]
+],
+"facts": {
+"data": "38 GB",
+"deadline": "2026-12-05"
+}
 },
 {
 "victim": "AbbVie Inc.",
@@ -4234,7 +4900,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Yum! Brands, Inc. / Taco Bell Corporation",
@@ -4249,7 +4916,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39661"
 }
-]
+],
+"facts": {
+"data": "3.22 TB",
+"deadline": "2026-12-05"
+}
 },
 {
 "victim": "Yum! Brands, Inc. / Taco Bell Corporation",
@@ -4264,7 +4935,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "KFC Corporation",
@@ -4279,7 +4951,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39662"
 }
-]
+],
+"facts": {
+"data": "239 GB",
+"deadline": "2026-12-05"
+}
 },
 {
 "victim": "KFC Corporation",
@@ -4294,7 +4970,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "LifeStance Health",
@@ -4309,7 +4986,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39663"
 }
-]
+],
+"facts": {
+"revenue": "$1.67B"
+}
 },
 {
 "victim": "LifeStance Health",
@@ -4324,7 +5004,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "University of Rochester Medical Center",
@@ -4339,7 +5020,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39664"
 }
-]
+],
+"facts": {
+"revenue": "$6.0B"
+}
 },
 {
 "victim": "University of Rochester Medical Center",
@@ -4354,7 +5038,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "UChicago Medicine",
@@ -4369,7 +5054,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39665"
 }
-]
+],
+"facts": {
+"revenue": "$5.2B"
+}
 },
 {
 "victim": "UChicago Medicine",
@@ -4384,7 +5072,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Liberty Mutual",
@@ -4399,7 +5088,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39666"
 }
-]
+],
+"facts": {
+"revenue": "$50.5B",
+"data": "53 GB"
+}
 },
 {
 "victim": "Liberty Mutual",
@@ -4414,7 +5107,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "joinautopilot.com",
@@ -4429,7 +5123,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39667"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "joinautopilot.com",
@@ -4444,7 +5139,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "socswireless.com",
@@ -4459,7 +5155,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39668"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "socswireless.com",
@@ -4474,7 +5171,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "thewoundpros.com",
@@ -4489,7 +5187,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39669"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "thewoundpros.com",
@@ -4504,7 +5203,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "jettly.com",
@@ -4519,7 +5219,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39670"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "jettly.com",
@@ -4534,7 +5235,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "R... E...",
@@ -4549,7 +5251,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "P... B...",
@@ -4564,7 +5267,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "P... C...",
@@ -4579,7 +5283,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Negofin SAECA",
@@ -4594,7 +5299,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39652"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Negofin SAECA",
@@ -4609,7 +5315,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "All Kurier",
@@ -4624,7 +5331,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39653"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "All Kurier",
@@ -4639,7 +5347,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TANYA COLLECTIONS",
@@ -4654,7 +5363,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39654"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TANYA COLLECTIONS",
@@ -4669,7 +5379,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Arhaus",
@@ -4684,7 +5395,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39656"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Arhaus",
@@ -4699,7 +5411,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "KW Global Technology",
@@ -4714,7 +5427,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39655"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "KW Global Technology",
@@ -4729,7 +5443,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Central Transport",
@@ -4744,7 +5459,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39657"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Central Transport",
@@ -4759,7 +5475,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Quarles & Brady",
@@ -4774,7 +5491,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Cedar Graphics, Inc",
@@ -4789,7 +5507,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39646"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Cedar Graphics, Inc",
@@ -4804,7 +5523,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Daytonfreight",
@@ -4819,7 +5539,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39658"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Daytonfreight",
@@ -4834,7 +5555,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tactive Software Systems",
@@ -4849,7 +5571,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39647"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tactive Software Systems",
@@ -4864,7 +5587,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CEPAM Lab",
@@ -4879,7 +5603,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39648"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CEPAM Lab",
@@ -4894,7 +5619,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Genpact",
@@ -4909,7 +5635,11 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39649"
 }
-]
+],
+"facts": {
+"employees": "55,124",
+"deadline": "2026-12-19"
+}
 },
 {
 "victim": "Genpact",
@@ -4924,7 +5654,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tebra",
@@ -4939,7 +5670,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39650"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tebra",
@@ -4954,7 +5686,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "N****p",
@@ -4973,7 +5706,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payoutsking"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "semper solaris",
@@ -4988,7 +5722,10 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39641"
 }
-]
+],
+"facts": {
+"data": "300 GB"
+}
 },
 {
 "victim": "semper solaris",
@@ -5003,7 +5740,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Russell Bedford Colombia",
@@ -5018,7 +5756,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39642"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Russell Bedford Colombia",
@@ -5033,7 +5772,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Roosevelt & Cross",
@@ -5048,7 +5788,8 @@
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39643"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Roosevelt & Cross",
@@ -5063,7 +5804,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Cobo Group",
@@ -5078,7 +5820,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Di Gennaro",
@@ -5093,7 +5836,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "WVU Medicine - Final Warning",
@@ -5108,7 +5852,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/byod"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
@@ -5123,7 +5868,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "HESQUANDOR",
@@ -5138,7 +5884,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/soul"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Effico Servicios",
@@ -5153,7 +5900,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Newcon Builders",
@@ -5168,7 +5916,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The NATIVE Project",
@@ -5183,7 +5932,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "St Francis Borgia Catholic",
@@ -5198,7 +5948,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "City of Robinson",
@@ -5213,7 +5964,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Lincoln Pediatric Dentistry",
@@ -5228,7 +5980,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Dover Township, York County, PA",
@@ -5243,7 +5996,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Curtis Optometry Clinic",
@@ -5258,7 +6012,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Commercial Mechanical Inc.",
@@ -5273,7 +6028,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Harney County",
@@ -5288,7 +6044,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Phoenix Business Solutions",
@@ -5303,7 +6060,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Capsida",
@@ -5318,7 +6076,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Benson's Auto Group",
@@ -5333,7 +6092,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Montelle Intimates",
@@ -5348,7 +6108,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "J-CAST Inc",
@@ -5363,7 +6124,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Wilson J A Display",
@@ -5378,7 +6140,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Quality Truck Bodies and Repair",
@@ -5393,7 +6156,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Colerain Community Improvement",
@@ -5408,7 +6172,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Innovations Surgery Center",
@@ -5423,7 +6188,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "willa*****?",
@@ -5438,7 +6204,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ULTIMATUM NOTICE",
@@ -5453,7 +6220,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "nvidia.com",
@@ -5468,7 +6236,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "prairielube.ca",
@@ -5483,7 +6252,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Saia Transportation/logistics",
@@ -5498,7 +6268,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Delta Air Lines, Inc.",
@@ -5513,7 +6284,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hilton Hotels & Resorts",
@@ -5528,7 +6300,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Vail Resorts, Inc.",
@@ -5543,7 +6316,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Texas Roadhouse",
@@ -5558,7 +6332,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "F. Hoffmann-La Roche AG",
@@ -5573,7 +6348,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "R & M Appraisal Reports slit",
@@ -5588,7 +6364,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Anning-Johnson Company",
@@ -5603,7 +6380,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payoutsking"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Toschi Sidran Collins & Doyle",
@@ -5618,7 +6396,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hospital Albert Einstein",
@@ -5633,7 +6412,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Everest Leak: 15 Companies, 6.1 TB",
@@ -5648,7 +6428,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Toronto Metropolitan University",
@@ -5663,7 +6444,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "PrintersPlus",
@@ -5678,7 +6460,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Btech C",
@@ -5693,7 +6476,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "McLane",
@@ -5708,7 +6492,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Shanghai Pharmaceuticals (SPH)",
@@ -5723,7 +6508,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Poly Tech Talent",
@@ -5738,7 +6524,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Pan Brothers Associates Inc",
@@ -5753,7 +6540,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Palestine Ministry of Transportation",
@@ -5768,7 +6556,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Jan Girouard & Associates LLC",
@@ -5783,7 +6572,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "OMLAW.COM",
@@ -5798,7 +6588,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/clop"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Julander Brown Bollard, LLP",
@@ -5813,7 +6604,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
@@ -5828,7 +6620,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Zimmer + Rohde",
@@ -5843,7 +6636,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TESSIVAL S.R.L.",
@@ -5858,7 +6652,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "EquipmentShare",
@@ -5873,7 +6668,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TransUnion",
@@ -5888,7 +6684,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Avant, Inc.",
@@ -5903,7 +6700,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Regional Cardiology Associates",
@@ -5918,7 +6716,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Affinity Heart Care",
@@ -5933,7 +6732,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Siebert Industrieelektronik GmbH",
@@ -5948,7 +6748,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Unternehmensgruppe Gross",
@@ -5963,7 +6764,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hager Group",
@@ -5978,7 +6780,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Douglas E. Whitton, CPA, Inc.",
@@ -5993,7 +6796,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Comune di Rosignano Marittimo",
@@ -6008,7 +6812,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "reha gmbh",
@@ -6023,7 +6828,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Unigen Corporation",
@@ -6038,7 +6844,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Eviny",
@@ -6053,7 +6860,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Airwavz Solutions",
@@ -6068,7 +6876,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GulfMark Energy",
@@ -6083,7 +6892,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ISOCEL",
@@ -6098,7 +6908,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Flamingo TV",
@@ -6113,7 +6924,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "KHQ",
@@ -6128,7 +6940,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Social Law Library",
@@ -6143,7 +6956,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "e2e FoodPack",
@@ -6158,7 +6972,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Better Properties",
@@ -6173,7 +6988,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "EOA Architects PLLC",
@@ -6188,7 +7004,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Laser Mechanisms",
@@ -6203,7 +7020,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Kramer Ausenco",
@@ -6218,7 +7036,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tech+IP Advisory",
@@ -6233,7 +7052,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Trueway Insurance",
@@ -6248,7 +7068,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ozBeanz Pty Ltd",
@@ -6263,7 +7084,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Utah Partners for Health",
@@ -6278,7 +7100,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Fabritech",
@@ -6293,7 +7116,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Constructiv",
@@ -6308,7 +7132,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Gajardo Consultores",
@@ -6323,7 +7148,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Simplifi Holdings",
@@ -6338,7 +7164,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GERY VPS deposit operations",
@@ -6353,7 +7180,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "iBUYPOWER",
@@ -6368,7 +7196,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "HEB Construction",
@@ -6383,7 +7212,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "dmf.med.sa",
@@ -6398,7 +7228,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20eris"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "dmf.med.sa/Update: Response to \"Limited Breach\" Statement",
@@ -6413,7 +7244,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20eris"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Jordan India Fertilizer Company",
@@ -6428,7 +7260,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Harman Fitness",
@@ -6443,7 +7276,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Nippon Medical School Musashi Kosugi Hospital",
@@ -6458,7 +7292,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Shiraume Hospital",
@@ -6473,7 +7308,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GEG Telecomunicazioni",
@@ -6488,7 +7324,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Sci-Bono Discovery Centre NPC",
@@ -6503,7 +7340,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Starwood Furniture Indonesia",
@@ -6518,7 +7356,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "JKS Architects Engineers",
@@ -6533,7 +7372,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Abu Dhabi National Industrial Projects",
@@ -6548,7 +7388,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hino Motors Sales Sdn Bhd",
@@ -6563,7 +7404,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TV9 Naveena",
@@ -6578,7 +7420,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ACORD",
@@ -6593,7 +7436,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "K3 Learning",
@@ -6608,7 +7452,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Médicos de Olhos SA",
@@ -6623,7 +7468,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Usina Porto Rico",
@@ -6638,7 +7484,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "AMTRAM",
@@ -6653,7 +7500,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Montfrisa",
@@ -6668,7 +7516,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Avis Mexico",
@@ -6683,7 +7532,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Praxis Stutz",
@@ -6698,7 +7548,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "PROTEKO",
@@ -6713,7 +7564,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "First Stem Cell and Genomics Laboratory",
@@ -6728,7 +7580,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CROZ",
@@ -6743,7 +7596,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Markus Knappe Innovative Elektrotechnik",
@@ -6758,7 +7612,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Scott County Hospital & Big South Fork Medical Center",
@@ -6773,7 +7628,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "HICRETE PRODUCTS TECHNOLOGY",
@@ -6788,7 +7644,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ICP",
@@ -6803,7 +7660,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Bringhen Group",
@@ -6818,7 +7676,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GS1 Mexico",
@@ -6833,7 +7692,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Lekkerland Sareni",
@@ -6848,7 +7708,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Unifoil Corporation",
@@ -6863,7 +7724,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Nikkeypar Ferramentas",
@@ -6878,7 +7740,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tsibanoulis Partners",
@@ -6893,7 +7756,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Casa Rojo",
@@ -6908,7 +7772,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "National Instruments Corporation",
@@ -6923,7 +7788,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Zillow Group",
@@ -6938,7 +7804,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Williams-Sonoma, Inc.",
@@ -6953,7 +7820,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Sebela Pharmaceuticals Inc.",
@@ -6968,7 +7836,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Outlook Therapeutics, Inc.",
@@ -6983,7 +7852,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "N Brown Group plc",
@@ -6998,7 +7868,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Mertin Financial",
@@ -7013,7 +7884,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Your CFO Advisory Group",
@@ -7028,7 +7900,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Kroger Co.",
@@ -7043,7 +7916,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ironSource Ltd. (a Unity company)",
@@ -7058,7 +7932,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "International Purchase Systems",
@@ -7073,7 +7948,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Home Box",
@@ -7088,7 +7964,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Gilead Sciences, Inc.",
@@ -7103,7 +7980,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Executive Programs",
@@ -7118,7 +7996,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Dynavax Technologies Corporation",
@@ -7133,7 +8012,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Criteo",
@@ -7148,7 +8028,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Brinet Financial",
@@ -7163,7 +8044,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Black Swan Data Ltd",
@@ -7178,7 +8060,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Autodesk, Inc.",
@@ -7193,7 +8076,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "AudienceProject A/S",
@@ -7208,7 +8092,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "hear.com GmbH",
@@ -7223,7 +8108,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Smart Detect ANPR platform (Flow Analytics)",
@@ -7238,7 +8124,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "American Eagle Outfitters, Inc.",
@@ -7253,7 +8140,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Winchester, Sellers, Foster & Steele",
@@ -7268,7 +8156,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Contrologic",
@@ -7283,7 +8172,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "WCG Clinical Research Services, Inc.",
@@ -7298,7 +8188,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "HUTNÍ PROJEKT",
@@ -7313,7 +8204,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Accenture, Inc.",
@@ -7328,7 +8220,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20x"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Axsome Therapeutics, Inc.",
@@ -7343,7 +8236,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Glaukos Corporation",
@@ -7358,7 +8252,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Natera, Inc.",
@@ -7373,7 +8268,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Henry Schein, Inc.",
@@ -7388,7 +8284,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Hoffman Company",
@@ -7403,7 +8300,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "MiMedx Group, Inc.",
@@ -7418,7 +8316,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Myriad Genetics, Inc.",
@@ -7433,7 +8332,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Waters Corporation",
@@ -7448,7 +8348,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/falcon"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "WVU Medicine",
@@ -7463,7 +8364,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/byod"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #313",
@@ -7478,7 +8380,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #312",
@@ -7493,7 +8396,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #311",
@@ -7508,7 +8412,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #310",
@@ -7523,7 +8428,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #309",
@@ -7538,7 +8444,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #308",
@@ -7553,7 +8460,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #307",
@@ -7568,7 +8476,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #306",
@@ -7583,7 +8492,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #305",
@@ -7598,7 +8508,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #304",
@@ -7613,7 +8524,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #303",
@@ -7628,7 +8540,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #302",
@@ -7643,7 +8556,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #301",
@@ -7658,7 +8572,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #300",
@@ -7673,7 +8588,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #299",
@@ -7688,7 +8604,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #298",
@@ -7703,7 +8620,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #297",
@@ -7718,7 +8636,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #296",
@@ -7733,7 +8652,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #295",
@@ -7748,7 +8668,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #294",
@@ -7763,7 +8684,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #293",
@@ -7778,7 +8700,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #292",
@@ -7793,7 +8716,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #291",
@@ -7808,7 +8732,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #290",
@@ -7823,7 +8748,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #289",
@@ -7838,7 +8764,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Accenture",
@@ -7853,7 +8780,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Axsome",
@@ -7868,7 +8796,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Glaukos",
@@ -7883,7 +8812,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Naterra",
@@ -7898,7 +8828,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Henry Schein",
@@ -7913,7 +8844,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hoffman",
@@ -7928,7 +8860,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "MiMedx",
@@ -7943,7 +8876,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Shook, Hardy & Bacon",
@@ -7958,7 +8892,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Praxis EMR",
@@ -7973,7 +8908,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "B... P...",
@@ -7988,7 +8924,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Integra Chile",
@@ -8003,7 +8940,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Gulf Agency Company",
@@ -8018,7 +8956,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Dureco AG",
@@ -8033,7 +8972,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Biological Dynamics",
@@ -8048,7 +8988,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CSI Engineering, Inc.",
@@ -8063,7 +9004,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "DIECOM",
@@ -8078,7 +9020,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "SDI Diagnostic Imaging",
@@ -8093,7 +9036,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Batten & Shaw, Inc.",
@@ -8108,7 +9052,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "First Baptist Church of Durham",
@@ -8123,7 +9068,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Acutran Transformers",
@@ -8138,7 +9084,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "J. V*******",
@@ -8153,7 +9100,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Farmers Oil",
@@ -8168,7 +9116,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Grupo GIM",
@@ -8183,7 +9132,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "TFYLLC",
@@ -8198,7 +9148,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Midtown Signs",
@@ -8213,7 +9164,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "angleritech",
@@ -8228,7 +9180,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Sicoma OMG",
@@ -8243,7 +9196,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Queensway Carleton Hospital",
@@ -8258,7 +9212,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Aria Systems",
@@ -8273,7 +9228,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Signworx LLC",
@@ -8288,7 +9244,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Allied Media",
@@ -8303,7 +9260,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Kirby, Mathews & Walrath",
@@ -8318,7 +9276,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Canadian Music Centre",
@@ -8333,7 +9292,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Gen Lab del Perú SAC",
@@ -8348,7 +9308,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Master Chemical",
@@ -8363,7 +9324,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Dim**** ******* de *******",
@@ -8378,7 +9340,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Company #288",
@@ -8393,7 +9356,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "blackhillsroofing leaks",
@@ -8408,7 +9372,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tarumã Distribuidora de Bebidas",
@@ -8423,7 +9388,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/space%20bears"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Baya Data Breach",
@@ -8438,7 +9404,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Ningbo Gaofa",
@@ -8453,7 +9420,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Costco Wholesale Corporation",
@@ -8468,7 +9436,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ampex.com",
@@ -8483,7 +9452,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "familydaycare.com",
@@ -8498,7 +9468,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Instrumetrics Engineering Ltd 🇮🇱",
@@ -8513,7 +9484,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Hirschler Fleischer",
@@ -8528,7 +9500,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "https://www.afg.aero/",
@@ -8543,7 +9516,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/termite"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "https://www.nationalfoodnw.com/",
@@ -8558,7 +9532,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/termite"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Burns White",
@@ -8573,7 +9548,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Whiting-Turner Contracting Company",
@@ -8588,7 +9564,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Aimbridge",
@@ -8603,7 +9580,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Stagg Group",
@@ -8618,7 +9596,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "American Center for Law and Justice",
@@ -8633,7 +9612,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "ICO ASIAPCIFIC / ICO International Group",
@@ -8648,7 +9628,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/panzer"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Accenture",
@@ -8663,7 +9644,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20x"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "adorsys",
@@ -8678,7 +9660,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "CD GROUP LTD",
@@ -8693,7 +9676,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Convertech S.A.",
@@ -8708,7 +9692,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Crue Universidades Españolas Information",
@@ -8723,7 +9708,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "H... F...",
@@ -8738,7 +9724,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Interior Specialists",
@@ -8753,7 +9740,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Dunn Solutions",
@@ -8768,7 +9756,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "H****n",
@@ -8783,7 +9772,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payoutsking"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "amerifreightsystems.com",
@@ -8798,7 +9788,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eraleign%20%28apt73%29"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Marcus Bryant Law Firm APLC",
@@ -8813,7 +9804,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "GIM Living Spaces",
@@ -8828,7 +9820,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Zhangjiagang Yangtze Spinning Co., Ltd.",
@@ -8843,7 +9836,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Terme di Tabiano",
@@ -8858,7 +9852,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Uovo Art",
@@ -8873,7 +9868,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Slifko & Associates",
@@ -8888,7 +9884,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/akira"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "grupodapsa.com",
@@ -8903,7 +9900,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "directenergy.com",
@@ -8918,7 +9916,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Serena",
@@ -8933,7 +9932,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Ziebart",
@@ -8948,7 +9948,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "The Atlas Group",
@@ -8963,7 +9964,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Tozin International Co., Ltd. Data Breach",
@@ -8978,7 +9980,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "private(negotiating)",
@@ -8993,7 +9996,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20x"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Universal Medical Products",
@@ -9008,7 +10012,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Porter Engigoneering",
@@ -9023,7 +10028,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Walmart, Inc.",
@@ -9038,7 +10044,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Servertize",
@@ -9053,7 +10060,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Sakurai Trading Co., Ltd.",
@@ -9068,7 +10076,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Arrows Corporation Co., Ltd.",
@@ -9083,7 +10092,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Foxconn",
@@ -9098,7 +10108,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "NeedThese",
@@ -9113,7 +10124,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Koba Kensetsu Co., Ltd.",
@@ -9128,7 +10140,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Myler & Szczypka",
@@ -9143,7 +10156,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "High Rise Financial LLC",
@@ -9158,7 +10172,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Digital Software & Solutions",
@@ -9173,7 +10188,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Illinois Telephone",
@@ -9188,7 +10204,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Garcia Law, LLC",
@@ -9203,7 +10220,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Ghana Civil Aviation Authority",
@@ -9218,7 +10236,8 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
 }
-]
+],
+"facts": {}
 },
 {
 "victim": "Foxxcon",
@@ -9233,6 +10252,7 @@
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
 }
-]
+],
+"facts": {}
 }
 ]
