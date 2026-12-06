@@ -685,7 +685,7 @@ def main(outpath):
         "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
-                                          for b in recent(news(BREACH_NEWS) + breachsense(), 30)],
+                                          for b in recent(news(BREACH_NEWS), 30)],
                            key=lambda x: x.get("date") or "", reverse=True),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
         "intel": sorted(recent(news(INTEL), 30) + otx(), key=lambda x: x.get("date") or "", reverse=True),
