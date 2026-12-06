@@ -94,13 +94,13 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
   </div>
 </div>
 <main id="out"></main>
-<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CERT-AGID, vendor PSIRTs, abuse.ch, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
+<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
 let D, tab="ransomware", since=null;
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
@@ -116,6 +116,7 @@ function setupFilters(p={}){
   else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"],p.f1);opts(f2,"Sort by CVSS",["Sort by EPSS"],p.f2)}
   else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)),p.f1);opts(f2,"Ransomware use: all",["Yes","No"],p.f2)}
   else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)),p.f1);opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200),p.f2)}
+  else if(tab==="advisories"){opts(f1,"All sources",uniq(D.advisories.map(v=>v.source)),p.f1);opts(f2,"Agencies and vendors",["Agencies","Vendors"],p.f2)}
   else if(tab==="breaches"){opts(f1,"All sources",uniq(D.breaches.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else if(tab==="certs"){opts(f1,"All domains",uniq(D.certs.map(v=>v.domain)),p.f1);opts(f2,"",[])}
   else if(tab==="charts"){opts(f1,"",[]);opts(f2,"",[])}
@@ -178,7 +179,7 @@ function render(){
     $("#out").innerHTML=`${top}<p class="count">${rows.length} campaigns and reports · ${live} live phishing URLs in the <a href="#iocs" onclick="go('iocs',{q:'phishing'});return false">IoCs tab</a></p>`+(rows.length?`<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>');
     return;
   } else {
-    rows=D[tab].filter(v=>match(v)&&(!a||v.source===a));
+    rows=D[tab].filter(v=>match(v)&&(!a||v.source===a)&&(tab!=="advisories"||!b||(b==="Agencies")===(v.category==="Agency")));
     head="<th>Date</th><th>Title</th><th class='hide-m'>Source</th>";
     rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
@@ -198,7 +199,7 @@ function tiles(){
     ["Ransomware (7d)",D.ransomware.length,"ransomware",{}],["New CVEs (48h)",D.cves.length,"cves",{}],
     ["Critical CVEs",D.cves.filter(v=>v.severity==="CRITICAL").length,"cves",{f1:"CRITICAL"},1],
     ["High EPSS (≥10%)",D.cves.filter(v=>(v.epss||0)>=.1).length,"cves",{f2:"Sort by EPSS"}],
-    ["KEV added (30d)",D.kev.length,"kev",{}],["Exploits &amp; PoCs (14d)",D.exploits.length,"exploits",{}],["Phishing campaigns (30d)",D.phishing.length,"phishing",{}],["Advisories (30d)",D.advisories.length,"advisories",{}],
+    ["KEV added (30d)",D.kev.length,"kev",{}],["Exploits &amp; PoCs (14d)",D.exploits.length,"exploits",{}],["Phishing campaigns (30d)",D.phishing.length,"phishing",{}],["Agency bulletins (30d)",D.advisories.filter(v=>v.category==="Agency").length,"advisories",{f2:"Agencies"}],["Vendor advisories (30d)",D.advisories.filter(v=>v.category!=="Agency").length,"advisories",{f2:"Vendors"}],
     ["Active IoCs",D.iocs.length,"iocs",{}],["Data breaches",D.breaches.length,"breaches",{}],
     ["Threat intel (30d)",D.intel.length,"intel",{}],["News (7d)",D.news.length,"news",{}]];
   $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString("en-GB")}</b></button>`).join("");

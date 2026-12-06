@@ -30,6 +30,12 @@ def iso(s):
         d = parsedate_to_datetime(s)
     except Exception:
         d = None
+    if d is None:
+        try:
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except ValueError:
+            d = None
+    if d is None:
         for fmt in ("%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S.%f",
                     "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
             try:
@@ -220,13 +226,16 @@ FEEDS = {
     "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
     "Krebs on Security": "https://krebsonsecurity.com/feed/",
     "SecurityWeek": "https://www.securityweek.com/feed/",
-    "CISA Advisories": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
 }
 
 def parse_feed(name, raw):
     root = ET.fromstring(raw)
     ns = {"a": "http://www.w3.org/2005/Atom"}
-    items = root.findall(".//item")
+    items = root.findall(".//item") or root.findall(".//{http://purl.org/rss/1.0/}item")
+    if items and items[0].tag.startswith("{http://purl.org/rss/1.0/}"):
+        R, DC = "{http://purl.org/rss/1.0/}", "{http://purl.org/dc/elements/1.1/}"
+        return [{"title": (it.findtext(R + "title") or "").strip(), "url": (it.findtext(R + "link") or "").strip(),
+                 "date": iso(it.findtext(DC + "date")), "source": name} for it in items]
     out = []
     if items:
         for it in items:
@@ -292,8 +301,22 @@ def epss_scores():
     return out
 
 # ---------- Advisory (CSIRT Italia / ACN e vendor) ----------
-ADVISORIES = {
+AGENCIES = {
     "CSIRT Italia (ACN)": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
+    "CISA (US)": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+    "NCSC (UK)": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
+    "CERT-FR (ANSSI)": ["https://www.cert.ssi.gouv.fr/feed/", "https://www.cert.ssi.gouv.fr/alerte/feed/"],
+    "CERT-Bund (BSI)": ["https://wid.cert-bund.de/content/public/securityAdvisory/rss",
+                        "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_WID.xml"],
+    "CERT-EU": ["https://cert.europa.eu/publications/security-advisories/rss", "https://cert.europa.eu/publications/threat-intelligence/rss"],
+    "ENISA": ["https://www.enisa.europa.eu/news/rss", "https://www.enisa.europa.eu/media/news-items/news-wires/RSS"],
+    "NCSC (NL)": "https://advisories.ncsc.nl/rss/advisories",
+    "ACSC (Australia)": ["https://www.cyber.gov.au/rss/alerts", "https://www.cyber.gov.au/rss/advisories"],
+    "CCCS (Canada)": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
+    "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+}
+
+ADVISORIES = {
     "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
     "Fortinet PSIRT": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
     "Cisco PSIRT": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
@@ -304,10 +327,13 @@ ADVISORIES = {
 def advisories(per_source=100):
     """Ultimi 30 giorni, max 100 per fonte (MSRC pubblica una voce per ogni CVE)."""
     out = []
-    for name, url in ADVISORIES.items():
-        items = sorted(recent(source(name)(lambda n=name, u=url: parse_feed(n, get(u)))(), 30),
-                       key=lambda x: x.get("date") or "", reverse=True)
-        out += items[:per_source]
+    for cat, feeds in (("Agency", AGENCIES), ("Vendor", ADVISORIES)):
+        for name, url in feeds.items():
+            items = sorted(recent(source(name)(lambda n=name, u=url: fetch_feed(n, u))(), 30),
+                           key=lambda x: x.get("date") or "", reverse=True)
+            for i in items[:per_source]:
+                i["category"] = cat
+            out += items[:per_source]
     return sorted(out, key=lambda x: x.get("date") or "", reverse=True)
 
 # ---------- IoC (abuse.ch) ----------
@@ -495,7 +521,7 @@ def watch_matches(terms, data):
         check("KEV", k, " ".join([k["vendor"] or "", k["product"] or "", k["title"] or ""]), f'{k["id"]} {k["vendor"]} {k["product"]}', "k:" + k["id"])
     for kind in ("advisories", "news", "intel", "phishing"):
         for n in data[kind]:
-            if kind == "advisories" and not n["source"].startswith("CSIRT"):
+            if kind == "advisories" and n.get("category") == "Vendor":
                 continue  # gli advisory di un vendor parlano sempre di quel vendor
             check(kind.capitalize(), n, n["title"], n["title"], "n:" + (n.get("url") or n["title"]))
     for e in data["exploits"]:
