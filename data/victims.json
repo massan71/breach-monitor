@@ -1,5 +1,21 @@
 [
 {
+"victim": "Spine Institute of Central Florida",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T14:19:29.806005Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Grebing Law",
 "group": "qilin",
 "country": "",
@@ -94,6 +110,168 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Grebing Law",
+"group": "qilin",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-06T10:14:24.510659Z",
+"domain": "wingertlaw.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JlYmluZyBMYXdAcWlsaW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Antonyan Miranda",
+"group": "qilin",
+"country": "Argentina",
+"sector": "",
+"date": "2026-12-06T10:13:32.200565Z",
+"domain": "antonyanmiranda.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QW50b255YW4gTWlyYW5kYUBxaWxpbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Sunland RV Resorts",
+"group": "qilin",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-06T10:12:39.667229Z",
+"domain": "sunlandrvresorts.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3VubGFuZCBSViBSZXNvcnRzQHFpbGlu"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Duckor Metzger & Wynne",
+"group": "qilin",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-06T10:11:47.514303Z",
+"domain": "dmwplc.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RHVja29yIE1ldHpnZXIgJiBXeW5uZUBxaWxpbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Centext Legal Services",
+"group": "qilin",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-06T10:10:55.406294Z",
+"domain": "centextlegal.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2VudGV4dCBMZWdhbCBTZXJ2aWNlc0BxaWxpbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Casey Gerry",
+"group": "qilin",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-06T10:10:01.575276Z",
+"domain": "caseygerry.com",
+"description": "",
+"attack_date": "2026-12-06T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FzZXkgR2VycnlAcWlsaW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "Mount Sinai Health System",
