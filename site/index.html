@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breach Monitor</title>
+<style>
+:root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ec;--muted:#9aa3b2;--accent:#5b9cff;--crit:#ff5c5c;--high:#ff9f43;--med:#f6c945;--low:#4cc38a}
+@media (prefers-color-scheme:light){:root{--bg:#f6f7f9;--panel:#fff;--line:#e3e6eb;--text:#1b1f27;--muted:#5d6676}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{padding:20px 24px 8px;display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
+h1{font-size:20px;margin:0}.muted{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:8px 24px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:4px;padding:12px 24px 0;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{background:none;border:0;color:var(--muted);padding:10px 14px;font:inherit;cursor:pointer;border-bottom:2px solid transparent}
+nav button.on{color:var(--text);border-color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px}
+input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+input[type=search]{flex:1;min-width:220px}
+main{padding:0 24px 40px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
+tr:last-child td{border-bottom:0}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
+.CRITICAL{background:var(--crit);color:#fff}.HIGH{background:var(--high);color:#111}.MEDIUM{background:var(--med);color:#111}.LOW{background:var(--low);color:#111}.ND{background:var(--line);color:var(--muted)}
+.new{background:var(--accent);color:#fff;margin-left:6px}
+.desc{color:var(--muted);font-size:13px;max-width:70ch}
+.err{margin:0 24px 12px;padding:10px 14px;border-radius:8px;background:rgba(255,92,92,.12);color:var(--crit);font-size:13px}
+.nowrap{white-space:nowrap}
+</style>
+</head>
+<body>
+<header><h1>Breach Monitor</h1><span class="muted" id="gen">Caricamento…</span></header>
+<div id="errs"></div>
+<section class="stats" id="stats"></section>
+<nav id="tabs">
+  <button data-t="ransomware" class="on">Ransomware</button>
+  <button data-t="cves">Nuove CVE</button>
+  <button data-t="kev">CVE sfruttate (KEV)</button>
+  <button data-t="news">Notizie</button>
+</nav>
+<div class="controls">
+  <input type="search" id="q" placeholder="Cerca vittima, gruppo, CVE, prodotto…">
+  <select id="f1"></select><select id="f2"></select>
+</div>
+<main id="out"></main>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=d=>d?new Date(d).toLocaleString("it-IT",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
+const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
+let D, tab="ransomware";
+const lastVisit=localStorage.getItem("bm_last")||"";
+const isNew=d=>lastVisit&&d&&d>lastVisit;
+const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
+function opts(sel,label,vals){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=vals.includes(cur)?cur:"";sel.hidden=!vals.length}
+function setupFilters(){
+  const f1=$("#f1"),f2=$("#f2");
+  if(tab==="ransomware"){opts(f1,"Tutti i paesi",uniq(D.ransomware.map(v=>v.country)));opts(f2,"Tutti i gruppi",uniq(D.ransomware.map(v=>v.group)))}
+  else if(tab==="cves"){opts(f1,"Tutte le gravità",["CRITICAL","HIGH","MEDIUM","LOW","N/D"]);opts(f2,"",[])}
+  else if(tab==="kev"){opts(f1,"Tutti i vendor",uniq(D.kev.map(v=>v.vendor)));opts(f2,"Uso ransomware: tutti",["Sì","No"])}
+  else {opts(f1,"Tutte le fonti",uniq(D.news.map(v=>v.source)));opts(f2,"",[])}
+}
+function render(){
+  const q=$("#q").value.toLowerCase(), a=$("#f1").value, b=$("#f2").value;
+  const match=o=>!q||JSON.stringify(o).toLowerCase().includes(q);
+  let rows, head;
+  if(tab==="ransomware"){
+    rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
+    head="<th>Data</th><th>Vittima</th><th>Gruppo</th><th>Paese</th><th>Settore</th><th>Fonte</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.source)}</a>`:esc(v.source)}</td></tr>`);
+  } else if(tab==="cves"){
+    rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
+    head="<th>CVE</th><th>Gravità</th><th>Pubblicata</th><th>Descrizione</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${fmt(v.date)}</td><td class="desc">${esc(v.description)}</td></tr>`);
+  } else if(tab==="kev"){
+    rows=D.kev.filter(v=>match(v)&&(!a||v.vendor===a)&&(!b||(b==="Sì")===v.ransomware));
+    head="<th>CVE</th><th>Aggiunta</th><th>Prodotto</th><th>Descrizione</th><th>Scadenza</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td class="nowrap">${fmt(v.date)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap">${esc(v.due)}</td></tr>`);
+  } else {
+    rows=D.news.filter(v=>match(v)&&(!a||v.source===a));
+    head="<th>Data</th><th>Titolo</th><th>Fonte</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}</td><td>${esc(v.source)}</td></tr>`);
+  }
+  $("#out").innerHTML=rows.length?`<p class="muted">${rows.length} risultati</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<p class="muted">Nessun risultato.</p>';
+}
+function stats(){
+  const day=new Date(Date.now()-864e5).toISOString();
+  const s=[["Vittime ransomware (24h)",D.ransomware.filter(v=>v.date>day).length],["Vittime ransomware (7gg)",D.ransomware.length],
+    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Notizie (7gg)",D.news.length]];
+  $("#stats").innerHTML=s.map(([l,n])=>`<div class="stat"><span class="muted">${l}</span><b>${n}</b></div>`).join("");
+}
+document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));tab=b.dataset.t;setupFilters();render()});
+["#q","#f1","#f2"].forEach(s=>$(s).addEventListener("input",render));
+fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
+  D=d;$("#gen").textContent="Aggiornato: "+new Date(d.generated).toLocaleString("it-IT")+(lastVisit?" · ultima visita: "+new Date(lastVisit).toLocaleString("it-IT"):"");
+  if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Fonti non raggiunte all'ultimo aggiornamento: ${d.errors.map(esc).join(" · ")}</div>`;
+  stats();setupFilters();render();
+  setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);
+}).catch(e=>$("#gen").textContent="Errore nel caricare i dati: "+e);
+</script>
+</body>
+</html>
