@@ -6057,7 +6057,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39642"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 2,
+"total": 3
+}
 },
 {
 "victim": "Russell Bedford Colombia",
@@ -6089,7 +6095,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39643"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 0,
+"total": 3
+}
 },
 {
 "victim": "Roosevelt & Cross",
