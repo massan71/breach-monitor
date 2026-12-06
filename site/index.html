@@ -103,6 +103,28 @@ tr:hover .desc{-webkit-line-clamp:6}
 .cols div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;padding:2px 6px;border-radius:4px;white-space:nowrap;margin-bottom:4px}
 footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
 @media (max-width:760px){.wrap{padding:0 12px}.hide-m{display:none}.tile b{font-size:20px}th,td{padding:8px}}
+@media (max-width:640px){
+body{font-size:14px}header{padding:12px 0 8px;gap:4px}.brand h1{font-size:18px}.quote{font-size:11px;flex-basis:100%;margin-top:-2px}
+header>.muted.small{font-size:11px}
+.notice{font-size:12px;padding:8px 10px}
+details.watch summary{padding:10px 12px;flex-wrap:wrap;gap:4px 8px;font-size:13px}details.watch summary .muted{flex-basis:100%;order:3}
+.tiles{display:flex;overflow-x:auto;gap:8px;margin:0 -12px 10px;padding:0 12px 4px;scroll-snap-type:x mandatory;scrollbar-width:none}.tiles::-webkit-scrollbar{display:none}
+.tile{flex:0 0 118px;scroll-snap-align:start;padding:9px 10px}.tile span{font-size:11px;line-height:1.25;display:block;min-height:28px}.tile b{font-size:19px}
+.bar-sticky{margin:0 -12px;padding:2px 12px 0;box-shadow:0 6px 10px -8px rgba(0,0,0,.35)}
+nav button{padding:9px 10px;font-size:13px}
+.controls{flex-wrap:nowrap;overflow-x:auto;gap:6px;padding:8px 0;scrollbar-width:none}.controls::-webkit-scrollbar{display:none}
+.controls input[type=search]{flex:0 0 62vw;min-width:0}.controls select{flex:0 0 auto;max-width:48vw;font-size:13px}
+#out>table,#out .chart>table:not(.mini){display:block;border:0;background:none}
+#out>table thead{display:none}#out>table tbody{display:block}
+#out>table tr{display:block;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:8px;padding:8px 10px}
+#out>table td{display:block;border:0;padding:2px 0}#out>table td:nth-child(n+3){display:inline-block;margin-right:12px;font-size:13px;vertical-align:middle}#out>table td.src{display:none}#out>table td.nowrap{white-space:normal}
+#out>table td:first-child{font-size:12px;color:var(--muted);display:flex;flex-wrap:wrap;align-items:center;gap:6px}#out>table td:first-child>div{margin:0!important}
+.ctx{margin-left:6px}.desc{-webkit-line-clamp:3}
+.drawer{width:100vw;max-width:100vw;padding:14px 14px 40px}.drawer .kv{grid-template-columns:110px 1fr}
+.grid2{grid-template-columns:1fr}.mcard{padding:12px}.tactics{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+.hm-ctl input[type=range]{width:100%}.hm-ctl{gap:8px}
+footer{font-size:11px}
+}
 </style>
 </head>
 <body>
@@ -170,7 +192,7 @@ const IT={
 "Drag the slider from 1 to 48 hours, or pick 7 or 30 days. Click a country to see its victims. Dates are when the claim was first seen by the trackers. Map: Natural Earth.":"Trascina il cursore da 1 a 48 ore, oppure scegli 7 o 30 giorni. Clicca un paese per vederne le vittime. Le date sono quelle in cui i tracker hanno visto la rivendicazione per la prima volta. Mappa: Natural Earth."
 };
 const RX=[
-[/^(\d[\d.,]*) results/, "$1 risultati"],[/ · ThreatFox and URLhaus need a free abuse\.ch key \(see README\)/," · ThreatFox e URLhaus richiedono una chiave abuse.ch gratuita (vedi README)"],
+[/^1 result$/,"1 risultato"],[/^(\d[\d.,]*) results/, "$1 risultati"],[/ · ThreatFox and URLhaus need a free abuse\.ch key \(see README\)/," · ThreatFox e URLhaus richiedono una chiave abuse.ch gratuita (vedi README)"],
 [/^(\d+) campaigns and reports · (\d+) live phishing URLs in the$/,"$1 campagne e report · $2 URL di phishing attivi nella"],
 [/^Ransomware victims recorded in the last 30 days: (\d+)\. History grows with each daily update\. Click a bar to see those victims\.$/,"Vittime ransomware registrate negli ultimi 30 giorni: $1. Lo storico cresce a ogni aggiornamento. Clicca una barra per vedere quelle vittime."],
 [/^(\d+)% high$/,"$1% alta"],[/^(\d+)% medium$/,"$1% media"],[/^(\d+)% low$/,"$1% bassa"],
@@ -233,7 +255,7 @@ function setupFilters(p={}){
 }
 function go(t,p={}){
   tab=t;since=p.since||null;$("#q").value=p.q||"";
-  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  document.querySelectorAll("#tabs button").forEach(b=>{b.classList.toggle("on",b.dataset.t===t);if(b.dataset.t===t){const n=$("#tabs");n.scrollLeft=b.offsetLeft-n.clientWidth/2+b.offsetWidth/2}});
   history.replaceState(null,"","#"+t);setupFilters(p);render();
   if(p.scroll)$(".bar-sticky").scrollIntoView({behavior:"smooth"});
 }
@@ -361,7 +383,7 @@ function render(){
     rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
   const note=tab==="iocs"&&!D.iocs.some(v=>v.source!=="Feodo Tracker")?" · ThreatFox and URLhaus need a free abuse.ch key (see README)":"";
-  $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString(LOC)} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
+  $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString(LOC)} result${rows.length===1?"":"s"}${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
 }
 function hbars(title,list,field){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<button class="hbar" ${field?`data-${field}="${esc(k)}"`:""} title="Show ${esc(k)}"><span>${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></button>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
