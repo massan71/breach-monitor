@@ -2,11 +2,11 @@
 
 > *"You take the red pill… and I show you how deep the rabbit hole goes."*
 
-**Red Pill** is a free, open-source threat monitoring dashboard. Every day it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits, and what else is happening around it.
+**Red Pill** is a free, open-source threat monitoring dashboard. Every 6 hours it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits, and what else is happening around it.
 
 **Live dashboard:** https://massan71.github.io/breach-monitor/ (English / Italian)
 
-No server, no accounts, no tracking: a GitHub Action builds a static site once a day.
+No server, no accounts, no tracking: a GitHub Action rebuilds a static site every 6 hours.
 
 **On your phone:** open the dashboard in Chrome on Android and choose *Add to Home screen* (or *Install app*). Red Pill installs like an app and shows the last data it loaded when you are offline.
 
@@ -24,7 +24,7 @@ No server, no accounts, no tracking: a GitHub Action builds a static site once a
 | **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
 | **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
 | **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, with linked CVEs |
-| **AI threats** | Reported AI-enabled attacks, plus a daily check of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) |
+| **AI threats** | Reported AI-enabled attacks, plus a check, at every update, of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) |
 | **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
 | **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, Hacker News (security stories with 100+ points) |
 | **Statistics** | Charts by group, country, sector and day |
@@ -39,11 +39,11 @@ Each ransomware claim gets an estimated reliability (5–98%): 30 base points, +
 
 ## How it works
 
-A GitHub Action (`.github/workflows/update.yml`) runs every day at 05:00 UTC. It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
+A GitHub Action (`.github/workflows/update.yml`) runs every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC). It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
 
 The ransomware APIs only return the latest ~100 victims, so the script keeps a 30-day history in `data/victims.json`, committed by the Action itself.
 
-**Run your own copy:** fork the repository, then Settings → Pages → Source: **GitHub Actions**. To refresh manually: Actions → "Daily update" → Run workflow.
+**Run your own copy:** fork the repository, then Settings → Pages → Source: **GitHub Actions**. To refresh manually: Actions → "Update every 6 hours" → Run workflow.
 
 **Run locally:** `python3 scripts/fetch.py site/data.json && python3 -m http.server -d site`
 

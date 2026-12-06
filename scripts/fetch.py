@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Red Pill: daily collector for ransomware victims, CVEs, advisories, IoCs and security news.
+"""Red Pill: collector (runs every 6 hours) for ransomware victims, CVEs, advisories, IoCs and security news.
 Writes site/data.json for the dashboard. Python standard library only."""
 import json, os, re, sys, time, gzip, io, csv, smtplib, datetime as dt, urllib.request, urllib.parse
 from email.message import EmailMessage

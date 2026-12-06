@@ -146,7 +146,7 @@ footer{font-size:11px}
 </div>
 <main id="out"></main>
 <div class="drawer-bg" id="dbg"></div><aside class="drawer" id="drawer" aria-label="Context"></aside>
-<footer>Red Pill collects public sources once a day and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim. <a href="about.html">Method, sources and licenses</a> · Open source under the MIT License.</footer>
+<footer>Red Pill collects public sources every 6 hours and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim. <a href="about.html">Method, sources and licenses</a> · Open source under the MIT License.</footer>
 </div>
 <script>
 // ---- i18n: English is the source language; Italian is applied to rendered text ----
@@ -182,7 +182,7 @@ const IT={
 "Items from news, research, advisories and phishing reports that mention AI-enabled attacks (AI-generated phishing, LLM-assisted malware, deepfakes, AI agents, prompt injection). This is reported evidence, not a prediction.":"Notizie, ricerche, advisory e report di phishing che parlano di attacchi basati sull'AI (phishing generato con l'AI, malware assistito da LLM, deepfake, agenti AI, prompt injection). Sono evidenze riportate, non previsioni.",
 ", which also has Sigma, KQL and YARA rules. A match means an exact indicator overlap, not proof that AI ran the attack.":", che contiene anche regole Sigma, KQL e YARA. Una corrispondenza indica una sovrapposizione esatta di indicatori, non la prova che l'attacco sia stato condotto da un'AI.",
 "About & sources":"Info e fonti","new":"nuovo","Exploited CVEs:":"CVE sfruttate:","Latest reports:":"Ultimi report:","Seen with:":"Visto con:",
-"Red Pill collects public sources once a day and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim.":"Red Pill raccoglie fonti pubbliche una volta al giorno e collega ogni voce alla sua origine. Clicca una riga per aprirla alla fonte; usa “contesto ▸” su una vittima ransomware per vedere cosa c'è intorno al breach. L'attendibilità è una stima basata su quante fonti indipendenti confermano la rivendicazione.",
+"Red Pill collects public sources every 6 hours and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim.":"Red Pill raccoglie fonti pubbliche ogni 6 ore e collega ogni voce alla sua origine. Clicca una riga per aprirla alla fonte; usa “contesto ▸” su una vittima ransomware per vedere cosa c'è intorno al breach. L'attendibilità è una stima basata su quante fonti indipendenti confermano la rivendicazione.",
 "Method, sources and licenses":"Metodo, fonti e licenze","· Open source under the MIT License.":"· Open source con licenza MIT.",
 "What's around this breach":"Cosa c'è intorno a questo breach","Threat intel reports this group using AI":"La threat intel segnala l'uso di AI da parte di questo gruppo","Group profile":"Profilo del gruppo",
 "Victim domain matches a published AI attack framework indicator":"Il dominio della vittima corrisponde a un indicatore pubblicato di un framework di attacco AI",
@@ -387,7 +387,7 @@ function render(){
 }
 function hbars(title,list,field){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<button class="hbar" ${field?`data-${field}="${esc(k)}"`:""} title="Show ${esc(k)}"><span>${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></button>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
-  $("#out").innerHTML=`<p class="count">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each daily update. Click a bar to see those victims.</p><div class="charts">
+  $("#out").innerHTML=`<p class="count">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each update. Click a bar to see those victims.</p><div class="charts">
   <div class="chart" style="grid-column:1/-1"><h3>Victims per day</h3><div class="cols">${S.days.map(([d,n])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n}"></div>`).join("")}</div></div>
   ${hbars("Most active groups",S.groups,"g")}${hbars("Most targeted countries",S.countries,"c")}${hbars("Most targeted sectors",S.sectors,"s")}</div>`}
 function myTerms(){try{const t=JSON.parse(localStorage.getItem("rp_watch")||"null");return Array.isArray(t)?t:null}catch(e){return null}}

@@ -1,8 +1,8 @@
-name: Daily update
+name: Update every 6 hours
 
 on:
   schedule:
-    - cron: "0 5 * * *"   # every day at 05:00 UTC
+    - cron: "0 */6 * * *"   # every 6 hours (00, 06, 12, 18 UTC)
   workflow_dispatch:
   push:
     branches: [main]

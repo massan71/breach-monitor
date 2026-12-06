@@ -24,11 +24,11 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 </style></head><body><div class="wrap">
 <header><a class="brand" href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><h1>Red Pill</h1></a><span><a href="./" id="back">← Back to the dashboard</a> · <select id="lang" aria-label="Language" style="background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;font-size:12px"><option value="en">English</option><option value="it">Italiano</option></select></span></header>
 <main lang="en" id="m-en">
-<p>Red Pill is a free, open-source threat monitoring dashboard. Once a day it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits and what else is happening around it. The name comes from <i>The Matrix</i>: take the red pill and see what is really going on.</p>
+<p>Red Pill is a free, open-source threat monitoring dashboard. Every 6 hours it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits and what else is happening around it. The name comes from <i>The Matrix</i>: take the red pill and see what is really going on.</p>
 
 <h2>How it works</h2>
 <ul>
-<li>A scheduled GitHub Action runs <code>scripts/fetch.py</code> every day at 05:00 UTC, writes a single <code>data.json</code> and publishes this static site on GitHub Pages. There is no server, account or tracking.</li>
+<li>A scheduled GitHub Action runs <code>scripts/fetch.py</code> every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC), writes a single <code>data.json</code> and publishes this static site on GitHub Pages. There is no server, account or tracking.</li>
 <li>Ransomware claims from several trackers are merged by victim domain or name, so the same attack is listed once with all its sources. Group names and countries are normalised.</li>
 <li>Victims are enriched with country, revenue, employees and data size when the claim states them, and with infostealer exposure from Hudson Rock.</li>
 <li>Groups are linked to MITRE ATT&amp;CK techniques, Malpedia and RansomLook profiles, and to CVEs named in those profiles or in news about the group. CVEs show whether they are in CISA KEV and their EPSS score.</li>
@@ -76,11 +76,11 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 <p>Code, issues and suggestions: <a href="https://github.com/massan71/breach-monitor">github.com/massan71/breach-monitor</a>.</p>
 </main>
 <main lang="it" id="m-it" hidden>
-<p>Red Pill è una dashboard di monitoraggio delle minacce gratuita e open source. Ogni giorno raccoglie dati pubblici su vittime ransomware, vulnerabilità, exploit, bollettini delle agenzie, phishing, indicatori di compromissione e ricerche di threat intelligence, e mette ogni evento nel suo contesto: chi è il gruppo, come opera, quali CVE sfrutta e cosa succede intorno. Il nome viene da <i>Matrix</i>: prendi la pillola rossa e guarda cosa succede davvero.</p>
+<p>Red Pill è una dashboard di monitoraggio delle minacce gratuita e open source. Ogni 6 ore raccoglie dati pubblici su vittime ransomware, vulnerabilità, exploit, bollettini delle agenzie, phishing, indicatori di compromissione e ricerche di threat intelligence, e mette ogni evento nel suo contesto: chi è il gruppo, come opera, quali CVE sfrutta e cosa succede intorno. Il nome viene da <i>Matrix</i>: prendi la pillola rossa e guarda cosa succede davvero.</p>
 
 <h2>Come funziona</h2>
 <ul>
-<li>Una GitHub Action pianificata esegue <code>scripts/fetch.py</code> ogni giorno alle 05:00 UTC, scrive un unico <code>data.json</code> e pubblica questo sito statico su GitHub Pages. Nessun server, nessun account, nessun tracciamento.</li>
+<li>Una GitHub Action pianificata esegue <code>scripts/fetch.py</code> ogni 6 ore (alle 00, 06, 12 e 18 UTC), scrive un unico <code>data.json</code> e pubblica questo sito statico su GitHub Pages. Nessun server, nessun account, nessun tracciamento.</li>
 <li>Le rivendicazioni ransomware di più tracker vengono unite per dominio o nome della vittima, così lo stesso attacco compare una sola volta con tutte le sue fonti. I nomi dei gruppi e dei paesi sono normalizzati.</li>
 <li>Le vittime vengono arricchite con paese, fatturato, dipendenti e volume di dati quando la rivendicazione li riporta, e con l'esposizione a infostealer da Hudson Rock.</li>
 <li>I gruppi sono collegati alle tecniche MITRE ATT&amp;CK, ai profili Malpedia e RansomLook, e alle CVE citate in quei profili o nelle notizie sul gruppo. Per ogni CVE si vede se è nel CISA KEV e il punteggio EPSS.</li>
@@ -112,12 +112,12 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 <p>Il codice di Red Pill è rilasciato con <a href="https://github.com/massan71/breach-monitor/blob/main/LICENSE">licenza MIT</a>. I dati mostrati appartengono alle rispettive fonti. Red Pill è fornito così com'è, senza garanzie: verifica i risultati importanti alla fonte prima di agire.</p>
 <p>Codice, segnalazioni e suggerimenti: <a href="https://github.com/massan71/breach-monitor">github.com/massan71/breach-monitor</a>.</p>
 </main>
-<footer id="foot">Red Pill · updated daily · no tracking, no accounts</footer>
+<footer id="foot">Red Pill · updated every 6 hours · no tracking, no accounts</footer>
 <script>
 const L=localStorage.getItem("rp_lang")||((navigator.language||"").toLowerCase().startsWith("it")?"it":"en");
 function apply(l){document.documentElement.lang=l;document.getElementById("m-en").hidden=l!=="en";document.getElementById("m-it").hidden=l!=="it";
   document.getElementById("lang").value=l;document.getElementById("back").textContent=l==="it"?"← Torna alla dashboard":"← Back to the dashboard";
-  document.getElementById("foot").textContent=l==="it"?"Red Pill · aggiornato ogni giorno · nessun tracciamento, nessun account":"Red Pill · updated daily · no tracking, no accounts";
+  document.getElementById("foot").textContent=l==="it"?"Red Pill · aggiornato ogni 6 ore · nessun tracciamento, nessun account":"Red Pill · updated every 6 hours · no tracking, no accounts";
   document.title=(l==="it"?"Info":"About")+" · Red Pill"}
 document.getElementById("lang").onchange=e=>{localStorage.setItem("rp_lang",e.target.value);apply(e.target.value)};apply(L);
 </script>
