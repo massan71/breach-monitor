@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About · Red Pill</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<style>:root{--bg:#0d0f13;--panel:#151820;--panel2:#1b1f29;--line:#252a36;--text:#e8eaef;--muted:#8d96a8;--accent:#4f8cff;--accent-soft:rgba(79,140,255,.14);--crit:#e5484d;--high:#f2933c;--med:#e9c23f;--low:#3fb57f;--radius:12px}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f8;--panel:#fff;--panel2:#f8f9fb;--line:#e2e5eb;--text:#161a22;--muted:#5f6878;--accent-soft:rgba(79,140,255,.10)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:22px 0 14px}
+.brand{display:flex;align-items:center;gap:10px}.brand h1{font-size:20px;margin:0}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--crit);box-shadow:0 0 0 4px rgba(229,72,77,.2)}
+main{max-width:880px}h2{font-size:17px;margin:28px 0 8px}p,li{color:var(--text)}.muted{color:var(--muted)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:13px}
+th,td{text-align:left;padding:7px 12px;border-top:1px solid var(--line);vertical-align:top}th{background:var(--panel2);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:0}
+code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var(--muted);font-size:12px;padding:30px 0}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><h1>Red Pill</h1></a><a href="./">← Back to the dashboard</a></header>
+<main>
+<p>Red Pill is a free, open-source threat monitoring dashboard. Once a day it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits and what else is happening around it. The name comes from <i>The Matrix</i>: take the red pill and see what is really going on.</p>
+
+<h2>How it works</h2>
+<ul>
+<li>A scheduled GitHub Action runs <code>scripts/fetch.py</code> every day at 05:00 UTC, writes a single <code>data.json</code> and publishes this static site on GitHub Pages. There is no server, account or tracking.</li>
+<li>Ransomware claims from several trackers are merged by victim domain or name, so the same attack is listed once with all its sources. Group names and countries are normalised.</li>
+<li>Victims are enriched with country, revenue, employees and data size when the claim states them, and with infostealer exposure from Hudson Rock.</li>
+<li>Groups are linked to MITRE ATT&amp;CK techniques, Malpedia and RansomLook profiles, and to CVEs named in those profiles or in news about the group. CVEs show whether they are in CISA KEV and their EPSS score.</li>
+<li>If a source is down on a given day, the dashboard says which one and shows the rest.</li>
+<li>Red Pill never scrapes leak sites or the dark web itself. It only uses public aggregators and feeds.</li>
+</ul>
+
+<h2>Reliability of ransomware claims</h2>
+<p>Ransomware groups sometimes exaggerate or recycle claims, so each victim has an estimated reliability from 5% to 98%:</p>
+<table><tr><th>Evidence</th><th>Points</th></tr>
+<tr><td>Starting value</td><td>30</td></tr>
+<tr><td>Each independent tracker that lists the claim (up to 3)</td><td>+15</td></tr>
+<tr><td>Press coverage of the attack</td><td>+15</td></tr>
+<tr><td>Stolen data already published</td><td>+10</td></tr>
+<tr><td>Victim domain identified, detailed claim, infostealer exposure, established group</td><td>+5 each</td></tr>
+<tr><td>Victim not named</td><td>−25</td></tr></table>
+<p class="muted">It measures how well corroborated a claim is, not whether the attack happened. Hover the badge on the dashboard to see the reasons.</p>
+
+<h2>AI threats</h2>
+<p>Red Pill flags two kinds of evidence and never invents a probability. <b>AI use reported</b> means a news item, research post or group profile says AI was used. <b>AI signature</b> means an indicator in today’s data (IP, domain, URL or hash) exactly matches one published for an agentic attack framework such as ARTEX, CAIRN, PentAGI or HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. A match is a lead to investigate, not proof.</p>
+
+<h2>Your watchlist</h2>
+<p>Open the watchlist panel on the dashboard and click <b>edit</b> to track your own vendors, products, company or suppliers. Your list is saved only in your browser and is never sent anywhere. Email or Telegram alerts work for whoever runs their own copy: fork the repository, edit <code>watchlist.txt</code> and add the secrets listed in the README.</p>
+
+<h2>Sources and licenses</h2>
+<p>Each source keeps its own license and terms. Red Pill shows short summaries and links back to the original. If you reuse the data, especially commercially, check each source’s terms.</p>
+<table><tr><th>Source</th><th>Used for</th><th>Terms</th></tr>
+<tr><td><a href="https://www.ransomware.live">ransomware.live</a></td><td>Ransomware victims and group data</td><td>Site terms</td></tr>
+<tr><td><a href="https://ransomfeed.it">Ransomfeed</a></td><td>Ransomware victims</td><td>CC BY 4.0, attribution to Ransomfeed</td></tr>
+<tr><td><a href="https://www.ransomlook.io">RansomLook</a></td><td>Ransomware posts and group profiles</td><td>Site terms</td></tr>
+<tr><td><a href="https://attack.mitre.org">MITRE ATT&amp;CK®</a></td><td>Group profiles and techniques</td><td>© The MITRE Corporation, used under the ATT&amp;CK terms of use</td></tr>
+<tr><td><a href="https://malpedia.caad.fkie.fraunhofer.de">Malpedia</a> (Fraunhofer FKIE)</td><td>Malware family profiles</td><td>CC BY-SA 4.0</td></tr>
+<tr><td><a href="https://haveibeenpwned.com">Have I Been Pwned</a></td><td>Data breaches</td><td>CC BY 4.0, attribution to HIBP</td></tr>
+<tr><td><a href="https://nvd.nist.gov">NVD</a>, <a href="https://www.cisa.gov/known-exploited-vulnerabilities-catalog">CISA KEV</a></td><td>CVEs and exploited vulnerabilities</td><td>US government public data</td></tr>
+<tr><td><a href="https://www.first.org/epss/">EPSS</a></td><td>Exploit probability</td><td>Free use with attribution to FIRST EPSS</td></tr>
+<tr><td>VulnCheck KEV, GitHub Advisories, Exploit-DB, GitHub PoC search</td><td>Exploits and advisories</td><td>Each provider’s terms</td></tr>
+<tr><td><a href="https://abuse.ch">abuse.ch</a> (Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar), OpenPhish, PhishTank, AlienVault OTX</td><td>IoCs and phishing</td><td>Each provider’s terms</td></tr>
+<tr><td><a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a></td><td>AI attack framework signatures</td><td>MIT</td></tr>
+<tr><td>Hudson Rock, crt.sh, DataBreaches.net</td><td>Infostealer exposure, certificates, breach news</td><td>Each provider’s terms</td></tr>
+<tr><td>CSIRT Italia/ACN, CISA, NCSC UK, CERT-FR, CERT-Bund, CERT-EU, NCSC NL, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, research blogs and news sites</td><td>Bulletins, advisories, research and news (titles and links only)</td><td>Each publisher’s terms</td></tr></table>
+
+<h2>License</h2>
+<p>The Red Pill code is released under the <a href="https://github.com/massan71/breach-monitor/blob/main/LICENSE">MIT License</a>. The data shown belongs to the sources above. Red Pill is provided as is, without warranty: verify important findings at the source before acting on them.</p>
+<p>Code, issues and suggestions: <a href="https://github.com/massan71/breach-monitor">github.com/massan71/breach-monitor</a>.</p>
+</main>
+<footer>Red Pill · updated daily · no tracking, no accounts</footer>
+</div></body></html>

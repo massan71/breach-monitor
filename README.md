@@ -58,3 +58,11 @@ Metti i tuoi domini in `domains.txt` (uno per riga): la scheda Certificates most
 ## IoC abuse.ch
 
 ThreatFox e URLhaus richiedono una chiave gratuita da https://auth.abuse.ch/ : salvala come secret `ABUSECH_AUTH_KEY`.
+
+## Watchlist personale
+
+Chiunque usi la dashboard può crearsi una watchlist propria: nel pannello Watchlist clicca **edit**, scrivi un termine per riga (vendor, prodotti, la tua azienda, i fornitori) e salva. La lista resta solo nel browser e non viene inviata da nessuna parte. Gli alert email e Telegram usano invece `watchlist.txt` del repository: per averli sui propri termini basta fare un fork.
+
+## Licenza e fonti
+
+Il codice è rilasciato con licenza [MIT](LICENSE). I dati restano delle rispettive fonti, ognuna con la propria licenza e i propri termini (per esempio Ransomfeed e Have I Been Pwned in CC BY 4.0, Malpedia in CC BY-SA 4.0, MITRE ATT&CK secondo i suoi termini d'uso). L'elenco completo, il metodo e il calcolo dell'attendibilità sono nella pagina [About](https://massan71.github.io/breach-monitor/about.html).

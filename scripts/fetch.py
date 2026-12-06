@@ -1116,7 +1116,8 @@ def main(outpath):
     profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
     for v in data["ransomware"]:
         v["confidence"], v["confidence_why"] = confidence(v, profiled)
-    data["watch"] = watch_matches(load_watchlist(), data)
+    data["watch_terms"] = load_watchlist()
+    data["watch"] = watch_matches(data["watch_terms"], data)
     send_alerts(data["watch"])
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # solo i nomi; i dettagli restano nel log
     with open(outpath, "w", encoding="utf-8") as f:

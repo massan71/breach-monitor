@@ -20,6 +20,7 @@ header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-conte
 /* watchlist */
 details.watch{margin:0 0 14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--high);border-radius:var(--radius)}
 details.watch summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;display:flex;align-items:center;gap:8px}
+.wedit{padding:0 16px 12px}.wedit textarea{width:100%;font:13px ui-monospace,monospace;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px}
 details.watch summary::-webkit-details-marker{display:none}
 details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);transition:transform .15s}details.watch[open] summary::after{transform:rotate(180deg)}
 .wlist{max-height:260px;overflow:auto;border-top:1px solid var(--line)}
@@ -98,7 +99,7 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
 <div class="wrap">
 <header>
   <div class="brand"><span class="dot"></span><h1>Red Pill</h1></div>
-  <span class="muted small" id="gen">Loading…</span>
+  <span class="muted small"><span id="gen">Loading…</span> · <a href="about.html">About &amp; sources</a></span>
 </header>
 <div id="errs"></div>
 <div id="watch"></div>
@@ -113,7 +114,7 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
 </div>
 <main id="out"></main>
 <div class="drawer-bg" id="dbg"></div><aside class="drawer" id="drawer" aria-label="Context"></aside>
-<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, ThreatDefence agentic-attack-detections, security research blogs and news. Updated daily. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach (group, TTPs, exploited CVEs, IoCs, related news, same-sector attacks).<br>Reliability of ransomware claims is an estimate: 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. Hover the badge to see why.</footer>
+<footer>Red Pill collects public sources once a day and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim. <a href="about.html">Method, sources and licenses</a> · Open source under the MIT License.</footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -281,8 +282,22 @@ function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],to
   $("#out").innerHTML=`<p class="count">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each daily update. Click a bar to see those victims.</p><div class="charts">
   <div class="chart" style="grid-column:1/-1"><h3>Victims per day</h3><div class="cols">${S.days.map(([d,n])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n}"></div>`).join("")}</div></div>
   ${hbars("Most active groups",S.groups,"g")}${hbars("Most targeted countries",S.countries,"c")}${hbars("Most targeted sectors",S.sectors,"s")}</div>`}
-function watch(){const W=D.watch||[];if(!W.length)return;
-  $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ Watchlist <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit</span></summary><div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")}</div></details>`}
+function myTerms(){try{const t=JSON.parse(localStorage.getItem("rp_watch")||"null");return Array.isArray(t)?t:null}catch(e){return null}}
+function watchCompute(terms){const P=terms.map(t=>[t,new RegExp("(?<![\\w])"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")+"(?![\\w])","i")]);const out=[];
+  const chk=(kind,it,text,title,url)=>{for(const [t,p] of P)if(p.test(text||"")){out.push({term:t,kind,title,date:it.date,url:url||it.url||""});break}};
+  D.ransomware.forEach(v=>chk("Ransomware",v,[v.victim,v.domain,v.description].join(" "),`${v.victim} (${v.group})`,firstUrl(v)));
+  D.cves.forEach(c=>chk("CVE",c,c.description,`${c.id} ${c.severity||""}`));
+  D.kev.forEach(k=>chk("KEV",k,[k.vendor,k.product,k.title].join(" "),`${k.id} ${k.vendor} ${k.product}`));
+  for(const kind of ["advisories","news","intel","phishing"])D[kind].forEach(n=>{if(!(kind==="advisories"&&n.category==="Vendor"))chk(kind[0].toUpperCase()+kind.slice(1),n,n.title,n.title)});
+  D.exploits.forEach(e=>chk("Exploit",e,e.title+" "+(e.description||""),e.title));
+  D.breaches.forEach(b=>chk("Data breach",b,(b.name||"")+" "+(b.domain||""),b.name));
+  return out.sort((a,b)=>(b.date||"").localeCompare(a.date||""))}
+function watch(){const mine=myTerms();const terms=mine||D.watch_terms||[];const W=mine?watchCompute(mine):(D.watch||[]);
+  const ed=`<div class="wedit" id="wedit" hidden><p class="muted small">One term per line: vendors, products, your company or suppliers. Saved only in this browser (nothing is sent anywhere). Email alerts use the shared list in the repository.</p><textarea id="wterms" rows="8">${esc(terms.join("\n"))}</textarea><div style="margin-top:6px"><button class="btn" id="wsave">Save</button> <button class="btn" id="wreset">Use default list</button></div></div>`;
+  $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ ${mine?"My watchlist":"Watchlist"} <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit · ${terms.length} terms</span><a class="link small" href="#" id="wedbtn">edit</a></summary>${ed}<div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")||'<div class="muted small" style="padding:8px 16px">No matches in the current data.</div>'}</div></details>`;
+  $("#wedbtn").onclick=e=>{e.preventDefault();e.stopPropagation();$("#watch details").open=true;$("#wedit").hidden=!$("#wedit").hidden};
+  $("#wsave").onclick=()=>{const t=[...new Set($("#wterms").value.split("\n").map(x=>x.trim()).filter(Boolean))].slice(0,200);localStorage.setItem("rp_watch",JSON.stringify(t));watch();$("#watch details").open=true};
+  $("#wreset").onclick=()=>{localStorage.removeItem("rp_watch");watch();$("#watch details").open=true}}
 function mitre(){
   const M=D.mitre||{profiles:[],unmatched:[]}, MP=D.malpedia||{}, RL=D.rl_groups||{};
   const q=$("#q").value.toLowerCase().trim();
