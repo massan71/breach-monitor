@@ -486,6 +486,79 @@ def hibp():
     out.sort(key=lambda x: x["date"] or "", reverse=True)
     return out
 
+# ---------- MITRE ATT&CK ----------
+TACTIC_ORDER = ["reconnaissance", "resource-development", "initial-access", "execution", "persistence",
+                "privilege-escalation", "defense-evasion", "credential-access", "discovery", "lateral-movement",
+                "collection", "command-and-control", "exfiltration", "impact"]
+
+def _norm(n):
+    n = (n or "").lower()
+    for suf in (" ransomware", " team", " group", " locker"):
+        n = n.replace(suf, "")
+    return re.sub(r"[^a-z0-9]", "", n)
+
+def mitre_profiles(victims):
+    """Profili ATT&CK dei gruppi ransomware attivi negli ultimi 30 giorni."""
+    from collections import Counter
+    active = Counter(v["group"] for v in victims if v.get("group"))
+    try:
+        bundle = json.loads(get("https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json", timeout=180))
+    except Exception as e:
+        errors.append(f"MITRE ATT&CK: {e}")
+        return {"profiles": [], "unmatched": [[g, n] for g, n in active.most_common(40)]}
+    objs = {o["id"]: o for o in bundle["objects"] if not o.get("revoked") and not o.get("x_mitre_deprecated")}
+    def ext(o):
+        r = next((r for r in o.get("external_references", []) if r.get("source_name") == "mitre-attack"), {})
+        return r.get("external_id"), r.get("url")
+    uses = {}
+    for o in bundle["objects"]:
+        if o.get("type") == "relationship" and o.get("relationship_type") == "uses" and not o.get("revoked"):
+            uses.setdefault(o["source_ref"], []).append(o["target_ref"])
+    index = {}
+    for o in objs.values():
+        if o.get("type") in ("intrusion-set", "malware", "tool"):
+            for n in [o.get("name")] + (o.get("aliases") or []) + (o.get("x_mitre_aliases") or []):
+                k = _norm(n)
+                if len(k) >= 3:
+                    index.setdefault(k, o["id"])
+    def technique_list(ids):
+        out = {}
+        for t in ids:
+            o = objs.get(t)
+            if not o or o.get("type") != "attack-pattern":
+                continue
+            tid, url = ext(o)
+            tactics = [p["phase_name"] for p in o.get("kill_chain_phases", []) if p.get("kill_chain_name") == "mitre-attack"]
+            out[tid] = {"id": tid, "name": o["name"], "url": url, "tactics": tactics}
+        return sorted(out.values(), key=lambda x: x["id"] or "")
+    profiles, unmatched = [], []
+    for g, n in active.most_common(60):
+        oid = index.get(_norm(g))
+        if not oid:
+            unmatched.append([g, n])
+            continue
+        o = objs[oid]
+        mid, url = ext(o)
+        targets = uses.get(oid, [])
+        techs = technique_list(targets)
+        software = [objs[t]["name"] for t in targets if t in objs and objs[t].get("type") in ("malware", "tool")]
+        groups = [objs[r]["name"] for r, ts in uses.items() if oid in ts and r in objs and objs[r].get("type") == "intrusion-set"]
+        if o["type"] != "intrusion-set":  # software: aggiunge le tecniche dei gruppi che la usano? no, solo le sue
+            pass
+        by_tactic = {t: [x["id"] for x in techs if t in x["tactics"]] for t in TACTIC_ORDER}
+        q = urllib.parse.quote
+        profiles.append({
+            "group": g, "victims": n, "name": o["name"], "type": o["type"], "id": mid, "url": url,
+            "aliases": sorted(set((o.get("aliases") or []) + (o.get("x_mitre_aliases") or [])) - {o["name"]})[:8],
+            "description": re.sub(r"\s*\(Citation:[^)]*\)", "", o.get("description") or "")[:600].strip(),
+            "techniques": techs, "by_tactic": {k: v for k, v in by_tactic.items() if v},
+            "software": sorted(set(software))[:20], "used_by": sorted(set(groups))[:10],
+            "sigma": "https://github.com/search?type=code&q=" + q("repo:SigmaHQ/sigma " + o["name"]),
+            "yara": "https://github.com/search?type=code&q=" + q("repo:Neo23x0/signature-base " + o["name"]),
+            "malpedia": "https://malpedia.caad.fkie.fraunhofer.de/search?q=" + q(o["name"]),
+        })
+    return {"profiles": profiles, "unmatched": unmatched}
+
 # ---------- Statistiche ----------
 def stats(victims):
     from collections import Counter
@@ -702,6 +775,7 @@ def main(outpath):
         "generated": NOW.isoformat().replace("+00:00", "Z"),
         "ransomware": recent(dedup),
         "stats": stats(dedup),
+        "mitre": mitre_profiles(dedup),
         "kev": kev,
         "cves": cves,
         "advisories": sorted(advisories() + recent(ghsa(), 30)[:150], key=lambda x: x.get("date") or "", reverse=True),

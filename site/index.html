@@ -60,7 +60,17 @@ tr:hover .desc{-webkit-line-clamp:6}
 .new{background:var(--accent);color:#fff;margin-left:6px}
 .src a{display:inline-block;margin-right:6px}
 .link{color:inherit}.link:hover{color:var(--accent)}
-.nowrap{white-space:nowrap}.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all}
+.nowrap{white-space:nowrap}.mcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-bottom:14px}
+.mcard h3{margin:0;font-size:16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mcard .meta{font-size:12px;color:var(--muted);margin:4px 0 8px}
+.mcard .btns{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.btn{display:inline-block;border:1px solid var(--line);background:var(--panel2);border-radius:8px;padding:4px 10px;font-size:12px;font-weight:600;color:var(--text)}
+.btn:hover{border-color:var(--accent);text-decoration:none}
+.tactics{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;margin-top:8px}
+.tactic{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+.tactic b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:4px}
+.tech{display:inline-block;font-size:11.5px;font-family:ui-monospace,Menlo,monospace;background:var(--accent-soft);color:var(--accent);border-radius:5px;padding:1px 6px;margin:2px 3px 2px 0}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all}
 .empty{padding:40px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
 /* charts */
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
@@ -100,8 +110,8 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
-let D, tab="ransomware", since=null;
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","MITRE ATT&amp;CK"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+let D, tab="ransomware", since=null, mapped=new Set();
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
 const newTag=d=>isNew(d)?'<span class="tag new">new</span>':"";
@@ -119,7 +129,7 @@ function setupFilters(p={}){
   else if(tab==="advisories"){opts(f1,"All sources",uniq(D.advisories.map(v=>v.source)),p.f1);opts(f2,"Agencies and vendors",["Agencies","Vendors"],p.f2)}
   else if(tab==="breaches"){opts(f1,"All sources",uniq(D.breaches.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else if(tab==="certs"){opts(f1,"All domains",uniq(D.certs.map(v=>v.domain)),p.f1);opts(f2,"",[])}
-  else if(tab==="charts"){opts(f1,"",[]);opts(f2,"",[])}
+  else if(tab==="charts"||tab==="mitre"){opts(f1,"",[]);opts(f2,"",[])}
   else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)),p.f1);opts(f2,"",[])}
   $("#q").hidden=tab==="charts";
 }
@@ -137,13 +147,14 @@ function ep(v){if(v.epss==null)return'<span class="muted">–</span>';const p=(v
 function render(){
   chips();
   if(tab==="charts")return charts();
+  if(tab==="mitre")return mitre();
   const q=$("#q").value.toLowerCase().trim(), a=$("#f1").value, b=$("#f2").value;
   const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
   let rows=[], head="";
   if(tab==="ransomware"){
     rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
     head="<th>Date</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a></td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="MITRE ATT&amp;CK profile">ATT&amp;CK</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
@@ -193,6 +204,21 @@ function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],to
   ${hbars("Most active groups",S.groups,"g")}${hbars("Most targeted countries",S.countries,"c")}${hbars("Most targeted sectors",S.sectors,"s")}</div>`}
 function watch(){const W=D.watch||[];if(!W.length)return;
   $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ Watchlist <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit</span></summary><div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")}</div></details>`}
+function mitre(){
+  const M=D.mitre||{profiles:[],unmatched:[]};const q=$("#q").value.toLowerCase().trim();
+  const P=M.profiles.filter(p=>!q||JSON.stringify(p).toLowerCase().includes(q));
+  const tname=t=>t.replace(/-/g," ");
+  const card=p=>{const T=Object.fromEntries(p.techniques.map(t=>[t.id,t]));
+    return `<div class="mcard" id="m-${esc(p.group)}"><h3>${esc(p.name)} <a class="tag ND" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.id)} ↗</a><span class="tag ${p.type==="intrusion-set"?"MEDIUM":"HIGH"}">${p.type==="intrusion-set"?"group":p.type}</span>
+      <a class="link small" href="#" data-g="${esc(p.group)}">${p.victims} victims in 30 days</a></h3>
+      <div class="meta">${[p.aliases.length?"Also known as "+esc(p.aliases.join(", ")):"",p.used_by.length?"Used by "+esc(p.used_by.join(", ")):"",p.software.length?"Software: "+esc(p.software.join(", ")):""].filter(Boolean).join(" · ")}</div>
+      <div class="desc" style="-webkit-line-clamp:3">${esc(p.description)}</div>
+      <div class="btns"><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">ATT&amp;CK page</a><a class="btn" href="${esc(p.sigma)}" target="_blank" rel="noopener">Sigma rules</a><a class="btn" href="${esc(p.yara)}" target="_blank" rel="noopener">YARA rules</a><a class="btn" href="${esc(p.malpedia)}" target="_blank" rel="noopener">Malpedia</a><span class="muted small" style="align-self:center">${p.techniques.length} techniques</span></div>
+      ${p.techniques.length?`<div class="tactics">${Object.entries(p.by_tactic).map(([k,ids])=>`<div class="tactic"><b>${esc(tname(k))}</b>${ids.map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}</a>`).join("")}</div>`).join("")}</div>`:'<p class="muted small">No techniques mapped in ATT&amp;CK yet.</p>'}</div>`};
+  const un=M.unmatched.filter(([g])=>!q||g.includes(q));
+  $("#out").innerHTML=`<p class="count">${P.length} active ransomware groups mapped to MITRE ATT&amp;CK (ordered by victims in the last 30 days). Hover a technique for its name, click to open it.</p>${P.map(card).join("")||'<div class="empty">No mapped groups.</div>'}
+  ${un.length?`<div class="chart"><h3>Active groups not (yet) in ATT&amp;CK</h3><p class="muted small">Newer or smaller gangs. Open them on Malpedia or ransomware.live for profiles.</p>${un.map(([g,n])=>`<a class="btn" style="margin:3px" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)} · ${n}</a>`).join("")}</div>`:""}`;
+}
 function tiles(){
   const day=new Date(Date.now()-864e5).toISOString();
   const T=[["Ransomware (24h)",D.ransomware.filter(v=>v.date>day).length,"ransomware",{since:{iso:day,label:"24h"}},1],
@@ -205,11 +231,12 @@ function tiles(){
   $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString("en-GB")}</b></button>`).join("");
   document.querySelectorAll(".tile").forEach(el=>el.onclick=()=>{const [, ,t,p]=T[el.dataset.i];go(t,{...p,scroll:true})});
 }
-function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
+function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
   document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t))}
 
 // clicks: row opens source; group link and chart bars filter
 document.addEventListener("click",e=>{
+  const m=e.target.closest("[data-m]");if(m){e.preventDefault();go("mitre",{scroll:true});return setTimeout(()=>document.getElementById("m-"+m.dataset.m)?.scrollIntoView({behavior:"smooth",block:"center"}),50)}
   const g=e.target.closest("[data-g]");if(g){e.preventDefault();return go("ransomware",{f2:g.dataset.g,scroll:true})}
   const c=e.target.closest("[data-c]");if(c)return go("ransomware",{f1:c.dataset.c,scroll:true});
   const s=e.target.closest("[data-s]");if(s)return go("ransomware",{q:s.dataset.s==="N/A"?"":s.dataset.s,scroll:true});
@@ -221,6 +248,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing"])D[k]=D[k]||[];
   $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"}):"");
   if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Sources unreachable at last update: ${d.errors.map(esc).join(" · ")}</div>`;
+  mapped=new Set((D.mitre?.profiles||[]).map(p=>p.group));
   watch();tiles();tabsNav();
   const h=location.hash.slice(1);go(TABS.some(t=>t[0]===h)?h:"ransomware");
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);
