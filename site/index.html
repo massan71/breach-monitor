@@ -16,7 +16,7 @@ header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-conte
 .brand{display:flex;align-items:center;gap:10px}.brand h1{font-size:20px;margin:0;letter-spacing:-.01em}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--crit);box-shadow:0 0 0 4px rgba(229,72,77,.2)}
 .muted{color:var(--muted)}.small{font-size:12px}
-.err{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:rgba(229,72,77,.12);color:var(--crit);font-size:13px}
+.notice{margin:0 0 12px;padding:8px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:12.5px}
 /* watchlist */
 details.watch{margin:0 0 14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--high);border-radius:var(--radius)}
 details.watch summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;display:flex;align-items:center;gap:8px}
@@ -104,13 +104,13 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
   </div>
 </div>
 <main id="out"></main>
-<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
+<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","MITRE ATT&amp;CK"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","Threat groups"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
 let D, tab="ransomware", since=null, mapped=new Set();
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
@@ -142,6 +142,19 @@ function go(t,p={}){
 function chips(){$("#chips").innerHTML=since?`<button class="chip" id="clr">Last ${since.label} ✕</button>`:"";if(since)$("#clr").onclick=()=>{since=null;render()}}
 function row(href,cells){return `<tr${href?` data-href="${esc(href)}"`:""}>${cells}</tr>`}
 function srcLinks(v){return (v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}
+function facts(v){const f=v.facts||{},i=v.infostealer||{},c=[];
+  if(f.revenue)c.push(["Revenue "+f.revenue]);if(f.employees)c.push([f.employees+" employees"]);
+  if(v.data_size||f.data)c.push(["Data "+(v.data_size||f.data)]);if(v.ransom)c.push(["Ransom "+v.ransom,"HIGH"]);
+  if(f.deadline)c.push(["Deadline "+f.deadline,f.deadline>=new Date().toISOString().slice(0,10)?"HIGH":""]);
+  if(v.published)c.push(["Data published","CRITICAL"]);
+  if(i.employees||i.users)c.push([`Infostealer: ${i.employees||0} employees, ${i.users||0} users`,"MEDIUM"]);
+  if(v.attack_date&&v.date&&v.attack_date.slice(0,10)!==v.date.slice(0,10))c.push(["Attack "+v.attack_date.slice(0,10)]);
+  if(v.city||v.region)c.push([[v.city,v.region].filter(Boolean).join(", ")]);
+  let h=c.map(([t,k])=>`<span class="tag ${k||"ND"}">${esc(t)}</span>`).join(" ");
+  if(v.screenshot&&safe(v.screenshot))h+=` <a class="tag ND" href="${esc(v.screenshot)}" target="_blank" rel="noopener">screenshot ↗</a>`;
+  (v.press||[]).filter(safe).forEach((u,k)=>h+=` <a class="tag ND" href="${esc(u)}" target="_blank" rel="noopener">press ${k+1} ↗</a>`);
+  if(i.employees||i.users)h+=` <a class="tag ND" href="https://www.hudsonrock.com/search?domain=${encodeURIComponent(v.domain)}" target="_blank" rel="noopener">Hudson Rock ↗</a>`;
+  return h?`<div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px">${h}</div>`:""}
 function ep(v){if(v.epss==null)return'<span class="muted">–</span>';const p=(v.epss*100).toFixed(v.epss<.01?2:1);const c=v.epss>=.5?"CRITICAL":v.epss>=.1?"HIGH":v.epss>=.01?"MEDIUM":"ND";return `<span class="tag ${c}" title="Percentile ${(v.epss_pct*100).toFixed(0)}">${p}%</span>`}
 
 function render(){
@@ -154,7 +167,7 @@ function render(){
   if(tab==="ransomware"){
     rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
     head="<th>Date</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="MITRE ATT&amp;CK profile">ATT&amp;CK</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
@@ -205,19 +218,31 @@ function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],to
 function watch(){const W=D.watch||[];if(!W.length)return;
   $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ Watchlist <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit</span></summary><div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")}</div></details>`}
 function mitre(){
-  const M=D.mitre||{profiles:[],unmatched:[]};const q=$("#q").value.toLowerCase().trim();
-  const P=M.profiles.filter(p=>!q||JSON.stringify(p).toLowerCase().includes(q));
+  const M=D.mitre||{profiles:[],unmatched:[]}, MP=D.malpedia||{}, RL=D.rl_groups||{};
+  const q=$("#q").value.toLowerCase().trim();
+  const byG=Object.fromEntries(M.profiles.map(p=>[p.group,p]));
+  const counts={};D.ransomware.forEach(v=>{if(v.group)counts[v.group]=(counts[v.group]||0)+1});
+  (D.stats?.groups||[]).forEach(([g,n])=>{counts[g]=Math.max(counts[g]||0,n)});
+  M.profiles.forEach(p=>counts[p.group]=Math.max(counts[p.group]||0,p.victims));
+  M.unmatched.forEach(([g,n])=>counts[g]=Math.max(counts[g]||0,n));
+  const groups=Object.keys(counts).filter(g=>byG[g]||MP[g]||RL[g]).sort((a,b)=>counts[b]-counts[a]);
   const tname=t=>t.replace(/-/g," ");
-  const card=p=>{const T=Object.fromEntries(p.techniques.map(t=>[t.id,t]));
-    return `<div class="mcard" id="m-${esc(p.group)}"><h3>${esc(p.name)} <a class="tag ND" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.id)} ↗</a><span class="tag ${p.type==="intrusion-set"?"MEDIUM":"HIGH"}">${p.type==="intrusion-set"?"group":p.type}</span>
-      <a class="link small" href="#" data-g="${esc(p.group)}">${p.victims} victims in 30 days</a></h3>
-      <div class="meta">${[p.aliases.length?"Also known as "+esc(p.aliases.join(", ")):"",p.used_by.length?"Used by "+esc(p.used_by.join(", ")):"",p.software.length?"Software: "+esc(p.software.join(", ")):""].filter(Boolean).join(" · ")}</div>
-      <div class="desc" style="-webkit-line-clamp:3">${esc(p.description)}</div>
-      <div class="btns"><a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">ATT&amp;CK page</a><a class="btn" href="${esc(p.sigma)}" target="_blank" rel="noopener">Sigma rules</a><a class="btn" href="${esc(p.yara)}" target="_blank" rel="noopener">YARA rules</a><a class="btn" href="${esc(p.malpedia)}" target="_blank" rel="noopener">Malpedia</a><span class="muted small" style="align-self:center">${p.techniques.length} techniques</span></div>
-      ${p.techniques.length?`<div class="tactics">${Object.entries(p.by_tactic).map(([k,ids])=>`<div class="tactic"><b>${esc(tname(k))}</b>${ids.map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}</a>`).join("")}</div>`).join("")}</div>`:'<p class="muted small">No techniques mapped in ATT&amp;CK yet.</p>'}</div>`};
-  const un=M.unmatched.filter(([g])=>!q||g.includes(q));
-  $("#out").innerHTML=`<p class="count">${P.length} active ransomware groups mapped to MITRE ATT&amp;CK (ordered by victims in the last 30 days). Hover a technique for its name, click to open it.</p>${P.map(card).join("")||'<div class="empty">No mapped groups.</div>'}
-  ${un.length?`<div class="chart"><h3>Active groups not (yet) in ATT&amp;CK</h3><p class="muted small">Newer or smaller gangs. Open them on Malpedia or ransomware.live for profiles.</p>${un.map(([g,n])=>`<a class="btn" style="margin:3px" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)} · ${n}</a>`).join("")}</div>`:""}`;
+  const card=g=>{const p=byG[g], m=MP[g], r=RL[g];const T=p?Object.fromEntries(p.techniques.map(t=>[t.id,t])):{};
+    const title=p?p.name:(m?m.name:g);
+    const aka=[...new Set([...(p?.aliases||[]),...(m?.alt_names||[])])].filter(a=>a.toLowerCase()!==title.toLowerCase()).slice(0,10);
+    const desc=r?.meta||p?.description||m?.description||"";
+    return `<div class="mcard" id="m-${esc(g)}"><h3>${esc(title)}${p?` <a class="tag ND" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.id)} ↗</a>`:""}
+      ${r?`<span class="tag ${r.sites_up?"CRITICAL":"ND"}" title="Leak sites online / tracked by RansomLook">${r.sites_up}/${r.sites} leak sites up</span>`:""}
+      <a class="link small" href="#" data-g="${esc(g)}">${counts[g]} victims in 30 days</a></h3>
+      <div class="meta">${[aka.length?"Also known as "+esc(aka.join(", ")):"",p?.used_by?.length?"Used by "+esc(p.used_by.join(", ")):"",m?.actors?.length?"Attributed to "+esc(m.actors.join(", ")):"",p?.software?.length?"Software: "+esc(p.software.join(", ")):"",r?.last_seen?"Leak site last checked "+esc(r.last_seen):""].filter(Boolean).join(" · ")}</div>
+      ${desc?`<div class="desc" style="-webkit-line-clamp:4">${esc(desc)}</div>`:""}
+      <div class="btns">${p?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">ATT&amp;CK</a>`:""}${r?`<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a>${m?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">Malpedia · ${m.ref_count} reports</a><a class="btn" href="${esc(m.url)}#yara" target="_blank" rel="noopener">YARA (Malpedia)</a>`:""}${p?`<a class="btn" href="${esc(p.sigma)}" target="_blank" rel="noopener">Sigma rules</a><a class="btn" href="${esc(p.yara)}" target="_blank" rel="noopener">YARA (signature-base)</a>`:""}</div>
+      ${m?.refs?.length?`<div class="small muted">Latest reports: ${m.refs.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc((u.split("/")[2]||"link").replace(/^www\./,""))}</a>`).join(" · ")}</div>`:""}
+      ${p&&p.techniques.length?`<div class="tactics">${Object.entries(p.by_tactic).map(([k,ids])=>`<div class="tactic"><b>${esc(tname(k))}</b>${ids.map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}</a>`).join("")}</div>`).join("")}</div>`:""}</div>`};
+  const shown=groups.filter(g=>!q||(g+JSON.stringify(byG[g]||"")+JSON.stringify(MP[g]||"")+JSON.stringify(RL[g]||"")).toLowerCase().includes(q));
+  const rest=Object.keys(counts).filter(g=>!groups.includes(g)&&(!q||g.includes(q))).sort((a,b)=>counts[b]-counts[a]);
+  $("#out").innerHTML=`<p class="count">${shown.length} active ransomware groups with a profile (MITRE ATT&amp;CK, Malpedia, RansomLook), ordered by victims in the last 30 days.</p>${shown.map(card).join("")||'<div class="empty">No profiles.</div>'}
+  ${rest.length?`<div class="chart"><h3>Other active groups</h3><p class="muted small">No profile yet in ATT&amp;CK, Malpedia or RansomLook.</p>${rest.map(g=>`<a class="btn" style="margin:3px" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)} · ${counts[g]}</a>`).join("")}</div>`:""}`;
 }
 function tiles(){
   const day=new Date(Date.now()-864e5).toISOString();
@@ -247,8 +272,9 @@ document.addEventListener("click",e=>{
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing"])D[k]=D[k]||[];
   $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"}):"");
-  if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Sources unreachable at last update: ${d.errors.map(esc).join(" · ")}</div>`;
-  mapped=new Set((D.mitre?.profiles||[]).map(p=>p.group));
+  const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
+  if(miss.length)$("#errs").innerHTML=`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
+  mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
   watch();tiles();tabsNav();
   const h=location.hash.slice(1);go(TABS.some(t=>t[0]===h)?h:"ransomware");
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);

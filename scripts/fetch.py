@@ -78,7 +78,11 @@ def ransomware_live():
             "country": v.get("country") or "", "sector": v.get("activity") or "",
             "date": iso(v.get("discovered") or v.get("attackdate")),
             "domain": v.get("domain") or "", "description": (v.get("description") or "")[:400],
-            "url": v.get("url") or v.get("claim_url") or "", "source": "ransomware.live",
+            "url": v.get("url") or "", "source": "ransomware.live",
+            "attack_date": iso(v.get("attackdate")), "data_size": v.get("data_size") or "",
+            "ransom": v.get("ransom") or "", "screenshot": v.get("screenshot") or "",
+            "press": [p if isinstance(p, str) else (p.get("url") or p.get("link") or "") for p in (v.get("press") or [])
+                      if p][:5] if isinstance(v.get("press"), list) else [],
         })
     return out
 
@@ -98,6 +102,8 @@ def ransomfeed():
             "description": (pick(v, "description") or "")[:400],
             "url": pick(v, "permalink", "link", "url") or (f"https://ransomfeed.it/index.php?page=post_details&id_post={v['id']}" if v.get("id") else "https://ransomfeed.it"),
             "source": "Ransomfeed",
+            "city": pick(v, "city") or "", "region": pick(v, "region") or "",
+            "published": str(pick(v, "dataset_pub") or "").lower() in ("1", "true", "yes", "si"),
         })
     return out
 
@@ -486,6 +492,107 @@ def hibp():
     out.sort(key=lambda x: x["date"] or "", reverse=True)
     return out
 
+# ---------- Arricchimento vittime ----------
+TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
+               "be": "Belgium", "ch": "Switzerland", "at": "Austria", "pt": "Portugal", "pl": "Poland", "se": "Sweden",
+               "no": "Norway", "dk": "Denmark", "fi": "Finland", "ie": "Ireland", "gr": "Greece", "ro": "Romania",
+               "cz": "Czechia", "hu": "Hungary", "br": "Brazil", "ar": "Argentina", "cl": "Chile", "co": "Colombia",
+               "mx": "Mexico", "ca": "Canada", "au": "Australia", "nz": "New Zealand", "jp": "Japan", "kr": "South Korea",
+               "in": "India", "sg": "Singapore", "my": "Malaysia", "id": "Indonesia", "th": "Thailand", "za": "South Africa",
+               "tr": "Turkey", "il": "Israel", "sa": "Saudi Arabia", "ae": "UAE", "pk": "Pakistan", "tw": "Taiwan", "cn": "China"}
+
+def extract_facts(text):
+    """Estrae dalla descrizione del leak: fatturato, dipendenti, volume dati, scadenza."""
+    t = text or ""
+    f = {}
+    money = r"([$€£]\s?\d[\d.,]*\s?(?:million|billion|mln|bn|[kmb])?\+?|\d[\d.,]*\s?(?:million|billion|mln|bn)\+?)"
+    m = re.search(r"revenue[^$€£\d]{0,20}" + money, t, re.I) or re.search(money + r"\s*(?:in\s+)?revenue", t, re.I)
+    if m: f["revenue"] = m.group(1).strip()
+    m = re.search(r"(\d[\d.,]*)\+?\s*employees|employees[:\s]+(\d[\d.,]*)", t, re.I)
+    if m: f["employees"] = (m.group(1) or m.group(2)).strip().rstrip(".,")
+    m = re.search(r"(\d[\d.,]*)\s?(TB|GB|MB)\b", t, re.I)
+    if m: f["data"] = m.group(1) + " " + m.group(2).upper()
+    m = re.search(r"(?:deadline|leak date|publication(?: date| deadline)?|full publication)[:\s]+(\d{4}-\d{2}-\d{2})", t, re.I)
+    if m: f["deadline"] = m.group(1)
+    return f
+
+def hudsonrock(domain):
+    d = json.loads(get("https://cavalier.hudsonrock.com/api/json/v2/osint-tools/search-by-domain?domain=" + urllib.parse.quote(domain), timeout=30))
+    out = {k: d[k] for k in ("employees", "users", "third_parties", "total") if isinstance(d.get(k), int)}
+    return out
+
+def enrich(victims, max_lookups=40):
+    looked = 0
+    for v in victims:
+        if not v.get("country") and v.get("domain"):
+            tld = v["domain"].rsplit(".", 1)[-1]
+            if tld in TLD_COUNTRY:
+                v["country"] = TLD_COUNTRY[tld]
+        if "facts" not in v:
+            v["facts"] = extract_facts(v.get("description", ""))
+        if v.get("domain") and "infostealer" not in v and looked < max_lookups and "." in v["domain"]:
+            looked += 1
+            try:
+                v["infostealer"] = hudsonrock(v["domain"])
+            except Exception as e:
+                v["infostealer"] = {}
+                if looked == 1:
+                    errors.append(f"Hudson Rock: {e}")
+            time.sleep(1)
+    print(f"[ok] Hudson Rock: {looked} lookup", file=sys.stderr)
+    return victims
+
+# ---------- RansomLook: profili dei gruppi ----------
+def ransomlook_groups(groups, limit=30):
+    out, n = {}, 0
+    for g in groups[:limit]:
+        try:
+            d = get_json("https://www.ransomlook.io/api/group/" + urllib.parse.quote(g))
+        except Exception:
+            continue
+        d = d[0] if isinstance(d, list) and d else d
+        if not isinstance(d, dict):
+            continue
+        locs = d.get("locations") or []
+        out[g] = {"meta": re.sub(r"\s+", " ", d.get("meta") or "")[:600],
+                  "sites": len(locs), "sites_up": sum(1 for l in locs if l.get("available")),
+                  "last_seen": max((l.get("lastscrape") or "" for l in locs), default="")[:16],
+                  "raas": d.get("raas"), "url": "https://www.ransomlook.io/group/" + urllib.parse.quote(g)}
+        n += 1
+        time.sleep(0.5)
+    print(f"[ok] RansomLook gruppi: {n}", file=sys.stderr)
+    return out
+
+# ---------- Malpedia ----------
+def malpedia_profiles(groups):
+    try:
+        fams = json.loads(get("https://malpedia.caad.fkie.fraunhofer.de/api/get/families", timeout=180))
+    except Exception as e:
+        errors.append(f"Malpedia: {e}")
+        return {}
+    idx = {}
+    for fid, f in fams.items():
+        names = [f.get("common_name") or ""] + (f.get("alt_names") or []) + [fid.split(".", 1)[-1]]
+        for n in names:
+            k = _norm(n)
+            if len(k) >= 3:
+                idx.setdefault(k, []).append(fid)
+    out = {}
+    for g in groups:
+        ids = idx.get(_norm(g))
+        if not ids:
+            continue
+        fid = sorted(ids, key=lambda x: (not x.startswith("win."), x))[0]
+        f = fams[fid]
+        urls = f.get("urls") or []
+        out[g] = {"family": fid, "name": f.get("common_name") or fid, "url": f"https://malpedia.caad.fkie.fraunhofer.de/details/{fid}",
+                  "alt_names": (f.get("alt_names") or [])[:8], "description": (f.get("description") or "")[:500],
+                  "refs": urls[-5:][::-1], "ref_count": len(urls),
+                  "actors": [a.get("value") if isinstance(a, dict) else a for a in (f.get("attribution") or [])][:5],
+                  "platforms": sorted({i.split(".")[0] for i in ids})}
+    print(f"[ok] Malpedia: {len(out)} gruppi", file=sys.stderr)
+    return out
+
 # ---------- MITRE ATT&CK ----------
 TACTIC_ORDER = ["reconnaissance", "resource-development", "initial-access", "execution", "persistence",
                 "privilege-escalation", "defense-evasion", "credential-access", "discovery", "lateral-movement",
@@ -725,7 +832,8 @@ def merge_victims(lists):
             elif sr.get("url") and (not cur.get("url") or cur["url"].rstrip("/") == "https://ransomfeed.it"):
                 cur["url"] = sr["url"]
         o["date"] = min(o["date"], v["date"])
-        for f in ("country", "sector", "description", "domain", "group"):
+        for f in ("country", "sector", "description", "domain", "group", "attack_date", "data_size", "ransom",
+                  "screenshot", "press", "city", "region", "published", "facts", "infostealer"):
             if not o.get(f) and v.get(f):
                 o[f] = v[f]
     return sorted(out.values(), key=lambda x: x["date"], reverse=True)
@@ -748,10 +856,12 @@ def main(outpath):
     import os
     hist = load_history(HISTORY)
     dedup = merge_victims(hist + ransomware_live() + ransomfeed() + ransomlook())
-    dedup = recent(dedup, 30)
+    dedup = enrich(recent(dedup, 30))
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(dedup, f, ensure_ascii=False, indent=0)
+    from collections import Counter
+    active_groups = [g for g, _ in Counter(v["group"] for v in dedup if v.get("group")).most_common(60)]
     epss = epss_scores() or {}
     cves = nvd()
     kev = {}
@@ -776,6 +886,8 @@ def main(outpath):
         "ransomware": recent(dedup),
         "stats": stats(dedup),
         "mitre": mitre_profiles(dedup),
+        "malpedia": malpedia_profiles(active_groups),
+        "rl_groups": ransomlook_groups(active_groups),
         "kev": kev,
         "cves": cves,
         "advisories": sorted(advisories() + recent(ghsa(), 30)[:150], key=lambda x: x.get("date") or "", reverse=True),
@@ -796,7 +908,7 @@ def main(outpath):
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
     data["watch"] = watch_matches(load_watchlist(), data)
     send_alerts(data["watch"])
-    data["errors"] = errors
+    data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # solo i nomi; i dettagli restano nel log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     print(f"Scritto {outpath}: " + ", ".join(f"{k}={len(v)}" for k, v in data.items() if isinstance(v, list)), file=sys.stderr)
