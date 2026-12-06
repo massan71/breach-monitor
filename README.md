@@ -1,4 +1,4 @@
-# Breach Monitor
+# Red Pill
 
 Dashboard che si aggiorna ogni giorno con:
 
@@ -7,6 +7,7 @@ Dashboard che si aggiorna ogni giorno con:
 - **CVE sfruttate**: aggiunte al catalogo [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) negli ultimi 30 giorni
 - **Threat intel**: blog di ricerca (Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops), ultimi 30 giorni
 - **Notizie**: BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, CISA Advisories
+- **AI threats**: notizie e report su attacchi che usano l'AI, più il confronto quotidiano degli IoC raccolti e dei domini delle vittime con le firme dei framework di attacco ad agenti AI (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI e altri) pubblicate da [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections). Una corrispondenza indica una sovrapposizione esatta di indicatori, non la prova che l'attacco sia stato eseguito da un'AI.
 
 ## Come funziona
 

@@ -6,7 +6,7 @@ from email.message import EmailMessage
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-UA = "breach-monitor/1.0 (+https://github.com)"
+UA = "red-pill/1.0 (+https://github.com)"
 NOW = dt.datetime.now(dt.timezone.utc)
 DAYS = 7  # finestra mostrata nella dashboard
 errors = []
@@ -604,6 +604,122 @@ def group_cves(data, epss):
     print(f"[ok] Gruppi collegati a CVE: {len(out)}", file=sys.stderr)
     return out
 
+# ---------- Minacce che usano l'AI (solo su evidenze pubblicate) ----------
+AI_TITLE = re.compile(r"(?<![\w-])(AI|GenAI|LLMs?|ChatGPT|GPT-?\d?|Copilot|deepfakes?|artificial intelligence|"
+                      r"large language models?|generative|agentic|AI[- ](?:generated|powered|assisted|driven|enabled|agents?)|vibe[- ]?cod\w*|prompt injection)(?!\w)")
+AI_STRICT = re.compile(r"(artificial intelligence|large language model|LLM|ChatGPT|generative AI|GenAI|"
+                       r"AI[- ](?:generated|powered|assisted|driven|enabled|agents?)|deepfake)", re.I)
+
+def ai_threats(data, aliases):
+    items = []
+    for kind in ("news", "intel", "phishing", "advisories", "exploits", "breaches"):
+        for n in data.get(kind, []):
+            t = n.get("title") or n.get("name") or ""
+            if AI_TITLE.search(t):
+                n["ai"] = True
+                items.append({"title": t, "url": n.get("url"), "date": n.get("date"), "source": n.get("source") or kind, "kind": kind})
+    items.sort(key=lambda x: x["date"] or "", reverse=True)
+    groups = {}
+    for g, names in aliases.items():
+        pats = [re.compile(r"(?<![\w])" + re.escape(x) + r"(?![\w])", re.I) for x in names if x and len(x) >= 4]
+        ev = [i for i in items if any(p.search(i["title"]) for p in pats)]
+        for src, txt, url in data.get("_profile_texts", {}).get(g, []):
+            m = AI_STRICT.search(txt or "")
+            if m:
+                ev.append({"title": f"{src} profile mentions “{m.group(0)}”", "url": url, "date": None, "source": src, "kind": "profile"})
+        if ev:
+            groups[g] = ev[:10]
+    print(f"[ok] AI: {len(items)} notizie, {len(groups)} gruppi con uso di AI riportato", file=sys.stderr)
+    return items[:300], groups
+
+# ---------- Firme dei framework di attacco ad agenti AI (ARTEX, CAIRN, ...) ----------
+AGENTIC_REPO = "https://github.com/ThreatDefence/agentic-attack-detections"
+AGENTIC_CSV = "https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sentinel-watchlist.csv"
+MATCHABLE = {"ipv4", "ipv6", "domain", "url", "sha256", "md5"}
+
+@source("Agentic attack signatures")
+def agentic_signatures():
+    import csv, io
+    return list(csv.DictReader(io.StringIO(get(AGENTIC_CSV).decode("utf-8", "replace"))))
+
+def _ioc_keys(v):
+    v = (v or "").strip().lower()
+    keys = {v}
+    m = re.match(r"^(?:[a-z]+://)?([^/:?#]+)", v)
+    if m:
+        keys.add(m.group(1))
+    return keys
+
+def agentic_analysis(rows, data, aliases):
+    """Riassume i framework e cerca corrispondenze esatte con IoC, vittime e gruppi."""
+    from collections import Counter
+    fws, index = {}, {}
+    for r in rows:
+        names = (r.get("framework") or "").split()
+        actor = (r.get("actor") or "").strip()
+        for f in names:
+            d = fws.setdefault(f, {"id": f, "name": f.upper() if len(f) <= 5 else f.replace("-", " ").title(), "iocs": 0, "types": Counter(), "reports": {}, "actors": set(), "last": ""})
+            d["iocs"] += 1
+            d["types"][r.get("type") or "?"] += 1
+            own = actor.endswith(" operators") and f.replace("-", "") in re.sub(r"[\s-]", "", actor[:-10].lower())
+            if own and len(names) == 1:
+                d["name"] = actor[:-10]
+            elif actor and not own:
+                d["actors"].add(actor)
+            src, url = r.get("source") or "", r.get("source_url") or ""
+            if url and not src.startswith("ThreatDefence"):
+                d["reports"][url] = {"source": src, "url": url, "date": r.get("reported") or ""}
+            d["last"] = max(d["last"], r.get("reported") or "")
+        if (r.get("type") or "") in MATCHABLE and r.get("value"):
+            index[r["value"].strip().lower()] = r
+    matches = []
+    def hit(where, value, url, extra=None):
+        for k in _ioc_keys(value):
+            r = index.get(k)
+            if r:
+                m = {"where": where, "value": value, "url": url, "framework": r["framework"], "type": r["type"],
+                     "context": r.get("context") or "", "report": r.get("source_url") or "", "reported": r.get("reported") or ""}
+                m.update(extra or {})
+                matches.append(m)
+                return r
+    for i in data.get("iocs", []):
+        val = i.get("ioc") or ""
+        if i.get("type") == "ip:port":
+            val = val.rsplit(":", 1)[0]
+        if hit(f"IoC ({i.get('source')})", val, i.get("url")):
+            i["ai_sig"] = True
+    for v in data.get("ransomware", []):
+        r = v.get("domain") and hit("Ransomware victim domain", v["domain"], None, {"victim": v.get("victim"), "group": v.get("group")})
+        if r:
+            v["ai_sig"] = r["framework"]
+    for c in data.get("certs", []):
+        for n in (c.get("name") or "").split(", "):
+            if hit("Certificate (crt.sh)", n, c.get("url")):
+                break
+    # gruppi ransomware nominati come operatori di un framework
+    for g, names in aliases.items():
+        pats = [re.compile(r"(?<!\w)" + re.escape(x) + r"(?!\w)", re.I) for x in names if x and len(x) >= 4]
+        for f in fws.values():
+            hits = [a for a in f["actors"] if any(p.search(a) for p in pats)]
+            if hits:
+                data["ai_groups"].setdefault(g, []).insert(0, {"title": f"Signatures: {f['name']} attributed to {hits[0]}", "kind": "signature",
+                                                                 "url": f"{AGENTIC_REPO}/tree/main/frameworks/{f['id']}", "date": None, "source": "agentic-attack-detections"})
+    # notizie che nominano un framework osservato in attacchi reali
+    wild = [f for f in fws.values() if f["reports"] and len(f["name"]) >= 5]
+    for n in data.get("ai", []):
+        fs = [f["name"] for f in wild if re.search(r"(?<!\w)" + re.escape(f["name"]) + r"(?!\w)", n["title"], re.I)]
+        if fs:
+            n["frameworks"] = fs
+    out = []
+    for f in fws.values():
+        out.append({"id": f["id"], "name": f["name"], "iocs": f["iocs"], "types": dict(f["types"].most_common(6)),
+                    "actors": sorted(f["actors"])[:6], "reports": sorted(f["reports"].values(), key=lambda x: x["date"], reverse=True)[:5],
+                    "last": f["last"], "url": f"{AGENTIC_REPO}/tree/main/frameworks/{f['id']}",
+                    "hits": sum(1 for m in matches if f["id"] in m["framework"].split())})
+    out.sort(key=lambda x: (-x["hits"], -len(x["reports"]), -x["iocs"]))
+    print(f"[ok] Agentic: {len(out)} framework, {len(index)} IoC confrontabili, {len(matches)} corrispondenze", file=sys.stderr)
+    return {"frameworks": out, "matches": matches[:200], "repo": AGENTIC_REPO, "indicators": len(index)}
+
 # ---------- Attendibilità ----------
 def confidence(v, profiled):
     """Stima 0-100 di quanto è attendibile la rivendicazione, con i motivi."""
@@ -797,7 +913,7 @@ def send_alerts(matches, path="data/alerted.json"):
     new = [m for m in matches if m["key"] not in seen]
     if new:
         lines = [f'• [{m["kind"]}] {m["title"]} (watch: {m["term"]})\n  {m["url"]}' for m in new[:40]]
-        text = f"Breach Monitor: {len(new)} new watchlist matches\n\n" + "\n".join(lines)
+        text = f"Red Pill: {len(new)} new watchlist matches\n\n" + "\n".join(lines)
         if tg_token and tg_chat:
             try:
                 get(f"https://api.telegram.org/bot{tg_token}/sendMessage",
@@ -807,7 +923,7 @@ def send_alerts(matches, path="data/alerted.json"):
         if smtp_host and mail_to:
             try:
                 msg = EmailMessage()
-                msg["Subject"] = f"Breach Monitor: {len(new)} new watchlist matches"
+                msg["Subject"] = f"Red Pill: {len(new)} new watchlist matches"
                 msg["From"] = os.environ.get("SMTP_FROM") or os.environ.get("SMTP_USER")
                 msg["To"] = mail_to
                 msg.set_content(text)
@@ -972,13 +1088,27 @@ def main(outpath):
                                           for b in recent(news(BREACH_NEWS), 30)],
                            key=lambda x: x.get("date") or "", reverse=True),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
-        "intel": sorted(recent(news(INTEL), 30) + otx(), key=lambda x: x.get("date") or "", reverse=True),
+        "intel": sorted(recent(news(INTEL), 30) + otx() + [i for i in recent(news({"OpenAI": "https://openai.com/news/rss.xml"}), 60)
+                                                           if re.search(r"malicious|threat|disrupt|influence operation|abuse|scam", i["title"], re.I)], key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
     data["group_cves"] = group_cves(data, epss)
+    aliases, texts = {}, {}
+    for g in active_groups:
+        names = {g}
+        P = next((p for p in data["mitre"]["profiles"] if p["group"] == g), None)
+        M, RLg = data["malpedia"].get(g), data["rl_groups"].get(g)
+        if P: names |= set(P["aliases"]) | {P["name"]}; texts.setdefault(g, []).append(("MITRE ATT&CK", P["description"], P["url"]))
+        if M: names |= set(M["alt_names"]) | {M["name"]}; texts.setdefault(g, []).append(("Malpedia", M["description"], M["url"]))
+        if RLg: texts.setdefault(g, []).append(("RansomLook", RLg["meta"], RLg["url"]))
+        aliases[g] = names
+    data["_profile_texts"] = texts
+    data["ai"], data["ai_groups"] = ai_threats(data, aliases)
+    data["agentic"] = agentic_analysis(agentic_signatures(), data, aliases)
+    del data["_profile_texts"]
     for v in data["ransomware"]:
         own = sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")})
         if own:
