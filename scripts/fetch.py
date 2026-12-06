@@ -289,7 +289,7 @@ def fetch_feed(name, urls):
     last = None
     for u in ([urls] if isinstance(urls, str) else urls):
         try:
-            return parse_feed(name, get(u))
+            return parse_feed(name, get(u, timeout=90))
         except Exception as e:
             last = e
     raise last
@@ -318,10 +318,9 @@ AGENCIES = {
     "CERT-FR (ANSSI)": ["https://www.cert.ssi.gouv.fr/feed/", "https://www.cert.ssi.gouv.fr/alerte/feed/"],
     "CERT-Bund (BSI)": ["https://wid.cert-bund.de/content/public/securityAdvisory/rss",
                         "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_WID.xml"],
-    "CERT-EU": ["https://cert.europa.eu/publications/security-advisories/rss", "https://cert.europa.eu/publications/threat-intelligence/rss"],
-    "ENISA": ["https://www.enisa.europa.eu/news/rss", "https://www.enisa.europa.eu/media/news-items/news-wires/RSS"],
+    "CERT-EU": ["https://cert.europa.eu/publications/security-advisories-rss", "https://cert.europa.eu/publications/threat-intelligence-rss"],
     "NCSC (NL)": "https://advisories.ncsc.nl/rss/advisories",
-    "ACSC (Australia)": ["https://www.cyber.gov.au/rss/alerts", "https://www.cyber.gov.au/rss/advisories"],
+    "ACSC (Australia)": ["https://www.cyber.gov.au/acsc/view-all-content/advisories/rss", "https://www.cyber.gov.au/acsc/view-all-content/alerts/rss"],
     "CCCS (Canada)": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
     "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
 }
