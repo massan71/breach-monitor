@@ -357,6 +357,77 @@ def hn_security():
     return out
 
 
+# ---------- C2 infrastructure and blocklists ----------
+@source("abuse.ch SSLBL")
+def sslbl():
+    out = []
+    for line in get("https://sslbl.abuse.ch/blacklist/sslipblacklist.csv").decode().splitlines():
+        if line.startswith("#") or not line.strip():
+            continue
+        p = line.split(",")
+        if len(p) >= 3:
+            out.append({"type": "ip:port", "ioc": f"{p[1]}:{p[2]}", "malware": "botnet C2 (SSL)", "date": iso(p[0]),
+                        "country": "", "status": "C2", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ip/{p[1]}/"})
+    return out[:500]
+
+@source("Spamhaus DROP")
+def spamhaus_drop():
+    out = []
+    for line in get("https://www.spamhaus.org/drop/drop_v4.json").decode().splitlines():
+        try:
+            r = json.loads(line)
+        except ValueError:
+            continue
+        if r.get("cidr"):
+            out.append({"type": "cidr", "ioc": r["cidr"], "malware": "hijacked / criminal netblock", "date": None, "country": "",
+                        "status": "do not route", "source": "Spamhaus DROP", "url": f"https://check.spamhaus.org/results/?query={r['cidr'].split('/')[0]}"})
+    return out
+
+C2_TOOLS = ["Cobalt Strike C2 IPs", "Sliver C2 IPs", "Metasploit Framework C2 IPs", "Havoc C2 IPs",
+            "Brute Ratel C4 IPs", "Mythic C2 IPs", "Posh C2 IPs", "Deimos C2 IPs"]
+
+@source("C2 Tracker")
+def c2_tracker():
+    out = []
+    for t in C2_TOOLS:
+        try:
+            raw = get("https://raw.githubusercontent.com/montysecurity/C2-Tracker/main/data/" + urllib.parse.quote(t) + ".txt").decode()
+        except Exception:
+            continue
+        tool = t.replace(" C2 IPs", "").replace(" IPs", "")
+        for ip in [l.strip() for l in raw.splitlines() if l.strip()][:300]:
+            out.append({"type": "ip", "ioc": ip, "malware": tool, "date": None, "country": "", "status": "C2 server",
+                        "source": "C2 Tracker", "url": "https://github.com/montysecurity/C2-Tracker"})
+    if not out:
+        raise ValueError("no data")
+    return out
+
+@source("Tor exit nodes")
+def tor_exits():
+    return {l.strip() for l in get("https://check.torproject.org/torbulkexitlist").decode().splitlines() if l.strip()}
+
+# ---------- Vulnerability sightings and open-source advisories ----------
+@source("CIRCL sightings")
+def circl_sightings():
+    items = parse_feed("CIRCL Vulnerability-Lookup", get("https://vulnerability.circl.lu/sightings/feed.rss?per_page=50"))
+    for i in items:
+        m = CVE_RE.search(i["title"] or "")
+        i["cve"] = m.group(0).upper() if m else ""
+        i["description"] = "Sighting reported on Vulnerability-Lookup (exploitation, PoC or mention)"
+    return items
+
+@source("OSV")
+def osv_recent():
+    raw = get("https://osv-vulnerabilities.storage.googleapis.com/modified_id.csv", headers={"Range": "bytes=0-12000"}).decode("utf-8", "replace")
+    out = []
+    for line in raw.splitlines()[:-1][:120]:
+        p = line.split(",")
+        if len(p) == 2 and "/" in p[1]:
+            eco, vid = p[1].rsplit("/", 1)
+            out.append({"title": f"{vid} ({eco})", "url": f"https://osv.dev/vulnerability/{vid}", "date": iso(p[0]),
+                        "source": "OSV (open source)", "category": "Vendor"})
+    return out
+
 # ---------- EPSS ----------
 @source("EPSS")
 def epss_scores():
@@ -381,7 +452,24 @@ AGENCIES = {
     "ACSC (Australia)": ["https://www.cyber.gov.au/acsc/view-all-content/advisories/rss", "https://www.cyber.gov.au/acsc/view-all-content/alerts/rss"],
     "CCCS (Canada)": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
     "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
+    "FBI IC3 (industry alerts, FLASH/PIN)": ["https://www.ic3.gov/CSA/RSS", "https://www.ic3.gov/rss.xml"],
+    "FBI IC3 (public alerts)": ["https://www.ic3.gov/PSA/RSS", "https://www.ic3.gov/rss/news.xml"],
+    "NSA Cybersecurity": ["https://www.nsa.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=920&max=30",
+                          "https://www.nsa.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=919&max=30"],
+    "HHS HC3 (health sector)": ["https://www.hhs.gov/rss/hc3.xml", "https://www.hhs.gov/about/agencies/asa/ocio/hc3/rss.xml"],
+    "ENISA": ["https://www.enisa.europa.eu/media/news-items/news-wires/RSS", "https://www.enisa.europa.eu/rss.xml",
+              "https://www.enisa.europa.eu/news/rss"],
+    "CERT Polska": ["https://cert.pl/en/rss.xml", "https://cert.pl/rss.xml"],
+    "NCSC-FI (Finland)": ["https://www.kyberturvallisuuskeskus.fi/en/feed/rss", "https://www.kyberturvallisuuskeskus.fi/feed/rss/en"],
+    "CCN-CERT (Spain)": ["https://www.ccn-cert.cni.es/es/?format=feed&type=rss", "https://www.ccn-cert.cni.es/component/obrss/rss-ultimas-vulnerabilidades.feed"],
+    "CSA Singapore": ["https://www.csa.gov.sg/rss/alerts-and-advisories", "https://www.csa.gov.sg/alerts-and-advisories/rss"],
+    "NCSC (New Zealand)": ["https://www.ncsc.govt.nz/rss/news", "https://www.ncsc.govt.nz/news/rss", "https://www.ncsc.govt.nz/rss.xml"],
+    "KrCERT/KISA (Korea)": ["https://www.boho.or.kr/kr/rss.do?bbsId=B0000133", "https://knvd.krcert.or.kr/rss/securityNotice.do"],
+    "HKCERT (Hong Kong)": ["https://www.hkcert.org/getrss/security-bulletin", "https://www.hkcert.org/getrss/security-alert"],
+    "Europol": ["https://www.europol.europa.eu/rss/news", "https://www.europol.europa.eu/rss.xml"],
 }
+# Only keep items about cybercrime from broad newsrooms
+TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I)}
 
 ADVISORIES = {
     "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
@@ -391,6 +479,14 @@ ADVISORIES = {
     "Cisco PSIRT": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
     "Palo Alto Networks": "https://security.paloaltonetworks.com/rss.xml",
     "Ivanti": "https://www.ivanti.com/blog/topics/security-advisory/rss",
+    "Oracle": ["https://www.oracle.com/ocom/groups/public/@otn/documents/webcontent/rss-otn-sec.xml", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Oracle"],
+    "SonicWall": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SonicWall"],
+    "Citrix": ["https://support.citrix.com/feed/products/all/securitybulletins.rss", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Citrix"],
+    "VMware / Broadcom": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=VMware", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Broadcom"],
+    "Atlassian": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Atlassian"],
+    "SAP": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP_SE", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP"],
+    "Apple": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Apple"],
+    "Adobe": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Adobe"],
 }
 
 def advisories(per_source=100):
@@ -401,6 +497,8 @@ def advisories(per_source=100):
             items = sorted(recent(source(name)(lambda n=name, u=url: fetch_feed(n, u))(), 30),
                            key=lambda x: x.get("date") or "", reverse=True)
             items = [i for i in items if not (i.get("url") and i["url"] in seen)]
+            if name in TITLE_FILTER:
+                items = [i for i in items if TITLE_FILTER[name].search(i.get("title") or "")]
             seen |= {i.get("url") for i in items}
             for i in items[:per_source]:
                 i["category"] = cat
@@ -1136,7 +1234,7 @@ def main(outpath):
         else:
             kev[k["id"]] = k
     kev = sorted(recent(list(kev.values()), 30), key=lambda x: x["date"] or "", reverse=True)
-    exploits = sorted(recent(github_pocs() + exploitdb(), 14), key=lambda x: x["date"] or "", reverse=True)
+    exploits = sorted(recent(github_pocs() + exploitdb() + circl_sightings(), 14), key=lambda x: x["date"] or "", reverse=True)
     poc = {e["cve"] for e in exploits if e.get("cve")}
     for c in cves + kev:
         if c["id"] in poc:
@@ -1153,11 +1251,11 @@ def main(outpath):
         "rl_groups": ransomlook_groups(active_groups),
         "kev": kev,
         "cves": cves,
-        "advisories": sorted(advisories() + recent(ghsa(), 30)[:150], key=lambda x: x.get("date") or "", reverse=True),
+        "advisories": sorted(advisories() + recent(ghsa(), 30)[:150] + recent(osv_recent(), 30)[:100], key=lambda x: x.get("date") or "", reverse=True),
         "exploits": exploits,
         "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
         "certs": certificates(load_lines("domains.txt")),
-        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank(),
+        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_tracker() + spamhaus_drop(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
@@ -1182,6 +1280,10 @@ def main(outpath):
         aliases[g] = names
     data["_profile_texts"] = texts
     data["ai"], data["ai_groups"] = ai_threats(data, aliases)
+    tor = tor_exits() or set()
+    for i in data["iocs"]:
+        if (i.get("ioc") or "").rsplit(":", 1)[0] in tor:
+            i["tor"] = True
     data["agentic"] = agentic_analysis(agentic_signatures(), data, aliases)
     del data["_profile_texts"]
     for v in data["ransomware"]:

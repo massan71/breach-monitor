@@ -17,10 +17,10 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **Ransomware** | New victims from [ransomware.live](https://www.ransomware.live), [Ransomfeed](https://ransomfeed.it) (CC BY 4.0) and [RansomLook](https://www.ransomlook.io), merged into one row per victim, with a reliability score and a "context" panel |
 | **New CVEs** | Published on [NVD](https://nvd.nist.gov) in the last 48 hours, sorted by CVSS, with [EPSS](https://www.first.org/epss/) exploit probability |
 | **Exploited (KEV)** | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and VulnCheck KEV additions in the last 30 days |
-| **Exploits & PoCs** | Exploit-DB and public proof-of-concept repositories on GitHub |
-| **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS), NCSC UK, CERT-FR, CERT-Bund, CERT-EU, NCSC NL, ACSC, CCCS, JPCERT; vendor PSIRTs (Microsoft, Fortinet, Cisco, Palo Alto, Ivanti), Zero Day Initiative, GitHub Advisories |
+| **Exploits & PoCs** | Exploit-DB, public proof-of-concept repositories on GitHub, CIRCL Vulnerability-Lookup sightings |
+| **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS, #StopRansomware filter), FBI IC3 (PSA, FLASH, PIN), NSA, HHS HC3, NCSC UK, CERT-FR, CERT-Bund, CERT-EU, ENISA, NCSC NL, CERT Polska, NCSC-FI, CCN-CERT, ACSC, CCCS, JPCERT, CSA Singapore, NCSC NZ, KrCERT, HKCERT, Europol; vendor advisories (Microsoft, Fortinet, Cisco, Palo Alto, Ivanti, Oracle, SonicWall, Citrix, VMware/Broadcom, Atlassian, SAP, Apple, Adobe), Zero Day Initiative, GitHub Advisories, OSV |
 | **Phishing** | CERT-AGID and Cofense campaigns, OpenPhish and PhishTank URLs |
-| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar |
+| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL; C2 Tracker (Cobalt Strike, Sliver, Havoc and other C2 servers); Spamhaus DROP; Tor exit nodes tagged |
 | **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
 | **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
 | **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, with linked CVEs |
