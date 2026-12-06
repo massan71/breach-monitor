@@ -1,68 +1,90 @@
 # Red Pill
 
-Dashboard che si aggiorna ogni giorno con:
+> *"You take the red pill… and I show you how deep the rabbit hole goes."*
 
-- **Ransomware**: nuove vittime da [ransomware.live](https://www.ransomware.live) e [Ransomfeed](https://ransomfeed.it) (CC BY 4.0), ultimi 7 giorni
-- **Nuove CVE**: pubblicate su [NVD](https://nvd.nist.gov) nelle ultime 48 ore, ordinate per CVSS
-- **CVE sfruttate**: aggiunte al catalogo [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) negli ultimi 30 giorni
-- **Threat intel**: blog di ricerca (Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Trend Micro, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero), ultimi 30 giorni
-- **Notizie**: BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier, The Record, Dark Reading, Red Hot Cyber, Cybersecurity360, blog Ransomfeed, r/netsec, Hacker News (post sulla sicurezza con almeno 100 punti)
-- **AI threats**: notizie e report su attacchi che usano l'AI, più il confronto quotidiano degli IoC raccolti e dei domini delle vittime con le firme dei framework di attacco ad agenti AI (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI e altri) pubblicate da [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections). Una corrispondenza indica una sovrapposizione esatta di indicatori, non la prova che l'attacco sia stato eseguito da un'AI.
+**Red Pill** is a free, open-source threat monitoring dashboard. Every day it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits, and what else is happening around it.
 
-## Come funziona
+**Live dashboard:** https://massan71.github.io/breach-monitor/ (English / Italian)
 
-Le API ransomware restituiscono solo le ultime ~100 vittime, quindi lo script tiene uno storico di 30 giorni in `data/victims.json`, aggiornato e salvato dalla Action stessa.
+No server, no accounts, no tracking: a GitHub Action builds a static site once a day.
 
-Una GitHub Action (`.github/workflows/update.yml`) gira ogni mattina alle 06:00 ora italiana, esegue `scripts/fetch.py` (solo libreria standard Python) che scrive `site/data.json`, e pubblica la cartella `site/` su GitHub Pages.
+**On your phone:** open the dashboard in Chrome on Android and choose *Add to Home screen* (or *Install app*). Red Pill installs like an app and shows the last data it loaded when you are offline.
 
-Attivazione: Settings → Pages → Source: **GitHub Actions**. Per un aggiornamento manuale: Actions → "Aggiornamento giornaliero" → Run workflow.
+## What it shows
 
-In locale: `python3 scripts/fetch.py site/data.json && python3 -m http.server -d site`
+| Tab | Content |
+|---|---|
+| **Ransomware** | New victims from [ransomware.live](https://www.ransomware.live), [Ransomfeed](https://ransomfeed.it) (CC BY 4.0) and [RansomLook](https://www.ransomlook.io), merged into one row per victim, with a reliability score and a "context" panel |
+| **New CVEs** | Published on [NVD](https://nvd.nist.gov) in the last 48 hours, sorted by CVSS, with [EPSS](https://www.first.org/epss/) exploit probability |
+| **Exploited (KEV)** | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and VulnCheck KEV additions in the last 30 days |
+| **Exploits & PoCs** | Exploit-DB and public proof-of-concept repositories on GitHub |
+| **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS), NCSC UK, CERT-FR, CERT-Bund, CERT-EU, NCSC NL, ACSC, CCCS, JPCERT; vendor PSIRTs (Microsoft, Fortinet, Cisco, Palo Alto, Ivanti), Zero Day Initiative, GitHub Advisories |
+| **Phishing** | CERT-AGID and Cofense campaigns, OpenPhish and PhishTank URLs |
+| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar |
+| **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
+| **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
+| **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, with linked CVEs |
+| **AI threats** | Reported AI-enabled attacks, plus a daily check of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) |
+| **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
+| **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, r/netsec, Hacker News (security stories with 100+ points) |
+| **Statistics** | Charts by group, country, sector and day |
 
-## Sezioni
+If a source is unavailable on a given day, the dashboard shows a short notice naming it and displays everything else.
 
-Ransomware, Nuove CVE (con punteggio EPSS), CVE sfruttate (KEV, con EPSS), Advisory (CSIRT Italia/ACN, Microsoft, Fortinet, Cisco, Palo Alto, Ivanti), IoC (Feodo Tracker; ThreatFox e URLhaus con chiave), Data breach (Have I Been Pwned), Threat intel, Notizie, Statistiche.
+Red Pill never scrapes leak sites or the dark web directly: it only uses public aggregators and feeds.
 
-## Watchlist e alert email
+## Reliability score
 
-Modifica `watchlist.txt` (un termine per riga). Le corrispondenze appaiono in alto nella dashboard.
+Each ransomware claim gets an estimated reliability (5–98%): 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. It measures how well corroborated a claim is, not whether the attack happened. Details on the [About page](https://massan71.github.io/breach-monitor/about.html).
 
-Per ricevere un'email solo con le **nuove** corrispondenze, aggiungi in Settings → Secrets and variables → Actions:
+## How it works
 
-| Secret | Esempio |
+A GitHub Action (`.github/workflows/update.yml`) runs every day at 05:00 UTC. It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
+
+The ransomware APIs only return the latest ~100 victims, so the script keeps a 30-day history in `data/victims.json`, committed by the Action itself.
+
+**Run your own copy:** fork the repository, then Settings → Pages → Source: **GitHub Actions**. To refresh manually: Actions → "Daily update" → Run workflow.
+
+**Run locally:** `python3 scripts/fetch.py site/data.json && python3 -m http.server -d site`
+
+## Watchlist and alerts
+
+**Personal watchlist (no setup):** on the dashboard, open the Watchlist panel, click **edit**, enter one term per line (vendors, products, your company, suppliers) and save. The list is stored only in your browser and is never sent anywhere.
+
+**Email or Telegram alerts (for your own copy):** edit `watchlist.txt` (one term per line) and add these secrets under Settings → Secrets and variables → Actions. Only **new** matches are sent.
+
+| Secret | Example |
 |---|---|
 | `SMTP_HOST` | `smtp.gmail.com` |
-| `SMTP_PORT` | `587` (facoltativo) |
-| `SMTP_USER` | il tuo indirizzo |
-| `SMTP_PASS` | password per app (per Gmail: myaccount.google.com/apppasswords) |
-| `ALERT_EMAIL_TO` | destinatario |
-| `SMTP_FROM` | mittente (facoltativo) |
+| `SMTP_PORT` | `587` (optional) |
+| `SMTP_USER` | your address |
+| `SMTP_PASS` | app password (Gmail: myaccount.google.com/apppasswords) |
+| `ALERT_EMAIL_TO` | recipient |
+| `SMTP_FROM` | sender (optional) |
 
-In alternativa Telegram: `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`.
+Telegram instead: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 
-## Chiavi facoltative (tutte gratuite)
+## Optional API keys (all free)
 
-| Secret | Attiva | Dove si ottiene |
+| Secret | Enables | Where to get it |
 |---|---|---|
 | `ABUSECH_AUTH_KEY` | ThreatFox, URLhaus, MalwareBazaar | https://auth.abuse.ch/ |
-| `VULNCHECK_API_TOKEN` | VulnCheck KEV | https://vulncheck.com/ (account community) |
-| `OTX_API_KEY` | AlienVault OTX (pulse delle fonti che segui) | https://otx.alienvault.com/ |
-| `PHISHTANK_APP_KEY` | PhishTank più affidabile | https://phishtank.org/ |
+| `VULNCHECK_API_TOKEN` | VulnCheck KEV | https://vulncheck.com/ (community account) |
+| `OTX_API_KEY` | AlienVault OTX (pulses from sources you follow) | https://otx.alienvault.com/ |
+| `PHISHTANK_APP_KEY` | PhishTank | https://phishtank.org/ |
 
-Senza chiavi queste fonti vengono saltate e il resto funziona.
+Without keys these sources are skipped and everything else works.
 
-## Certificati (crt.sh)
+## Certificate monitoring
 
-Metti i tuoi domini in `domains.txt` (uno per riga): la scheda Certificates mostra i certificati emessi negli ultimi 7 giorni per quei domini e sottodomini, utile per scoprire domini di phishing o servizi esposti.
+Put your domains in `domains.txt` (one per line). The Certificates tab shows certificates issued in the last 7 days for those domains and their subdomains, useful to spot phishing look-alikes or exposed services.
 
-## IoC abuse.ch
+## Contributing
 
-ThreatFox e URLhaus richiedono una chiave gratuita da https://auth.abuse.ch/ : salvala come secret `ABUSECH_AUTH_KEY`.
+Issues and pull requests are welcome: new public sources, better parsing, translations. Please keep to public feeds and APIs, and respect each source's terms.
 
-## Watchlist personale
+## License and sources
 
-Chiunque usi la dashboard può crearsi una watchlist propria: nel pannello Watchlist clicca **edit**, scrivi un termine per riga (vendor, prodotti, la tua azienda, i fornitori) e salva. La lista resta solo nel browser e non viene inviata da nessuna parte. Gli alert email e Telegram usano invece `watchlist.txt` del repository: per averli sui propri termini basta fare un fork.
+The code is released under the [MIT License](LICENSE). The data belongs to the respective sources, each with its own license and terms (for example Ransomfeed and Have I Been Pwned under CC BY 4.0, Malpedia under CC BY-SA 4.0, MITRE ATT&CK® under its terms of use). The full list, the method and the reliability scoring are on the [About page](https://massan71.github.io/breach-monitor/about.html).
 
-## Licenza e fonti
-
-Il codice è rilasciato con licenza [MIT](LICENSE). I dati restano delle rispettive fonti, ognuna con la propria licenza e i propri termini (per esempio Ransomfeed e Have I Been Pwned in CC BY 4.0, Malpedia in CC BY-SA 4.0, MITRE ATT&CK secondo i suoi termini d'uso). L'elenco completo, il metodo e il calcolo dell'attendibilità sono nella pagina [About](https://massan71.github.io/breach-monitor/about.html).
+Red Pill is provided as is, without warranty. Verify important findings at the source before acting on them.

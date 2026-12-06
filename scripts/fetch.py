@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Scarica ogni giorno breach ransomware, CVE e notizie di sicurezza
-e genera site/data.json per la dashboard. Solo libreria standard."""
+"""Red Pill: daily collector for ransomware victims, CVEs, advisories, IoCs and security news.
+Writes site/data.json for the dashboard. Python standard library only."""
 import json, os, re, sys, time, gzip, io, csv, smtplib, datetime as dt, urllib.request, urllib.parse
 from email.message import EmailMessage
 import xml.etree.ElementTree as ET
@@ -8,7 +8,7 @@ from email.utils import parsedate_to_datetime
 
 UA = "red-pill/1.0 (+https://github.com)"
 NOW = dt.datetime.now(dt.timezone.utc)
-DAYS = 7  # finestra mostrata nella dashboard
+DAYS = 7  # window shown on the dashboard
 errors = []
 
 def get(url, timeout=60, headers=None, data=None):
@@ -22,7 +22,7 @@ def get_json(url):
     return json.loads(get(url))
 
 def iso(s):
-    """Normalizza una data in ISO 8601 UTC, o None."""
+    """Normalise a date to ISO 8601 UTC, or None."""
     if not s:
         return None
     s = str(s).strip()
@@ -63,7 +63,7 @@ def source(name):
                 return out
             except Exception as e:
                 errors.append(f"{name}: {e}")
-                print(f"[errore] {name}: {e}", file=sys.stderr)
+                print(f"[error] {name}: {e}", file=sys.stderr)
                 return []
         return run
     return wrap
@@ -226,11 +226,11 @@ def nvd():
         idx += d.get("resultsPerPage", 0)
         if idx >= d.get("totalResults", 0) or not d.get("resultsPerPage"):
             break
-        time.sleep(6)  # limite NVD senza API key
+        time.sleep(6)  # NVD rate limit without an API key
     out.sort(key=lambda x: (x["score"] or 0), reverse=True)
     return out
 
-# ---------- Notizie ----------
+# ---------- News ----------
 FEEDS = {
     "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
     "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
@@ -240,21 +240,18 @@ FEEDS = {
     "Schneier on Security": ["https://www.schneier.com/feed/atom/", "https://www.schneier.com/feed/"],
     "The Record": "https://therecord.media/feed",
     "Dark Reading": "https://www.darkreading.com/rss.xml",
-    "Red Hot Cyber": ["https://www.redhotcyber.com/feed/", "https://www.redhotcyber.com/post/feed/", "https://www.redhotcyber.com/feed/atom/"],
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
     "r/netsec": ["https://www.reddit.com/r/netsec/top/.rss?t=week", "https://old.reddit.com/r/netsec/top/.rss?t=week"],
-    "Hacker News (security)": ["https://hnrss.org/newest?points=100&q=security+OR+vulnerability+OR+ransomware+OR+exploit+OR+breach",
-                               "https://hnrss.org/newest?points=100&q=security"],
 }
 
 def parse_feed(name, raw):
-    raw = raw.lstrip()  # alcuni WordPress mettono spazi prima di <?xml
+    raw = raw.lstrip()  # some WordPress sites emit whitespace before <?xml
     try:
         root = ET.fromstring(raw)
     except ET.ParseError:
-        # feed con "&" non codificati o caratteri di controllo
+        # feeds with unescaped "&" or control characters
         txt = raw.decode("utf-8", "replace")
-        txt = re.sub(r"&(?!#?\w+;)", "&amp;", txt)
+        txt = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", txt)
         txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", txt)
         root = ET.fromstring(txt.encode("utf-8"))
     ns = {"a": "http://www.w3.org/2005/Atom"}
@@ -304,7 +301,6 @@ INTEL = {
     "Red Canary": ["https://redcanary.com/feed/", "https://redcanary.com/blog/feed/"],
     "CrowdStrike": ["https://www.crowdstrike.com/en-us/blog/feed", "https://www.crowdstrike.com/blog/feed/"],
     "Proofpoint": ["https://www.proofpoint.com/us/threat-insight-blog.xml", "https://www.proofpoint.com/us/rss.xml"],
-    "Trend Micro Research": ["https://feeds.trendmicro.com/TrendMicroResearch", "http://feeds.trendmicro.com/TrendMicroResearch"],
     "Kaspersky ICS-CERT": "https://ics-cert.kaspersky.com/feed/",
     "Rapid7": ["https://www.rapid7.com/blog/rss/", "https://blog.rapid7.com/rss/"],
     "Volexity": ["https://www.volexity.com/blog/feed/", "https://www.volexity.com/feed/"],
@@ -327,6 +323,21 @@ def news(feeds=FEEDS):
         out += source(name)(lambda n=name, u=urls: fetch_feed(n, u))()
     return out
 
+@source("Hacker News (security)")
+def hn_security():
+    """Security stories on Hacker News with at least 100 points (Algolia API)."""
+    since = int((NOW - dt.timedelta(days=7)).timestamp())
+    q = "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=50&numericFilters=points%3E100,created_at_i%3E" + str(since)
+    out, seen = [], set()
+    for term in ("security", "vulnerability", "ransomware", "exploit", "breach", "malware", "hacked"):
+        for h in get_json(q + "&query=" + term).get("hits", []):
+            if h["objectID"] in seen:
+                continue
+            seen.add(h["objectID"])
+            out.append({"title": h.get("title") or "", "date": iso(h.get("created_at")), "source": "Hacker News",
+                        "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"})
+    return out
+
 # ---------- EPSS ----------
 @source("EPSS")
 def epss_scores():
@@ -337,7 +348,7 @@ def epss_scores():
         out[row["cve"]] = (round(float(row["epss"]), 4), round(float(row["percentile"]), 4))
     return out
 
-# ---------- Advisory (CSIRT Italia / ACN e vendor) ----------
+# ---------- Advisories (national agencies and vendors) ----------
 AGENCIES = {
     "CSIRT Italia (ACN)": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
     "CISA ICS": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
@@ -364,7 +375,7 @@ ADVISORIES = {
 }
 
 def advisories(per_source=100):
-    """Ultimi 30 giorni, max 100 per fonte (MSRC pubblica una voce per ogni CVE)."""
+    """Last 30 days, at most 100 per source (MSRC publishes one item per CVE)."""
     out, seen = [], set()
     for cat, feeds in (("Agency", AGENCIES), ("Vendor", ADVISORIES)):
         for name, url in feeds.items():
@@ -443,7 +454,7 @@ def openphish():
 def phishtank():
     key = os.environ.get("PHISHTANK_APP_KEY", "").strip()
     if not key:
-        return []  # PhishTank richiede una app key
+        return []  # PhishTank needs an app key
     url = f"https://data.phishtank.com/data/{key}/online-valid.json"
     out = []
     for r in json.loads(get(url, timeout=120))[:500]:
@@ -452,7 +463,7 @@ def phishtank():
                     "source": "PhishTank", "url": r.get("phish_detail_url") or ""})
     return out
 
-# ---------- Threat intel con chiave (OTX) ----------
+# ---------- Threat intel with an API key (OTX) ----------
 @source("AlienVault OTX")
 def otx():
     key = os.environ.get("OTX_API_KEY", "").strip()
@@ -463,7 +474,7 @@ def otx():
     return [{"title": f'{p.get("name")} ({len(p.get("indicators") or [])} IoC)', "url": f'https://otx.alienvault.com/pulse/{p.get("id")}',
              "date": iso(p.get("modified") or p.get("created")), "source": "AlienVault OTX"} for p in d.get("results") or []]
 
-# ---------- Certificati (crt.sh) ----------
+# ---------- Certificates (crt.sh) ----------
 def load_lines(path):
     try:
         with open(path, encoding="utf-8") as f:
@@ -527,7 +538,7 @@ def hibp():
     out.sort(key=lambda x: x["date"] or "", reverse=True)
     return out
 
-# ---------- Arricchimento vittime ----------
+# ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
                "be": "Belgium", "ch": "Switzerland", "at": "Austria", "pt": "Portugal", "pl": "Poland", "se": "Sweden",
                "no": "Norway", "dk": "Denmark", "fi": "Finland", "ie": "Ireland", "gr": "Greece", "ro": "Romania",
@@ -537,7 +548,7 @@ TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "u
                "tr": "Turkey", "il": "Israel", "sa": "Saudi Arabia", "ae": "UAE", "pk": "Pakistan", "tw": "Taiwan", "cn": "China"}
 
 def extract_facts(text):
-    """Estrae dalla descrizione del leak: fatturato, dipendenti, volume dati, scadenza."""
+    """Extract revenue, employees, data size and deadline from the leak description."""
     t = text or ""
     f = {}
     money = r"([$€£]\s?\d[\d.,]*\s?(?:million|billion|mln|bn|[kmb])?\+?|\d[\d.,]*\s?(?:million|billion|mln|bn)\+?)"
@@ -577,7 +588,7 @@ def enrich(victims, max_lookups=40):
     print(f"[ok] Hudson Rock: {looked} lookup", file=sys.stderr)
     return victims
 
-# ---------- RansomLook: profili dei gruppi ----------
+# ---------- RansomLook group profiles ----------
 def ransomlook_groups(groups, limit=30):
     out, n = {}, 0
     for g in groups[:limit]:
@@ -595,10 +606,10 @@ def ransomlook_groups(groups, limit=30):
                   "raas": d.get("raas"), "url": "https://www.ransomlook.io/group/" + urllib.parse.quote(g)}
         n += 1
         time.sleep(0.5)
-    print(f"[ok] RansomLook gruppi: {n}", file=sys.stderr)
+    print(f"[ok] RansomLook groups: {n}", file=sys.stderr)
     return out
 
-# ---------- Collegamento gruppi ↔ CVE ----------
+# ---------- Group ↔ CVE links ----------
 def group_cves(data, epss):
     links = {}
     def add(g, cve, src, url):
@@ -633,10 +644,10 @@ def group_cves(data, epss):
     out = {}
     for g, d in links.items():
         out[g] = sorted(d.values(), key=lambda x: (not x["kev"], -(x["epss"] or 0), x["cve"]))[:25]
-    print(f"[ok] Gruppi collegati a CVE: {len(out)}", file=sys.stderr)
+    print(f"[ok] Groups linked to CVEs: {len(out)}", file=sys.stderr)
     return out
 
-# ---------- Minacce che usano l'AI (solo su evidenze pubblicate) ----------
+# ---------- AI-enabled threats (published evidence only) ----------
 AI_TITLE = re.compile(r"(?<![\w-])(AI|GenAI|LLMs?|ChatGPT|GPT-?\d?|Copilot|deepfakes?|artificial intelligence|"
                       r"large language models?|generative|agentic|AI[- ](?:generated|powered|assisted|driven|enabled|agents?)|vibe[- ]?cod\w*|prompt injection)(?!\w)")
 AI_STRICT = re.compile(r"(artificial intelligence|large language model|LLM|ChatGPT|generative AI|GenAI|"
@@ -663,10 +674,10 @@ def ai_threats(data, aliases):
                 ev.append({"title": f"{src} profile mentions “{m.group(0)}”", "url": url, "date": None, "source": src, "kind": "profile"})
         if ev:
             groups[g] = ev[:10]
-    print(f"[ok] AI: {len(items)} notizie, {len(groups)} gruppi con uso di AI riportato", file=sys.stderr)
+    print(f"[ok] AI: {len(items)} items, {len(groups)} groups with reported AI use", file=sys.stderr)
     return items[:300], groups
 
-# ---------- Firme dei framework di attacco ad agenti AI (ARTEX, CAIRN, ...) ----------
+# ---------- Agentic AI attack framework signatures (ARTEX, CAIRN, ...) ----------
 AGENTIC_REPO = "https://github.com/ThreatDefence/agentic-attack-detections"
 AGENTIC_CSV = "https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sentinel-watchlist.csv"
 MATCHABLE = {"ipv4", "ipv6", "domain", "url", "sha256", "md5"}
@@ -685,7 +696,7 @@ def _ioc_keys(v):
     return keys
 
 def agentic_analysis(rows, data, aliases):
-    """Riassume i framework e cerca corrispondenze esatte con IoC, vittime e gruppi."""
+    """Summarise frameworks and look for exact matches with IoCs, victims and groups."""
     from collections import Counter
     fws, index = {}, {}
     for r in rows:
@@ -730,7 +741,7 @@ def agentic_analysis(rows, data, aliases):
         for n in (c.get("name") or "").split(", "):
             if hit("Certificate (crt.sh)", n, c.get("url")):
                 break
-    # gruppi ransomware nominati come operatori di un framework
+    # ransomware groups named as operators of a framework
     for g, names in aliases.items():
         pats = [re.compile(r"(?<!\w)" + re.escape(x) + r"(?!\w)", re.I) for x in names if x and len(x) >= 4]
         for f in fws.values():
@@ -738,7 +749,7 @@ def agentic_analysis(rows, data, aliases):
             if hits:
                 data["ai_groups"].setdefault(g, []).insert(0, {"title": f"Signatures: {f['name']} attributed to {hits[0]}", "kind": "signature",
                                                                  "url": f"{AGENTIC_REPO}/tree/main/frameworks/{f['id']}", "date": None, "source": "agentic-attack-detections"})
-    # notizie che nominano un framework osservato in attacchi reali
+    # news naming a framework seen in real attacks
     wild = [f for f in fws.values() if f["reports"] and len(f["name"]) >= 5]
     for n in data.get("ai", []):
         fs = [f["name"] for f in wild if re.search(r"(?<!\w)" + re.escape(f["name"]) + r"(?!\w)", n["title"], re.I)]
@@ -751,12 +762,12 @@ def agentic_analysis(rows, data, aliases):
                     "last": f["last"], "url": f"{AGENTIC_REPO}/tree/main/frameworks/{f['id']}",
                     "hits": sum(1 for m in matches if f["id"] in m["framework"].split())})
     out.sort(key=lambda x: (-x["hits"], -len(x["reports"]), -x["iocs"]))
-    print(f"[ok] Agentic: {len(out)} framework, {len(index)} IoC confrontabili, {len(matches)} corrispondenze", file=sys.stderr)
+    print(f"[ok] Agentic: {len(out)} framework, {len(index)} matchable IoCs, {len(matches)} matches", file=sys.stderr)
     return {"frameworks": out, "matches": matches[:200], "repo": AGENTIC_REPO, "indicators": len(index)}
 
-# ---------- Attendibilità ----------
+# ---------- Reliability ----------
 def confidence(v, profiled):
-    """Stima 0-100 di quanto è attendibile la rivendicazione, con i motivi."""
+    """Estimate 0-100 how well corroborated a claim is, with the reasons."""
     score, why = 30, []
     n = len({s["name"] for s in v.get("sources") or []})
     score += 15 * min(n, 3); why.append(f"{n} tracker{'s' if n != 1 else ''} (+{15 * min(n, 3)})")
@@ -805,7 +816,7 @@ def malpedia_profiles(groups):
                   "refs": urls[-5:][::-1], "ref_count": len(urls),
                   "actors": [a.get("value") if isinstance(a, dict) else a for a in (f.get("attribution") or [])][:5],
                   "platforms": sorted({i.split(".")[0] for i in ids})}
-    print(f"[ok] Malpedia: {len(out)} gruppi", file=sys.stderr)
+    print(f"[ok] Malpedia: {len(out)} groups", file=sys.stderr)
     return out
 
 # ---------- MITRE ATT&CK ----------
@@ -820,7 +831,7 @@ def _norm(n):
     return re.sub(r"[^a-z0-9]", "", n)
 
 def mitre_profiles(victims):
-    """Profili ATT&CK dei gruppi ransomware attivi negli ultimi 30 giorni."""
+    """ATT&CK profiles of ransomware groups active in the last 30 days."""
     from collections import Counter
     active = Counter(v["group"] for v in victims if v.get("group"))
     try:
@@ -867,12 +878,12 @@ def mitre_profiles(victims):
         techs = technique_list(targets)
         software = [objs[t]["name"] for t in targets if t in objs and objs[t].get("type") in ("malware", "tool")]
         groups = [objs[r]["name"] for r, ts in uses.items() if oid in ts and r in objs and objs[r].get("type") == "intrusion-set"]
-        if o["type"] != "intrusion-set":  # software: aggiunge le tecniche dei gruppi che la usano? no, solo le sue
+        if o["type"] != "intrusion-set":  # software: only its own techniques, not those of the groups using it
             pass
         by_tactic = {t: [x["id"] for x in techs if t in x["tactics"]] for t in TACTIC_ORDER}
         q = urllib.parse.quote
         cves = set(rel_cves.get(oid, set())) | {c.upper() for c in CVE_RE.findall(o.get("description") or "")}
-        for r, ts in uses.items():  # CVE usate dai gruppi che usano questo software
+        for r, ts in uses.items():  # CVEs used by groups that use this software
             if oid in ts:
                 cves |= rel_cves.get(r, set())
         profiles.append({
@@ -888,7 +899,7 @@ def mitre_profiles(victims):
         })
     return {"profiles": profiles, "unmatched": unmatched}
 
-# ---------- Statistiche ----------
+# ---------- Statistics ----------
 def stats(victims):
     from collections import Counter
     def top(field, n=12):
@@ -897,7 +908,7 @@ def stats(victims):
     return {"days": sorted(days.items()), "groups": top("group"), "countries": top("country"),
             "sectors": top("sector"), "total": len(victims)}
 
-# ---------- Watchlist e alert ----------
+# ---------- Watchlist and alerts ----------
 def load_watchlist(path="watchlist.txt"):
     try:
         with open(path, encoding="utf-8") as f:
@@ -924,7 +935,7 @@ def watch_matches(terms, data):
     for kind in ("advisories", "news", "intel", "phishing"):
         for n in data[kind]:
             if kind == "advisories" and n.get("category") == "Vendor":
-                continue  # gli advisory di un vendor parlano sempre di quel vendor
+                continue  # a vendor's advisories always mention that vendor
             check(kind.capitalize(), n, n["title"], n["title"], "n:" + (n.get("url") or n["title"]))
     for e in data["exploits"]:
         check("Exploit", e, e["title"] + " " + (e.get("description") or ""), e["title"], "e:" + e["url"])
@@ -971,7 +982,7 @@ def send_alerts(matches, path="data/alerted.json"):
     with open(path, "w") as f:
         json.dump(sorted(seen | {m["key"] for m in matches}), f)
 
-# ---------- Normalizzazione ----------
+# ---------- Normalisation ----------
 COUNTRIES = {
     "US": "United States", "USA": "United States", "UNITED STATES OF AMERICA": "United States",
     "GB": "United Kingdom", "UK": "United Kingdom", "IT": "Italy", "DE": "Germany", "FR": "France",
@@ -1033,7 +1044,7 @@ def vkey(v):
     return "n:" + re.sub(r"[^a-z0-9]", "", v["victim"].lower()) + "@" + v["group"]
 
 def merge_victims(lists):
-    """Unisce le fonti: una riga per vittima, con la data più vecchia e tutte le fonti."""
+    """Merge sources: one row per victim, with the earliest date and all sources."""
     out = {}
     for v in lists:
         v = normalize(dict(v))
@@ -1072,7 +1083,7 @@ def recent(items, days=DAYS):
     cutoff = (NOW - dt.timedelta(days=days)).isoformat().replace("+00:00", "Z")
     return [i for i in items if (i.get("date") or "") >= cutoff]
 
-HISTORY = "data/victims.json"  # storico salvato nel repo: le API danno solo le ultime ~100 vittime
+HISTORY = "data/victims.json"  # history kept in the repo: the APIs only return the latest ~100 victims
 
 def main(outpath):
     import os
@@ -1121,7 +1132,7 @@ def main(outpath):
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
                            key=lambda x: x.get("date") or "", reverse=True),
-        "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
+        "news": sorted(recent(news() + hn_security()), key=lambda x: x.get("date") or "", reverse=True),
         "intel": sorted(recent(news(INTEL), 30) + otx() + [i for i in recent(news({"OpenAI": "https://openai.com/news/rss.xml"}), 60)
                                                            if re.search(r"malicious|threat|disrupt|influence operation|abuse|scam", i["title"], re.I)], key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
@@ -1153,10 +1164,10 @@ def main(outpath):
     data["watch_terms"] = load_watchlist()
     data["watch"] = watch_matches(data["watch_terms"], data)
     send_alerts(data["watch"])
-    data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # solo i nomi; i dettagli restano nel log
+    data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
-    print(f"Scritto {outpath}: " + ", ".join(f"{k}={len(v)}" for k, v in data.items() if isinstance(v, list)), file=sys.stderr)
+    print(f"Wrote {outpath}: " + ", ".join(f"{k}={len(v)}" for k, v in data.items() if isinstance(v, list)), file=sys.stderr)
 
 if __name__ == "__main__":
     main(sys.argv[1] if len(sys.argv) > 1 else "site/data.json")

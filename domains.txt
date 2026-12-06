@@ -1,2 +1,2 @@
-# Domini da monitorare su crt.sh (uno per riga), es.:
+# Domains to monitor on crt.sh (one per line), e.g.:
 # example.com

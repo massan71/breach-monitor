@@ -1,5 +1,5 @@
-# Watchlist: un termine per riga (vendor, prodotto o azienda). Le righe con # sono ignorate.
-# Le corrispondenze compaiono in alto nella dashboard e, se configurato, arrivano via email.
+# Watchlist: one term per line (vendor, product or company). Lines starting with # are ignored.
+# Matches appear at the top of the dashboard and, if configured, are sent by email or Telegram.
 Microsoft
 Fortinet
 Cisco

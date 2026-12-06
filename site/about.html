@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>About · Red Pill</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
 <style>:root{--bg:#0d0f13;--panel:#151820;--panel2:#1b1f29;--line:#252a36;--text:#e8eaef;--muted:#8d96a8;--accent:#4f8cff;--accent-soft:rgba(79,140,255,.14);--crit:#e5484d;--high:#f2933c;--med:#e9c23f;--low:#3fb57f;--radius:12px}
@@ -19,8 +22,8 @@ table{width:100%;border-collapse:collapse;background:var(--panel);border:1px sol
 th,td{text-align:left;padding:7px 12px;border-top:1px solid var(--line);vertical-align:top}th{background:var(--panel2);font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);border-top:0}
 code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var(--muted);font-size:12px;padding:30px 0}
 </style></head><body><div class="wrap">
-<header><a class="brand" href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><h1>Red Pill</h1></a><a href="./">← Back to the dashboard</a></header>
-<main>
+<header><a class="brand" href="./" style="color:inherit;text-decoration:none"><span class="dot"></span><h1>Red Pill</h1></a><span><a href="./" id="back">← Back to the dashboard</a> · <select id="lang" aria-label="Language" style="background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;font-size:12px"><option value="en">English</option><option value="it">Italiano</option></select></span></header>
+<main lang="en" id="m-en">
 <p>Red Pill is a free, open-source threat monitoring dashboard. Once a day it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits and what else is happening around it. The name comes from <i>The Matrix</i>: take the red pill and see what is really going on.</p>
 
 <h2>How it works</h2>
@@ -72,5 +75,50 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 <p>The Red Pill code is released under the <a href="https://github.com/massan71/breach-monitor/blob/main/LICENSE">MIT License</a>. The data shown belongs to the sources above. Red Pill is provided as is, without warranty: verify important findings at the source before acting on them.</p>
 <p>Code, issues and suggestions: <a href="https://github.com/massan71/breach-monitor">github.com/massan71/breach-monitor</a>.</p>
 </main>
-<footer>Red Pill · updated daily · no tracking, no accounts</footer>
+<main lang="it" id="m-it" hidden>
+<p>Red Pill è una dashboard di monitoraggio delle minacce gratuita e open source. Ogni giorno raccoglie dati pubblici su vittime ransomware, vulnerabilità, exploit, bollettini delle agenzie, phishing, indicatori di compromissione e ricerche di threat intelligence, e mette ogni evento nel suo contesto: chi è il gruppo, come opera, quali CVE sfrutta e cosa succede intorno. Il nome viene da <i>Matrix</i>: prendi la pillola rossa e guarda cosa succede davvero.</p>
+
+<h2>Come funziona</h2>
+<ul>
+<li>Una GitHub Action pianificata esegue <code>scripts/fetch.py</code> ogni giorno alle 05:00 UTC, scrive un unico <code>data.json</code> e pubblica questo sito statico su GitHub Pages. Nessun server, nessun account, nessun tracciamento.</li>
+<li>Le rivendicazioni ransomware di più tracker vengono unite per dominio o nome della vittima, così lo stesso attacco compare una sola volta con tutte le sue fonti. I nomi dei gruppi e dei paesi sono normalizzati.</li>
+<li>Le vittime vengono arricchite con paese, fatturato, dipendenti e volume di dati quando la rivendicazione li riporta, e con l'esposizione a infostealer da Hudson Rock.</li>
+<li>I gruppi sono collegati alle tecniche MITRE ATT&amp;CK, ai profili Malpedia e RansomLook, e alle CVE citate in quei profili o nelle notizie sul gruppo. Per ogni CVE si vede se è nel CISA KEV e il punteggio EPSS.</li>
+<li>Se una fonte non risponde, la dashboard indica quale e mostra tutto il resto.</li>
+<li>Red Pill non fa mai scraping di siti di leak o del dark web: usa solo aggregatori e feed pubblici.</li>
+</ul>
+
+<h2>Attendibilità delle rivendicazioni ransomware</h2>
+<p>I gruppi ransomware a volte esagerano o riciclano rivendicazioni, quindi ogni vittima ha un'attendibilità stimata dal 5% al 98%:</p>
+<table><tr><th>Evidenza</th><th>Punti</th></tr>
+<tr><td>Valore di partenza</td><td>30</td></tr>
+<tr><td>Ogni tracker indipendente che riporta la rivendicazione (fino a 3)</td><td>+15</td></tr>
+<tr><td>Copertura della stampa</td><td>+15</td></tr>
+<tr><td>Dati rubati già pubblicati</td><td>+10</td></tr>
+<tr><td>Dominio della vittima identificato, rivendicazione dettagliata, esposizione a infostealer, gruppo noto</td><td>+5 ciascuno</td></tr>
+<tr><td>Vittima non nominata</td><td>−25</td></tr></table>
+<p class="muted">Misura quanto è confermata una rivendicazione, non se l'attacco è avvenuto. Passa il mouse sul badge nella dashboard per vedere i motivi.</p>
+
+<h2>Minacce AI</h2>
+<p>Red Pill segnala due tipi di evidenza e non inventa mai una probabilità. <b>Uso di AI segnalato</b> significa che una notizia, una ricerca o il profilo di un gruppo dice che è stata usata l'AI. <b>Firma AI</b> significa che un indicatore nei dati di oggi (IP, dominio, URL o hash) corrisponde esattamente a uno pubblicato per un framework di attacco ad agenti AI come ARTEX, CAIRN, PentAGI o HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. Una corrispondenza è una pista da verificare, non una prova.</p>
+
+<h2>La tua watchlist</h2>
+<p>Apri il pannello Watchlist nella dashboard e clicca <b>modifica</b> per seguire i tuoi vendor, prodotti, la tua azienda o i fornitori. La lista resta solo nel tuo browser e non viene mai inviata. Gli alert via email o Telegram funzionano per chi gestisce una propria copia: fai un fork del repository, modifica <code>watchlist.txt</code> e aggiungi i secret elencati nel README.</p>
+
+<h2>Fonti e licenze</h2>
+<p>Ogni fonte mantiene la propria licenza e i propri termini. Red Pill mostra brevi sintesi e rimanda all'originale. Se riusi i dati, soprattutto a fini commerciali, verifica i termini di ciascuna fonte. L'elenco completo è nella tabella della versione inglese di questa pagina.</p>
+
+<h2>Licenza</h2>
+<p>Il codice di Red Pill è rilasciato con <a href="https://github.com/massan71/breach-monitor/blob/main/LICENSE">licenza MIT</a>. I dati mostrati appartengono alle rispettive fonti. Red Pill è fornito così com'è, senza garanzie: verifica i risultati importanti alla fonte prima di agire.</p>
+<p>Codice, segnalazioni e suggerimenti: <a href="https://github.com/massan71/breach-monitor">github.com/massan71/breach-monitor</a>.</p>
+</main>
+<footer id="foot">Red Pill · updated daily · no tracking, no accounts</footer>
+<script>
+const L=localStorage.getItem("rp_lang")||((navigator.language||"").toLowerCase().startsWith("it")?"it":"en");
+function apply(l){document.documentElement.lang=l;document.getElementById("m-en").hidden=l!=="en";document.getElementById("m-it").hidden=l!=="it";
+  document.getElementById("lang").value=l;document.getElementById("back").textContent=l==="it"?"← Torna alla dashboard":"← Back to the dashboard";
+  document.getElementById("foot").textContent=l==="it"?"Red Pill · aggiornato ogni giorno · nessun tracciamento, nessun account":"Red Pill · updated daily · no tracking, no accounts";
+  document.title=(l==="it"?"Info":"About")+" · Red Pill"}
+document.getElementById("lang").onchange=e=>{localStorage.setItem("rp_lang",e.target.value);apply(e.target.value)};apply(L);
+</script>
 </div></body></html>

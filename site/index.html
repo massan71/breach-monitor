@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<link rel="apple-touch-icon" href="icon-192.png">
 <title>Red Pill</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
 <style>
@@ -13,7 +16,7 @@ body{margin:0;font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans
 a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1400px;margin:0 auto;padding:0 24px}
 header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:22px 0 14px}
-.brand{display:flex;align-items:center;gap:10px}.brand h1{font-size:20px;margin:0;letter-spacing:-.01em}
+.brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.quote{font-style:italic;color:var(--muted);font-size:13px}.lang{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;font-size:12px;padding:1px 4px}.brand h1{font-size:20px;margin:0;letter-spacing:-.01em}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--crit);box-shadow:0 0 0 4px rgba(229,72,77,.2)}
 .muted{color:var(--muted)}.small{font-size:12px}
 .notice{margin:0 0 12px;padding:8px 14px;border-radius:10px;background:var(--panel);border:1px solid var(--line);color:var(--muted);font-size:12.5px}
@@ -98,8 +101,8 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
 <body>
 <div class="wrap">
 <header>
-  <div class="brand"><span class="dot"></span><h1>Red Pill</h1></div>
-  <span class="muted small"><span id="gen">Loading…</span> · <a href="about.html">About &amp; sources</a></span>
+  <div class="brand"><span class="dot"></span><h1>Red Pill</h1><span class="quote" id="quote">“You take the red pill… and I show you how deep the rabbit hole goes.”</span></div>
+  <span class="muted small"><span id="gen">Loading…</span> · <a href="about.html">About &amp; sources</a> · <select id="lang" class="lang" aria-label="Language" onchange="setLang(this.value)"><option value="en">English</option><option value="it">Italiano</option></select></span>
 </header>
 <div id="errs"></div>
 <div id="watch"></div>
@@ -117,8 +120,81 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
 <footer>Red Pill collects public sources once a day and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim. <a href="about.html">Method, sources and licenses</a> · Open source under the MIT License.</footer>
 </div>
 <script>
+// ---- i18n: English is the source language; Italian is applied to rendered text ----
+const LANG=(localStorage.getItem("rp_lang")||((navigator.language||"").toLowerCase().startsWith("it")?"it":"en"));
+const LOC=LANG==="it"?"it-IT":"en-GB";
+const IT={
+"Ransomware (7d)":"Ransomware (7g)","New CVEs":"Nuove CVE","Exploited (KEV)":"Sfruttate (KEV)","Exploits & PoCs":"Exploit e PoC","Agencies & advisories":"Agenzie e advisory",
+"IoCs":"IoC","Data breaches":"Data breach","Certificates":"Certificati","Threat groups":"Gruppi criminali","AI threats":"Minacce AI","News":"Notizie","Statistics":"Statistiche",
+"New CVEs (48h)":"Nuove CVE (48h)","Critical CVEs":"CVE critiche","High EPSS (≥10%)":"EPSS alto (≥10%)","KEV added (30d)":"Aggiunte al KEV (30g)","Exploits & PoCs (14d)":"Exploit e PoC (14g)",
+"Phishing campaigns (30d)":"Campagne di phishing (30g)","AI-related threats":"Minacce legate all'AI","Agency bulletins (30d)":"Bollettini delle agenzie (30g)","Vendor advisories (30d)":"Advisory dei vendor (30g)",
+"Active IoCs":"IoC attivi","Threat intel (30d)":"Threat intel (30g)","News (7d)":"Notizie (7g)",
+"All countries":"Tutti i paesi","All groups":"Tutti i gruppi","All severities":"Tutte le gravità","Sort by CVSS":"Ordina per CVSS","Sort by EPSS":"Ordina per EPSS","All vendors":"Tutti i vendor",
+"Ransomware use: all":"Uso ransomware: tutti","Yes":"Sì","All sources":"Tutte le fonti","All malware":"Tutti i malware","Agencies and vendors":"Agenzie e vendor","Agencies":"Agenzie","Vendors":"Vendor",
+"All domains":"Tutti i domini","Any reliability":"Qualsiasi attendibilità","Medium or high (≥50%)":"Media o alta (≥50%)","High only (≥75%)":"Solo alta (≥75%)",
+"Search victim, group, CVE, product…":"Cerca vittima, gruppo, CVE, prodotto…","Reliability":"Attendibilità",
+"Date · reliability":"Data · attendibilità","Victim":"Vittima","Group":"Gruppo","Country":"Paese","Sector":"Settore","Source":"Fonte","Severity":"Gravità","Published":"Pubblicata","Description":"Descrizione",
+"Added":"Aggiunta","Product":"Prodotto","Due":"Scadenza","Seen":"Visto","Type":"Tipo","Status":"Stato","Accounts":"Account","Breach date":"Data del breach","Data exposed / source":"Dati esposti / fonte","Date":"Data",
+"Logged":"Registrato","Names":"Nomi","Issuer":"Emittente","Watched domain":"Dominio monitorato","Reported AI-related threat":"Minaccia legata all'AI segnalata","Campaign / report":"Campagna / report","Title":"Titolo",
+"Where":"Dove","Indicator":"Indicatore","Context":"Contesto",
+"context ▸":"contesto ▸","AI use reported":"Uso di AI segnalato","profile":"profilo","AI framework":"Framework AI","ransomware use":"uso ransomware","Data published":"Dati pubblicati",
+"Close ✕":"Chiudi ✕","Claim":"Rivendicazione","Discovered":"Scoperta","Attack date":"Data dell'attacco","Seen by":"Visto da","CVEs mentioned in the claim":"CVE citate nella rivendicazione",
+"No profile available yet.":"Nessun profilo disponibile.","Other victims (30d)":"Altre vittime (30g)","Top countries":"Paesi principali","Top sectors":"Settori principali","Leak sites":"Siti di leak","Attributed to":"Attribuito a",
+"CVEs exploited by this group":"CVE sfruttate da questo gruppo","No CVE linked in ATT&CK, Malpedia, RansomLook or recent news.":"Nessuna CVE collegata in ATT&CK, Malpedia, RansomLook o nelle notizie recenti.",
+"Techniques (MITRE ATT&CK)":"Tecniche (MITRE ATT&CK)","AI use reported for this group":"Uso di AI segnalato per questo gruppo","Related IoCs":"IoC correlati","Related news, research and advisories":"Notizie, ricerche e advisory correlati",
+"Open claim at source ↗":"Apri la rivendicazione alla fonte ↗","Leak page screenshot ↗":"Screenshot della pagina di leak ↗",
+"No results.":"Nessun risultato.","IoCs tab":"scheda IoC","Most impersonated brands (PhishTank)":"Marchi più imitati (PhishTank)",
+"Victims per day":"Vittime al giorno","Most active groups":"Gruppi più attivi","Most targeted countries":"Paesi più colpiti","Most targeted sectors":"Settori più colpiti",
+"⚑ My watchlist":"⚑ La mia watchlist","edit":"modifica","Save":"Salva","Use default list":"Usa la lista predefinita","No matches in the current data.":"Nessuna corrispondenza nei dati attuali.",
+"One term per line: vendors, products, your company or suppliers. Saved only in this browser (nothing is sent anywhere). Email alerts use the shared list in the repository.":"Un termine per riga: vendor, prodotti, la tua azienda o i fornitori. Viene salvata solo in questo browser (non viene inviato nulla). Gli alert email usano la lista condivisa nel repository.",
+"No profiles.":"Nessun profilo.","Other active groups":"Altri gruppi attivi","No profile yet in ATT&CK, Malpedia or RansomLook.":"Ancora nessun profilo in ATT&CK, Malpedia o RansomLook.","Sigma rules":"Regole Sigma",
+"AI attack frameworks: signature check":"Framework di attacco AI: verifica delle firme","No overlap with today’s data.":"Nessuna sovrapposizione con i dati di oggi.","Frameworks seen in real attacks":"Framework osservati in attacchi reali",
+"Ransomware groups with reported AI use":"Gruppi ransomware con uso di AI segnalato","No AI-related reports in the current window.":"Nessun report legato all'AI nel periodo attuale.",
+"Items from news, research, advisories and phishing reports that mention AI-enabled attacks (AI-generated phishing, LLM-assisted malware, deepfakes, AI agents, prompt injection). This is reported evidence, not a prediction.":"Notizie, ricerche, advisory e report di phishing che parlano di attacchi basati sull'AI (phishing generato con l'AI, malware assistito da LLM, deepfake, agenti AI, prompt injection). Sono evidenze riportate, non previsioni.",
+", which also has Sigma, KQL and YARA rules. A match means an exact indicator overlap, not proof that AI ran the attack.":", che contiene anche regole Sigma, KQL e YARA. Una corrispondenza indica una sovrapposizione esatta di indicatori, non la prova che l'attacco sia stato condotto da un'AI.",
+"About & sources":"Info e fonti","new":"nuovo","Exploited CVEs:":"CVE sfruttate:","Latest reports:":"Ultimi report:","Seen with:":"Visto con:",
+"Red Pill collects public sources once a day and links every item back to its origin. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach. Reliability is an estimate based on how many independent sources confirm a claim.":"Red Pill raccoglie fonti pubbliche una volta al giorno e collega ogni voce alla sua origine. Clicca una riga per aprirla alla fonte; usa “contesto ▸” su una vittima ransomware per vedere cosa c'è intorno al breach. L'attendibilità è una stima basata su quante fonti indipendenti confermano la rivendicazione.",
+"Method, sources and licenses":"Metodo, fonti e licenze","· Open source under the MIT License.":"· Open source con licenza MIT.",
+"What's around this breach":"Cosa c'è intorno a questo breach","Threat intel reports this group using AI":"La threat intel segnala l'uso di AI da parte di questo gruppo","Group profile":"Profilo del gruppo",
+"Victim domain matches a published AI attack framework indicator":"Il dominio della vittima corrisponde a un indicatore pubblicato di un framework di attacco AI",
+"Matches a published AI attack framework indicator":"Corrisponde a un indicatore pubblicato di un framework di attacco AI","Public exploit or PoC":"Exploit o PoC pubblico",
+"Leak sites online / tracked by RansomLook":"Siti di leak online / monitorati da RansomLook","Language":"Lingua"
+};
+const RX=[
+[/^(\d[\d.,]*) results/, "$1 risultati"],[/ · ThreatFox and URLhaus need a free abuse\.ch key \(see README\)/," · ThreatFox e URLhaus richiedono una chiave abuse.ch gratuita (vedi README)"],
+[/^(\d+) campaigns and reports · (\d+) live phishing URLs in the$/,"$1 campagne e report · $2 URL di phishing attivi nella"],
+[/^Ransomware victims recorded in the last 30 days: (\d+)\. History grows with each daily update\. Click a bar to see those victims\.$/,"Vittime ransomware registrate negli ultimi 30 giorni: $1. Lo storico cresce a ogni aggiornamento. Clicca una barra per vedere quelle vittime."],
+[/^(\d+)% high$/,"$1% alta"],[/^(\d+)% medium$/,"$1% media"],[/^(\d+)% low$/,"$1% bassa"],
+[/^(\d+) linked CVEs?/,"$1 CVE collegate"],[/^Revenue /,"Fatturato "],[/^(\S+) employees$/,"$1 dipendenti"],[/^Data (?!published)/,"Dati "],[/^Ransom /,"Riscatto "],[/^Deadline /,"Scadenza "],
+[/^Infostealer: (\d+) employees, (\d+) users$/,"Infostealer: $1 dipendenti, $2 utenti"],[/^Attack (\d)/,"Attacco $1"],[/^press (\d+) ↗$/,"stampa $1 ↗"],[/^AI signature: /,"Firma AI: "],
+[/^The group: /,"Il gruppo: "],[/^Same sector \((.*)\) in the last 30 days: (\d+)$/,"Stesso settore ($1) negli ultimi 30 giorni: $2"],[/^Malpedia · (\d+) reports$/,"Malpedia · $1 report"],
+[/^(\d+) new since last visit · (\d+) terms$/,"$1 nuovi dall'ultima visita · $2 termini"],
+[/(\d+)\/(\d+) leak sites up/,"$1/$2 siti di leak attivi"],[/^(\d+) victims in 30 days$/,"$1 vittime in 30 giorni"],
+[/Also known as /,"Noto anche come "],[/Used by /,"Usato da "],[/Leak site last checked /,"Sito di leak controllato il "],
+[/^(\d+) active ransomware groups with a profile \(MITRE ATT&CK, Malpedia, RansomLook\), ordered by victims in the last 30 days\.$/,"$1 gruppi ransomware attivi con un profilo (MITRE ATT&CK, Malpedia, RansomLook), ordinati per vittime negli ultimi 30 giorni."],
+[/^Today’s IoCs, ransomware victim domains and certificates are compared with (\d+) published indicators \(IPs, domains, URLs, hashes\) of agentic attack frameworks such as ARTEX, CAIRN, PentAGI and HexStrike, from$/,"Gli IoC di oggi, i domini delle vittime ransomware e i certificati vengono confrontati con $1 indicatori pubblicati (IP, domini, URL, hash) di framework di attacco ad agenti AI come ARTEX, CAIRN, PentAGI e HexStrike, da"],
+[/^(\d+) more frameworks with signatures from source-code review$/,"Altri $1 framework con firme ricavate dall'analisi del codice"],[/^(\d+) match(es)? in today’s data$/,"$1 corrispondenze nei dati di oggi"],
+[/(\d+) signatures · /,"$1 firme · "],[/ · updated /," · aggiornato "],[/ · (\d+) sources?$/," · $1 fonti"],
+[/^ⓘ Not updated today: (.*)\. The rest of the data is current\.$/,"ⓘ Non aggiornate oggi: $1. Il resto dei dati è aggiornato."],
+[/^Updated /,"Aggiornato "],[/ · last visit /," · ultima visita "],[/^Error loading data: /,"Errore nel caricamento dei dati: "],
+[/^No watched domains yet\. Add your domains to$/,"Nessun dominio monitorato. Aggiungi i tuoi domini a"],
+[/^ in the repository \(one per line\) to monitor new certificates from crt\.sh\.$/," nel repository (uno per riga) per monitorare i nuovi certificati da crt.sh."],
+[/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
+[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Seen with: /,"Visto con: "]
+];
+const SKIP=".ttl,.desc,.t,.mono,.src,.raw,#drawer h2,textarea,script,style";
+function tr(s){if(LANG!=="it"||!s)return s;const k=s.trim();if(!k)return s;
+  if(IT[k])return s.replace(k,IT[k]);let o=k;for(const [r,x] of RX)o=o.replace(r,x);return o===k?s:s.replace(k,o)}
+function i18n(root){if(LANG!=="it")return;
+  const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;
+  while(n=w.nextNode()){const p=n.parentElement;if(!p||p.closest(SKIP)||p.closest('a[target="_blank"]:not(.btn):not(.tag)'))continue;const v=tr(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v}
+  (root.querySelectorAll?root.querySelectorAll("[title],[placeholder]"):[]).forEach(e=>{for(const a of ["title","placeholder"]){const v=e.getAttribute(a);if(v){const t=tr(v);if(t!==v)e.setAttribute(a,t)}}})}
+if(LANG==="it"){document.documentElement.lang="it";
+  new MutationObserver(ms=>{for(const m of ms)for(const x of m.addedNodes){if(x.nodeType===1)i18n(x);else if(x.nodeType===3&&x.parentElement&&!x.parentElement.closest(SKIP)){const v=tr(x.nodeValue);if(v!==x.nodeValue)x.nodeValue=v}}})
+  .observe(document.body,{childList:true,subtree:true});i18n(document.body)}
+function setLang(l){localStorage.setItem("rp_lang",l);location.reload()}
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
+const fmt=d=>d?new Date(d).toLocaleString(LOC,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
 const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
 let D, tab="ransomware", since=null, mapped=new Set();
@@ -129,7 +205,7 @@ const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
 const ext='<span class="ext">↗</span>';
 const firstUrl=v=>safe(v.url)||safe((v.sources||[]).map(s=>s.url).find(safe));
 
-function opts(sel,label,vals,val){sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=val&&vals.includes(val)?val:"";sel.hidden=!vals.length}
+function opts(sel,label,vals,val){sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join("");sel.value=val&&vals.includes(val)?val:"";sel.hidden=!vals.length}
 function setupFilters(p={}){
   const f1=$("#f1"),f2=$("#f2");
   if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2);$("#f3").hidden=false}
@@ -171,11 +247,11 @@ function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
   $("#drawer").innerHTML=`<button class="x" id="dx">Close ✕</button>
   <h2>${esc(v.victim)}</h2><div class="muted small">${[v.domain,v.country,v.sector,[v.city,v.region].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" · ")}</div>
   <div style="margin-top:8px">${conf(v).replace(/<\/?div[^>]*>/g,"")} ${facts(v).replace(/^<div[^>]*>|<\/div>$/g,"")}</div>
-  ${v.description?`<p class="small">${esc(v.description)}</p>`:""}
+  ${v.description?`<p class="small raw">${esc(v.description)}</p>`:""}
   <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span></div>
   ${(v.cves||[]).length?`<h4>CVEs mentioned in the claim</h4>${v.cves.map(c=>`<a class="tag ND" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join(" ")}`:""}
   <h4>The group: ${esc(P?.name||M?.name||g)}</h4>
-  <p class="small">${esc(RL?.meta||P?.description||M?.description||"No profile available yet.")}</p>
+  <p class="small${RL?.meta||P?.description||M?.description?" raw":""}">${esc(RL?.meta||P?.description||M?.description||"No profile available yet.")}</p>
   <div class="kv">${same.length?`<span>Other victims (30d)</span><span>${same.length}</span><span>Top countries</span><span>${cnt(same,"country").map(([k,n])=>esc(k)+" "+n).join(", ")}</span><span>Top sectors</span><span>${cnt(same,"sector").map(([k,n])=>esc(k)+" "+n).join(", ")}</span>`:""}${RL?`<span>Leak sites</span><span>${RL.sites_up}/${RL.sites} online</span>`:""}${M?.actors?.length?`<span>Attributed to</span><span>${esc(M.actors.join(", "))}</span>`:""}${P?.software?.length?`<span>Software</span><span>${esc(P.software.join(", "))}</span>`:""}</div>
   <div class="btns" style="margin-top:10px">${P?`<a class="btn" href="${esc(P.url)}" target="_blank" rel="noopener">ATT&amp;CK</a><a class="btn" href="${esc(P.sigma)}" target="_blank" rel="noopener">Sigma</a><a class="btn" href="${esc(P.yara)}" target="_blank" rel="noopener">YARA</a>`:""}${M?`<a class="btn" href="${esc(M.url)}" target="_blank" rel="noopener">Malpedia · ${M.ref_count} reports</a>`:""}${RL?`<a class="btn" href="${esc(RL.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a></div>
   ${GC.length?`<h4>CVEs exploited by this group</h4><table class="mini">${GC.map(cveRow).join("")}</table>`:`<h4>CVEs exploited by this group</h4><p class="muted small">No CVE linked in ATT&amp;CK, Malpedia, RansomLook or recent news.</p>`}
@@ -232,7 +308,7 @@ function render(){
   } else if(tab==="breaches"){
     rows=D.breaches.filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Added</th><th>Breach</th><th>Accounts</th><th class='hide-m'>Breach date</th><th class='hide-m'>Data exposed / source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.name)}</span>${ext}${v.domain?`<div class="muted small">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${v.count!=null?Number(v.count).toLocaleString("en-GB"):'<span class="muted">–</span>'}</td><td class="nowrap hide-m">${esc(v.breach_date)}</td><td class="hide-m"><div class="desc">${esc((v.data||[]).join(", "))}</div><span class="muted small">${esc(v.source)}</span></td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.name)}</span>${ext}${v.domain?`<div class="muted small">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${v.count!=null?Number(v.count).toLocaleString(LOC):'<span class="muted">–</span>'}</td><td class="nowrap hide-m">${esc(v.breach_date)}</td><td class="hide-m"><div class="desc">${esc((v.data||[]).join(", "))}</div><span class="muted small">${esc(v.source)}</span></td>`));
   } else if(tab==="exploits"){
     rows=D.exploits.filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Date</th><th>CVE</th><th>Exploit / PoC</th><th class='hide-m'>Source</th>";
@@ -275,7 +351,7 @@ function render(){
     rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
   const note=tab==="iocs"&&!D.iocs.some(v=>v.source!=="Feodo Tracker")?" · ThreatFox and URLhaus need a free abuse.ch key (see README)":"";
-  $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString("en-GB")} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
+  $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString(LOC)} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
 }
 function hbars(title,list,field){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<button class="hbar" ${field?`data-${field}="${esc(k)}"`:""} title="Show ${esc(k)}"><span>${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></button>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
@@ -335,7 +411,7 @@ function tiles(){
     ["KEV added (30d)",D.kev.length,"kev",{}],["Exploits &amp; PoCs (14d)",D.exploits.length,"exploits",{}],["Phishing campaigns (30d)",D.phishing.length,"phishing",{}],["AI-related threats",D.ai.length,"ai",{}],["Agency bulletins (30d)",D.advisories.filter(v=>v.category==="Agency").length,"advisories",{f2:"Agencies"}],["Vendor advisories (30d)",D.advisories.filter(v=>v.category!=="Agency").length,"advisories",{f2:"Vendors"}],
     ["Active IoCs",D.iocs.length,"iocs",{}],["Data breaches",D.breaches.length,"breaches",{}],
     ["Threat intel (30d)",D.intel.length,"intel",{}],["News (7d)",D.news.length,"news",{}]];
-  $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString("en-GB")}</b></button>`).join("");
+  $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString(LOC)}</b></button>`).join("");
   document.querySelectorAll(".tile").forEach(el=>el.onclick=()=>{const [, ,t,p]=T[el.dataset.i];go(t,{...p,scroll:true})});
 }
 function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
@@ -357,7 +433,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCtx()});
 ["#q","#f1","#f2","#f3"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing","ai"])D[k]=D[k]||[];
-  $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"}):"");
+  $("#lang").value=LANG;
+  $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"}):"");
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
@@ -365,6 +442,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const h=location.hash.slice(1);go(TABS.some(t=>t[0]===h)?h:"ransomware");
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);
 }).catch(e=>$("#gen").textContent="Error loading data: "+e);
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 </script>
 </body>
 </html>
