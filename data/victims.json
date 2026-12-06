@@ -1,5 +1,95 @@
 [
 {
+"victim": "Grebing Law",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:43.951689Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Antonyan Miranda",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:42.959783Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Sunland RV Resorts",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:41.973715Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Duckor Metzger & Wynne",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:41.007008Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Centext Legal Services",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:39.994677Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Casey Gerry",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-06T10:16:38.964504Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
 "victim": "Mount Sinai Health System",
 "group": "redwire",
 "country": "United States",
@@ -19,13 +109,32 @@
 "group": "emperador",
 "country": "United States",
 "sector": "Transportation",
-"date": "2026-12-06T01:51:22.013132Z",
+"date": "2026-12-06T00:47:00Z",
 "domain": "",
 "description": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with dri",
 "sources": [
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+]
+},
+{
+"victim": "Mudajaya Group Berhad",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-05T21:17:55.099773Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
 }
 ]
 },
@@ -45,6 +154,36 @@
 ]
 },
 {
+"victim": "Cleveland Independent School District",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-05T19:17:47.136613Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "Hunza Group",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-05T17:18:08.605234Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
 "victim": "UNKNOWN - United States",
 "group": "vexy",
 "country": "United States",
@@ -56,6 +195,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
 }
 ]
 },
@@ -86,6 +229,25 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+]
+},
+{
+"victim": "Enteracloud",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-05T15:17:11.812917Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ]
 },
@@ -101,6 +263,51 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4="
+}
+]
+},
+{
+"victim": "ZYCA (Zamsky Yao Chartered Accountants)",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-05T13:19:11.266795Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "NCM Engineering",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-05T13:19:10.260671Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "bloomapp.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-05T13:18:50.216645Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
 }
 ]
 },
@@ -165,6 +372,96 @@
 ]
 },
 {
+"victim": "Torres Martinez Desert Cahuilla Indians",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-05T10:16:46.648369Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+]
+},
+{
+"victim": "Turkish Airlines Business Class Services",
+"group": "soul",
+"country": "",
+"sector": "",
+"date": "2026-12-05T06:16:52.155167Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+}
+]
+},
+{
+"victim": "specialty-hospital.com",
+"group": "scarlettgroup",
+"country": "",
+"sector": "",
+"date": "2026-12-05T05:17:12.405891Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+]
+},
+{
+"victim": "University of Rochester Medical Center LEAK DATE: 2026-12-04",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-05T05:17:10.664180Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
+"victim": "UChicago Medicine LEAK DATE: 2026-12-04",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-05T05:17:09.726719Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
+"victim": "Liberty Mutual LEAK DATE: 2026-12-04",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-05T05:17:08.679615Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
 "victim": "Turkish Airlines Business Class Services",
 "group": "soulgroup",
 "country": "Turkey",
@@ -212,6 +509,21 @@
 {
 "victim": "Graphic Packaging International",
 "group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-05T04:16:52.925973Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
+"victim": "Graphic Packaging International",
+"group": "takahashi",
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-05T03:43:27.351497Z",
@@ -221,6 +533,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk="
+}
+]
+},
+{
+"victim": "Certificate Retrieval System | Nexent Innovations",
+"group": "spirals",
+"country": "",
+"sector": "",
+"date": "2026-12-05T02:17:15.071686Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/spirals"
 }
 ]
 },
@@ -240,6 +567,21 @@
 ]
 },
 {
+"victim": "River Island Clothing Co. Ltd",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T22:20:03.542456Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
 "victim": "L... G...",
 "group": "silentransomgroup",
 "country": "",
@@ -255,6 +597,36 @@
 ]
 },
 {
+"victim": "L... G...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-04T21:22:25.637888Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "dubapp.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-04T21:22:24.137392Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+]
+},
+{
 "victim": "Consolidated Electrical Distributors",
 "group": "takahashi",
 "country": "United States",
@@ -266,6 +638,25 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29uc29saWRhdGVkIEVsZWN0cmljYWwgRGlzdHJpYnV0b3JzQHRha2FoYXNoaQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
+"victim": "Jasper County Remc",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-04T20:20:56.408905Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
 }
 ]
 },
@@ -315,6 +706,81 @@
 ]
 },
 {
+"victim": "marinercapital.com",
+"group": "scarlettgroup",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:21:36.323141Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+]
+},
+{
+"victim": "Company #346",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:21:20.936766Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #317",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:20:50.518358Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Jackson-Madison County Schools",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:20:28.109067Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "Bauer Engineering India Private",
+"group": "global secret",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:20:23.995607Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+]
+},
+{
 "victim": "Company #356",
 "group": "n0n",
 "country": "",
@@ -326,6 +792,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -341,6 +811,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -356,6 +830,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -371,6 +849,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -386,6 +868,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -401,6 +887,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUxQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -416,6 +906,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -431,6 +925,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -446,6 +944,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -461,6 +963,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -476,6 +982,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -491,6 +1001,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -506,6 +1020,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -521,6 +1039,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -536,6 +1058,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQxQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -551,6 +1077,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -566,6 +1096,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -581,6 +1115,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -596,6 +1134,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -611,6 +1153,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -626,6 +1172,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -641,6 +1191,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -656,6 +1210,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -671,6 +1229,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -686,6 +1248,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMxQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -701,6 +1267,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -716,6 +1286,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -731,6 +1305,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -746,6 +1324,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -761,6 +1343,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -776,6 +1362,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -791,6 +1381,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -806,6 +1400,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -821,6 +1419,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -836,6 +1438,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIxQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -851,6 +1457,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -866,6 +1476,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -881,6 +1495,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -896,6 +1514,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -911,6 +1533,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -926,6 +1552,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ]
 },
@@ -1065,6 +1695,21 @@
 ]
 },
 {
+"victim": "NXTDIGITAL Limited",
+"group": "osiris2026",
+"country": "",
+"sector": "",
+"date": "2026-12-04T18:21:12.768100Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+]
+},
+{
 "victim": "DentalRay",
 "group": "everest",
 "country": "",
@@ -1076,6 +1721,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVudGFsUmF5QGV2ZXJlc3Q="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
 }
 ]
 },
@@ -1095,6 +1744,81 @@
 ]
 },
 {
+"victim": "Bell Canada",
+"group": "the cabal",
+"country": "",
+"sector": "",
+"date": "2026-12-04T17:17:40.286685Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+]
+},
+{
+"victim": "Komatsu",
+"group": "the cabal",
+"country": "",
+"sector": "",
+"date": "2026-12-04T17:17:39.365076Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+]
+},
+{
+"victim": "Doordash - Sample",
+"group": "the cabal",
+"country": "",
+"sector": "",
+"date": "2026-12-04T17:17:38.349886Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+]
+},
+{
+"victim": "FIFA (Fédération Internationale de Football Association)",
+"group": "handsome boy hacking club",
+"country": "",
+"sector": "",
+"date": "2026-12-04T17:03:06.688851Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+}
+]
+},
+{
+"victim": "ConnorGP",
+"group": "handsome boy hacking club",
+"country": "",
+"sector": "",
+"date": "2026-12-04T17:03:05.702612Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+}
+]
+},
+{
 "victim": "Infor",
 "group": "everest",
 "country": "United States",
@@ -1106,6 +1830,40 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SW5mb3JAZXZlcmVzdA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+]
+},
+{
+"victim": "LifeStance Health LEAK DATE: 2026-12-01",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-04T15:17:11.838694Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
+"victim": "logangrowth.com",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-04T15:16:48.447097Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ]
 },
@@ -1121,6 +1879,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Rmx5IFRpbWJlciBDb21wYW55QERvb21tYWdlZGRvbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/doommageddon"
 }
 ]
 },
@@ -1140,6 +1902,21 @@
 ]
 },
 {
+"victim": "Makro Supermayorista S.A.S.",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T14:16:16.274425Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
 "victim": "INNER-TITE",
 "group": "qilin",
 "country": "United States",
@@ -1151,6 +1928,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39713"
+}
+]
+},
+{
+"victim": "INNER-TITE",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T14:16:15.330620Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ]
 },
@@ -1185,6 +1977,21 @@
 ]
 },
 {
+"victim": "T2MC Group - 26GB",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:52:51.761672Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "ZEYI - 72K",
 "group": "alduin",
 "country": "France",
@@ -1196,6 +2003,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39717"
+}
+]
+},
+{
+"victim": "ZEYI - 72K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:52:20.206062Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1215,6 +2037,21 @@
 ]
 },
 {
+"victim": "FrenchInnov - 1.6K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:50:58.996502Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "UFeed - 27K",
 "group": "alduin",
 "country": "France",
@@ -1226,6 +2063,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39719"
+}
+]
+},
+{
+"victim": "UFeed - 27K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:50:32.804335Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1245,6 +2097,21 @@
 ]
 },
 {
+"victim": "Journaux.fr - 270K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:50:03.777745Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "Carte De Pêche",
 "group": "alduin",
 "country": "France",
@@ -1256,6 +2123,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39721"
+}
+]
+},
+{
+"victim": "Carte De Pêche",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:49:05.236215Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1275,6 +2157,21 @@
 ]
 },
 {
+"victim": "l’Association des maires de France - 114K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:48:32.565638Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "BumFot - 1.3K",
 "group": "alduin",
 "country": "France",
@@ -1286,6 +2183,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39723"
+}
+]
+},
+{
+"victim": "BumFot - 1.3K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:47:19.208011Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1305,6 +2217,21 @@
 ]
 },
 {
+"victim": "Veepee - 378K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:46:51.356330Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "Greffe du Tribunal des Activités Économiques de Paris",
 "group": "alduin",
 "country": "France",
@@ -1316,6 +2243,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39725"
+}
+]
+},
+{
+"victim": "Greffe du Tribunal des Activités Économiques de Paris",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:46:08.891267Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1335,6 +2277,21 @@
 ]
 },
 {
+"victim": "Zenfirst - 4.4K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:45:40.165178Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "GeoNat’ÎdF - 3.4K",
 "group": "alduin",
 "country": "France",
@@ -1346,6 +2303,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39727"
+}
+]
+},
+{
+"victim": "GeoNat’ÎdF - 3.4K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:45:15.361118Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1365,6 +2337,21 @@
 ]
 },
 {
+"victim": "Pharmaland - 6.8K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:44:40.314227Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "Reserver.fr - 34K (BACKUP)",
 "group": "alduin",
 "country": "France",
@@ -1376,6 +2363,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39729"
+}
+]
+},
+{
+"victim": "Reserver.fr - 34K (BACKUP)",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:44:11.629870Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1395,6 +2397,21 @@
 ]
 },
 {
+"victim": "Cours Thalès - 40K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:43:41.555856Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "VD2E - 86K",
 "group": "alduin",
 "country": "France",
@@ -1406,6 +2423,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39731"
+}
+]
+},
+{
+"victim": "VD2E - 86K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:42:40.892969Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1425,6 +2457,21 @@
 ]
 },
 {
+"victim": "Climb Up - 151K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:42:09.657290Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "PortaleCo - 103K",
 "group": "alduin",
 "country": "France",
@@ -1436,6 +2483,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39733"
+}
+]
+},
+{
+"victim": "PortaleCo - 103K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:41:43.604267Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1455,6 +2517,21 @@
 ]
 },
 {
+"victim": "ACF Assurances - 23K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:35:48.137777Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "HelloDepann - 4.6K",
 "group": "alduin",
 "country": "France",
@@ -1466,6 +2543,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39735"
+}
+]
+},
+{
+"victim": "HelloDepann - 4.6K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:34:54.777785Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1485,6 +2577,21 @@
 ]
 },
 {
+"victim": "L’Association française des intermédiaires en bancassurance - 3.8K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:34:10.739057Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "La Rez - 3K",
 "group": "alduin",
 "country": "South Africa",
@@ -1496,6 +2603,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39737"
+}
+]
+},
+{
+"victim": "La Rez - 3K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:33:36.984572Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1515,6 +2637,21 @@
 ]
 },
 {
+"victim": "Grand Est Automobiles - 2.5K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:31:23.020997Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "FIC Expertise - 2.5K",
 "group": "alduin",
 "country": "France",
@@ -1526,6 +2663,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39739"
+}
+]
+},
+{
+"victim": "FIC Expertise - 2.5K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:30:52.068609Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1545,6 +2697,21 @@
 ]
 },
 {
+"victim": "Laboratoire pour la Santé Animale LAPSA - 80K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:30:18.182536Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "StoragePal - 1.9K",
 "group": "alduin",
 "country": "France",
@@ -1556,6 +2723,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39741"
+}
+]
+},
+{
+"victim": "StoragePal - 1.9K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:29:39.131357Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1575,6 +2757,21 @@
 ]
 },
 {
+"victim": "Ligue Nationale de Basket - 40K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:28:59.960848Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "COM Network (Région Sud) - 488K",
 "group": "alduin",
 "country": "France",
@@ -1586,6 +2783,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39743"
+}
+]
+},
+{
+"victim": "COM Network (Région Sud) - 488K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:28:10.461805Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ]
 },
@@ -1605,6 +2817,21 @@
 ]
 },
 {
+"victim": "Toyota FR | B2B DATA - 15K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:27:34.596193Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+]
+},
+{
 "victim": "Crystal Claire Cosmetics",
 "group": "securotrop",
 "country": "Canada",
@@ -1620,6 +2847,51 @@
 ]
 },
 {
+"victim": "Crystal Claire Cosmetics",
+"group": "securotrop",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:16:39.128360Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/securotrop"
+}
+]
+},
+{
+"victim": "DK & CK Management Co.",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:16:35.794249Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+]
+},
+{
+"victim": "Longstead at The Corcoran Group",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-04T13:16:34.774392Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+]
+},
+{
 "victim": "am*****s.com",
 "group": "everstake",
 "country": "",
@@ -1631,6 +2903,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YW0qKioqKnMuY29tQGV2ZXJzdGFrZQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
 }
 ]
 },
@@ -1650,6 +2926,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39715"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
 }
 ]
 },
@@ -1665,6 +2945,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VG95b3RhQGV2ZXJlc3Q="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
 }
 ]
 },
@@ -1688,6 +2972,21 @@
 ]
 },
 {
+"victim": "Banco de San Juan",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-04T09:48:31.279616Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
 "victim": "Jure Law Firm",
 "group": "thegentlemen",
 "country": "Greece",
@@ -1703,6 +3002,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39708"
+}
+]
+},
+{
+"victim": "Jure Law Firm",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-04T09:48:30.302978Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ]
 },
@@ -1726,6 +3040,21 @@
 ]
 },
 {
+"victim": "MailMak",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-04T09:48:28.680508Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
 "victim": "The Best 3C",
 "group": "thegentlemen",
 "country": "Portugal",
@@ -1741,6 +3070,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39710"
+}
+]
+},
+{
+"victim": "The Best 3C",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-04T09:00:31.440864Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ]
 },
@@ -1764,6 +3108,21 @@
 ]
 },
 {
+"victim": "Jacobi Group",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-04T09:00:30.408076Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
 "victim": "Bazaarvoice, Inc.",
 "group": "n0n",
 "country": "United States",
@@ -1775,6 +3134,261 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39674"
+}
+]
+},
+{
+"victim": "Bazaarvoice, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T04:19:59.779838Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "fluegel-klement.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:53.570813Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "progas.com.au",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:52.617797Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "noahsplay.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:51.648500Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "northpoint-inc.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:50.647997Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "bluelogic.ro",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:49.604179Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "5stransportes.com.br",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:48.619634Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "sagresinformatica.com.br",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:47.671714Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "socalpay.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:46.722359Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "gmto.nl",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:45.784942Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "bambacomputers.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:44.829510Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "levrum.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:43.841503Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "arshisoft.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:42.890321Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "barloso.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:41.940971Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "santex.com.pk",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:40.954745Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "cavsolutions.co.uk",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:39.964214Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "zogg-ag.ch",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:38.982379Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1794,6 +3408,21 @@
 ]
 },
 {
+"victim": "lafuente.es",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:37.950920Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "4technology.net",
 "group": "m3rx",
 "country": "New Zealand",
@@ -1805,6 +3434,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39692"
+}
+]
+},
+{
+"victim": "4technology.net",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:36.967316Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1839,6 +3483,36 @@
 ]
 },
 {
+"victim": "cantorrandell.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:35.979540Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "sunvalleycyprus.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:35.019518Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "sunways.com",
 "group": "m3rx",
 "country": "India",
@@ -1850,6 +3524,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39695"
+}
+]
+},
+{
+"victim": "sunways.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:34.006932Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1869,6 +3558,21 @@
 ]
 },
 {
+"victim": "kwanpen.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:33.031451Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "kureharita.com.tr",
 "group": "m3rx",
 "country": "Turkey",
@@ -1880,6 +3584,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39697"
+}
+]
+},
+{
+"victim": "kureharita.com.tr",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:31.992781Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1899,6 +3618,21 @@
 ]
 },
 {
+"victim": "pascongroup.com.au",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:30.994659Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "vervaecke-nollet.be",
 "group": "m3rx",
 "country": "Belgium",
@@ -1910,6 +3644,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39699"
+}
+]
+},
+{
+"victim": "vervaecke-nollet.be",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:29.985349Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1944,6 +3693,36 @@
 ]
 },
 {
+"victim": "rbmelectricite.ch",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:28.999033Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
+"victim": "chareiter.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:28.006043Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "wktecnologia.com.br",
 "group": "m3rx",
 "country": "Brazil",
@@ -1955,6 +3734,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39702"
+}
+]
+},
+{
+"victim": "wktecnologia.com.br",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:27.017570Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -1974,6 +3768,21 @@
 ]
 },
 {
+"victim": "fitg.co.za",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:26.055565Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "frigorificoforteboi.com.br",
 "group": "m3rx",
 "country": "Brazil",
@@ -1985,6 +3794,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39704"
+}
+]
+},
+{
+"victim": "frigorificoforteboi.com.br",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:25.070568Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -2004,6 +3828,21 @@
 ]
 },
 {
+"victim": "thele.de",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:24.155603Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+]
+},
+{
 "victim": "lax.it",
 "group": "m3rx",
 "country": "Italy",
@@ -2015,6 +3854,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39706"
+}
+]
+},
+{
+"victim": "lax.it",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-04T03:16:23.196443Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ]
 },
@@ -2338,6 +4192,21 @@
 ]
 },
 {
+"victim": "AstraZeneca PLC",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-04T02:16:52.177444Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
 "victim": "AbbVie Inc.",
 "group": "inception",
 "country": "United States",
@@ -2349,6 +4218,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39660"
+}
+]
+},
+{
+"victim": "AbbVie Inc.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-04T02:16:51.221759Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
 }
 ]
 },
@@ -2368,6 +4252,21 @@
 ]
 },
 {
+"victim": "Yum! Brands, Inc. / Taco Bell Corporation",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-04T02:16:50.230475Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
 "victim": "KFC Corporation",
 "group": "inception",
 "country": "United States",
@@ -2379,6 +4278,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39662"
+}
+]
+},
+{
+"victim": "KFC Corporation",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-04T02:16:49.250736Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
 }
 ]
 },
@@ -2398,6 +4312,21 @@
 ]
 },
 {
+"victim": "LifeStance Health",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:55:58.802819Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
 "victim": "University of Rochester Medical Center",
 "group": "redwire",
 "country": "United States",
@@ -2409,6 +4338,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39664"
+}
+]
+},
+{
+"victim": "University of Rochester Medical Center",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:55:21.554632Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ]
 },
@@ -2428,6 +4372,21 @@
 ]
 },
 {
+"victim": "UChicago Medicine",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:54:49.973187Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+]
+},
+{
 "victim": "Liberty Mutual",
 "group": "redwire",
 "country": "United States",
@@ -2439,6 +4398,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39666"
+}
+]
+},
+{
+"victim": "Liberty Mutual",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:54:17.226158Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ]
 },
@@ -2458,6 +4432,21 @@
 ]
 },
 {
+"victim": "joinautopilot.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:47:25.502109Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+]
+},
+{
 "victim": "socswireless.com",
 "group": "kotik",
 "country": "United States",
@@ -2469,6 +4458,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39668"
+}
+]
+},
+{
+"victim": "socswireless.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:46:33.612844Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
 }
 ]
 },
@@ -2488,6 +4492,21 @@
 ]
 },
 {
+"victim": "thewoundpros.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:45:56.658991Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+]
+},
+{
 "victim": "jettly.com",
 "group": "kotik",
 "country": "Canada",
@@ -2499,6 +4518,66 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39670"
+}
+]
+},
+{
+"victim": "jettly.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:44:22.105633Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+]
+},
+{
+"victim": "R... E...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:16:27.922557Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "P... B...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:16:26.956351Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "P... C...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-04T01:16:25.959853Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
 }
 ]
 },
@@ -2518,6 +4597,21 @@
 ]
 },
 {
+"victim": "Negofin SAECA",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T22:17:09.261058Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
 "victim": "All Kurier",
 "group": "lamashtu",
 "country": "Germany",
@@ -2529,6 +4623,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39653"
+}
+]
+},
+{
+"victim": "All Kurier",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-03T22:16:49.875987Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
 }
 ]
 },
@@ -2548,6 +4657,21 @@
 ]
 },
 {
+"victim": "TANYA COLLECTIONS",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-03T22:16:48.918306Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
 "victim": "Arhaus",
 "group": "emperador",
 "country": "United States",
@@ -2559,6 +4683,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39656"
+}
+]
+},
+{
+"victim": "Arhaus",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-03T21:50:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
 }
 ]
 },
@@ -2578,6 +4717,21 @@
 ]
 },
 {
+"victim": "KW Global Technology",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-03T21:21:57.016289Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
 "victim": "Central Transport",
 "group": "emperador",
 "country": "United States",
@@ -2589,6 +4743,36 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39657"
+}
+]
+},
+{
+"victim": "Central Transport",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-03T20:55:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+]
+},
+{
+"victim": "Quarles & Brady",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-03T20:21:10.629276Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
 }
 ]
 },
@@ -2608,6 +4792,21 @@
 ]
 },
 {
+"victim": "Cedar Graphics, Inc",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-03T20:21:08.792031Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
 "victim": "Daytonfreight",
 "group": "emperador",
 "country": "United States",
@@ -2619,6 +4818,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39658"
+}
+]
+},
+{
+"victim": "Daytonfreight",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-03T20:16:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
 }
 ]
 },
@@ -2638,6 +4852,21 @@
 ]
 },
 {
+"victim": "Tactive Software Systems",
+"group": "vexy",
+"country": "",
+"sector": "",
+"date": "2026-12-03T19:16:42.642751Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+]
+},
+{
 "victim": "CEPAM Lab",
 "group": "vexy",
 "country": "Brazil",
@@ -2649,6 +4878,21 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39648"
+}
+]
+},
+{
+"victim": "CEPAM Lab",
+"group": "vexy",
+"country": "",
+"sector": "",
+"date": "2026-12-03T19:16:41.684212Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
 }
 ]
 },
@@ -2668,6 +4912,21 @@
 ]
 },
 {
+"victim": "Genpact",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-03T19:16:40.406818Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
 "victim": "Tebra",
 "group": "qilin",
 "country": "United States",
@@ -2683,17 +4942,36 @@
 ]
 },
 {
+"victim": "Tebra",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T19:16:36.945946Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
 "victim": "N****p",
 "group": "payoutsking",
 "country": "",
 "sector": "",
-"date": "2026-12-03T19:16:35Z",
+"date": "2026-12-03T19:16:35.572818Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39651"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
 }
 ]
 },
@@ -2713,6 +4991,21 @@
 ]
 },
 {
+"victim": "semper solaris",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-03T17:21:52.333668Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
 "victim": "Russell Bedford Colombia",
 "group": "everest",
 "country": "Colombia",
@@ -2728,6 +5021,21 @@
 ]
 },
 {
+"victim": "Russell Bedford Colombia",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-03T17:21:50.023994Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+]
+},
+{
 "victim": "Roosevelt & Cross",
 "group": "everest",
 "country": "United States",
@@ -2739,6 +5047,4191 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39643"
+}
+]
+},
+{
+"victim": "Roosevelt & Cross",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-03T17:21:49.055140Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+]
+},
+{
+"victim": "Cobo Group",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-03T17:21:48.055268Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+]
+},
+{
+"victim": "Di Gennaro",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T16:17:11.136114Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "WVU Medicine - Final Warning",
+"group": "byod",
+"country": "",
+"sector": "",
+"date": "2026-12-03T16:16:42.791570Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/byod"
+}
+]
+},
+{
+"victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
+"group": "bravox",
+"country": "",
+"sector": "",
+"date": "2026-12-03T16:16:41.676141Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+}
+]
+},
+{
+"victim": "HESQUANDOR",
+"group": "soul",
+"country": "",
+"sector": "",
+"date": "2026-12-03T15:17:15.239998Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+}
+]
+},
+{
+"victim": "Effico Servicios",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:17:14.962148Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Newcon Builders",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:17:14.007912Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "The NATIVE Project",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:45.135761Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "St Francis Borgia Catholic",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:44.145916Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "City of Robinson",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:43.204038Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Lincoln Pediatric Dentistry",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:42.250982Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Dover Township, York County, PA",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:41.293691Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Curtis Optometry Clinic",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:40.323799Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Commercial Mechanical Inc.",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:39.293282Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Harney County",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:38.367517Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Phoenix Business Solutions",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:35.995070Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Capsida",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:35.051705Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Benson's Auto Group",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:34.099602Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Montelle Intimates",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-03T14:16:33.058228Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "J-CAST Inc",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T12:22:42.736606Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Wilson J A Display",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-03T12:22:41.763055Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Quality Truck Bodies and Repair",
+"group": "eclipse",
+"country": "",
+"sector": "",
+"date": "2026-12-03T12:22:17.643897Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+]
+},
+{
+"victim": "Colerain Community Improvement",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-03T11:17:48.072385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+]
+},
+{
+"victim": "Innovations Surgery Center",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-03T11:17:47.079641Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+]
+},
+{
+"victim": "willa*****?",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-03T09:24:23.057924Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "ULTIMATUM NOTICE",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-03T08:17:30.971335Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+]
+},
+{
+"victim": "nvidia.com",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-03T07:17:23.065647Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "prairielube.ca",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-12-03T07:17:15.732583Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "Saia Transportation/logistics",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-03T03:59:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+]
+},
+{
+"victim": "Delta Air Lines, Inc.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-03T00:17:20.249513Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "Hilton Hotels & Resorts",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-03T00:17:19.295631Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "Vail Resorts, Inc.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-03T00:17:18.382407Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "Texas Roadhouse",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-03T00:17:17.461779Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "F. Hoffmann-La Roche AG",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-03T00:17:16.459444Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "R & M Appraisal Reports slit",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T22:22:17.215505Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Anning-Johnson Company",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-02T21:17:15.028201Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+]
+},
+{
+"victim": "Toschi Sidran Collins & Doyle",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T20:21:29.063797Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Hospital Albert Einstein",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-02T19:22:02.224640Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+]
+},
+{
+"victim": "Everest Leak: 15 Companies, 6.1 TB",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-02T18:17:56.364523Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+]
+},
+{
+"victim": "Toronto Metropolitan University",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-12-02T18:17:50.276107Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "PrintersPlus",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-12-02T18:17:49.336605Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "Btech C",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-12-02T18:17:48.328751Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "McLane",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-02T17:24:04.217011Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+]
+},
+{
+"victim": "Shanghai Pharmaceuticals (SPH)",
+"group": "ransomhouse",
+"country": "",
+"sector": "",
+"date": "2026-12-02T16:18:30.809158Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+]
+},
+{
+"victim": "Poly Tech Talent",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:21:22.595953Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Pan Brothers Associates Inc",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:21:21.593862Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Palestine Ministry of Transportation",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:21:20.649823Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Jan Girouard & Associates LLC",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:21:19.669075Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "OMLAW.COM",
+"group": "clop",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:20:52.725166Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/clop"
+}
+]
+},
+{
+"victim": "Julander Brown Bollard, LLP",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:20:48.061807Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-02T15:20:47.108907Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Zimmer + Rohde",
+"group": "ransomhouse",
+"country": "",
+"sector": "",
+"date": "2026-12-02T14:16:19.166557Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+]
+},
+{
+"victim": "TESSIVAL S.R.L.",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T14:16:17.807811Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "EquipmentShare",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T14:12:20.454616Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "TransUnion",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:15.952370Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Avant, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:15.021554Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Regional Cardiology Associates",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:14.078334Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Affinity Heart Care",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:13.078573Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Siebert Industrieelektronik GmbH",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:12.091360Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Unternehmensgruppe Gross",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:11.142282Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Hager Group",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:10.212626Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Douglas E. Whitton, CPA, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:09.244687Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Comune di Rosignano Marittimo",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:08.285687Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "reha gmbh",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:07.350286Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Unigen Corporation",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:06.398822Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Eviny",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:05.448869Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Airwavz Solutions",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:04.473078Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "GulfMark Energy",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T13:18:03.469462Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "ISOCEL",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:35.308493Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Flamingo TV",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:34.316857Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "KHQ",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:33.309500Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Social Law Library",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:32.358643Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "e2e FoodPack",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:31.383876Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Better Properties",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:30.425128Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "EOA Architects PLLC",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T11:25:29.464139Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Laser Mechanisms",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T10:23:33.893139Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Kramer Ausenco",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T10:23:32.898117Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Tech+IP Advisory",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T10:23:31.951007Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Trueway Insurance",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-02T10:23:30.851259Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "ozBeanz Pty Ltd",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:48.098399Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Utah Partners for Health",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:47.125565Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Fabritech",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:46.126807Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Constructiv",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:45.118536Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Gajardo Consultores",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:44.139120Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Simplifi Holdings",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:24:43.154396Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "GERY VPS deposit operations",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T09:18:10.473019Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "iBUYPOWER",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:47.334883Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
+"victim": "HEB Construction",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:46.366910Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
+"victim": "dmf.med.sa",
+"group": "black eris",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:45.419820Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20eris"
+}
+]
+},
+{
+"victim": "dmf.med.sa/Update: Response to \"Limited Breach\" Statement",
+"group": "black eris",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:44.497075Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20eris"
+}
+]
+},
+{
+"victim": "Jordan India Fertilizer Company",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:43.533328Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+]
+},
+{
+"victim": "Harman Fitness",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:42.621203Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+]
+},
+{
+"victim": "Nippon Medical School Musashi Kosugi Hospital",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:41.717933Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+]
+},
+{
+"victim": "Shiraume Hospital",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:40.787934Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+]
+},
+{
+"victim": "GEG Telecomunicazioni",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:40:39.815223Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+]
+},
+{
+"victim": "Sci-Bono Discovery Centre NPC",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:36:58.684220Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Starwood Furniture Indonesia",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:24:27.872139Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "JKS Architects Engineers",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:12:30.219665Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Abu Dhabi National Industrial Projects",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:12:29.281027Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Hino Motors Sales Sdn Bhd",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:12:28.279434Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "TV9 Naveena",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T08:12:27.351288Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "ACORD",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:48:22.547646Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "K3 Learning",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:36:24.063239Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Médicos de Olhos SA",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:36:23.008461Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Usina Porto Rico",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:36:22.033334Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "AMTRAM",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:26.759869Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Montfrisa",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:25.805181Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Avis Mexico",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:24.804262Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Praxis Stutz",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:23.815251Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "PROTEKO",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:22.792695Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "First Stem Cell and Genomics Laboratory",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:21.838841Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "CROZ",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:20.875228Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Markus Knappe Innovative Elektrotechnik",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:24:19.921376Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Scott County Hospital & Big South Fork Medical Center",
+"group": "dark project",
+"country": "",
+"sector": "",
+"date": "2026-12-02T07:16:53.477868Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+]
+},
+{
+"victim": "HICRETE PRODUCTS TECHNOLOGY",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:40.674904Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "ICP",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:39.728714Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Bringhen Group",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:38.752302Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "GS1 Mexico",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:37.737071Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Lekkerland Sareni",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:36.743844Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Unifoil Corporation",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:35.743534Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Nikkeypar Ferramentas",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:34.773385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Tsibanoulis Partners",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:33.730807Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Casa Rojo",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:36:32.744336Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "National Instruments Corporation",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T06:17:16.084978Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Zillow Group",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:12.997295Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Williams-Sonoma, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:12.075325Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Sebela Pharmaceuticals Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:11.162768Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Outlook Therapeutics, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:09.002084Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "N Brown Group plc",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:08.116569Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Mertin Financial",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:07.239798Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Your CFO Advisory Group",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:06.330569Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "The Kroger Co.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:05.375501Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "ironSource Ltd. (a Unity company)",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:04.451183Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "International Purchase Systems",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:03.557858Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Home Box",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:02.634879Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Gilead Sciences, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:01.681737Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Executive Programs",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:17:00.770758Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Dynavax Technologies Corporation",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:59.841565Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Criteo",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:58.933669Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Brinet Financial",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:58.042219Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Black Swan Data Ltd",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:57.112360Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Autodesk, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:56.132530Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "AudienceProject A/S",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:55.243542Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "hear.com GmbH",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:54.275195Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Smart Detect ANPR platform (Flow Analytics)",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:53.362991Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "American Eagle Outfitters, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:52.448283Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Winchester, Sellers, Foster & Steele",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:34.974549Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
+"victim": "Contrologic",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-02T04:16:34.040742Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
+"victim": "WCG Clinical Research Services, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T03:17:09.422095Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "HUTNÍ PROJEKT",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-02T03:16:46.366853Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+]
+},
+{
+"victim": "Accenture, Inc.",
+"group": "black x",
+"country": "",
+"sector": "",
+"date": "2026-12-02T03:16:36.795805Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20x"
+}
+]
+},
+{
+"victim": "Axsome Therapeutics, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:41.296274Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Glaukos Corporation",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:40.348487Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Natera, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:39.415635Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Henry Schein, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:38.528286Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "The Hoffman Company",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:37.606788Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "MiMedx Group, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:36.653214Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Myriad Genetics, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:35.746854Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Waters Corporation",
+"group": "falcon",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:08.910672Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+}
+]
+},
+{
+"victim": "WVU Medicine",
+"group": "byod",
+"country": "",
+"sector": "",
+"date": "2026-12-02T02:17:03.551758Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/byod"
+}
+]
+},
+{
+"victim": "Company #313",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:49.385803Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #312",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:48.451504Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #311",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:47.516089Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #310",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:46.584259Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #309",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:45.663685Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #308",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:44.778412Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #307",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:43.889558Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #306",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:42.994178Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #305",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:42.058969Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #304",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:41.156233Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #303",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:40.257219Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #302",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:39.336871Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #301",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:38.372625Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #300",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:37.474845Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #299",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:36.545114Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #298",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:35.645171Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #297",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:34.736132Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #296",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:33.821667Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #295",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:32.833704Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #294",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:31.906845Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #293",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:30.982645Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #292",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:30.052818Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #291",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:29.125833Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #290",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:28.154431Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Company #289",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:27.218022Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "Accenture",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-02T01:17:05.422135Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Axsome",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:30.348541Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Glaukos",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:29.435789Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Naterra",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:28.493950Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Henry Schein",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:27.592707Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Hoffman",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:26.632695Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "MiMedx",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:25.709583Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+]
+},
+{
+"victim": "Shook, Hardy & Bacon",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-02T00:22:03.413201Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "Praxis EMR",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-01T20:18:10.690857Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "B... P...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-01T19:17:36.675422Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "Integra Chile",
+"group": "wallstreet",
+"country": "",
+"sector": "",
+"date": "2026-12-01T18:17:14.006865Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+]
+},
+{
+"victim": "Gulf Agency Company",
+"group": "wallstreet",
+"country": "",
+"sector": "",
+"date": "2026-12-01T18:17:13.070415Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+]
+},
+{
+"victim": "The Dureco AG",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-01T17:21:29.007028Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Biological Dynamics",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-01T17:21:28.086842Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "CSI Engineering, Inc.",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-01T17:21:27.153308Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "DIECOM",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-01T17:21:26.141626Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "SDI Diagnostic Imaging",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-01T17:21:25.172706Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+]
+},
+{
+"victim": "Batten & Shaw, Inc.",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-01T16:18:48.599184Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "First Baptist Church of Durham",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-01T16:18:47.645105Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "Acutran Transformers",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-01T15:36:37.080704Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "J. V*******",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:36:30.367548Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Farmers Oil",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:43.335459Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Grupo GIM",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:42.400606Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "TFYLLC",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:41.297190Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Midtown Signs",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:40.375895Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "angleritech",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:18.262086Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Sicoma OMG",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:19:10.626803Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Queensway Carleton Hospital",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-01T14:00:23.198296Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Aria Systems",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:19:30.812451Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Signworx LLC",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:19:29.896376Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Allied Media",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:19:29.008960Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Kirby, Mathews & Walrath",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:19:28.088235Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Canadian Music Centre",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:19:27.160448Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+]
+},
+{
+"victim": "Gen Lab del Perú SAC",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:18:59.202660Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Master Chemical",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:18:58.245402Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Dim**** ******* de *******",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-01T13:12:32.636354Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Company #288",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-01T08:20:00.275386Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+]
+},
+{
+"victim": "blackhillsroofing leaks",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-01T08:19:39.236218Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+]
+},
+{
+"victim": "Tarumã Distribuidora de Bebidas",
+"group": "space bears",
+"country": "",
+"sector": "",
+"date": "2026-12-01T07:18:42.996634Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+}
+]
+},
+{
+"victim": "Baya Data Breach",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-01T05:17:47.004934Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+]
+},
+{
+"victim": "Ningbo Gaofa",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-12-01T05:17:40.156324Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "Costco Wholesale Corporation",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-01T03:17:41.879183Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "ampex.com",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-01T01:17:38.328766Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "familydaycare.com",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-01T01:17:37.414855Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Instrumetrics Engineering Ltd 🇮🇱",
+"group": "bravox",
+"country": "",
+"sector": "",
+"date": "2026-12-01T01:17:30.927246Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+}
+]
+},
+{
+"victim": "Hirschler Fleischer",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-01T00:23:58.461539Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "https://www.afg.aero/",
+"group": "termite",
+"country": "",
+"sector": "",
+"date": "2026-11-30T23:22:37.554680Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/termite"
+}
+]
+},
+{
+"victim": "https://www.nationalfoodnw.com/",
+"group": "termite",
+"country": "",
+"sector": "",
+"date": "2026-11-30T23:22:36.646969Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/termite"
+}
+]
+},
+{
+"victim": "Burns White",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-11-30T23:22:14.206484Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "Whiting-Turner Contracting Company",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-11-30T22:32:04.922557Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+]
+},
+{
+"victim": "Aimbridge",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T22:17:25.387486Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Stagg Group",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-11-30T21:17:52.299600Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "American Center for Law and Justice",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-11-30T21:17:51.358748Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+]
+},
+{
+"victim": "ICO ASIAPCIFIC / ICO International Group",
+"group": "panzer",
+"country": "",
+"sector": "",
+"date": "2026-11-30T20:17:45.764539Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/panzer"
+}
+]
+},
+{
+"victim": "Accenture",
+"group": "black x",
+"country": "",
+"sector": "",
+"date": "2026-11-30T20:17:18.006460Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20x"
+}
+]
+},
+{
+"victim": "adorsys",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:23:31.764962Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "CD GROUP LTD",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:23:30.638047Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Convertech S.A.",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:23:29.616916Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Crue Universidades Españolas Information",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:23:28.442735Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "H... F...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:23:08.784551Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+]
+},
+{
+"victim": "Interior Specialists",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:22:58.214079Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "Dunn Solutions",
+"group": "aoqin leaks",
+"country": "",
+"sector": "",
+"date": "2026-11-30T19:22:56.951839Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+]
+},
+{
+"victim": "H****n",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-11-30T18:18:04.614453Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+]
+},
+{
+"victim": "amerifreightsystems.com",
+"group": "eraleign (apt73)",
+"country": "",
+"sector": "",
+"date": "2026-11-30T17:21:39.028367Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eraleign%20%28apt73%29"
+}
+]
+},
+{
+"victim": "The Marcus Bryant Law Firm APLC",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-11-30T16:21:50.424397Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+]
+},
+{
+"victim": "GIM Living Spaces",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-30T16:21:47.688473Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Zhangjiagang Yangtze Spinning Co., Ltd.",
+"group": "eclipse",
+"country": "",
+"sector": "",
+"date": "2026-11-30T16:21:23.545604Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+]
+},
+{
+"victim": "Terme di Tabiano",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-11-30T15:22:12.691591Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Uovo Art",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-11-30T15:22:11.766119Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "Slifko & Associates",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-11-30T15:22:10.796007Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+]
+},
+{
+"victim": "grupodapsa.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-11-30T14:22:09.002606Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+]
+},
+{
+"victim": "directenergy.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-11-30T14:22:08.061610Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+]
+},
+{
+"victim": "Serena",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-11-30T13:24:23.887473Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "Ziebart",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-11-30T13:24:22.942456Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+]
+},
+{
+"victim": "The Atlas Group",
+"group": "aurora",
+"country": "",
+"sector": "",
+"date": "2026-11-30T12:16:03.891982Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+]
+},
+{
+"victim": "Tozin International Co., Ltd. Data Breach",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-11-30T11:16:51.258600Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+]
+},
+{
+"victim": "private(negotiating)",
+"group": "black x",
+"country": "",
+"sector": "",
+"date": "2026-11-30T11:16:44.742920Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20x"
+}
+]
+},
+{
+"victim": "Universal Medical Products",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-11-30T10:17:48.281786Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+]
+},
+{
+"victim": "Porter Engigoneering",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T10:17:27.242785Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Walmart, Inc.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-11-30T07:16:24.193953Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+]
+},
+{
+"victim": "Servertize",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-11-30T06:20:15.296707Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+]
+},
+{
+"victim": "Sakurai Trading Co., Ltd.",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T02:17:36.006602Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Arrows Corporation Co., Ltd.",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T02:17:35.044121Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Foxconn",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-11-30T01:18:03.790750Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+]
+},
+{
+"victim": "NeedThese",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T01:17:38.639745Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Koba Kensetsu Co., Ltd.",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T01:17:37.755011Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "Myler & Szczypka",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-11-30T01:17:36.819456Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+]
+},
+{
+"victim": "High Rise Financial LLC",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-29T20:17:13.234176Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Digital Software & Solutions",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-29T20:17:12.260459Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Illinois Telephone",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-11-29T17:21:37.284251Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+]
+},
+{
+"victim": "Garcia Law, LLC",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-11-29T14:22:49.379857Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+]
+},
+{
+"victim": "Ghana Civil Aviation Authority",
+"group": "eclipse",
+"country": "",
+"sector": "",
+"date": "2026-11-29T14:22:23.651799Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+]
+},
+{
+"victim": "Foxxcon",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-11-29T13:19:10.616966Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
 }
 ]
 }
