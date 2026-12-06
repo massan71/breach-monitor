@@ -1,0 +1,2745 @@
+[
+{
+"victim": "Mount Sinai Health System",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-06T04:30:59.747528Z",
+"domain": "mountsinai.org",
+"description": "Status: Pending | Leak date: 2026-12-08 13:00 UTC\nMount Sinai Health System is a US academic medical system in New York (mountsinai.org, $12.8B+ revenue)\nWe hold ≈2,400,000 research and survey records across 141 medical research projects with patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment, and clinical trial data\nA sample is availa",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW91bnQgU2luYWkgSGVhbHRoIFN5c3RlbUBSZWR3aXJl"
+}
+]
+},
+{
+"victim": "Estes Express Lines",
+"group": "emperador",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-06T01:51:22.013132Z",
+"domain": "",
+"description": "The dataset contains a substantial amount of personal and operational information related to drivers, terminals, and shipping operations.\n\nThe records contain 50,000 entries of sensitive personal, contact, and operational information relating to drivers, customers, and shipping facilities.\n\nThe personal information includes driver names, personal email addresses, phone numbers, associated with dri",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXN0ZXMgRXhwcmVzcyBMaW5lc0BlbXBlcmFkb3I="
+}
+]
+},
+{
+"victim": "Mudajaya Group Berhad",
+"group": "lamashtu",
+"country": "Malaysia",
+"sector": "Manufacturing",
+"date": "2026-12-05T19:40:31.122171Z",
+"domain": "mudajaya.com",
+"description": "Mudajaya Group Berhad is a Malaysian company engaged in construction, infrastructure development, property development, power generation, and the manufacturing and trading of building materials, including cement and construction products.",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXVkYWpheWEgR3JvdXAgQmVyaGFkQGxhbWFzaHR1"
+}
+]
+},
+{
+"victim": "UNKNOWN - United States",
+"group": "vexy",
+"country": "United States",
+"sector": "",
+"date": "2026-12-05T16:56:20.135385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VU5LTk9XTiAtIFVuaXRlZCBTdGF0ZXNAVmV4eSBSYW5zb213YXJl"
+}
+]
+},
+{
+"victim": "Hunza Group",
+"group": "lamashtu",
+"country": "Pakistan",
+"sector": "Other",
+"date": "2026-12-05T16:36:21.235965Z",
+"domain": "hunzagroup.com",
+"description": "With more than four and a half decades of experience across a diverse suite of residential and commercial properties under its belt, Hunza Group is trusted by homeowners in the region for its high-quality homes and service excellence. Our outstanding",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SHVuemEgR3JvdXBAbGFtYXNodHU="
+}
+]
+},
+{
+"victim": "iDocket",
+"group": "wallstreet",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-05T15:29:09.255987Z",
+"domain": "",
+"description": "iDocket.com is a platform for local-government and public-record services. Depending on the participating county and subscription, people can search court cases and calendars, access property-record indexes and documents",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aURvY2tldEBXYWxsc3RyZWV0"
+}
+]
+},
+{
+"victim": "Enteracloud",
+"group": "qilin",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-05T14:17:56.579984Z",
+"domain": "enteracloud.com",
+"description": "",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RW50ZXJhY2xvdWRAcWlsaW4="
+}
+]
+},
+{
+"victim": "Leware Construction Company of Florida",
+"group": "akira",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-05T12:27:13.450141Z",
+"domain": "",
+"description": "Leware Construction Company is a Florida bridge contractor specializing in major bridge constr\nuction: intermediate bridges, prestressed piling, prestressed beams, pile driving, sheet pilin\ng installation, heavy civil bridge work, marine construction, repair/rehabilitation, and deck \noverlays.\n\nHere is the access to 30gb of corporate data. Employee personal information (DLs, SSNs), contr\nacts and",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGV3YXJlIENvbnN0cnVjdGlvbiBDb21wYW55IG9mIEZsb3JpZGFAYWtpcmE="
+}
+]
+},
+{
+"victim": "bloomapp.com",
+"group": "kotik",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-05T12:22:04.950683Z",
+"domain": "bloomapp.com",
+"description": "Status: Active | Publication date: 2026-12-06",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ymxvb21hcHAuY29tQEtvdGlr"
+}
+]
+},
+{
+"victim": "ZYCA (Zamsky Yao Chartered Accountants)",
+"group": "qilin",
+"country": "Australia",
+"sector": "Professional Services",
+"date": "2026-12-05T12:14:15.286524Z",
+"domain": "zyca.com.au",
+"description": "",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WllDQSAoWmFtc2t5IFlhbyBDaGFydGVyZWQgQWNjb3VudGFudHMpQHFpbGlu"
+}
+]
+},
+{
+"victim": "NCM Engineering",
+"group": "qilin",
+"country": "United Kingdom",
+"sector": "Manufacturing",
+"date": "2026-12-05T12:13:38.864956Z",
+"domain": "ncmcivil.com",
+"description": "",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TkNNIEVuZ2luZWVyaW5nQHFpbGlu"
+}
+]
+},
+{
+"victim": "Turkish Airlines Business Class Services",
+"group": "soulgroup",
+"country": "Turkey",
+"sector": "Transportation",
+"date": "2026-12-05T04:27:08.151868Z",
+"domain": "",
+"description": "This company has more than 40 years of experience operating and maintaining fixed-wing and rotary-wing aircraft. Its services are aircraft management (AOC), aircraft maintenance, charter services and hangar services. Sector: Business (general) aviation. Location: Turkey. Revenue: $9.8 million. Employees: 183. Deadline: 2026-12-06 04:25 UTC.",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA="
+}
+]
+},
+{
+"victim": "specialty-hospital.com",
+"group": "scarlettgroup",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-05T04:26:11.773100Z",
+"domain": "specialty-hospital.com",
+"description": "The Specialty Hospital is a private teaching hospital in Amman, Jordan, established in 1993, offering advanced medical care and specialized surgical services to local and international patients.",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3BlY2lhbHR5LWhvc3BpdGFsLmNvbUBTY2FybGV0dGdyb3Vw"
+}
+]
+},
+{
+"victim": "Ochsner Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-05T04:25:21.503072Z",
+"domain": "ochsner.org",
+"description": "Status: Pending | Leak date: 2026-12-07 03:09 UTC\nOchsner Health is a US nonprofit health system and the largest healthcare provider in Louisiana (ochsner.org, $8.4B revenue)\nWe hold ≈95,000 patient records with names, DOBs, home addresses, mobile numbers and email addresses, ≈84,000 care-program enrollment records linking patients to treatment programs, including hypertension and diabetes clinica",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ=="
+}
+]
+},
+{
+"victim": "Graphic Packaging International",
+"group": "takahashi",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-05T03:43:27.351497Z",
+"domain": "graphicpkg.com",
+"description": "31,745 employees · 25,559 SSNs · 25,636 DOB · 24,965 next-of-kin · 23,413 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk="
+}
+]
+},
+{
+"victim": "Certificate Retrieval System | Nexent Innovations",
+"group": "spirals",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-05T01:36:09.351926Z",
+"domain": "certificateretrievalsystem.com",
+"description": "https://www.crscerts.com\nCertificate Retrieval System Software for Calibration & Compliance",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz"
+}
+]
+},
+{
+"victim": "L... G...",
+"group": "silentransomgroup",
+"country": "",
+"sector": "",
+"date": "2026-12-04T21:30:22.858791Z",
+"domain": "",
+"description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw"
+}
+]
+},
+{
+"victim": "Consolidated Electrical Distributors",
+"group": "takahashi",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T20:25:47.979303Z",
+"domain": "",
+"description": "37,966 employees · 36,315 SSNs · 36,231 DOB · 32,505 salary records · sample public | Publication deadline: 2026-12-20T23:59:59Z",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29uc29saWRhdGVkIEVsZWN0cmljYWwgRGlzdHJpYnV0b3JzQHRha2FoYXNoaQ=="
+}
+]
+},
+{
+"victim": "dubapp.com",
+"group": "kotik",
+"country": "Ireland",
+"sector": "Technology",
+"date": "2026-12-04T19:52:16.492030Z",
+"domain": "dubapp.com",
+"description": "Status: Active | Publication date: 2026-12-05",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZHViYXBwLmNvbUBLb3Rpaw=="
+}
+]
+},
+{
+"victim": "Jasper County Remc",
+"group": "play",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-04T19:51:52.230515Z",
+"domain": "jasperremc.com",
+"description": "USA",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk="
+}
+]
+},
+{
+"victim": "Bauer Engineering India Private",
+"group": "global secret",
+"country": "India",
+"sector": "Manufacturing",
+"date": "2026-12-04T19:22:47.194544Z",
+"domain": "bauer-india.com",
+"description": "Country: Millenium Plaza Tower B 403,404 Gurgaon, India |\nWebsite: www.bauer-india.com |\nRevenue: $17.9 Million |\nIndustry: Civil Engineering Construction |\nEmployees: 201-500 | \nProperties: 704 GB (743,349 Files, 174,786 Folders)",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmF1ZXIgRW5naW5lZXJpbmcgSW5kaWEgUHJpdmF0ZUBHbG9iYWwgU2VjcmV0IEdyb3Vw"
+}
+]
+},
+{
+"victim": "Company #356",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:09:21.612448Z",
+"domain": "",
+"description": "consumer goods (household and personal care brands) · London, United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU2QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #355",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:08:44.343639Z",
+"domain": "",
+"description": "credit bureau and data analytics · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #354",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:08:07.550283Z",
+"domain": "",
+"description": "plumbing heating and infrastructure distribution · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU0QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #353",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:07:30.705769Z",
+"domain": "",
+"description": "home improvement retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUzQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #352",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:06:53.819579Z",
+"domain": "",
+"description": "online cycling retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUyQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #351",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:06:16.861574Z",
+"domain": "",
+"description": "building and trade supplies retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUxQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #350",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:05:39.601382Z",
+"domain": "",
+"description": "trade home improvement retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUwQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #349",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:05:00.954477Z",
+"domain": "",
+"description": "off-price fashion retail · United Kingdom and Europe | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ5QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #348",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:04:14.145697Z",
+"domain": "",
+"description": "outdoor clothing and equipment retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ4QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #347",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:03:38.318701Z",
+"domain": "",
+"description": "fragrance retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ3QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #345",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:02:24.741076Z",
+"domain": "",
+"description": "banking · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ1QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #344",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:01:48.560035Z",
+"domain": "",
+"description": "online sports retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ0QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #343",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T19:01:12.276824Z",
+"domain": "",
+"description": "premium fashion retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQzQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #342",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-04T19:00:35.908829Z",
+"domain": "",
+"description": "value fashion retail · Ireland and United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQyQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #341",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:59:58.431250Z",
+"domain": "",
+"description": "pet care retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQxQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #340",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:59:22.163702Z",
+"domain": "",
+"description": "used vehicle retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQwQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #339",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:58:45.842467Z",
+"domain": "",
+"description": "builders merchant retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM5QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #338",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:58:09.883417Z",
+"domain": "",
+"description": "outdoor apparel and equipment retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM4QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #337",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:57:33.641808Z",
+"domain": "",
+"description": "fashion and food retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM3QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #336",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:56:54.806549Z",
+"domain": "",
+"description": "home improvement retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM2QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #335",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:56:18.576563Z",
+"domain": "",
+"description": "clothing and homeware retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM1QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #334",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:55:42.433022Z",
+"domain": "",
+"description": "sports fashion retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM0QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #333",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:55:06.330725Z",
+"domain": "",
+"description": "florist and gift delivery · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMzQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #332",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:54:29.288323Z",
+"domain": "",
+"description": "global banking · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMyQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #331",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:53:38.507346Z",
+"domain": "",
+"description": "craft retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMxQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #330",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:53:00.191969Z",
+"domain": "",
+"description": "online classifieds marketplace · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMwQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #329",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:52:23.702611Z",
+"domain": "",
+"description": "luxury jewelry retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI5QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #328",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:51:47.237635Z",
+"domain": "",
+"description": "outdoor equipment retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI4QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #327",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:51:10.269647Z",
+"domain": "",
+"description": "casual apparel retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI3QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #326",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:50:33.540823Z",
+"domain": "",
+"description": "electronics distribution · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI2QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #325",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:49:57.171566Z",
+"domain": "",
+"description": "online home and furniture retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI1QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #324",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:49:20.817137Z",
+"domain": "",
+"description": "scientific and intellectual property analytics · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI0QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #323",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:48:43.786516Z",
+"domain": "",
+"description": "online fashion retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIzQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #322",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:47:47.189376Z",
+"domain": "",
+"description": "clothing retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIyQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #321",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:47:10.060545Z",
+"domain": "",
+"description": "outdoor apparel and equipment retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIxQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #320",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:46:33.328442Z",
+"domain": "",
+"description": "global banking · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzIwQE4wbg=="
+}
+]
+},
+{
+"victim": "Company #319",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:45:56.650407Z",
+"domain": "",
+"description": "home improvement retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE5QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #318",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:45:19.963715Z",
+"domain": "",
+"description": "engineering and design consultancy · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE4QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #316",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:44:04.324267Z",
+"domain": "",
+"description": "outdoor clothing · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE2QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #315",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:43:22.911006Z",
+"domain": "",
+"description": "clothing retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE1QE4wbg=="
+}
+]
+},
+{
+"victim": "Company #314",
+"group": "n0n",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T18:42:46.188399Z",
+"domain": "",
+"description": "hardware and homeware retail · United Kingdom | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzE0QE4wbg=="
+}
+]
+},
+{
+"victim": "Mooney S.P.A. - MyMooney",
+"group": "h4x0r laab",
+"country": "Italy",
+"sector": "Other",
+"date": "2026-12-04T18:34:43.157762Z",
+"domain": "mymooney.it",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | Domains: mymooney.it, pew-secure-dev.mobilesoftapps.it | MOONEY + PEW — PII INVENTORY & NUMBERS Date of extraction: 2026-07-10 Source: MOONEY_PEW_DATA_BREACH_MASTER_2026-07-10.md Classification: CONFIDENTIAL — authorized internal use only ONE-LINE SUMMARY Complete identity kit for ~100,000+ people (80,484 CFs + 37,241",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9vbmV5IFMuUC5BLiAtIE15TW9vbmV5QGg0eDByIExBYUI="
+}
+]
+},
+{
+"victim": "MUFON",
+"group": "h4x0r laab",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-04T18:34:22.195125Z",
+"domain": "mufon.com",
+"description": "Status: Exposed | What is in hand (quantified exposure) # Asset Quantity Notes 1 Case reports (table f1 ) 149,184 2000-07-27 → 2026-10-31; 119,129 with submitter IP 2 CMS accounts (table users ) 3,969 2,713 active + 1,256 \"deleted\" but retained in dump 3 — accounts with plaintext password 3,969 (100%) password column populated for every account 4 — accounts with MD5 hash / old password / stored co",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TVVGT05AaDR4MHIgTEFhQg=="
+}
+]
+},
+{
+"victim": "Burgess Yachts",
+"group": "h4x0r laab",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T18:34:01.253488Z",
+"domain": "burgessyachts.com",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:31 +0100 | 2. Data Inventory — What We Have 2.1 People / PII (Most Regulated Data) Dataset Field Populated Notes Contact Email 53,136 (55.2%) — 52,559 distinct Direct Addresses Contact MobilePhone 36,910 (38.4%) — 36,078 distinct Personal Cell Phones Contact MailingStreet 57,834 (60.1%) — 52,747 distinct Postal Addresses Contact",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnVyZ2VzcyBZYWNodHNAaDR4MHIgTEFhQg=="
+}
+]
+},
+{
+"victim": "Pantaenius Yacht Insurance",
+"group": "h4x0r laab",
+"country": "Germany",
+"sector": "Financial Services",
+"date": "2026-12-04T18:33:40.108289Z",
+"domain": "pantaenius.com",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:32 +0100 | NUMBERS (actually exfiltrated data) Category Quantity Detail Complete PII records ~693,463 62,709 (pref. 213/200) + 630,754 (extended breach) — name, email, address, DOB, phone, client_no, key_staat WebQueue records 222,218 Pre-submission draft questions: PII + vessel data (MMSI, hull) + premiums/cover → of which emai",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFudGFlbml1cyBZYWNodCBJbnN1cmFuY2VAaDR4MHIgTEFhQg=="
+}
+]
+},
+{
+"victim": "Marinescence",
+"group": "h4x0r laab",
+"country": "France",
+"sector": "Other",
+"date": "2026-12-04T18:33:19.056907Z",
+"domain": "marinescence.com",
+"description": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | WHAT WE HAVE IN HAND (verified inventory) 3.3 Document Categories (matching filenames, overlapping) Category No. CV / Resume 109 References / Letters 39 Diplomas / Certificates 21 Passport 20 Medical Certificate / ENG1 / Fitness 11 STCW / GMDSS / SID / Security 15 Visa 4 Seaman's Book / Booklet 2 Other / Images / Unnamed 114 Merge HIGH-Sensitivi",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFyaW5lc2NlbmNlQGg0eDByIExBYUI="
+}
+]
+},
+{
+"victim": "SUPERYACHTSCREW",
+"group": "h4x0r laab",
+"country": "British Indian Ocean Territory",
+"sector": "Hospitality",
+"date": "2026-12-04T18:32:58.124129Z",
+"domain": "superyachtcrew.io",
+"description": "Status: Exposed | Deadline: 2026-11-27 21:46 +0100 | What is exposed (data inventory) Class Volume Sensitivity Notes Candidates (identity) 41 records High (GDPR art. 4, 9) name, email, position, nationality, city, geolocation (IP-derived), status, check-in Candidate direct emails 36 High Personal Gmail/Yahoo/Live + third-party recruiters (e.g., Fraser Yachts, MarineMax) Total unique emails (all da",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U1VQRVJZQUNIVFNDUkVXQGg0eDByIExBYUI="
+}
+]
+},
+{
+"victim": "Schmidt and Schmidt",
+"group": "h4x0r laab",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-04T18:32:36.958223Z",
+"domain": "schmidt-and-schmidt.com",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-03 18:33 +0100 | Exfiltrated Data Inventory Total: 182,356 records (~172 MB). DocType Record Content Really populated sensitive fields Employee 55 Employee Profile 55 Dates of Birth · 55 Nationalities · 55 Gender · 28 Job Titles · 34 Hierarchy ( reports_to ) · 32 Company Emails · 23 Personal Emails · 30 Phone Numbers · 24 Mobile Phone",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2NobWlkdCBhbmQgU2NobWlkdEBoNHgwciBMQWFC"
+}
+]
+},
+{
+"victim": "IYC",
+"group": "h4x0r laab",
+"country": "",
+"sector": "",
+"date": "2026-12-04T18:32:15.969632Z",
+"domain": "iyc.com",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-01 21:50 +0100 | Complete AWS S3 Bucket 120GB of data containing passports, medical certification, CVs and much more Database records/tabular PII (sum of main datasets) ~300,000 rows (44,377+27,558+13,267+2,262+17,527+13,938+23,000 = 141,929 legacy · 31,079+31,079+69,585+2,017+22,789+876 = 157,425 R2 · +1,000 email backup) Unique emai",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVlDQGg0eDByIExBYUI="
+}
+]
+},
+{
+"victim": "FRASERYACHTS",
+"group": "h4x0r laab",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T18:31:54.945309Z",
+"domain": "fraseryachts.com",
+"description": "Status: Not yet exposed - company contacted | Deadline: 2026-12-04 10:07 +0100 | TOTAL BREACH — FREISERYACHTS (CONSOLIDATED REGISTER) Document date: 2026-12-01 · Session 24 (extension) · Standard: complete UNMASKED values (MASTER rule 11 — domain/IP only aliased in anonymized deliverables) This file consolidates ALL breach-materialized data from the engagement. Each entry states: technical source,",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RlJBU0VSWUFDSFRTQGg0eDByIExBYUI="
+}
+]
+},
+{
+"victim": "DentalRay",
+"group": "everest",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-04T17:42:03.262216Z",
+"domain": "",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVudGFsUmF5QGV2ZXJlc3Q="
+}
+]
+},
+{
+"victim": "marinercapital.com",
+"group": "scarlettgroup",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-04T17:33:06.986933Z",
+"domain": "marinercapital.com",
+"description": "Mariner Investment Group is a global investment firm that manages hedge funds, fixed-income securities, and alternative investments for institutional clients.",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWFyaW5lcmNhcGl0YWwuY29tQFNjYXJsZXR0Z3JvdXA="
+}
+]
+},
+{
+"victim": "Infor",
+"group": "everest",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-04T16:37:57.166897Z",
+"domain": "",
+"description": "[AI generated] Infor is an American enterprise software company headquartered in New York City, United States. It develops and sells industry-specific cloud-based ERP (Enterprise Resource Planning) software and business applications, serving sectors such as manufacturing, healthcare, retail, hospitality, and distribution. The company operates globally and is a subsidiary of Koch Industries, focusi",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW5mb3JAZXZlcmVzdA=="
+}
+]
+},
+{
+"victim": "Fly Timber Company",
+"group": "doommageddon",
+"country": "",
+"sector": "Manufacturing",
+"date": "2026-12-04T14:22:02.114099Z",
+"domain": "",
+"description": "Status: upcoming | Deadline: 2026-12-14T00:00:00Z",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rmx5IFRpbWJlciBDb21wYW55QERvb21tYWdlZGRvbg=="
+}
+]
+},
+{
+"victim": "Makro Supermayorista S.A.S.",
+"group": "qilin",
+"country": "Colombia",
+"sector": "",
+"date": "2026-12-04T14:16:16Z",
+"domain": "makro.com.co",
+"description": "Business Services",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "INNER-TITE",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T14:16:15Z",
+"domain": "inner-tite-omco.com",
+"description": "Industrial Machinery & Equipment",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Toyota",
+"group": "everest",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-04T14:15:51Z",
+"domain": "toyota.com",
+"description": "3 posts - 1h",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "T2MC Group - 26GB",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:52:51Z",
+"domain": "groupet2mc.fr",
+"description": "Groupe T2MC, a French industrial cleaning and hospitality company, reportedly had a leaked HR data JSON file containing identity, contact details, social security number, contract details, schedules and residence permits, as well as 26 GB (82,000 PDF/JPG files) of documents such as identity cards, bank details, proof of address, and health insurance cards.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "ZEYI - 72K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:52:20Z",
+"domain": "zeyi.co",
+"description": "Zeyi, a French mobile app that allows associating up to 4 phone numbers with the same smartphone, reportedly saw data leaked from its API in JSON format, including phone numbers, emails, countries, credit balances, passwords hashed in bcrypt, SIP identifiers, and other account fields.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "FrenchInnov - 1.6K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:50:58Z",
+"domain": "frenchinnov.fr",
+"description": "FrenchInnov, a French publisher of software that centralizes restaurant management (checkout, stock, scheduling, loyalty, delivery platforms), reportedly leaked two JSON files, note.json (883 KB) and pro_id.json (1,067 KB), containing the profiles of its restaurant clients with names, addresses, phone numbers, emails, SIREN/SIRET/TVA identifiers, and commercial information, as well as, above all,",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "UFeed - 27K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:50:32Z",
+"domain": "ufeed-ai.com",
+"description": "USeed, a French provider of high-performance seedboxes offering servers with Plex, Jellyfin, cloud storage, and VPN included, reportedly saw a leaked 7.2 MB JSONL file containing client data, including last name, last name, email, address, country, phone number, and order ID.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Journaux.fr - 270K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:50:03Z",
+"domain": "journaux.fr",
+"description": ", the main French online site for newspapers and magazines (by issue or subscription, in print or digital versions), reportedly saw a leaked 184 KB JSONL file containing customer order data, including title, last name, first name, delivery and billing addresses (company, building, add-on, postal code, city, country), VAT number, and order ID.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Carte De Pêche",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:49:05Z",
+"domain": "cartedepeche.fr",
+"description": "CarteDePêche, the official French site for selling freshwater fishing licenses and membership in AAPPMA (approved associations for fishing and aquatic environment protection), reportedly leaked two JSON files, depositaires.json (6.8 MB) and adherents.json (270 KB), the first listing the custodians (AAPPMA and resellers like Decathlon) with the name of the person responsible, email, phone, address,",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "l’Association des maires de France - 114K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:48:32Z",
+"domain": "amf.asso.fr",
+"description": "AMF (Association of Mayors of France), which represents and defends the interests of mayors and presidents of intercommunalities, reportedly leaked via SQL injection four JSONL files: m65_abonnes.jsonl (about 35.8 MB) listing subscribers with last name, first name, email, position, structure (town halls, intercommunalities, prefectures, ministries, Senate, DGFiP) and subscription dates; v_user.jso",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "BumFot - 1.3K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:47:19Z",
+"domain": "bumfot.fr",
+"description": "BumFot (bumfot.fr), a web application designed with AI that allows sharing photos and videos via QR codes or private links in collaborative albums, without an account or app for guests, reportedly saw a 481 KB JSON file leaked, containing its users' data with unique identifier (UUID), name, email, phone number, role, country, registration and last login dates, and account status.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Veepee - 378K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:46:51Z",
+"domain": "veepee.fr",
+"description": "Veepee, a French online commerce platform specializing in private sales and promotional offers from major brands, reportedly saw a 328 KB JSONL file containing customer data leaked, including username, last name, first name, address, postal code, city, country, date of birth, member since, email, order date, order number, amount to pay, VAT.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Greffe du Tribunal des Activités Économiques de Paris",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:46:08Z",
+"domain": "greffe-tae-paris.fr",
+"description": "The Registry of the Paris Economic Activities Tribunal (greffe-tae-paris.fr), the official registry website used by companies, merchants, and professionals for their legal and administrative procedures, reportedly leaked four files: users.csv (65 KB) listing accounts of judges, clerks, prosecutors, and DGFiP agents with last name, first name, email, API login identifier, account status, group, and",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Zenfirst - 4.4K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:45:40Z",
+"domain": "zenfirst.fr",
+"description": "Zenfirst, a management software for businesses and freelancers allowing tracking of invoices and cash flow, reportedly saw three JSON files leaked: users.json (1.8 MB) listing users with first name, last name, email, company, subscription plan and Stripe identifiers (clients, subscriptions), leads.json (95 KB) containing prospects with first name, first name, email, phone number and creation dates",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "GeoNat’ÎdF - 3.4K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:45:15Z",
+"domain": "arb-idf.fr",
+"description": "GeoNat'îdF, the regional naturalist data platform of Île-de-France supported by the ARB îdF and the regional relay of SINP (national information system on the inventory of natural heritage), reportedly saw a 614 KB JSON file containing the data of its user accounts, including username, email, last name, first name, username, and account status leaked.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Pharmaland - 6.8K",
+"group": "alduin",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-04T13:44:40Z",
+"domain": "pharmaland-group.com",
+"description": "Pharmaland, an IT solution dedicated to community pharmacies (sales, inventory, purchasing, billing, patient management), reportedly saw two JSONL files leaked: users.jsonl (331 KB) listing users with name, email, country, pharmacy city, and creation date (accounts mainly dating from 2019), and pharmacies.jsonl (3.7 MB) containing pharmacy records with contact details, address, FINESS and SIRET nu",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Reserver.fr - 34K (BACKUP)",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:44:11Z",
+"domain": "reserver.fr",
+"description": ", a travel agency specializing in plane ticket reservations and tailor-made travel, reportedly saw a partial 288 MB SQL database leaked, originating from a 2024 MySQL backup and WordPress source code made available in a directory listing, the sample table being that of site comments with name, email, IP address, date, message content, and user-agent, which contains both requests from re",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Cours Thalès - 40K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:43:41Z",
+"domain": "cours-thales.fr",
+"description": "Cours Thalès, an organization providing academic support and preparation for higher education created in 2007, reportedly saw a leak of a 13.6 MB JSONL file containing billing data, including invoice number and date, name, postal address and client reference of the payer (usually a parent), name of the enrolled student, amount, payment method and status.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "VD2E - 86K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:42:40Z",
+"domain": "vd2e.fr",
+"description": "VD2E (Vos Démarches Eco Energy) is a French company specializing in the management of administrative procedures related to renewable energy and energy-efficiency renovations, reportedly leaked a 32,428 KB JSONL file containing customer data, including identifier, name, postal address, postal code, city, and country, phone, email, prospect code, payment method, outstanding balance.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Climb Up - 151K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:42:09Z",
+"domain": "climb-up.fr",
+"description": "Climb Up, the leading French network of indoor climbing gyms, reportedly leaked a 93,530 KB JSONL file containing customer data, including identifier, name, postal address, postal code, city, and country, date of birth, age, phones, email, structure, online accounts, relations, cards, created_at, updated_at, last_activity, created_via_online.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "PortaleCo - 103K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:41:43Z",
+"domain": "portaleco.fr",
+"description": "PortaleCo, a French online sales site for outdoor equipment (motorized aluminum gates, pergolas, fences), reportedly leaked a 14.3 MB JSONL file containing customer data, including identifier, name, postal address, postal code, city, and country.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "ACF Assurances - 23K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:35:48Z",
+"domain": "acf-assurances.com",
+"description": "ACF Assurances, a French insurance brokerage firm that supports individuals and professionals in finding suitable contracts, reportedly saw a leaked 6.8 MB JSONL file containing data of policyholders and prospects, including identifier, contact number, full name, email, mobile, date of birth, creation and modification dates, address, postal code, and city.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "HelloDepann - 4.6K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:34:54Z",
+"domain": "hellodepann.com",
+"description": "HelloDepann, a French platform connecting individuals and craftsmen for home repair interventions, reportedly leaked two JSON files: clients.json (2 MB) listing clients with ID, first name, last name, company, SIRET, address, email, phone, status, postal code, city, and dates of creation/modification, and interventions.json (12 MB) containing details of interventions (location, description, status",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "L’Association française des intermédiaires en bancassurance - 3.8K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:34:10Z",
+"domain": "afib-bancassurance.fr",
+"description": "AFIB, a French professional association that represents, supports, and defends the interests of credit brokers, insurance brokers, and banking intermediaries, reportedly saw a 1.2 MB JSONL file containing member data leaked, including identifier, UID, name, address, email, phone number, security name, SIRET, ORIAS number, company name, date of creation, and date of verification.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "La Rez - 3K",
+"group": "alduin",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-04T13:33:36Z",
+"domain": "larez.co.za",
+"description": "La Rez, a student residence located in Vandœuvre-lès-Nancy, reportedly leaked two JSONL files: bank_data.jsonl (888 KB) containing bank details of tenants or their guarantors (holder's name, first name, address, postal code, city, bank name, BIC and IBAN), and info_data.jsonl (867 KB) listing personal information of residents (title, last name, first name, date and place of birth, email, phone, ad",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Grand Est Automobiles - 2.5K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:31:23Z",
+"domain": "grand-est-automobiles.fr",
+"description": "Grand Est Automobiles, a car dealership group based in Grand Est (mainly in Alsace), reportedly saw two JSONL files leaked: users.jsonl (2 MB) containing customer data with ID, dealership, associated seller, last name, first name, email, phone number, company, address, postal code, city, registration and expiration dates, as well as related vehicles (license plate, make, model, year, purchase date",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "FIC Expertise - 2.5K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:30:52Z",
+"domain": "fic-expertise.fr",
+"description": "FIC Expertise, a French accounting firm, audit, and consulting firm specializing in supporting education and teaching stakeholders, reportedly saw a 1.5 MB JSONL file leaked containing contact and client data, including username, last name, first name, position, phone, mobile, email, company, reporting office, contact status, signatory status, notes, and creation/modification dates",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Laboratoire pour la Santé Animale LAPSA - 80K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:30:18Z",
+"domain": "lapsa-lab.fr",
+"description": "LAPSA, a company specializing in animal health and nutrition, reportedly had a leaked 57,262 KB JSONL file containing customer data, including firstname and last name, email address, phone number, booking IDs, booking date and time, booking status, commercial information (promotional codes, discounts, shipping costs, VAT, and total amounts), details of ordered products (product names, EAN codes, w",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "StoragePal - 1.9K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:29:39Z",
+"domain": "storagepal.fr",
+"description": "StoragePal, a company specializing in storage and self-storage solutions in Paris, reportedly had a leaked 1,055 KB JSONL file containing customers data, including first name and last name, email address, phone number, customer ID, identity ID, residential address, registration date, financial information (monthly payment amount, outstanding balance, last payment date, and next billing date), paym",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Ligue Nationale de Basket - 40K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:28:59Z",
+"domain": "lnb.fr",
+"description": "LNB, the organization responsible for the organization, development, and promotion of professional men’s basketball in France, reportedly had a leaked 14,367 KB JSONL file containing customers data, including first name and last name, email address, phone number, customer ID, identity ID, country code, user type, subscription status, age, date of birth, gender, tenant ID, registration date, and la",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "COM Network (Région Sud) - 488K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:28:10Z",
+"domain": "com-network.fr",
+"description": "COM Network, intended for high school students and teachers equipped with tablets within the digital system, reportedly had a leaked 227,731 KB JSONL file containing customers data, including first name, last name, email address, phone number, customer ID, identity ID, country code, user type, subscription status, age, date of birth, gender, tenant ID, registration date, last updated date, school/",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Toyota FR | B2B DATA - 15K",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-04T13:27:34Z",
+"domain": "toyota.fr",
+"description": "Toyota, Japanese car manufacturer. It allows individuals and professionals to discover new and used vehicles, reportedly had a leaked 19,167 KB JSONL file containing customers data, including first name, last name, email address, phone number, customer ID, user ID, supplier ID, country code, user type, customer group, agency ID, company name, residential/business address, postal code, city, order",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Crystal Claire Cosmetics",
+"group": "securotrop",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-04T13:16:39Z",
+"domain": "crystalclaire.com",
+"description": "If the company does not contact us before 15/12/2026 the data will be published.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "am*****s.com",
+"group": "everstake",
+"country": "",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T12:35:58.658159Z",
+"domain": "",
+"description": "Medical",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YW0qKioqKnMuY29tQGV2ZXJzdGFrZQ=="
+}
+]
+},
+{
+"victim": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company",
+"group": "everest",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-04T12:35:20.545513Z",
+"domain": "",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHVibGljYXRpb24gSGFzIEJlZ3VuOiAxLjUgTWlsbGlvbiBGaWxlcyBGcm9tIGEgTGFyZ2UgVVMgSW5zdXJhbmNlIENvbXBhbnlAZXZlcmVzdA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Toyota",
+"group": "everest",
+"country": "Japan",
+"sector": "Manufacturing",
+"date": "2026-12-04T12:34:42.928450Z",
+"domain": "",
+"description": "[AI generated] Toyota Motor Corporation is a Japanese multinational automotive manufacturer headquartered in Toyota City, Aichi, Japan. It designs, manufactures, and sells passenger cars, trucks, buses, and related parts, and is a leader in hybrid and fuel-cell vehicle technology. Operating globally with manufacturing plants and sales networks across North America, Europe, and Asia, it is one of t",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VG95b3RhQGV2ZXJlc3Q="
+}
+]
+},
+{
+"victim": "Banco de San Juan",
+"group": "thegentlemen",
+"country": "Argentina",
+"sector": "Financial Services",
+"date": "2026-12-04T09:48:31Z",
+"domain": "bancosanjuan.com",
+"description": "Banco de San Juan S.A. (CUIT 30-50000944-2, founded 1943, privatized in 1996) is a regional Argentine commercial bank headquartered in San Juan and controlled by the Eskenazi family's Grupo Petersen with 70.14%, while the provincial government holds 16.78%. It serves as the exclusive financial agent and \"caja obligada\" of San Juan province, handling tax collection, provincial trea",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFuY28gZGUgU2FuIEp1YW5AdGhlZ2VudGxlbWVu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Jure Law Firm",
+"group": "thegentlemen",
+"country": "Greece",
+"sector": "Professional Services",
+"date": "2026-12-04T09:48:30Z",
+"domain": "jure.gr",
+"description": "5TB Jure Law Firm (\"Mourgelas – Dimitropoulos – Konstantelias\") is a Greek law firm founded in 1980 and headquartered in central Athens, with 120+ in-house lawyers, 70+ administrative staff and an exclusive network of 140 external collaborating lawyers across Greece. It is best known for banking, finance and capital markets work, serving all four Greek systemic banks, plus portfolio manage",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SnVyZSBMYXcgRmlybUB0aGVnZW50bGVtZW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "MailMak",
+"group": "thegentlemen",
+"country": "Turkey",
+"sector": "Technology",
+"date": "2026-12-04T09:48:28Z",
+"domain": "mailmak.com",
+"description": "MailMak – Portoservice A/S (CVR 27098053, founded 3 April 2003) is a small Danish company in Pandrup, North Jutland, providing subscription and CRM software plus postal and distribution services to media houses, NGOs, membership organisations, customer clubs and webshops. Its core product is the AMS subscription system, one of Denmark's leading platforms of its kind, managing over 530,",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFpbE1ha0B0aGVnZW50bGVtZW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "The Best 3C",
+"group": "thegentlemen",
+"country": "Portugal",
+"sector": "",
+"date": "2026-12-04T09:00:31Z",
+"domain": "thebest3c.pt",
+"description": "The Best 3C, Unipessoal Lda (NIF 514252910, registered 19 January 2017, formerly \"Proporção Mágica\") is the Portuguese company behind the croissant chain \"O Melhor Croissant da Rua\", founded by André Cidade in Sesimbra in 2014–2016. It is a small company (51–100 employees, €40,000 capital, turnover in the €2–10M range and rising) headquartered now in Seixal's industrial zone, with a b",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIEJlc3QgM0NAdGhlZ2VudGxlbWVu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Jacobi Group",
+"group": "thegentlemen",
+"country": "Sweden",
+"sector": "Manufacturing",
+"date": "2026-12-04T09:00:30Z",
+"domain": "jacobi.net",
+"description": "Jacobi Group (Jacobi Carbons AB, Kalmar, Sweden, founded 1916) is the world's largest manufacturer of coconut-shell activated carbon and one of the top three producers globally, wholly owned by Japan's Osaka Gas Chemicals since 2014. It runs 20 manufacturing and processing sites, two European reactivation plants, 15 sales offices and serves customers in over 100 countries with carbons,",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SmFjb2JpIEdyb3VwQHRoZWdlbnRsZW1lbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Bazaarvoice, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T04:19:59Z",
+"domain": "bazaarvoice.com",
+"description": "consumer review and analytics software · United States",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "lafuente.es",
+"group": "m3rx",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-04T03:16:37Z",
+"domain": "lafuente.es",
+"description": "Lafuente is a Spanish wine and spirits merchant established in 1951 in Málaga and run by three generations of the Lafuente family. The company retails premium national and imported wines, sparkling wines, distillates and gourmet products through shops and an online store. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "4technology.net",
+"group": "m3rx",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-04T03:16:36Z",
+"domain": "4technology.net",
+"description": "+64 3 377 1170 , 4Technology Ltd is a manufacturing execution and traceability software vendor founded in 1999 and based in Christchurch, New Zealand. Its platform covers connected factories, connected supply chains, product management, traceability and batch tracking for discrete and process manufacturers. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "sunvalleycyprus.com",
+"group": "m3rx",
+"country": "Cyprus",
+"sector": "",
+"date": "2026-12-04T03:16:35Z",
+"domain": "sunvalleycyprus.com",
+"description": "Sun Valley Cyprus is a property developer and resort management company based in Kyrenia, Northern Cyprus, building the Sun Valley resort and residence community in Esentepe. The company covers master planning, construction and facility management of villas and apartments. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "cantorrandell.com",
+"group": "m3rx",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-04T03:16:35Z",
+"domain": "cantorrandell.com",
+"description": "+34 971 53 05 07 , Can Torrandell is a family hardware and household-goods retailer in Pollença, Mallorca, trading for more than 75 years and operating the OPTIMUS ferreteria and home stores. The business covers tools, kitchenware, garden, pool and DIY products through physical shops and an online catalogue. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "sunways.com",
+"group": "m3rx",
+"country": "India",
+"sector": "",
+"date": "2026-12-04T03:16:34Z",
+"domain": "sunways.com",
+"description": "+91 22 6106 9999 , Sunways India Pvt Ltd is an Indian pharmaceutical company incorporated in 1951 and headquartered in Mumbai. It specialises in ophthalmic and eyecare formulations such as antibiotic drops and lubricant dry-eye products, sold across India through pharmacies and hospitals. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "kwanpen.com",
+"group": "m3rx",
+"country": "Singapore",
+"sector": "",
+"date": "2026-12-04T03:16:33Z",
+"domain": "kwanpen.com",
+"description": "KWANPEN is a Singapore luxury house founded in 1938 and specialised in hand-made bags, clutches and small leather goods from exotic crocodile skin. The brand sells through its own boutiques and an international online store. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "kureharita.com.tr",
+"group": "m3rx",
+"country": "Turkey",
+"sector": "",
+"date": "2026-12-04T03:16:31Z",
+"domain": "kureharita.com.tr",
+"description": "Küre Mühendislik LTD ŞTİ is a Turkish surveying and mapping engineering firm operating since 1998, headquartered in Çankaya, Ankara. Services cover geodesy, photogrammetry, aerial photography, LIDAR, GIS applications and 3D smart-city modelling. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "pascongroup.com.au",
+"group": "m3rx",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-04T03:16:30Z",
+"domain": "pascongroup.com.au",
+"description": "Pascon Group Pty Ltd operates as Pascon (pascon.com.au), a Melbourne-based (Albert Park) luxury custom home builder founded by George Passas with more than 25 years of construction experience. The company designs and builds bespoke homes, knockdown rebuilds and architectural renovations across Victoria. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "vervaecke-nollet.be",
+"group": "m3rx",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-04T03:16:29Z",
+"domain": "vervaecke-nollet.be",
+"description": "+32 51 30 04 33 , Vervaecke-Nollet NV is a Belgian consumer-electronics and telecom retailer and installer in Izegem, West Flanders, registered in 1984. The company sells TV, audio, smartphones and household appliances and runs its own technical service and projects department. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "chareiter.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T03:16:28Z",
+"domain": "chareiter.com",
+"description": "+1 201-226-9245 , Cha & Reiter, LLC is a US intellectual-property law firm established in 1996 and located in Paramus, New Jersey. The firm focuses on patents, trademarks, copyrights and trade secrets for technology and life-science clients. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "rbmelectricite.ch",
+"group": "m3rx",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-04T03:16:28Z",
+"domain": "rbmelectricite.ch",
+"description": "+41 26 677 96 60 , RBM Electricité SA is a Swiss electrical contractor in the canton of Fribourg, taken over in 1985 by Michel Marchand and Georges Baeriswyl. It installs and maintains electrical systems, building automation and telecom cabling for private, commercial and industrial customers. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "wktecnologia.com.br",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-04T03:16:27Z",
+"domain": "wktecnologia.com.br",
+"description": "WK Tecnologia is a Brazilian IT services provider founded in 2001 and based in São Paulo. The company delivers IT infrastructure, cloud computing, cybersecurity and outsourcing for large enterprises, SMEs and public organisations. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "fitg.co.za",
+"group": "m3rx",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-04T03:16:26Z",
+"domain": "fitg.co.za",
+"description": "+27 11 680 3443 , Formulated IT Group (FITG) is a South African multi-brand business ICT company headquartered in Towerby, Johannesburg, with a branch in Cape Town. It consolidates printing, PABX, CCTV, networking and managed IT services into integrated office solutions for corporate clients. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "frigorificoforteboi.com.br",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-04T03:16:25Z",
+"domain": "frigorificoforteboi.com.br",
+"description": "+55 27 3267-1162 , Frigorifico Forte Boi Industria de Alimentos LTDA is a Brazilian meat-processing company registered in 2003 and based on the BR-101 highway in Fundão, Espírito Santo. The plant slaughters cattle and produces beef cuts and by-products, with its own cold storage and regional distribution. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "thele.de",
+"group": "m3rx",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-04T03:16:24Z",
+"domain": "thele.de",
+"description": "+49 5424 3962300 , Thele GmbH is a German automation specialist based in Bad Laer in the southern district of Osnabrück. The company designs and builds individual PLC and IPC drive solutions, controls, control cabinets and special-purpose machines for industrial customers. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "lax.it",
+"group": "m3rx",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-04T03:16:23Z",
+"domain": "lax.it",
+"description": "The domain lax.it is registered and resolves to an Aruba.it parking/redirect server (X-ServerName: redirposta02.ad.aruba.it, HTTP 302 to www.lax.it), but no website answers on either host and no company is published on the domain, so the owner cannot be identified. Stolen: --",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "fluegel-klement.com",
+"group": "m3rx",
+"country": "Austria",
+"sector": "Other",
+"date": "2026-12-04T02:41:20.035827Z",
+"domain": "fluegel-klement.com",
+"description": "Flügel & Klement GmbH is an Austrian lift (elevator) company based in Vienna with operations in Slovakia. It manufactures, modernises and maintains passenger and freight elevator systems for residential and commercial buildings. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Zmx1ZWdlbC1rbGVtZW50LmNvbUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "progas.com.au",
+"group": "m3rx",
+"country": "Australia",
+"sector": "Energy & Utilities",
+"date": "2026-12-04T02:40:12.364166Z",
+"domain": "progas.com.au",
+"description": "1300 776 427 , Progas is an Australian supplier of LPG and CNG fuel-system parts for automotive, forklift, industrial and carburetion applications. The company stocks converters, regulators, tanks, brackets and compliance accessories and ships Australia-wide. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cHJvZ2FzLmNvbS5hdUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "noahsplay.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T02:39:10.110887Z",
+"domain": "noahsplay.com",
+"description": "+1 877-248-5444 , Noah's Park & Playgrounds LLC is a US national distributor of commercial playground and park equipment based in Edmond, Oklahoma, with more than 20 years in the trade. It supplies and installs play structures, shade, surfacing and outdoor fitness for schools, churches, daycares and municipalities. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bm9haHNwbGF5LmNvbUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "northpoint-inc.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T02:38:09.736392Z",
+"domain": "northpoint-inc.com",
+"description": "Northpoint Consulting Inc. is a boutique ICT knowledge-solutions and managed-services provider headquartered in Bridgetown, Barbados, serving the Caribbean and Latin America. Its portfolio covers telecommunications and enterprise networking, 24/7 network operations and managed ICT services for regional operators and enterprises. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bm9ydGhwb2ludC1pbmMuY29tQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "bluelogic.ro",
+"group": "m3rx",
+"country": "Romania",
+"sector": "Technology",
+"date": "2026-12-04T02:37:09.480683Z",
+"domain": "bluelogic.ro",
+"description": "+40 729 884 488 , Blue Logic is a Romanian software company with more than 24 years of experience and over 200 completed implementations. It develops custom ERP (Trendix ERP, Trendix Restaurant, Trendix Hotel), web and mobile applications, online payments, cloud services and e-Factura integrations. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ymx1ZWxvZ2ljLnJvQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "5stransportes.com.br",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "Transportation",
+"date": "2026-12-04T02:36:09.436536Z",
+"domain": "5stransportes.com.br",
+"description": "5S Transportes is a Brazilian logistics operator specialised in temperature-controlled transport for the pharmaceutical and cosmetics industries, hospitals, clinics and public-sector clients. Its refrigerated fleet exceeds 150 trucks and vans, with hygienised cargo space and GPS traceability at every stage of the operation. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/NXN0cmFuc3BvcnRlcy5jb20uYnJAbTNyeA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "sagresinformatica.com.br",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "Professional Services",
+"date": "2026-12-04T02:35:08.964678Z",
+"domain": "sagresinformatica.com.br",
+"description": "+55 43 3338-8099 , Sagres Automação Comercial is a Brazilian retail-automation software house based in Londrina, Paraná, with a branch in Curitiba. It supplies fiscal document (NF-e/NFC-e), POS, ERP and Android solutions to retailers and offers 24/7/365 support. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2FncmVzaW5mb3JtYXRpY2EuY29tLmJyQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "socalpay.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-04T02:34:08.470857Z",
+"domain": "socalpay.com",
+"description": "+1 888-282-4946 , SoCal Payroll Services LLC is a Los Angeles-based payroll and human-resources outsourcing provider. It delivers payroll processing, tax filing, time and attendance, reporting and HR services to mid-sized and large employers. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c29jYWxwYXkuY29tQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "gmto.nl",
+"group": "m3rx",
+"country": "Netherlands",
+"sector": "Other",
+"date": "2026-12-04T02:33:08.058246Z",
+"domain": "gmto.nl",
+"description": "+31 72 562 2407 , GMTO is a Dutch automotive aftermarket service provider based in Noord-Holland. It supplies workshops with training, diagnostic equipment, remote coding and technical support for passenger cars, trucks and motorcycles. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z210by5ubEBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "bambacomputers.com",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T02:32:07.878114Z",
+"domain": "bambacomputers.com",
+"description": "+1 419-834-9484 , BAMBA Computers of Bucyrus (Ohio) is a computer repair and IT services business offering on-site home computer repair, business computing, Windows Server support and small-office networking (VPN, wired and secure wireless), marketed as \"You break it, we fix it\". Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFtYmFjb21wdXRlcnMuY29tQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "levrum.com",
+"group": "m3rx",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-04T02:31:08.152308Z",
+"domain": "levrum.com",
+"description": "+1 541-714-5882 , Levrum Data Technologies Inc is a US public-safety software company based in Corvallis, Oregon. It develops fire-department and EMS simulation, deployment-analytics and response-planning tools that combine simulation with machine learning. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bGV2cnVtLmNvbUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "arshisoft.com",
+"group": "m3rx",
+"country": "Iran",
+"sector": "Technology",
+"date": "2026-12-04T02:30:07.033870Z",
+"domain": "arshisoft.com",
+"description": "ArshiSoft (Pvt) Ltd is a Pakistani software house founded in 2020 in Lahore. The company builds web, mobile, desktop, SaaS and ERP products and provides dedicated development teams for international clients. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXJzaGlzb2Z0LmNvbUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "barloso.com",
+"group": "m3rx",
+"country": "Brazil",
+"sector": "Other",
+"date": "2026-12-04T02:29:00.090407Z",
+"domain": "barloso.com",
+"description": "resolves to an unconfigured GoDaddy website-builder placeholder (the Norwegian \"Starter snart\" page with a contact form); no company, brand or activity is published on the domain, so the owner cannot be identified. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFybG9zby5jb21AbTNyeA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "santex.com.pk",
+"group": "m3rx",
+"country": "Pakistan",
+"sector": "Manufacturing",
+"date": "2026-12-04T02:28:00.020036Z",
+"domain": "santex.com.pk",
+"description": "Santex Products (Pvt.) Ltd is a Pakistani personal-hygiene manufacturer headquartered in Karachi. Its portfolio of baby, feminine and household hygiene products is sold nationwide under brands such as Butterfly, Trust, Daisy, Papillon and Butterfly Moms. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2FudGV4LmNvbS5wa0BtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "cavsolutions.co.uk",
+"group": "m3rx",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-04T02:27:00.434554Z",
+"domain": "cavsolutions.co.uk",
+"description": "+44 1707 518400 , Creative Audio-Visual Solutions Ltd (CAV Solutions) is a UK audio-visual integrator incorporated in 2004 and based in Hertfordshire. It designs, installs and supports sound, projection and live-streaming systems for churches, schools and commercial spaces nationwide. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2F2c29sdXRpb25zLmNvLnVrQG0zcng="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "zogg-ag.ch",
+"group": "m3rx",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-04T02:26:00.214363Z",
+"domain": "zogg-ag.ch",
+"description": "Zogg AG is a Swiss family business in Wädenswil near Zurich with around 75 years of history, now run by the fourth generation. It provides timber construction, roofing, parquet and solar-panel installation services across the Zurich region. Stolen: --",
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/em9nZy1hZy5jaEBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "AstraZeneca PLC",
+"group": "inception",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-04T02:16:52Z",
+"domain": "astrazeneca.com",
+"description": "Size: 35 GB | Files: 49,176 | Deadline: 2026-12-05 | Status: warning\nContact us via Tox within 48 hours or your data will be available for download. Complete patient-consent registry exfiltrated: 751,784 identifiable US/EU patients with names, addresses, DOBs, phones, emails and clinical histories (123,404 at full depth-PII), a 226,311 physician HCP registry keyed on NPI, and 20,692 sha256-verifie",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "AbbVie Inc.",
+"group": "inception",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T02:16:51Z",
+"domain": "abbvie.com",
+"description": "Size: 38 GB | Files: 794,706 | Deadline: 2026-12-05 | Status: warning\nContact us via Tox within 48 hours or your data will be available for download. 193,992 real patients with DOB, diagnoses, prescribed brands and home addresses (100,333 at full depth-PII incl. SSN4), 1,168 signed handwritten Gulf consent PDFs, 3,838 live copay cards (RxID/RxBIN/RxPCN), a 380,081 NPI physician master with DEA num",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Yum! Brands, Inc. / Taco Bell Corporation",
+"group": "inception",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T02:16:50Z",
+"domain": "yum.com",
+"description": "Size: 3.22 TB | Files: 1,679,691 | Deadline: 2026-12-05 | Status: warning\nContact us via Tox within 48 hours or your data will be available for download. 1,419,788 unique full Social Security Numbers with names, dates of birth, addresses, pay rates and tax withholding status (77,671 minors), 670,516 Oracle HCM payroll rows covering 114,840 employee identities, 16.2M labor-schedule and timekeeping",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "KFC Corporation",
+"group": "inception",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T02:16:49Z",
+"domain": "kfc.com",
+"description": "Size: 239 GB | Files: 10,435 | Deadline: 2026-12-05 | Status: warning\nContact us via Tox within 48 hours or your data will be available for download. 238 GB of KFC OneDrive content including packaging artworks, AOP FINAL strategic decks, brand guidelines and your own Cybersecurity Awareness Program 2026 training, 857,182 ServiceNow users (824,681 with emails) plus 995,716 restaurant locations worl",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "LifeStance Health",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:55:58Z",
+"domain": "lifestance.com",
+"description": "LifeStance Health is a US mental and behavioral healthcare provider (lifestance.com, $1.67B revenue).\r\n\r\nToday, we are leaking the following data:\r\n\r\n2,099,704 patient records with PII, insurance carriers, and appointment dates\r\n357,383 survey responses with completion status, survey types, and review request linkage\r\n279,526 patient reviews with reviewer identities, ratings, and full comments\r\n8,",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "University of Rochester Medical Center",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:55:21Z",
+"domain": "urmc.rochester.edu",
+"description": "University of Rochester Medical Center (URMC) is a US academic health system (urmc.rochester.edu, $6.0B revenue).\r\n\r\nWe hold 3,420,000 research/survey records across 547 medical research projects, affecting tens of thousands of participants and patients. The records include patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment and clinica",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "UChicago Medicine",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:54:49Z",
+"domain": "uchicagomedicine.org",
+"description": "Chicago Medicine is a US academic health system (uchicagomedicine.org, $5.2B revenue).\r\n\r\nWe hold 2,515,000 research/survey records across 249 medical research projects, affecting tens of thousands of participants and patients. The records include patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment and clinical trial data.\r\n\r\nA sample i",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Liberty Mutual",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:54:17Z",
+"domain": "libertymutual.com",
+"description": "Liberty Mutual is a US insurance company and one of the largest property and casualty insurers in the world (libertymutual.com, $50.5B revenue)\r\n\r\nWe hold 53 GB of their data: ≈165,000 insurance project records with customer names, home addresses, property details, conditions, claim information, and ≈255,000 customer home photos (interiors, exteriors, roofs and property documentation)\r\n\r\nA sample",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "joinautopilot.com",
+"group": "kotik",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:47:25Z",
+"domain": "joinautopilot.com",
+"description": "Autopilot\r\n\r\nAutopilot is an iOS and Android investing app that copies the disclosed trades o\r\nf politicians and money managers into the user's own brokerage account. It is ru\r\nn by the privately held Autopilot Holdings Corporation, with advice from SEC-reg\r\nistered Autopilot Advisers, LLC, and was founded in 2020 by Brian Schardt, Aaron\r\nLangley, Scott Schardt and Chris Josep",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "socswireless.com",
+"group": "kotik",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:46:33Z",
+"domain": "socswireless.com",
+"description": "Southern Ohio Communications Services (SOCS)\r\n\r\nSouthern Ohio Communications Services (SOCS) is an internet service provider (ISP). It is operated by Southern Ohio Communications Services, Inc., a privately held telecommunications company headquartered in Waverly, Ohio. The company provides residential and commercial broadband internet, primarily through fixed wireless connecti",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "thewoundpros.com",
+"group": "kotik",
+"country": "United States",
+"sector": "",
+"date": "2026-12-04T01:45:56Z",
+"domain": "thewoundpros.com",
+"description": "The Wound Pros\r\n\r\nWound Pros Management Group, Inc. and its managed clinical practice, Global Wound Care Medical Group—ceased all business and clinical operations nationwide and after getting hacked is now currently entangled in federal bankruptcy and Medicare fraud proceedings.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "jettly.com",
+"group": "kotik",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-04T01:44:22Z",
+"domain": "jettly.com",
+"description": "Jettly\r\n\r\nJettly is a private aviation booking and charter brokerage app focused on jet travel for private clients. It is operated by the privately held Jettly Inc., founded in 2016 by Justin Crabbe, who serves as its CEO. The company reports access to over 20,000 aircraft worldwide, operations across more than 190 countries, and over 55,000 requested flights per month. It also repor",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Negofin SAECA",
+"group": "qilin",
+"country": "Paraguay",
+"sector": "",
+"date": "2026-12-03T22:17:09Z",
+"domain": "negofin.com.py",
+"description": "Finance",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "All Kurier",
+"group": "lamashtu",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-03T22:16:49Z",
+"domain": "allkurier.de",
+"description": "- All Kurier GmbH is a German logistics company providing local courier services, national and international express deliveries, direct transport, economy shipping, warehousing and fulfillment services.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "TANYA COLLECTIONS",
+"group": "lamashtu",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-03T22:16:48Z",
+"domain": "tanyacollection.com",
+"description": "- Tanya Collections Ltd. is a Thailand-based fine jewelry manufacturer specializing in diamond-set gold and precious metal jewelry. Founded in 1997, it designs and produces custom jewelry for international brands and retailers.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Arhaus",
+"group": "emperador",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T21:50:00Z",
+"domain": "arhaus.com",
+"description": "We hold Arhaus's full customer database — 1,393,267 records with names, home addresses, emails, and phone numbers\n\nThis also includes 25,789 customer payment details (brand, last-4, expiry, gateway token)\n\nWe also have purchase history, credit and collections data, and corporate/tax records (EINs) for 16 Arhaus entities.\n\nWe are asking for $250,000 in BTC or XMR.\nPublication scheduled: 2027-01-02",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "KW Global Technology",
+"group": "lamashtu",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-03T21:21:57Z",
+"domain": "kw.co.th",
+"description": "www.kw.co.th - KW Global Technology (Thailand) Co., Ltd. was established since October 2004 by experienced executives in the field of food processing machinery.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Central Transport",
+"group": "emperador",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T20:55:00Z",
+"domain": "centraltransport.com",
+"description": "Central Transport is a top-ten US LTL carrier running 200-plus facilities. We hold 81,582 of their production shipment records.\n\nEach one carries the shipper company, shipper street address, city, state and ZIP, the consignee name and full address, the BOL number, the PO number, weight, pieces and delivery status.\n\n24,915 distinct shippers and 42,237 distinct consignees. That is the customer map o",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Cedar Graphics, Inc",
+"group": "interlock",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T20:21:08Z",
+"domain": "cedargraphicsinc.com",
+"description": "www.cedargraphicsinc.com\n\t\t\t\t\t\t\t\t\tCedar Graphics, Inc. is a digital printing company with 40 years of experience and numerous clients across various regions and industries. However, they were negligent in security matters and failed to properly secure client data. As a result, their clients' personal information, including identification numbers, Social Security numbers, and email addresses, was c",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Daytonfreight",
+"group": "emperador",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T20:16:00Z",
+"domain": "daytonfreight.com",
+"description": "Dayton Freight runs 60-plus terminals across the Midwest. We hold their production shipment and customer data.\n\n92,374 shipment records: PRO numbers, scan city and state, delivery events and timestamps, delivery windows, the servicing terminal and its direct line, partner carrier PROs, and the name of whoever signed for the freight.\n\n7,551 named customer contacts: full name, job title, employer, w",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Tactive Software Systems",
+"group": "vexy",
+"country": "India",
+"sector": "",
+"date": "2026-12-03T19:16:42Z",
+"domain": "tactivesoft.com",
+"description": "Tactive Software Systems Pvt. Ltd. is an India-based software company specialising in Construction ERP solutions that help construction and infrastructure businesses manage projects, finance, procurement, inventory and operations efficiently.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "CEPAM Lab",
+"group": "vexy",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-03T19:16:41Z",
+"domain": "laboratoriocepam.com.br",
+"description": "Pathology laboratory specializing in anatomopathological, cytopathological, and immunohistochemical exams, based in Vilhena/RO with a unit in Porto Velho, Brazil.",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Genpact",
+"group": "takahashi",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T19:16:40Z",
+"domain": "genpact.com",
+"description": "55,124 employees · 50,578 SSNs · 50,402 DOB · 11,358 salary records · sample public\nFull publication: 2026-12-19T23:59:59Z",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Tebra",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T19:16:36Z",
+"domain": "tebra.com",
+"description": "Healthcare Services",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "N****p",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-03T19:16:35Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "semper solaris",
+"group": "incransom",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T17:21:52Z",
+"domain": "sempersolaris.com",
+"description": "300gb",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Russell Bedford Colombia",
+"group": "everest",
+"country": "Colombia",
+"sector": "",
+"date": "2026-12-03T17:21:50Z",
+"domain": "russellbedford.com.co",
+"description": "2 posts - 1h",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+},
+{
+"victim": "Roosevelt & Cross",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-03T17:21:49Z",
+"domain": "roosevelt-cross.com",
+"description": "2 posts - 1h",
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it"
+}
+]
+}
+]
