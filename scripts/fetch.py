@@ -241,7 +241,24 @@ FEEDS = {
     "The Record": "https://therecord.media/feed",
     "Dark Reading": "https://www.darkreading.com/rss.xml",
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
+    "r/netsec": ["https://www.reddit.com/r/netsec/top/.rss?t=week", "https://old.reddit.com/r/netsec/top/.rss?t=week"],
 }
+
+def regex_feed(name, txt):
+    """Last resort for broken XML: pull title, link and date out of each item or entry."""
+    import html as H
+    out = []
+    for blk in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", txt, re.S):
+        t = re.search(r"<title[^>]*>(.*?)</title>", blk, re.S)
+        l = re.search(r"<link[^>]*href=\"([^\"]+)\"", blk) or re.search(r"<link>(.*?)</link>", blk, re.S)
+        d = re.search(r"<(?:updated|published|pubDate|dc:date)>(.*?)</", blk, re.S)
+        if t:
+            title = H.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1))).strip()
+            out.append({"title": title, "url": H.unescape(l.group(1).strip()) if l else "",
+                        "date": iso(d.group(1).strip()) if d else None, "source": name})
+    if not out:
+        raise ValueError("unreadable feed")
+    return out
 
 def parse_feed(name, raw):
     raw = raw.lstrip()  # some WordPress sites emit whitespace before <?xml
@@ -252,7 +269,10 @@ def parse_feed(name, raw):
         txt = raw.decode("utf-8", "replace")
         txt = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", txt)
         txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", txt)
-        root = ET.fromstring(txt.encode("utf-8"))
+        try:
+            root = ET.fromstring(txt.encode("utf-8"))
+        except ET.ParseError:
+            return regex_feed(name, txt)
     ns = {"a": "http://www.w3.org/2005/Atom"}
     items = root.findall(".//item") or root.findall(".//{http://purl.org/rss/1.0/}item")
     if items and items[0].tag.startswith("{http://purl.org/rss/1.0/}"):
@@ -337,17 +357,6 @@ def hn_security():
                         "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"})
     return out
 
-@source("r/netsec")
-def netsec():
-    """Top r/netsec posts of the week (Reddit JSON; the RSS feed is not valid XML)."""
-    d = get_json("https://www.reddit.com/r/netsec/top.json?t=week&limit=50")
-    out = []
-    for c in d.get("data", {}).get("children", []):
-        p = c.get("data", {})
-        out.append({"title": p.get("title") or "", "source": "r/netsec",
-                    "date": dt.datetime.fromtimestamp(p.get("created_utc", 0), dt.timezone.utc).isoformat().replace("+00:00", "Z"),
-                    "url": p.get("url_overridden_by_dest") or ("https://www.reddit.com" + (p.get("permalink") or ""))})
-    return out
 
 # ---------- EPSS ----------
 @source("EPSS")
@@ -1143,7 +1152,7 @@ def main(outpath):
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
                            key=lambda x: x.get("date") or "", reverse=True),
-        "news": sorted(recent(news() + hn_security() + netsec()), key=lambda x: x.get("date") or "", reverse=True),
+        "news": sorted(recent(news() + hn_security()), key=lambda x: x.get("date") or "", reverse=True),
         "intel": sorted(recent(news(INTEL), 30) + otx() + [i for i in recent(news({"OpenAI": "https://openai.com/news/rss.xml"}), 60)
                                                            if re.search(r"malicious|threat|disrupt|influence operation|abuse|scam", i["title"], re.I)], key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
