@@ -551,7 +551,7 @@ def ransomlook_groups(groups, limit=30):
         except Exception:
             continue
         d = d[0] if isinstance(d, list) and d else d
-        if not isinstance(d, dict):
+        if not isinstance(d, dict) or not (d.get("locations") or d.get("meta")):
             continue
         locs = d.get("locations") or []
         out[g] = {"meta": re.sub(r"\s+", " ", d.get("meta") or "")[:600],
@@ -562,6 +562,30 @@ def ransomlook_groups(groups, limit=30):
         time.sleep(0.5)
     print(f"[ok] RansomLook gruppi: {n}", file=sys.stderr)
     return out
+
+# ---------- Attendibilità ----------
+def confidence(v, profiled):
+    """Stima 0-100 di quanto è attendibile la rivendicazione, con i motivi."""
+    score, why = 30, []
+    n = len({s["name"] for s in v.get("sources") or []})
+    score += 15 * min(n, 3); why.append(f"{n} tracker{'s' if n != 1 else ''} (+{15 * min(n, 3)})")
+    if v.get("press"):
+        score += 15; why.append("press coverage (+15)")
+    if v.get("published"):
+        score += 10; why.append("data published (+10)")
+    if v.get("domain"):
+        score += 5; why.append("victim domain identified (+5)")
+    if v.get("facts") or len(v.get("description") or "") > 80:
+        score += 5; why.append("detailed claim (+5)")
+    if (v.get("infostealer") or {}).get("employees"):
+        score += 5; why.append("infostealer exposure (+5)")
+    if v.get("group") in profiled:
+        score += 5; why.append("established group (+5)")
+    name = (v.get("victim") or "").strip()
+    if re.search(r"^unknown|\.\.\.|redacted|^\W*$", name, re.I):
+        score -= 25; why.append("victim not named (-25)")
+    score = max(5, min(98, score))
+    return score, why
 
 # ---------- Malpedia ----------
 def malpedia_profiles(groups):
@@ -906,6 +930,9 @@ def main(outpath):
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
+    profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
+    for v in data["ransomware"]:
+        v["confidence"], v["confidence_why"] = confidence(v, profiled)
     data["watch"] = watch_matches(load_watchlist(), data)
     send_alerts(data["watch"])
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # solo i nomi; i dettagli restano nel log

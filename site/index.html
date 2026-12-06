@@ -99,12 +99,12 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
   <nav id="tabs"></nav>
   <div class="controls">
     <input type="search" id="q" placeholder="Search victim, group, CVE, product…">
-    <select id="f1"></select><select id="f2"></select>
+    <select id="f1"></select><select id="f2"></select><select id="f3" title="Reliability"><option value="0">Any reliability</option><option value="50">Medium or high (≥50%)</option><option value="75">High only (≥75%)</option></select>
     <span id="chips"></span>
   </div>
 </div>
 <main id="out"></main>
-<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
+<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.<br>Reliability of ransomware claims is an estimate: 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. Hover the badge to see why.</footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -122,7 +122,9 @@ const firstUrl=v=>safe(v.url)||safe((v.sources||[]).map(s=>s.url).find(safe));
 function opts(sel,label,vals,val){sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=val&&vals.includes(val)?val:"";sel.hidden=!vals.length}
 function setupFilters(p={}){
   const f1=$("#f1"),f2=$("#f2");
-  if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2)}
+  if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2);$("#f3").hidden=false}
+  else $("#f3").hidden=true;
+  if(false){}
   else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"],p.f1);opts(f2,"Sort by CVSS",["Sort by EPSS"],p.f2)}
   else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)),p.f1);opts(f2,"Ransomware use: all",["Yes","No"],p.f2)}
   else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)),p.f1);opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200),p.f2)}
@@ -142,6 +144,8 @@ function go(t,p={}){
 function chips(){$("#chips").innerHTML=since?`<button class="chip" id="clr">Last ${since.label} ✕</button>`:"";if(since)$("#clr").onclick=()=>{since=null;render()}}
 function row(href,cells){return `<tr${href?` data-href="${esc(href)}"`:""}>${cells}</tr>`}
 function srcLinks(v){return (v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}
+function conf(v){if(v.confidence==null)return"";const c=v.confidence,k=c>=75?"LOW":c>=50?"MEDIUM":"HIGH";
+  return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}%: ${esc((v.confidence_why||[]).join(", "))}">${c}% ${c>=75?"high":c>=50?"medium":"low"}</span></div>`}
 function facts(v){const f=v.facts||{},i=v.infostealer||{},c=[];
   if(f.revenue)c.push(["Revenue "+f.revenue]);if(f.employees)c.push([f.employees+" employees"]);
   if(v.data_size||f.data)c.push(["Data "+(v.data_size||f.data)]);if(v.ransom)c.push(["Ransom "+v.ransom,"HIGH"]);
@@ -165,9 +169,9 @@ function render(){
   const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
   let rows=[], head="";
   if(tab==="ransomware"){
-    rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
-    head="<th>Date</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
+    const mc=+$("#f3").value;rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b)&&(v.confidence??100)>=mc);
+    head="<th>Date · reliability</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
@@ -268,7 +272,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("a,button,select,input,summary"))return;
   const r=e.target.closest("[data-href]");if(r&&!window.getSelection().toString())window.open(r.dataset.href,"_blank","noopener");
 });
-["#q","#f1","#f2"].forEach(s=>$(s).addEventListener("input",render));
+["#q","#f1","#f2","#f3"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing"])D[k]=D[k]||[];
   $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"}):"");
