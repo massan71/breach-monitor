@@ -70,6 +70,13 @@ tr:hover .desc{-webkit-line-clamp:6}
 .tactic{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
 .tactic b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin-bottom:4px}
 .tech{display:inline-block;font-size:11.5px;font-family:ui-monospace,Menlo,monospace;background:var(--accent-soft);color:var(--accent);border-radius:5px;padding:1px 6px;margin:2px 3px 2px 0}
+.drawer-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:20;display:none}.drawer-bg.on{display:block}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(760px,100%);background:var(--bg);border-left:1px solid var(--line);z-index:21;overflow:auto;transform:translateX(100%);transition:transform .2s;padding:20px 24px 60px}
+.drawer.on{transform:none}.drawer h2{margin:0 0 4px;font-size:20px}.drawer h4{margin:22px 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.drawer .x{position:sticky;top:0;float:right;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:4px 10px;cursor:pointer;color:var(--text);font:inherit}
+.kv{display:grid;grid-template-columns:140px 1fr;gap:4px 12px;font-size:13px}.kv span:nth-child(odd){color:var(--muted)}
+.mini{font-size:13px;border-collapse:collapse;width:100%}.mini td{padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.ctx{all:unset;cursor:pointer;font-size:11.5px;font-weight:600;color:var(--accent);border:1px solid var(--accent);border-radius:99px;padding:0 8px;margin-left:6px;white-space:nowrap}.ctx:hover{background:var(--accent-soft)}
 .mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all}
 .empty{padding:40px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
 /* charts */
@@ -104,7 +111,8 @@ footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px soli
   </div>
 </div>
 <main id="out"></main>
-<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source.<br>Reliability of ransomware claims is an estimate: 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. Hover the badge to see why.</footer>
+<div class="drawer-bg" id="dbg"></div><aside class="drawer" id="drawer" aria-label="Context"></aside>
+<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), RansomLook, NVD, CISA &amp; VulnCheck KEV, FIRST EPSS, GitHub Advisories, Exploit-DB, CSIRT Italia/ACN, CISA, NCSC UK/NL, CERT-FR, CERT-Bund, CERT-EU, ENISA, ACSC, CCCS, JPCERT, CERT-AGID, vendor PSIRTs, abuse.ch, Malpedia, MITRE ATT&amp;CK, Hudson Rock, OpenPhish, PhishTank, AlienVault OTX, crt.sh, Have I Been Pwned, DataBreaches.net, security research blogs and news. Updated daily. Click any row to open it at the source; use “context ▸” on a ransomware victim to see what is around the breach (group, TTPs, exploited CVEs, IoCs, related news, same-sector attacks).<br>Reliability of ransomware claims is an estimate: 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. Hover the badge to see why.</footer>
 </div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -124,7 +132,7 @@ function setupFilters(p={}){
   const f1=$("#f1"),f2=$("#f2");
   if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2);$("#f3").hidden=false}
   else $("#f3").hidden=true;
-  if(false){}
+  if(tab==="ransomware"){}
   else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"],p.f1);opts(f2,"Sort by CVSS",["Sort by EPSS"],p.f2)}
   else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)),p.f1);opts(f2,"Ransomware use: all",["Yes","No"],p.f2)}
   else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)),p.f1);opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200),p.f2)}
@@ -144,6 +152,38 @@ function go(t,p={}){
 function chips(){$("#chips").innerHTML=since?`<button class="chip" id="clr">Last ${since.label} ✕</button>`:"";if(since)$("#clr").onclick=()=>{since=null;render()}}
 function row(href,cells){return `<tr${href?` data-href="${esc(href)}"`:""}>${cells}</tr>`}
 function srcLinks(v){return (v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}
+function cvechip(list){const L=(list||[]);if(!L.length)return"";const kev=L.some(c=>c.kev);
+  return `<span class="tag ${kev?"CRITICAL":"MEDIUM"}" title="${esc(L.map(c=>c.cve+(c.kev?" (KEV)":"")).join(", "))}">${L.length} linked CVE${L.length>1?"s":""}${kev?" · KEV":""}</span>`}
+function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
+  const P=(D.mitre?.profiles||[]).find(p=>p.group===g), M=(D.malpedia||{})[g], RL=(D.rl_groups||{})[g], GC=(D.group_cves||{})[g]||[];
+  const same=D.ransomware.filter(x=>x.group===g&&x!==v);
+  const cnt=(arr,f)=>Object.entries(arr.reduce((a,x)=>{const k=x[f]||"N/A";a[k]=(a[k]||0)+1;return a},{})).sort((a,b)=>b[1]-a[1]).slice(0,6);
+  const sector=v.sector?D.ransomware.filter(x=>x.sector===v.sector&&x!==v):[];
+  const terms=[g,...(P?.aliases||[]),...(M?.alt_names||[]),v.victim,v.domain].filter(t=>t&&t.length>=4).map(t=>t.toLowerCase());
+  const rx=new RegExp("(^|[^a-z0-9])("+terms.map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")([^a-z0-9]|$)","i");
+  const related=[...D.news,...D.intel,...D.advisories,...D.phishing,...D.exploits].filter(n=>terms.length&&rx.test(n.title||"")).slice(0,12);
+  const iocs=D.iocs.filter(x=>terms.length&&rx.test(x.malware||"")).slice(0,15);
+  const cveRow=c=>{const C=D.cves.find(x=>x.id===c.cve)||D.kev.find(x=>x.id===c.cve)||{};return `<tr><td class="nowrap"><a href="https://nvd.nist.gov/vuln/detail/${esc(c.cve)}" target="_blank" rel="noopener">${esc(c.cve)}</a></td><td>${c.kev?'<span class="tag CRITICAL">KEV</span> ':""}${c.kev_ransomware?'<span class="tag HIGH">ransomware use</span> ':""}${C.poc?'<span class="tag HIGH">PoC</span> ':""}${c.epss!=null?ep(c):""}</td><td>${esc(c.product||"")}</td><td class="muted">${(c.sources||[]).map(s=>safe(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)).join(", ")}</td></tr>`};
+  const T=P?Object.fromEntries(P.techniques.map(t=>[t.id,t])):{};
+  $("#drawer").innerHTML=`<button class="x" id="dx">Close ✕</button>
+  <h2>${esc(v.victim)}</h2><div class="muted small">${[v.domain,v.country,v.sector,[v.city,v.region].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" · ")}</div>
+  <div style="margin-top:8px">${conf(v).replace(/<\/?div[^>]*>/g,"")} ${facts(v).replace(/^<div[^>]*>|<\/div>$/g,"")}</div>
+  ${v.description?`<p class="small">${esc(v.description)}</p>`:""}
+  <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span></div>
+  ${(v.cves||[]).length?`<h4>CVEs mentioned in the claim</h4>${v.cves.map(c=>`<a class="tag ND" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join(" ")}`:""}
+  <h4>The group: ${esc(P?.name||M?.name||g)}</h4>
+  <p class="small">${esc(RL?.meta||P?.description||M?.description||"No profile available yet.")}</p>
+  <div class="kv">${same.length?`<span>Other victims (30d)</span><span>${same.length}</span><span>Top countries</span><span>${cnt(same,"country").map(([k,n])=>esc(k)+" "+n).join(", ")}</span><span>Top sectors</span><span>${cnt(same,"sector").map(([k,n])=>esc(k)+" "+n).join(", ")}</span>`:""}${RL?`<span>Leak sites</span><span>${RL.sites_up}/${RL.sites} online</span>`:""}${M?.actors?.length?`<span>Attributed to</span><span>${esc(M.actors.join(", "))}</span>`:""}${P?.software?.length?`<span>Software</span><span>${esc(P.software.join(", "))}</span>`:""}</div>
+  <div class="btns" style="margin-top:10px">${P?`<a class="btn" href="${esc(P.url)}" target="_blank" rel="noopener">ATT&amp;CK</a><a class="btn" href="${esc(P.sigma)}" target="_blank" rel="noopener">Sigma</a><a class="btn" href="${esc(P.yara)}" target="_blank" rel="noopener">YARA</a>`:""}${M?`<a class="btn" href="${esc(M.url)}" target="_blank" rel="noopener">Malpedia · ${M.ref_count} reports</a>`:""}${RL?`<a class="btn" href="${esc(RL.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a></div>
+  ${GC.length?`<h4>CVEs exploited by this group</h4><table class="mini">${GC.map(cveRow).join("")}</table>`:`<h4>CVEs exploited by this group</h4><p class="muted small">No CVE linked in ATT&amp;CK, Malpedia, RansomLook or recent news.</p>`}
+  ${P&&P.techniques.length?`<h4>Techniques (MITRE ATT&amp;CK)</h4><div class="tactics">${Object.entries(P.by_tactic).map(([k,ids])=>`<div class="tactic"><b>${esc(k.replace(/-/g," "))}</b>${ids.map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}</a>`).join("")}</div>`).join("")}</div>`:""}
+  ${iocs.length?`<h4>Related IoCs</h4><table class="mini">${iocs.map(x=>`<tr><td class="mono">${esc(x.ioc)}</td><td>${esc(x.malware)}</td><td>${safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.source)}</a>`:esc(x.source)}</td></tr>`).join("")}</table>`:""}
+  ${related.length?`<h4>Related news, research and advisories</h4><table class="mini">${related.map(n=>`<tr><td class="nowrap muted">${fmt(n.date)}</td><td><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a></td><td class="muted">${esc(n.source)}</td></tr>`).join("")}</table>`:""}
+  ${sector.length?`<h4>Same sector (${esc(v.sector)}) in the last 30 days: ${sector.length}</h4><div class="small">${cnt(sector,"group").map(([k,n])=>`<a class="tag ND" href="#" data-g="${esc(k)}">${esc(k)} ${n}</a>`).join(" ")}</div>`:""}
+  <div class="btns" style="margin-top:20px">${firstUrl(v)?`<a class="btn" href="${esc(firstUrl(v))}" target="_blank" rel="noopener">Open claim at source ↗</a>`:""}${v.screenshot&&safe(v.screenshot)?`<a class="btn" href="${esc(v.screenshot)}" target="_blank" rel="noopener">Leak page screenshot ↗</a>`:""}</div>`;
+  $("#drawer").classList.add("on");$("#dbg").classList.add("on");$("#drawer").scrollTop=0;$("#dx").onclick=closeCtx;
+}
+function closeCtx(){$("#drawer").classList.remove("on");$("#dbg").classList.remove("on")}
 function conf(v){if(v.confidence==null)return"";const c=v.confidence,k=c>=75?"LOW":c>=50?"MEDIUM":"HIGH";
   return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}%: ${esc((v.confidence_why||[]).join(", "))}">${c}% ${c>=75?"high":c>=50?"medium":"low"}</span></div>`}
 function facts(v){const f=v.facts||{},i=v.infostealer||{},c=[];
@@ -171,7 +211,7 @@ function render(){
   if(tab==="ransomware"){
     const mc=+$("#f3").value;rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b)&&(v.confidence??100)>=mc);
     head="<th>Date · reliability</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}<button class="ctx" data-ctx="${D.ransomware.indexOf(v)}" title="What's around this breach">context ▸</button>${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}${cvechip((D.group_cves||{})[v.group])}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
@@ -241,6 +281,7 @@ function mitre(){
       <div class="meta">${[aka.length?"Also known as "+esc(aka.join(", ")):"",p?.used_by?.length?"Used by "+esc(p.used_by.join(", ")):"",m?.actors?.length?"Attributed to "+esc(m.actors.join(", ")):"",p?.software?.length?"Software: "+esc(p.software.join(", ")):"",r?.last_seen?"Leak site last checked "+esc(r.last_seen):""].filter(Boolean).join(" · ")}</div>
       ${desc?`<div class="desc" style="-webkit-line-clamp:4">${esc(desc)}</div>`:""}
       <div class="btns">${p?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">ATT&amp;CK</a>`:""}${r?`<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a>${m?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">Malpedia · ${m.ref_count} reports</a><a class="btn" href="${esc(m.url)}#yara" target="_blank" rel="noopener">YARA (Malpedia)</a>`:""}${p?`<a class="btn" href="${esc(p.sigma)}" target="_blank" rel="noopener">Sigma rules</a><a class="btn" href="${esc(p.yara)}" target="_blank" rel="noopener">YARA (signature-base)</a>`:""}</div>
+      ${(D.group_cves||{})[g]?.length?`<div class="small" style="margin:6px 0">Exploited CVEs: ${(D.group_cves[g]).map(c=>`<a class="tag ${c.kev?"CRITICAL":"ND"}" href="https://nvd.nist.gov/vuln/detail/${esc(c.cve)}" target="_blank" rel="noopener" title="${esc(c.product||"")}">${esc(c.cve)}</a>`).join(" ")}</div>`:""}
       ${m?.refs?.length?`<div class="small muted">Latest reports: ${m.refs.map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc((u.split("/")[2]||"link").replace(/^www\./,""))}</a>`).join(" · ")}</div>`:""}
       ${p&&p.techniques.length?`<div class="tactics">${Object.entries(p.by_tactic).map(([k,ids])=>`<div class="tactic"><b>${esc(tname(k))}</b>${ids.map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}</a>`).join("")}</div>`).join("")}</div>`:""}</div>`};
   const shown=groups.filter(g=>!q||(g+JSON.stringify(byG[g]||"")+JSON.stringify(MP[g]||"")+JSON.stringify(RL[g]||"")).toLowerCase().includes(q));
@@ -265,6 +306,9 @@ function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}"
 
 // clicks: row opens source; group link and chart bars filter
 document.addEventListener("click",e=>{
+  const cx=e.target.closest("[data-ctx]");if(cx){e.preventDefault();return openCtx(+cx.dataset.ctx)}
+  if(e.target.id==="dbg")return closeCtx();
+  if(e.target.closest("#drawer [data-g]"))closeCtx();
   const m=e.target.closest("[data-m]");if(m){e.preventDefault();go("mitre",{scroll:true});return setTimeout(()=>document.getElementById("m-"+m.dataset.m)?.scrollIntoView({behavior:"smooth",block:"center"}),50)}
   const g=e.target.closest("[data-g]");if(g){e.preventDefault();return go("ransomware",{f2:g.dataset.g,scroll:true})}
   const c=e.target.closest("[data-c]");if(c)return go("ransomware",{f1:c.dataset.c,scroll:true});
@@ -272,6 +316,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("a,button,select,input,summary"))return;
   const r=e.target.closest("[data-href]");if(r&&!window.getSelection().toString())window.open(r.dataset.href,"_blank","noopener");
 });
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCtx()});
 ["#q","#f1","#f2","#f3"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing"])D[k]=D[k]||[];

@@ -122,6 +122,9 @@ def ransomlook():
     return out
 
 # ---------- CVE ----------
+KEV_ALL = {}
+CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
+
 @source("CISA KEV")
 def cisa_kev():
     d = get_json("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json")
@@ -135,6 +138,7 @@ def cisa_kev():
             "url": f"https://nvd.nist.gov/vuln/detail/{v['cveID']}",
         })
     out.sort(key=lambda x: x["date"] or "", reverse=True)
+    KEV_ALL.update({k["id"]: k for k in out})
     return out[:200]
 
 VC_TOKEN = os.environ.get("VULNCHECK_API_TOKEN", "").strip()
@@ -563,6 +567,44 @@ def ransomlook_groups(groups, limit=30):
     print(f"[ok] RansomLook gruppi: {n}", file=sys.stderr)
     return out
 
+# ---------- Collegamento gruppi ↔ CVE ----------
+def group_cves(data, epss):
+    links = {}
+    def add(g, cve, src, url):
+        cve = cve.upper()
+        d = links.setdefault(g, {})
+        if cve not in d:
+            k = KEV_ALL.get(cve)
+            d[cve] = {"cve": cve, "sources": [], "kev": bool(k), "kev_ransomware": bool(k and k.get("ransomware")),
+                      "product": f'{k["vendor"]} {k["product"]}' if k else "", "epss": (epss.get(cve) or (None,))[0]}
+        if not any(x["name"] == src for x in d[cve]["sources"]):
+            d[cve]["sources"].append({"name": src, "url": url})
+    for p in data["mitre"]["profiles"]:
+        for c in p.get("cves", []):
+            add(p["group"], c, "MITRE ATT&CK", p["url"])
+    for g, m in data["malpedia"].items():
+        for c in CVE_RE.findall(m.get("description") or ""):
+            add(g, c, "Malpedia", m["url"])
+    for g, r in data["rl_groups"].items():
+        for c in CVE_RE.findall(r.get("meta") or ""):
+            add(g, c, "RansomLook", r["url"])
+    groups = {g for g in (v.get("group") for v in data["ransomware"]) if g and len(g) >= 4}
+    pats = {g: re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", re.I) for g in groups}
+    for kind in ("news", "intel", "advisories", "phishing"):
+        for n in data.get(kind, []):
+            cs = CVE_RE.findall(n.get("title") or "")
+            if not cs:
+                continue
+            for g, pt in pats.items():
+                if pt.search(n["title"]):
+                    for c in cs:
+                        add(g, c, n.get("source") or kind, n.get("url") or "")
+    out = {}
+    for g, d in links.items():
+        out[g] = sorted(d.values(), key=lambda x: (not x["kev"], -(x["epss"] or 0), x["cve"]))[:25]
+    print(f"[ok] Gruppi collegati a CVE: {len(out)}", file=sys.stderr)
+    return out
+
 # ---------- Attendibilità ----------
 def confidence(v, profiled):
     """Stima 0-100 di quanto è attendibile la rivendicazione, con i motivi."""
@@ -641,10 +683,12 @@ def mitre_profiles(victims):
     def ext(o):
         r = next((r for r in o.get("external_references", []) if r.get("source_name") == "mitre-attack"), {})
         return r.get("external_id"), r.get("url")
-    uses = {}
+    uses, rel_cves = {}, {}
     for o in bundle["objects"]:
         if o.get("type") == "relationship" and o.get("relationship_type") == "uses" and not o.get("revoked"):
             uses.setdefault(o["source_ref"], []).append(o["target_ref"])
+            for c in CVE_RE.findall(o.get("description") or ""):
+                rel_cves.setdefault(o["source_ref"], set()).add(c.upper())
     index = {}
     for o in objs.values():
         if o.get("type") in ("intrusion-set", "malware", "tool"):
@@ -678,7 +722,12 @@ def mitre_profiles(victims):
             pass
         by_tactic = {t: [x["id"] for x in techs if t in x["tactics"]] for t in TACTIC_ORDER}
         q = urllib.parse.quote
+        cves = set(rel_cves.get(oid, set())) | {c.upper() for c in CVE_RE.findall(o.get("description") or "")}
+        for r, ts in uses.items():  # CVE usate dai gruppi che usano questo software
+            if oid in ts:
+                cves |= rel_cves.get(r, set())
         profiles.append({
+            "cves": sorted(cves),
             "group": g, "victims": n, "name": o["name"], "type": o["type"], "id": mid, "url": url,
             "aliases": sorted(set((o.get("aliases") or []) + (o.get("x_mitre_aliases") or [])) - {o["name"]})[:8],
             "description": re.sub(r"\s*\(Citation:[^)]*\)", "", o.get("description") or "")[:600].strip(),
@@ -930,6 +979,11 @@ def main(outpath):
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
+    data["group_cves"] = group_cves(data, epss)
+    for v in data["ransomware"]:
+        own = sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")})
+        if own:
+            v["cves"] = own
     profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
     for v in data["ransomware"]:
         v["confidence"], v["confidence_why"] = confidence(v, profiled)
