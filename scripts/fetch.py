@@ -405,7 +405,8 @@ def merge_victims(lists):
             continue
         k = vkey(v)
         if k not in out:
-            v["sources"] = [{"name": v.pop("source"), "url": v.pop("url", "")}]
+            if not v.get("sources"):
+                v["sources"] = [{"name": v.pop("source", ""), "url": v.pop("url", "")}]
             out[k] = v
             continue
         o = out[k]
