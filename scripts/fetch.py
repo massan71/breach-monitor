@@ -98,7 +98,11 @@ def ransomfeed():
 @source("RansomLook")
 def ransomlook():
     out = []
-    for v in get_json("https://www.ransomlook.io/api/posts?days=7"):
+    d = get_json("https://www.ransomlook.io/api/posts?days=7")
+    posts = d.get("posts", []) if isinstance(d, dict) else d
+    for v in posts:
+        if not isinstance(v, dict):
+            continue
         g = v.get("group_name") or ""
         out.append({"victim": v.get("post_title"), "group": g, "country": "", "sector": "",
                     "date": iso(v.get("discovered")), "domain": "", "description": (v.get("description") or "")[:400],
@@ -240,16 +244,15 @@ def parse_feed(name, raw):
 PHISHING = {
     "CERT-AGID": "https://cert-agid.gov.it/feed/",
     "Cofense": "https://cofense.com/feed/",
-    "Abnormal Security": "https://abnormalsecurity.com/blog/rss.xml",
 }
 
 BREACH_NEWS = {
     "DataBreaches.net": "https://databreaches.net/feed/",
-    "Breachsense": "https://www.breachsense.com/feed/",
 }
 
 INTEL = {
-    "Shadowserver": "https://www.shadowserver.org/feed/",
+    "Shadowserver": ["https://www.shadowserver.org/news-insights/feed/", "https://www.shadowserver.org/topics/shadowserver/feed/",
+                     "https://www.shadowserver.org/news/rss/"],
     "GreyNoise Labs": "https://www.greynoise.io/blog/rss.xml",
     "Cisco Talos": "https://blog.talosintelligence.com/rss/",
     "Unit 42": "https://unit42.paloaltonetworks.com/feed/",
@@ -263,10 +266,19 @@ INTEL = {
     "Sophos X-Ops": "https://news.sophos.com/en-us/category/threat-research/feed/",
 }
 
+def fetch_feed(name, urls):
+    last = None
+    for u in ([urls] if isinstance(urls, str) else urls):
+        try:
+            return parse_feed(name, get(u))
+        except Exception as e:
+            last = e
+    raise last
+
 def news(feeds=FEEDS):
     out = []
-    for name, url in feeds.items():
-        out += source(name)(lambda n=name, u=url: parse_feed(n, get(u)))()
+    for name, urls in feeds.items():
+        out += source(name)(lambda n=name, u=urls: fetch_feed(n, u))()
     return out
 
 # ---------- EPSS ----------
@@ -363,7 +375,9 @@ def openphish():
 @source("PhishTank")
 def phishtank():
     key = os.environ.get("PHISHTANK_APP_KEY", "").strip()
-    url = f"https://data.phishtank.com/data/{key}/online-valid.json" if key else "https://data.phishtank.com/data/online-valid.json"
+    if not key:
+        return []  # PhishTank richiede una app key
+    url = f"https://data.phishtank.com/data/{key}/online-valid.json"
     out = []
     for r in json.loads(get(url, timeout=120))[:500]:
         out.append({"type": "url", "ioc": r.get("url") or "", "malware": "phishing" + (f' ({r["target"]})' if r.get("target") and r["target"] != "Other" else ""),
@@ -409,6 +423,29 @@ def certificates(domains):
         out += source(f"crt.sh {dom}")(run)()
         time.sleep(2)
     return sorted(out, key=lambda x: x["date"], reverse=True)[:500]
+
+@source("Breachsense")
+def breachsense():
+    html = get("https://www.breachsense.com/breaches/").decode("utf-8", errors="ignore")
+    out, seen = [], set()
+    for m in re.finditer(r'href="(https://www\.breachsense\.com/breaches/([a-z0-9-]+?)-data-breach/)"', html):
+        url, slug = m.group(1), m.group(2)
+        if url in seen:
+            continue
+        seen.add(url)
+        chunk = html[m.end():m.end() + 3000]
+        t = re.search(r">\s*([^<>]{2,150}?) Data Breach Report\s*<", chunk)
+        dm = re.search(r"([A-Z][a-z]{2} \d{2}, \d{4})", chunk)
+        actor = re.search(r"Threat Actor\s*(?:<[^>]+>\s*)*([^<>]{2,60})<", chunk)
+        date = None
+        if dm:
+            try:
+                date = dt.datetime.strptime(dm.group(1), "%b %d, %Y").replace(tzinfo=dt.timezone.utc).isoformat().replace("+00:00", "Z")
+            except ValueError:
+                pass
+        name = (t.group(1).strip() if t else slug.replace("-", " ").title())
+        out.append({"title": name + (f" ({actor.group(1).strip()})" if actor else ""), "url": url, "date": date, "source": "Breachsense"})
+    return out
 
 # ---------- Data breach (Have I Been Pwned) ----------
 @source("Have I Been Pwned")
@@ -648,7 +685,7 @@ def main(outpath):
         "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
-                                          for b in recent(news(BREACH_NEWS), 30)],
+                                          for b in recent(news(BREACH_NEWS) + breachsense(), 30)],
                            key=lambda x: x.get("date") or "", reverse=True),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
         "intel": sorted(recent(news(INTEL), 30) + otx(), key=lambda x: x.get("date") or "", reverse=True),
