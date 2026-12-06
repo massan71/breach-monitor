@@ -428,8 +428,8 @@ def certificates(domains):
 def breachsense():
     html = get("https://www.breachsense.com/breaches/").decode("utf-8", errors="ignore")
     out, seen = [], set()
-    for m in re.finditer(r'href="(https://www\.breachsense\.com/breaches/([a-z0-9-]+?)-data-breach/)"', html):
-        url, slug = m.group(1), m.group(2)
+    for m in re.finditer(r"""href=["'](?:https?://(?:www\.)?breachsense\.com)?(/breaches/([a-z0-9-]+?)-data-breach/?)["']""", html, re.I):
+        url, slug = "https://www.breachsense.com" + m.group(1), m.group(2)
         if url in seen:
             continue
         seen.add(url)
