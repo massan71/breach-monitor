@@ -4678,7 +4678,13 @@
 ],
 "attack_date": "2026-12-04T02:39:30.037955Z",
 "screenshot": "https://images.ransomware.live/victims/4839b5f392d6b056a15748977650baa4.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "noahsplay.com",
@@ -4700,7 +4706,13 @@
 ],
 "attack_date": "2026-12-04T02:38:29.596128Z",
 "screenshot": "https://images.ransomware.live/victims/ac29258354e378168b57bbd591d79d48.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "northpoint-inc.com",
@@ -4722,7 +4734,13 @@
 ],
 "attack_date": "2026-12-04T02:37:29.164451Z",
 "screenshot": "https://images.ransomware.live/victims/896d3a36b8423511ce55d183447aa40c.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 1,
+"third_parties": 2,
+"total": 7
+}
 },
 {
 "victim": "bluelogic.ro",
@@ -4744,7 +4762,13 @@
 ],
 "attack_date": "2026-12-04T02:36:29.258144Z",
 "screenshot": "https://images.ransomware.live/victims/6bb16be82df03d66f56bea29000b4169.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "5stransportes.com.br",
@@ -4766,7 +4790,13 @@
 ],
 "attack_date": "2026-12-04T02:35:28.643802Z",
 "screenshot": "https://images.ransomware.live/victims/c129d6d5b52859a5d7a60fc33938bd41.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 2,
+"total": 3
+}
 },
 {
 "victim": "sagresinformatica.com.br",
@@ -4788,7 +4818,13 @@
 ],
 "attack_date": "2026-12-04T02:34:28.415819Z",
 "screenshot": "https://images.ransomware.live/victims/014b0dadefb20a8ff3f9825ca70fbe4b.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "socalpay.com",
@@ -4810,7 +4846,13 @@
 ],
 "attack_date": "2026-12-04T02:33:27.708468Z",
 "screenshot": "https://images.ransomware.live/victims/ac6f9ec1672d5916dbb0f769f6f24054.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "gmto.nl",
@@ -4832,7 +4874,13 @@
 ],
 "attack_date": "2026-12-04T02:32:27.512991Z",
 "screenshot": "https://images.ransomware.live/victims/cce2820f089f026b1d9cf928a4cf4104.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 16,
+"third_parties": 2,
+"total": 19
+}
 },
 {
 "victim": "bambacomputers.com",
@@ -4854,7 +4902,13 @@
 ],
 "attack_date": "2026-12-04T02:31:28.198233Z",
 "screenshot": "https://images.ransomware.live/victims/698d92d566eaeb1fec17f66105b658c4.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "levrum.com",
@@ -4876,7 +4930,13 @@
 ],
 "attack_date": "2026-12-04T02:30:26.888515Z",
 "screenshot": "https://images.ransomware.live/victims/d9e31e8a1bf7195203fd40c11b8de066.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "arshisoft.com",
@@ -4898,7 +4958,13 @@
 ],
 "attack_date": "2026-12-04T02:29:19.651505Z",
 "screenshot": "https://images.ransomware.live/victims/bba45bfd2e1db37f02f2f924f2545ef9.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 1,
+"total": 3
+}
 },
 {
 "victim": "barloso.com",
@@ -4920,7 +4986,13 @@
 ],
 "attack_date": "2026-12-04T02:28:19.923891Z",
 "screenshot": "https://images.ransomware.live/victims/6edc03811c83c59b955b804258c8ecef.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "santex.com.pk",
@@ -4942,7 +5014,13 @@
 ],
 "attack_date": "2026-12-04T02:27:20.189380Z",
 "screenshot": "https://images.ransomware.live/victims/f34f91ebfa55eeab8be9db1ee1eafcb7.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 23,
+"third_parties": 16,
+"total": 39
+}
 },
 {
 "victim": "cavsolutions.co.uk",
@@ -4964,7 +5042,13 @@
 ],
 "attack_date": "2026-12-04T02:26:20.213195Z",
 "screenshot": "https://images.ransomware.live/victims/35f64e085b34fca6b50b9b7df139957d.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "zogg-ag.ch",
@@ -4986,7 +5070,13 @@
 ],
 "attack_date": "2026-12-04T02:25:08.481226Z",
 "screenshot": "https://images.ransomware.live/victims/fdd01674532bfd408362cbaf53943054.png",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "AstraZeneca PLC",
@@ -5005,6 +5095,12 @@
 "facts": {
 "data": "35 GB",
 "deadline": "2026-12-05"
+},
+"infostealer": {
+"employees": 22,
+"users": 633,
+"third_parties": 276,
+"total": 931
 }
 },
 {
@@ -5040,6 +5136,12 @@
 "facts": {
 "data": "38 GB",
 "deadline": "2026-12-05"
+},
+"infostealer": {
+"employees": 99,
+"users": 893,
+"third_parties": 191,
+"total": 1183
 }
 },
 {
@@ -5075,6 +5177,12 @@
 "facts": {
 "data": "3.22 TB",
 "deadline": "2026-12-05"
+},
+"infostealer": {
+"employees": 55,
+"users": 11969,
+"third_parties": 101,
+"total": 12125
 }
 },
 {
@@ -5110,6 +5218,12 @@
 "facts": {
 "data": "239 GB",
 "deadline": "2026-12-05"
+},
+"infostealer": {
+"employees": 0,
+"users": 5203,
+"third_parties": 67,
+"total": 5270
 }
 },
 {
@@ -5144,6 +5258,12 @@
 ],
 "facts": {
 "revenue": "$1.67B"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 9,
+"total": 9
 }
 },
 {
@@ -5178,6 +5298,12 @@
 ],
 "facts": {
 "revenue": "$6.0B"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 13,
+"total": 13
 }
 },
 {
@@ -5212,7 +5338,8 @@
 ],
 "facts": {
 "revenue": "$5.2B"
-}
+},
+"infostealer": {}
 },
 {
 "victim": "UChicago Medicine",
@@ -5247,7 +5374,8 @@
 "facts": {
 "revenue": "$50.5B",
 "data": "53 GB"
-}
+},
+"infostealer": {}
 },
 {
 "victim": "Liberty Mutual",
@@ -5279,7 +5407,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39667"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "joinautopilot.com",
@@ -5311,7 +5440,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39668"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "socswireless.com",
@@ -5343,7 +5473,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39669"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "thewoundpros.com",
@@ -5375,7 +5506,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39670"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "jettly.com",
@@ -5455,7 +5587,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39652"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Negofin SAECA",
@@ -5487,7 +5620,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39653"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "All Kurier",
@@ -5519,7 +5653,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39654"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "TANYA COLLECTIONS",
@@ -5551,7 +5686,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39656"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Arhaus",
@@ -5583,7 +5719,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39655"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "KW Global Technology",
@@ -5615,7 +5752,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39657"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Central Transport",
@@ -5663,7 +5801,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39646"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Cedar Graphics, Inc",
@@ -5695,7 +5834,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39658"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Daytonfreight",
@@ -5727,7 +5867,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39647"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Tactive Software Systems",
@@ -5759,7 +5900,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39648"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "CEPAM Lab",
@@ -5794,7 +5936,8 @@
 "facts": {
 "employees": "55,124",
 "deadline": "2026-12-19"
-}
+},
+"infostealer": {}
 },
 {
 "victim": "Genpact",
@@ -5826,7 +5969,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39650"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Tebra",
@@ -5880,7 +6024,8 @@
 ],
 "facts": {
 "data": "300 GB"
-}
+},
+"infostealer": {}
 },
 {
 "victim": "semper solaris",
