@@ -241,7 +241,6 @@ FEEDS = {
     "The Record": "https://therecord.media/feed",
     "Dark Reading": "https://www.darkreading.com/rss.xml",
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
-    "r/netsec": ["https://www.reddit.com/r/netsec/top/.rss?t=week", "https://old.reddit.com/r/netsec/top/.rss?t=week"],
 }
 
 def regex_feed(name, txt):
