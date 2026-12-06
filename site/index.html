@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -43,29 +43,29 @@ tr:last-child td{border-bottom:0}a{color:var(--accent);text-decoration:none}a:ho
 </style>
 </head>
 <body>
-<header><h1>Breach Monitor</h1><span class="muted" id="gen">Caricamento…</span></header>
+<header><h1>Breach Monitor</h1><span class="muted" id="gen">Loading…</span></header>
 <div id="errs"></div>
 <div id="watch"></div>
 <section class="stats" id="stats"></section>
 <nav id="tabs">
   <button data-t="ransomware" class="on">Ransomware</button>
-  <button data-t="cves">Nuove CVE</button>
-  <button data-t="kev">CVE sfruttate (KEV)</button>
-  <button data-t="advisories">Advisory (ACN e vendor)</button>
+  <button data-t="cves">New CVEs</button>
+  <button data-t="kev">Exploited CVEs (KEV)</button>
+  <button data-t="advisories">Advisories (ACN &amp; vendors)</button>
   <button data-t="iocs">IoC</button>
   <button data-t="breaches">Data breach</button>
   <button data-t="intel">Threat intel</button>
-  <button data-t="news">Notizie</button>
-  <button data-t="charts">Statistiche</button>
+  <button data-t="news">News</button>
+  <button data-t="charts">Statistics</button>
 </nav>
 <div class="controls">
-  <input type="search" id="q" placeholder="Cerca vittima, gruppo, CVE, prodotto…">
+  <input type="search" id="q" placeholder="Search victim, group, CVE, product…">
   <select id="f1"></select><select id="f2"></select>
 </div>
 <main id="out"></main>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const fmt=d=>d?new Date(d).toLocaleString("it-IT",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
+const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
 let D, tab="ransomware";
 const lastVisit=localStorage.getItem("bm_last")||"";
@@ -74,12 +74,12 @@ const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
 function opts(sel,label,vals){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=vals.includes(cur)?cur:"";sel.hidden=!vals.length}
 function setupFilters(){
   const f1=$("#f1"),f2=$("#f2");
-  if(tab==="ransomware"){opts(f1,"Tutti i paesi",uniq(D.ransomware.map(v=>v.country)));opts(f2,"Tutti i gruppi",uniq(D.ransomware.map(v=>v.group)))}
-  else if(tab==="cves"){opts(f1,"Tutte le gravità",["CRITICAL","HIGH","MEDIUM","LOW","N/D"]);opts(f2,"Ordina per CVSS",["Ordina per EPSS"])}
-  else if(tab==="iocs"){opts(f1,"Tutte le fonti",uniq(D.iocs.map(v=>v.source)));opts(f2,"Tutti i malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200))}
+  if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)));opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)))}
+  else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"]);opts(f2,"Sort by CVSS",["Sort by EPSS"])}
+  else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)));opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200))}
   else if(tab==="breaches"||tab==="charts"){opts(f1,"",[]);opts(f2,"",[])}
-  else if(tab==="kev"){opts(f1,"Tutti i vendor",uniq(D.kev.map(v=>v.vendor)));opts(f2,"Uso ransomware: tutti",["Sì","No"])}
-  else {opts(f1,"Tutte le fonti",uniq(D[tab].map(v=>v.source)));opts(f2,"",[])}
+  else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)));opts(f2,"Ransomware use: all",["Yes","No"])}
+  else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)));opts(f2,"",[])}
 }
 function render(){
   const q=$("#q").value.toLowerCase(), a=$("#f1").value, b=$("#f2").value;
@@ -87,56 +87,56 @@ function render(){
   let rows, head;
   if(tab==="ransomware"){
     rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
-    head="<th>Data</th><th>Vittima</th><th>Gruppo</th><th>Paese</th><th>Settore</th><th>Fonte</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${(v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}</td></tr>`);
+    head="<th>Date</th><th>Victim</th><th>Group</th><th>Country</th><th>Sector</th><th>Source</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${(v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}</td></tr>`);
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
-    head="<th>CVE</th><th>Gravità</th><th>EPSS</th><th>Pubblicata</th><th>Descrizione</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap">${fmt(v.date)}</td><td class="desc">${esc(v.description)}</td></tr>`);
+    head="<th>CVE</th><th>Severity</th><th>EPSS</th><th>Published</th><th>Description</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap">${fmt(v.date)}</td><td class="desc">${esc(v.description)}</td></tr>`);
   } else if(tab==="kev"){
-    rows=D.kev.filter(v=>match(v)&&(!a||v.vendor===a)&&(!b||(b==="Sì")===v.ransomware));
-    head="<th>CVE</th><th>Aggiunta</th><th>EPSS</th><th>Prodotto</th><th>Descrizione</th><th>Scadenza</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td class="nowrap">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap">${esc(v.due)}</td></tr>`);
+    rows=D.kev.filter(v=>match(v)&&(!a||v.vendor===a)&&(!b||(b==="Yes")===v.ransomware));
+    head="<th>CVE</th><th>Added</th><th>EPSS</th><th>Product</th><th>Description</th><th>Due date</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td class="nowrap">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap">${esc(v.due)}</td></tr>`);
   } else if(tab==="iocs"){
     rows=D.iocs.filter(v=>match(v)&&(!a||v.source===a)&&(!b||v.malware===b));
-    head="<th>Visto</th><th>IoC</th><th>Tipo</th><th>Malware</th><th>Stato</th><th>Fonte</th>";
-    if(!D.iocs.some(v=>v.source!=="Feodo Tracker"))$("#out").dataset.note="ThreatFox e URLhaus richiedono una chiave gratuita abuse.ch (vedi README).";
+    head="<th>Seen</th><th>IoC</th><th>Type</th><th>Malware</th><th>Status</th><th>Source</th>";
+    if(!D.iocs.some(v=>v.source!=="Feodo Tracker"))$("#out").dataset.note="ThreatFox and URLhaus need a free abuse.ch key (see README).";
     rows=rows.slice(0,1000).map(v=>`<tr><td class="nowrap">${fmt(v.date)}</td><td class="mono">${esc(v.ioc)}</td><td>${esc(v.type)}</td><td>${esc(v.malware)}</td><td>${esc(v.status)}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.source)}</a>`:esc(v.source)}</td></tr>`);
   } else if(tab==="breaches"){
     rows=D.breaches.filter(match);
-    head="<th>Aggiunto</th><th>Breach</th><th>Account</th><th>Data violazione</th><th>Dati esposti</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td><a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.name)}</b></a>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${Number(v.count).toLocaleString("it-IT")}</td><td class="nowrap">${esc(v.breach_date)}</td><td class="desc">${esc(v.data.join(", "))}</td></tr>`);
+    head="<th>Added</th><th>Breach</th><th>Accounts</th><th>Breach date</th><th>Data exposed</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td><a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.name)}</b></a>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${Number(v.count).toLocaleString("en-GB")}</td><td class="nowrap">${esc(v.breach_date)}</td><td class="desc">${esc(v.data.join(", "))}</td></tr>`);
   } else if(tab==="charts"){ return charts(); } else {
     rows=D[tab].filter(v=>match(v)&&(!a||v.source===a));
-    head="<th>Data</th><th>Titolo</th><th>Fonte</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}</td><td>${esc(v.source)}</td></tr>`);
+    head="<th>Date</th><th>Title</th><th>Source</th>";
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}</td><td>${esc(v.source)}</td></tr>`);
   }
   const note=tab==="iocs"&&$("#out").dataset.note?` · ${$("#out").dataset.note}`:"";
-  $("#out").innerHTML=rows.length?`<p class="muted">${rows.length} risultati${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<p class="muted">Nessun risultato.</p>';
+  $("#out").innerHTML=rows.length?`<p class="muted">${rows.length} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<p class="muted">No results.</p>';
 }
 function ep(v){if(v.epss==null)return"–";const p=(v.epss*100).toFixed(v.epss<.01?2:1);const cls=v.epss>=.5?"CRITICAL":v.epss>=.1?"HIGH":v.epss>=.01?"MEDIUM":"ND";return `<span class="tag ${cls}" title="Percentile ${(v.epss_pct*100).toFixed(0)}">${p}%</span>`}
 function bars(title,list){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<div class="bar"><span title="${esc(k)}">${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></div>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
-  $("#out").innerHTML=`<p class="muted">Vittime ransomware degli ultimi 30 giorni registrate dalla dashboard: ${S.total}. Lo storico cresce a ogni aggiornamento giornaliero.</p><div class="charts">
-  <div class="chart" style="grid-column:1/-1"><h3>Vittime al giorno</h3><div class="cols">${S.days.map(([d,n])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n}"></div>`).join("")}</div></div>
-  ${bars("Gruppi più attivi",S.groups)}${bars("Paesi più colpiti",S.countries)}${bars("Settori più colpiti",S.sectors)}</div>`}
+  $("#out").innerHTML=`<p class="muted">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each daily update.</p><div class="charts">
+  <div class="chart" style="grid-column:1/-1"><h3>Victims per day</h3><div class="cols">${S.days.map(([d,n])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n}"></div>`).join("")}</div></div>
+  ${bars("Most active groups",S.groups)}${bars("Most targeted countries",S.countries)}${bars("Most targeted sectors",S.sectors)}</div>`}
 function watch(){const W=D.watch||[];if(!W.length)return;
-  $("#watch").innerHTML=`<div class="watch"><h2>Watchlist: ${W.length} corrispondenze</h2><ul>${W.slice(0,100).map(m=>`<li><span class="tag HIGH">${esc(m.term)}</span> <span class="muted">${esc(m.kind)} · ${fmt(m.date)}</span> ${safe(m.url)?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>`:esc(m.title)}</li>`).join("")}</ul></div>`}
+  $("#watch").innerHTML=`<div class="watch"><h2>Watchlist: ${W.length} matches</h2><ul>${W.slice(0,100).map(m=>`<li><span class="tag HIGH">${esc(m.term)}</span> <span class="muted">${esc(m.kind)} · ${fmt(m.date)}</span> ${safe(m.url)?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>`:esc(m.title)}</li>`).join("")}</ul></div>`}
 function stats(){
   const day=new Date(Date.now()-864e5).toISOString();
-  const s=[["Vittime ransomware (24h)",D.ransomware.filter(v=>v.date>day).length],["Vittime ransomware (7gg)",D.ransomware.length],
-    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Advisory (30gg)",D.advisories.length],["IoC attivi",D.iocs.length],["Threat intel (30gg)",(D.intel||[]).length],["Notizie (7gg)",D.news.length]];
+  const s=[["Ransomware victims (24h)",D.ransomware.filter(v=>v.date>day).length],["Ransomware victims (7d)",D.ransomware.length],
+    ["New CVEs (48h)",D.cves.length],["Critical CVEs",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV added (30d)",D.kev.length],["Advisories (30d)",D.advisories.length],["Active IoCs",D.iocs.length],["Threat intel (30d)",(D.intel||[]).length],["News (7d)",D.news.length]];
   $("#stats").innerHTML=s.map(([l,n])=>`<div class="stat"><span class="muted">${l}</span><b>${n}</b></div>`).join("");
 }
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));tab=b.dataset.t;setupFilters();render()});
 ["#q","#f1","#f2"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  D=d;for(const k of ["intel","advisories","iocs","breaches","watch"])D[k]=D[k]||[];$("#gen").textContent="Aggiornato: "+new Date(d.generated).toLocaleString("it-IT")+(lastVisit?" · ultima visita: "+new Date(lastVisit).toLocaleString("it-IT"):"");
-  if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Fonti non raggiunte all'ultimo aggiornamento: ${d.errors.map(esc).join(" · ")}</div>`;
+  D=d;for(const k of ["intel","advisories","iocs","breaches","watch"])D[k]=D[k]||[];$("#gen").textContent="Updated: "+new Date(d.generated).toLocaleString("en-GB")+(lastVisit?" · last visit: "+new Date(lastVisit).toLocaleString("en-GB"):"");
+  if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Sources unreachable at last update: ${d.errors.map(esc).join(" · ")}</div>`;
   watch();stats();setupFilters();render();
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);
-}).catch(e=>$("#gen").textContent="Errore nel caricare i dati: "+e);
+}).catch(e=>$("#gen").textContent="Error loading data: "+e);
 </script>
 </body>
 </html>

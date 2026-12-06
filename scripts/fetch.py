@@ -262,7 +262,7 @@ def hibp():
 def stats(victims):
     from collections import Counter
     def top(field, n=12):
-        return Counter(v[field] or "N/D" for v in victims).most_common(n)
+        return Counter(v[field] or "N/A" for v in victims).most_common(n)
     days = Counter((v["date"] or "")[:10] for v in victims)
     return {"days": sorted(days.items()), "groups": top("group"), "countries": top("country"),
             "sectors": top("sector"), "total": len(victims)}
@@ -311,7 +311,7 @@ def send_alerts(matches, path="data/alerted.json"):
     new = [m for m in matches if m["key"] not in seen]
     if new:
         lines = [f'• [{m["kind"]}] {m["title"]} (watch: {m["term"]})\n  {m["url"]}' for m in new[:40]]
-        text = f"Breach Monitor: {len(new)} nuove corrispondenze nella watchlist\n\n" + "\n".join(lines)
+        text = f"Breach Monitor: {len(new)} new watchlist matches\n\n" + "\n".join(lines)
         if tg_token and tg_chat:
             try:
                 get(f"https://api.telegram.org/bot{tg_token}/sendMessage",
@@ -321,7 +321,7 @@ def send_alerts(matches, path="data/alerted.json"):
         if smtp_host and mail_to:
             try:
                 msg = EmailMessage()
-                msg["Subject"] = f"Breach Monitor: {len(new)} nuove corrispondenze"
+                msg["Subject"] = f"Breach Monitor: {len(new)} new watchlist matches"
                 msg["From"] = os.environ.get("SMTP_FROM") or os.environ.get("SMTP_USER")
                 msg["To"] = mail_to
                 msg.set_content(text)
