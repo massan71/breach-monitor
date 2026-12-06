@@ -86,6 +86,13 @@ tr:hover .desc{-webkit-line-clamp:6}
 /* charts */
 .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
 .chart{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.hm-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:10px}.hm-ctl input[type=range]{width:min(420px,70vw);accent-color:var(--crit)}
+.hm-ctl b{font-variant-numeric:tabular-nums}.map svg{width:100%;height:auto;display:block}.map path{stroke:var(--bg);stroke-width:.4;cursor:default}.map path.on{cursor:pointer}.map path.on:hover,.map circle:hover{stroke:var(--text);stroke-width:1}
+.legend{display:flex;align-items:center;gap:6px;font-size:11px;color:var(--muted);margin-top:6px}.legend i{display:inline-block;width:22px;height:10px;border-radius:2px}
+.grid-hm{overflow-x:auto}.grid-hm table{border-collapse:separate;border-spacing:2px;font-size:11px;width:auto;background:none;border:0}.grid-hm td,.grid-hm th{padding:0;border:0;background:none}
+.grid-hm th{color:var(--muted);font-weight:500;text-transform:none;letter-spacing:0;white-space:nowrap;padding:0 6px 0 0;text-align:right}.grid-hm thead th{text-align:center;padding:0 0 4px;font-size:10px}
+.grid-hm td{width:18px;height:18px;min-width:18px;border-radius:3px;cursor:pointer}.grid-hm td.z{cursor:default}
+.hm-top{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:10px}
 .chart h3{margin:0 0 10px;font-size:14px}
 .hbar{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:140px 1fr 40px;gap:8px;align-items:center;padding:3px 4px;font-size:13px;cursor:pointer;border-radius:6px}
@@ -158,7 +165,9 @@ const IT={
 "What's around this breach":"Cosa c'è intorno a questo breach","Threat intel reports this group using AI":"La threat intel segnala l'uso di AI da parte di questo gruppo","Group profile":"Profilo del gruppo",
 "Victim domain matches a published AI attack framework indicator":"Il dominio della vittima corrisponde a un indicatore pubblicato di un framework di attacco AI",
 "Matches a published AI attack framework indicator":"Corrisponde a un indicatore pubblicato di un framework di attacco AI","Public exploit or PoC":"Exploit o PoC pubblico",
-"Leak sites online / tracked by RansomLook":"Siti di leak online / monitorati da RansomLook","Language":"Lingua"
+"Leak sites online / tracked by RansomLook":"Siti di leak online / monitorati da RansomLook","Language":"Lingua","Heatmap":"Mappa di calore","Ransomware victims by country":"Vittime ransomware per paese","Last 7 days":"Ultimi 7 giorni","Last 30 days":"Ultimi 30 giorni",
+"Loading map…":"Caricamento mappa…","Map unavailable.":"Mappa non disponibile.","Most active groups, day by day (30 days)":"Gruppi più attivi, giorno per giorno (30 giorni)","Sectors × most targeted countries (30 days)":"Settori × paesi più colpiti (30 giorni)",
+"Drag the slider from 1 to 48 hours, or pick 7 or 30 days. Click a country to see its victims. Dates are when the claim was first seen by the trackers. Map: Natural Earth.":"Trascina il cursore da 1 a 48 ore, oppure scegli 7 o 30 giorni. Clicca un paese per vederne le vittime. Le date sono quelle in cui i tracker hanno visto la rivendicazione per la prima volta. Mappa: Natural Earth."
 };
 const RX=[
 [/^(\d[\d.,]*) results/, "$1 risultati"],[/ · ThreatFox and URLhaus need a free abuse\.ch key \(see README\)/," · ThreatFox e URLhaus richiedono una chiave abuse.ch gratuita (vedi README)"],
@@ -180,7 +189,7 @@ const RX=[
 [/^No watched domains yet\. Add your domains to$/,"Nessun dominio monitorato. Aggiungi i tuoi domini a"],
 [/^ in the repository \(one per line\) to monitor new certificates from crt\.sh\.$/," nel repository (uno per riga) per monitorare i nuovi certificati da crt.sh."],
 [/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
-[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Seen with: /,"Visto con: "]
+[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
 ];
 const SKIP=".ttl,.desc,.t,.mono,.src,.raw,#drawer h2,textarea,script,style";
 function tr(s){if(LANG!=="it"||!s)return s;const k=s.trim();if(!k)return s;
@@ -196,7 +205,7 @@ function setLang(l){localStorage.setItem("rp_lang",l);location.reload()}
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString(LOC,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["heatmap","Heatmap"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
 let D, tab="ransomware", since=null, mapped=new Set();
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
@@ -217,10 +226,10 @@ function setupFilters(p={}){
   else if(tab==="advisories"){opts(f1,"All sources",uniq(D.advisories.map(v=>v.source)),p.f1);opts(f2,"Agencies and vendors",["Agencies","Vendors"],p.f2)}
   else if(tab==="breaches"){opts(f1,"All sources",uniq(D.breaches.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else if(tab==="certs"){opts(f1,"All domains",uniq(D.certs.map(v=>v.domain)),p.f1);opts(f2,"",[])}
-  else if(tab==="charts"||tab==="mitre"){opts(f1,"",[]);opts(f2,"",[])}
+  else if(tab==="charts"||tab==="mitre"||tab==="heatmap"){opts(f1,"",[]);opts(f2,"",[])}
   else if(tab==="ai"){opts(f1,"All sources",uniq(D.ai.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)),p.f1);opts(f2,"",[])}
-  $("#q").hidden=tab==="charts";
+  $("#q").hidden=tab==="charts"||tab==="heatmap";
 }
 function go(t,p={}){
   tab=t;since=p.since||null;$("#q").value=p.q||"";
@@ -285,6 +294,7 @@ function render(){
   chips();
   if(tab==="charts")return charts();
   if(tab==="mitre")return mitre();
+  if(tab==="heatmap")return heatmap();
   const q=$("#q").value.toLowerCase().trim(), a=$("#f1").value, b=$("#f2").value;
   const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
   let rows=[], head="";
@@ -402,6 +412,41 @@ function mitre(){
   $("#out").innerHTML=`<p class="count">${shown.length} active ransomware groups with a profile (MITRE ATT&amp;CK, Malpedia, RansomLook), ordered by victims in the last 30 days.</p>${shown.map(card).join("")||'<div class="empty">No profiles.</div>'}
   ${rest.length?`<div class="chart"><h3>Other active groups</h3><p class="muted small">No profile yet in ATT&amp;CK, Malpedia or RansomLook.</p>${rest.map(g=>`<a class="btn" style="margin:3px" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)} · ${counts[g]}</a>`).join("")}</div>`:""}`;
 }
+
+let WORLD=null,HM_H=48;
+const ALIAS={"usa":"United States","united states of america":"United States","uk":"United Kingdom","great britain":"United Kingdom","czech republic":"Czechia","korea":"South Korea","republic of korea":"South Korea","türkiye":"Turkey","turkiye":"Turkey","russian federation":"Russia","viet nam":"Vietnam","united arab emirates":"UAE","macedonia":"North Macedonia","bosnia":"Bosnia and Herzegovina","ivory coast":"Côte d'Ivoire","cote d'ivoire":"Côte d'Ivoire","holland":"Netherlands","the netherlands":"Netherlands"};
+const cKey=c=>{const k=(c||"").trim();return ALIAS[k.toLowerCase()]||k};
+function heat(n,max){if(!n)return"var(--line)";const t=Math.log(1+n)/Math.log(1+max);
+  const a=[[254,229,217],[252,174,145],[251,106,74],[222,45,38],[165,15,21]];const f=t*(a.length-1),i=Math.min(a.length-2,Math.floor(f)),r=f-i;
+  return `rgb(${a[i].map((v,k)=>Math.round(v+(a[i+1][k]-v)*r)).join(",")})`}
+function legend(max){return `<div class="legend">0 <i style="background:var(--line)"></i>${[1,.25,.5,.75,1].map((t,i)=>`<i style="background:${heat(i?Math.max(1,Math.round(Math.exp(t*Math.log(1+max))-1)):1,max)}"></i>`).join("")} ${max}</div>`}
+function hmCounts(){const ref=new Date(D.generated).getTime();
+  if(HM_H<=48){const from=new Date(ref-HM_H*36e5).toISOString().replace(/\.\d+Z$/,"Z");const c={};D.ransomware.filter(v=>(v.date||"")>=from).forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1});return c}
+  if(HM_H===168){const c={};D.ransomware.forEach(v=>{const k=cKey(v.country);if(k)c[k]=(c[k]||0)+1});return c}
+  return Object.fromEntries((D.stats?.all_countries||[]).map(([k,n])=>[cKey(k),n]))}
+function hmLabel(){return HM_H<=48?`Last ${HM_H} hours`:HM_H===168?"Last 7 days":"Last 30 days"}
+function drawMap(){const c=hmCounts(),vals=Object.values(c),max=Math.max(1,...vals),tot=vals.reduce((a,b)=>a+b,0);
+  const known=new Set([...WORLD.countries.map(x=>x[0]),...WORLD.dots.map(x=>x[0])]);
+  const other=Object.entries(c).filter(([k])=>!known.has(k)).sort((a,b)=>b[1]-a[1]);
+  $("#hm-lbl").textContent=hmLabel();$("#hm-tot").textContent=`${tot} victims · ${Object.keys(c).length} countries`;
+  $("#hm-map").innerHTML=`<svg viewBox="0 0 ${WORLD.w} ${WORLD.h}" role="img" aria-label="Ransomware victims by country">${WORLD.countries.map(([n,d])=>`<path d="${d}" fill="${heat(c[n]||0,max)}"${c[n]?` class="on" data-c="${esc(n)}"`:""}><title>${esc(n)}: ${c[n]||0}</title></path>`).join("")}${WORLD.dots.filter(([n])=>c[n]).map(([n,x,y])=>`<circle cx="${x}" cy="${y}" r="4" fill="${heat(c[n],max)}" stroke="var(--text)" stroke-width=".6" data-c="${esc(n)}" style="cursor:pointer"><title>${esc(n)}: ${c[n]}</title></circle>`).join("")}</svg>${legend(max)}`;
+  const top=Object.entries(c).sort((a,b)=>b[1]-a[1]).slice(0,15);
+  $("#hm-top").innerHTML=top.map(([k,n])=>`<a class="tag ND" href="#" data-c="${esc(k)}">${esc(k)} ${n}</a>`).join("")+(other.length?` <span class="muted small">Not on map: ${other.map(([k,n])=>esc(k)+" "+n).join(", ")}</span>`:"")}
+function gridHm(title,rows,cols,counts,colLabel,onclick){const m={};let max=1;counts.forEach(([r,c,n])=>{m[r+"|"+c]=n;max=Math.max(max,n)});
+  return `<div class="chart"><h3>${title}</h3><div class="grid-hm"><table><thead><tr><th></th>${cols.map(c=>`<th>${esc(colLabel(c))}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr><th>${esc(r)}</th>${cols.map(c=>{const n=m[r+"|"+c]||0;return `<td class="${n?"":"z"}" style="background:${heat(n,max)}" title="${esc(r)} · ${esc(c)}: ${n}"${n?` ${onclick(r,c)}`:""}></td>`}).join("")}</tr>`).join("")}</tbody></table></div>${legend(max)}</div>`}
+function heatmap(){const S=D.stats||{};const GD=S.group_days||{groups:[],days:[],counts:[]},SC=S.sector_country||{sectors:[],countries:[],counts:[]};
+  const steps=[...Array.from({length:48},(_,i)=>i+1),168,720];const idx=Math.max(0,steps.indexOf(HM_H));
+  $("#out").innerHTML=`<div class="chart" style="margin-bottom:14px"><h3>Ransomware victims by country</h3>
+    <div class="hm-ctl"><input type="range" id="hm-r" min="0" max="${steps.length-1}" value="${idx}" aria-label="Time window"><b id="hm-lbl"></b><span class="muted small" id="hm-tot"></span>
+    <span class="small">${[[6,"6h"],[12,"12h"],[24,"24h"],[48,"48h"],[168,"7d"],[720,"30d"]].map(([h,l])=>`<a class="btn" href="#" data-hm="${h}">${l}</a>`).join(" ")}</span></div>
+    <div class="map" id="hm-map"><div class="muted small">Loading map…</div></div><div class="hm-top" id="hm-top"></div>
+    <p class="muted small" style="margin:8px 0 0">Drag the slider from 1 to 48 hours, or pick 7 or 30 days. Click a country to see its victims. Dates are when the claim was first seen by the trackers. Map: Natural Earth.</p></div>
+  <div class="charts">${GD.groups.length?gridHm("Most active groups, day by day (30 days)",GD.groups,GD.days,GD.counts,d=>d.slice(8,10),(r,c)=>`data-g="${esc(r)}"`):""}
+  ${SC.sectors.length?gridHm("Sectors × most targeted countries (30 days)",SC.sectors,SC.countries,SC.counts,c=>c.length>10?c.slice(0,9)+"…":c,(r,c)=>`data-c="${esc(c)}"`):""}</div>`;
+  const R=$("#hm-r");R.oninput=()=>{HM_H=steps[+R.value];WORLD&&drawMap()};
+  document.querySelectorAll("[data-hm]").forEach(b=>b.onclick=e=>{e.preventDefault();HM_H=+b.dataset.hm;R.value=steps.indexOf(HM_H);WORLD&&drawMap()});
+  (WORLD?Promise.resolve(WORLD):fetch("world.json").then(r=>r.json()).then(w=>WORLD=w)).then(()=>{if(tab==="heatmap")drawMap()}).catch(()=>$("#hm-map").innerHTML='<div class="muted small">Map unavailable.</div>');
+}
 function tiles(){
   const day=new Date(Date.now()-864e5).toISOString();
   const T=[["Ransomware (24h)",D.ransomware.filter(v=>v.date>day).length,"ransomware",{since:{iso:day,label:"24h"}},1],
@@ -414,7 +459,7 @@ function tiles(){
   $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString(LOC)}</b></button>`).join("");
   document.querySelectorAll(".tile").forEach(el=>el.onclick=()=>{const [, ,t,p]=T[el.dataset.i];go(t,{...p,scroll:true})});
 }
-function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
+function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"&&k!=="heatmap"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
   document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t))}
 
 // clicks: row opens source; group link and chart bars filter
@@ -424,7 +469,7 @@ document.addEventListener("click",e=>{
   if(e.target.closest("#drawer [data-g]"))closeCtx();
   const m=e.target.closest("[data-m]");if(m){e.preventDefault();go("mitre",{scroll:true});return setTimeout(()=>document.getElementById("m-"+m.dataset.m)?.scrollIntoView({behavior:"smooth",block:"center"}),50)}
   const g=e.target.closest("[data-g]");if(g){e.preventDefault();return go("ransomware",{f2:g.dataset.g,scroll:true})}
-  const c=e.target.closest("[data-c]");if(c)return go("ransomware",{f1:c.dataset.c,scroll:true});
+  const c=e.target.closest("[data-c]");if(c){e.preventDefault();const p={f1:c.dataset.c,scroll:true};if(tab==="heatmap"&&HM_H<=48)p.since={iso:new Date(new Date(D.generated).getTime()-HM_H*36e5).toISOString(),label:HM_H+"h"};return go("ransomware",p)}
   const s=e.target.closest("[data-s]");if(s)return go("ransomware",{q:s.dataset.s==="N/A"?"":s.dataset.s,scroll:true});
   if(e.target.closest("a,button,select,input,summary"))return;
   const r=e.target.closest("[data-href]");if(r&&!window.getSelection().toString())window.open(r.dataset.href,"_blank","noopener");

@@ -924,8 +924,19 @@ def stats(victims):
     def top(field, n=12):
         return Counter(v[field] or "N/A" for v in victims).most_common(n)
     days = Counter((v["date"] or "")[:10] for v in victims)
+    all_countries = Counter(v["country"] for v in victims if v.get("country")).most_common()
+    groups = [g for g, _ in top("group", 15) if g != "N/A"]
+    gd = Counter((v["group"], (v["date"] or "")[:10]) for v in victims if v["group"] in groups)
+    sectors = [x for x, _ in top("sector", 10) if x != "N/A"]
+    ctry = [x for x, _ in all_countries[:12]]
+    sc = Counter((v["sector"], v["country"]) for v in victims if v.get("sector") in sectors and v.get("country") in ctry)
     return {"days": sorted(days.items()), "groups": top("group"), "countries": top("country"),
-            "sectors": top("sector"), "total": len(victims)}
+            "sectors": top("sector"), "total": len(victims),
+            "all_countries": all_countries,
+            "group_days": {"groups": groups, "days": sorted(d for d in days if d),
+                           "counts": [[g, d, n] for (g, d), n in gd.items()]},
+            "sector_country": {"sectors": sectors, "countries": ctry,
+                               "counts": [[a, b, n] for (a, b), n in sc.items()]}}
 
 # ---------- Watchlist and alerts ----------
 def load_watchlist(path="watchlist.txt"):
