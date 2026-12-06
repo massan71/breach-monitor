@@ -240,15 +240,23 @@ FEEDS = {
     "Schneier on Security": ["https://www.schneier.com/feed/atom/", "https://www.schneier.com/feed/"],
     "The Record": "https://therecord.media/feed",
     "Dark Reading": "https://www.darkreading.com/rss.xml",
-    "Red Hot Cyber": "https://www.redhotcyber.com/feed/",
+    "Red Hot Cyber": ["https://www.redhotcyber.com/feed/", "https://www.redhotcyber.com/post/feed/", "https://www.redhotcyber.com/feed/atom/"],
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
-    "Ransomfeed blog": ["https://ransomfeed.it/feed/", "https://ransomfeed.it/blog/feed/", "https://www.ransomfeed.it/feed/"],
     "r/netsec": ["https://www.reddit.com/r/netsec/top/.rss?t=week", "https://old.reddit.com/r/netsec/top/.rss?t=week"],
-    "Hacker News (security)": "https://hnrss.org/newest?points=100&q=security+OR+vulnerability+OR+ransomware+OR+exploit+OR+breach",
+    "Hacker News (security)": ["https://hnrss.org/newest?points=100&q=security+OR+vulnerability+OR+ransomware+OR+exploit+OR+breach",
+                               "https://hnrss.org/newest?points=100&q=security"],
 }
 
 def parse_feed(name, raw):
-    root = ET.fromstring(raw)
+    raw = raw.lstrip()  # alcuni WordPress mettono spazi prima di <?xml
+    try:
+        root = ET.fromstring(raw)
+    except ET.ParseError:
+        # feed con "&" non codificati o caratteri di controllo
+        txt = raw.decode("utf-8", "replace")
+        txt = re.sub(r"&(?!#?\w+;)", "&amp;", txt)
+        txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", txt)
+        root = ET.fromstring(txt.encode("utf-8"))
     ns = {"a": "http://www.w3.org/2005/Atom"}
     items = root.findall(".//item") or root.findall(".//{http://purl.org/rss/1.0/}item")
     if items and items[0].tag.startswith("{http://purl.org/rss/1.0/}"):
@@ -296,7 +304,7 @@ INTEL = {
     "Red Canary": ["https://redcanary.com/feed/", "https://redcanary.com/blog/feed/"],
     "CrowdStrike": ["https://www.crowdstrike.com/en-us/blog/feed", "https://www.crowdstrike.com/blog/feed/"],
     "Proofpoint": ["https://www.proofpoint.com/us/threat-insight-blog.xml", "https://www.proofpoint.com/us/rss.xml"],
-    "Trend Micro Research": ["https://feeds.trendmicro.com/TrendMicroResearch", "https://www.trendmicro.com/en_us/research.rss.xml"],
+    "Trend Micro Research": ["https://feeds.trendmicro.com/TrendMicroResearch", "http://feeds.trendmicro.com/TrendMicroResearch"],
     "Kaspersky ICS-CERT": "https://ics-cert.kaspersky.com/feed/",
     "Rapid7": ["https://www.rapid7.com/blog/rss/", "https://blog.rapid7.com/rss/"],
     "Volexity": ["https://www.volexity.com/blog/feed/", "https://www.volexity.com/feed/"],
@@ -643,6 +651,8 @@ def ai_threats(data, aliases):
                 n["ai"] = True
                 items.append({"title": t, "url": n.get("url"), "date": n.get("date"), "source": n.get("source") or kind, "kind": kind})
     items.sort(key=lambda x: x["date"] or "", reverse=True)
+    for i in items[:20]:
+        print(f"    AI: {i['source']} | {i['title'][:100]}", file=sys.stderr)
     groups = {}
     for g, names in aliases.items():
         pats = [re.compile(r"(?<![\w])" + re.escape(x) + r"(?![\w])", re.I) for x in names if x and len(x) >= 4]
