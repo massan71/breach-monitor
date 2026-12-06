@@ -40,6 +40,7 @@ tr:last-child td{border-bottom:0}a{color:var(--accent);text-decoration:none}a:ho
   <button data-t="ransomware" class="on">Ransomware</button>
   <button data-t="cves">Nuove CVE</button>
   <button data-t="kev">CVE sfruttate (KEV)</button>
+  <button data-t="intel">Threat intel</button>
   <button data-t="news">Notizie</button>
 </nav>
 <div class="controls">
@@ -61,7 +62,7 @@ function setupFilters(){
   if(tab==="ransomware"){opts(f1,"Tutti i paesi",uniq(D.ransomware.map(v=>v.country)));opts(f2,"Tutti i gruppi",uniq(D.ransomware.map(v=>v.group)))}
   else if(tab==="cves"){opts(f1,"Tutte le gravità",["CRITICAL","HIGH","MEDIUM","LOW","N/D"]);opts(f2,"",[])}
   else if(tab==="kev"){opts(f1,"Tutti i vendor",uniq(D.kev.map(v=>v.vendor)));opts(f2,"Uso ransomware: tutti",["Sì","No"])}
-  else {opts(f1,"Tutte le fonti",uniq(D.news.map(v=>v.source)));opts(f2,"",[])}
+  else {opts(f1,"Tutte le fonti",uniq(D[tab].map(v=>v.source)));opts(f2,"",[])}
 }
 function render(){
   const q=$("#q").value.toLowerCase(), a=$("#f1").value, b=$("#f2").value;
@@ -80,7 +81,7 @@ function render(){
     head="<th>CVE</th><th>Aggiunta</th><th>Prodotto</th><th>Descrizione</th><th>Scadenza</th>";
     rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td class="nowrap">${fmt(v.date)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap">${esc(v.due)}</td></tr>`);
   } else {
-    rows=D.news.filter(v=>match(v)&&(!a||v.source===a));
+    rows=D[tab].filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Data</th><th>Titolo</th><th>Fonte</th>";
     rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}</td><td>${esc(v.source)}</td></tr>`);
   }
@@ -89,13 +90,13 @@ function render(){
 function stats(){
   const day=new Date(Date.now()-864e5).toISOString();
   const s=[["Vittime ransomware (24h)",D.ransomware.filter(v=>v.date>day).length],["Vittime ransomware (7gg)",D.ransomware.length],
-    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Notizie (7gg)",D.news.length]];
+    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Threat intel (14gg)",(D.intel||[]).length],["Notizie (7gg)",D.news.length]];
   $("#stats").innerHTML=s.map(([l,n])=>`<div class="stat"><span class="muted">${l}</span><b>${n}</b></div>`).join("");
 }
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));tab=b.dataset.t;setupFilters();render()});
 ["#q","#f1","#f2"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  D=d;$("#gen").textContent="Aggiornato: "+new Date(d.generated).toLocaleString("it-IT")+(lastVisit?" · ultima visita: "+new Date(lastVisit).toLocaleString("it-IT"):"");
+  D=d;D.intel=D.intel||[];$("#gen").textContent="Aggiornato: "+new Date(d.generated).toLocaleString("it-IT")+(lastVisit?" · ultima visita: "+new Date(lastVisit).toLocaleString("it-IT"):"");
   if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Fonti non raggiunte all'ultimo aggiornamento: ${d.errors.map(esc).join(" · ")}</div>`;
   stats();setupFilters();render();
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);

@@ -164,9 +164,22 @@ def parse_feed(name, raw):
                         "source": name})
     return out
 
-def news():
+INTEL = {
+    "Cisco Talos": "https://blog.talosintelligence.com/rss/",
+    "Unit 42": "https://unit42.paloaltonetworks.com/feed/",
+    "Check Point Research": "https://research.checkpoint.com/feed/",
+    "SentinelLabs": "https://www.sentinelone.com/labs/feed/",
+    "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "Google Threat Intelligence": "https://cloud.google.com/blog/topics/threat-intelligence/rss/",
+    "Securelist (Kaspersky)": "https://securelist.com/feed/",
+    "ESET WeLiveSecurity": "https://feeds.feedburner.com/eset/blog",
+    "The DFIR Report": "https://thedfirreport.com/feed/",
+    "Sophos X-Ops": "https://news.sophos.com/en-us/category/threat-research/feed/",
+}
+
+def news(feeds=FEEDS):
     out = []
-    for name, url in FEEDS.items():
+    for name, url in feeds.items():
         out += source(name)(lambda n=name, u=url: parse_feed(n, get(u)))()
     return out
 
@@ -189,6 +202,7 @@ def main(outpath):
         "kev": recent(cisa_kev(), 30),
         "cves": nvd(),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
+        "intel": sorted(recent(news(INTEL), 14), key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
     with open(outpath, "w", encoding="utf-8") as f:

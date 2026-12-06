@@ -5,6 +5,7 @@ Dashboard che si aggiorna ogni giorno con:
 - **Ransomware**: nuove vittime da [ransomware.live](https://www.ransomware.live) e [Ransomfeed](https://ransomfeed.it) (CC BY 4.0), ultimi 7 giorni
 - **Nuove CVE**: pubblicate su [NVD](https://nvd.nist.gov) nelle ultime 48 ore, ordinate per CVSS
 - **CVE sfruttate**: aggiunte al catalogo [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) negli ultimi 30 giorni
+- **Threat intel**: blog di ricerca (Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops), ultimi 14 giorni
 - **Notizie**: BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, CISA Advisories
 
 ## Come funziona
