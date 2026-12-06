@@ -170,7 +170,7 @@ INTEL = {
     "Check Point Research": "https://research.checkpoint.com/feed/",
     "SentinelLabs": "https://www.sentinelone.com/labs/feed/",
     "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
-    "Google Threat Intelligence": "https://cloud.google.com/blog/topics/threat-intelligence/rss/",
+    "Google Threat Intelligence": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
     "Securelist (Kaspersky)": "https://securelist.com/feed/",
     "ESET WeLiveSecurity": "https://feeds.feedburner.com/eset/blog",
     "The DFIR Report": "https://thedfirreport.com/feed/",
