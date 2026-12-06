@@ -1,0 +1,2 @@
+# Domini da monitorare su crt.sh (uno per riga), es.:
+# example.com

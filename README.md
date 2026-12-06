@@ -39,6 +39,21 @@ Per ricevere un'email solo con le **nuove** corrispondenze, aggiungi in Settings
 
 In alternativa Telegram: `TELEGRAM_BOT_TOKEN` e `TELEGRAM_CHAT_ID`.
 
+## Chiavi facoltative (tutte gratuite)
+
+| Secret | Attiva | Dove si ottiene |
+|---|---|---|
+| `ABUSECH_AUTH_KEY` | ThreatFox, URLhaus, MalwareBazaar | https://auth.abuse.ch/ |
+| `VULNCHECK_API_TOKEN` | VulnCheck KEV | https://vulncheck.com/ (account community) |
+| `OTX_API_KEY` | AlienVault OTX (pulse delle fonti che segui) | https://otx.alienvault.com/ |
+| `PHISHTANK_APP_KEY` | PhishTank più affidabile | https://phishtank.org/ |
+
+Senza chiavi queste fonti vengono saltate e il resto funziona.
+
+## Certificati (crt.sh)
+
+Metti i tuoi domini in `domains.txt` (uno per riga): la scheda Certificates mostra i certificati emessi negli ultimi 7 giorni per quei domini e sottodomini, utile per scoprire domini di phishing o servizi esposti.
+
 ## IoC abuse.ch
 
 ThreatFox e URLhaus richiedono una chiave gratuita da https://auth.abuse.ch/ : salvala come secret `ABUSECH_AUTH_KEY`.

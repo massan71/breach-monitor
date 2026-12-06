@@ -95,6 +95,16 @@ def ransomfeed():
         })
     return out
 
+@source("RansomLook")
+def ransomlook():
+    out = []
+    for v in get_json("https://www.ransomlook.io/api/posts?days=7"):
+        g = v.get("group_name") or ""
+        out.append({"victim": v.get("post_title"), "group": g, "country": "", "sector": "",
+                    "date": iso(v.get("discovered")), "domain": "", "description": (v.get("description") or "")[:400],
+                    "url": f"https://www.ransomlook.io/group/{urllib.parse.quote(g)}", "source": "RansomLook"})
+    return out
+
 # ---------- CVE ----------
 @source("CISA KEV")
 def cisa_kev():
@@ -110,6 +120,66 @@ def cisa_kev():
         })
     out.sort(key=lambda x: x["date"] or "", reverse=True)
     return out[:200]
+
+VC_TOKEN = os.environ.get("VULNCHECK_API_TOKEN", "").strip()
+GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
+
+@source("VulnCheck KEV")
+def vulncheck_kev():
+    if not VC_TOKEN:
+        return []
+    d = json.loads(get("https://api.vulncheck.com/v3/index/vulncheck-kev?limit=100&sort=date_added&order=desc",
+                       headers={"Authorization": f"Bearer {VC_TOKEN}", "Accept": "application/json"}))
+    out = []
+    for v in d.get("data") or []:
+        for cve in v.get("cve") or []:
+            out.append({"id": cve, "vendor": v.get("vendorProject"), "product": v.get("product"),
+                        "title": v.get("vulnerabilityName"), "description": v.get("shortDescription"),
+                        "date": iso(v.get("date_added")), "due": (v.get("dueDate") or "")[:10],
+                        "ransomware": v.get("knownRansomwareCampaignUse") == "Known",
+                        "url": f"https://vulncheck.com/kev/{cve}" if False else f"https://nvd.nist.gov/vuln/detail/{cve}",
+                        "kev_sources": ["VulnCheck"]})
+    return out
+
+def gh_headers():
+    h = {"Accept": "application/vnd.github+json"}
+    if GH_TOKEN:
+        h["Authorization"] = f"Bearer {GH_TOKEN}"
+    return h
+
+@source("GitHub Advisories")
+def ghsa():
+    out = []
+    for a in json.loads(get("https://api.github.com/advisories?per_page=100&type=reviewed&sort=published&direction=desc", headers=gh_headers())):
+        pk = ", ".join(sorted({(v.get("package") or {}).get("name", "") for v in a.get("vulnerabilities") or []} - {""}))[:120]
+        out.append({"title": f'{a.get("cve_id") or a.get("ghsa_id")} · {a.get("summary")}' + (f" ({pk})" if pk else ""),
+                    "url": a.get("html_url"), "date": iso(a.get("published_at")), "source": "GitHub Advisories",
+                    "severity": (a.get("severity") or "").upper()})
+    return out
+
+@source("GitHub PoC")
+def github_pocs():
+    since = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
+    q = urllib.parse.quote(f"CVE- in:name created:>={since}")
+    d = json.loads(get(f"https://api.github.com/search/repositories?q={q}&sort=updated&order=desc&per_page=100", headers=gh_headers()))
+    out = []
+    for r in d.get("items") or []:
+        m = re.search(r"CVE-\d{4}-\d{4,7}", r.get("full_name") or "", re.I)
+        if not m:
+            continue
+        out.append({"cve": m.group(0).upper(), "title": r.get("full_name"), "description": (r.get("description") or "")[:300],
+                    "date": iso(r.get("created_at")), "url": r.get("html_url"), "stars": r.get("stargazers_count", 0),
+                    "source": "GitHub PoC"})
+    return out
+
+@source("Exploit-DB")
+def exploitdb():
+    out = []
+    for it in parse_feed("Exploit-DB", get("https://www.exploit-db.com/rss.xml")):
+        m = re.search(r"CVE-\d{4}-\d{4,7}", it["title"], re.I)
+        it.update({"cve": m.group(0).upper() if m else "", "description": "", "stars": None})
+        out.append(it)
+    return out
 
 @source("NVD")
 def nvd():
@@ -167,7 +237,20 @@ def parse_feed(name, raw):
                         "source": name})
     return out
 
+PHISHING = {
+    "CERT-AGID": "https://cert-agid.gov.it/feed/",
+    "Cofense": "https://cofense.com/feed/",
+    "Abnormal Security": "https://abnormalsecurity.com/blog/rss.xml",
+}
+
+BREACH_NEWS = {
+    "DataBreaches.net": "https://databreaches.net/feed/",
+    "Breachsense": "https://www.breachsense.com/feed/",
+}
+
 INTEL = {
+    "Shadowserver": "https://www.shadowserver.org/feed/",
+    "GreyNoise Labs": "https://www.greynoise.io/blog/rss.xml",
     "Cisco Talos": "https://blog.talosintelligence.com/rss/",
     "Unit 42": "https://unit42.paloaltonetworks.com/feed/",
     "Check Point Research": "https://research.checkpoint.com/feed/",
@@ -254,6 +337,79 @@ def urlhaus():
                     "source": "URLhaus", "url": r.get("urlhaus_reference") or ""})
     return out
 
+@source("MalwareBazaar")
+def malwarebazaar():
+    if not ABUSE_KEY:
+        return []
+    d = json.loads(get("https://mb-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY},
+                       data=urllib.parse.urlencode({"query": "get_recent", "selector": "100"}).encode()))
+    out = []
+    for r in d.get("data") or []:
+        out.append({"type": "sha256", "ioc": r.get("sha256_hash") or "", "malware": r.get("signature") or ", ".join(r.get("tags") or []),
+                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("file_type") or "",
+                    "source": "MalwareBazaar", "url": f"https://bazaar.abuse.ch/sample/{r.get('sha256_hash')}/"})
+    return out
+
+@source("OpenPhish")
+def openphish():
+    now = NOW.isoformat().replace("+00:00", "Z")
+    out = []
+    for u in get("https://openphish.com/feed.txt").decode(errors="ignore").split():
+        if u.startswith("http"):
+            out.append({"type": "url", "ioc": u, "malware": "phishing", "date": now, "country": "", "status": "online",
+                        "source": "OpenPhish", "url": ""})
+    return out[:500]
+
+@source("PhishTank")
+def phishtank():
+    key = os.environ.get("PHISHTANK_APP_KEY", "").strip()
+    url = f"https://data.phishtank.com/data/{key}/online-valid.json" if key else "https://data.phishtank.com/data/online-valid.json"
+    out = []
+    for r in json.loads(get(url, timeout=120))[:500]:
+        out.append({"type": "url", "ioc": r.get("url") or "", "malware": "phishing" + (f' ({r["target"]})' if r.get("target") and r["target"] != "Other" else ""),
+                    "date": iso(r.get("submission_time")), "country": "", "status": "verified",
+                    "source": "PhishTank", "url": r.get("phish_detail_url") or ""})
+    return out
+
+# ---------- Threat intel con chiave (OTX) ----------
+@source("AlienVault OTX")
+def otx():
+    key = os.environ.get("OTX_API_KEY", "").strip()
+    if not key:
+        return []
+    d = json.loads(get("https://otx.alienvault.com/api/v1/pulses/subscribed?limit=50&modified_since=" +
+                       (NOW - dt.timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%S"), headers={"X-OTX-API-KEY": key}))
+    return [{"title": f'{p.get("name")} ({len(p.get("indicators") or [])} IoC)', "url": f'https://otx.alienvault.com/pulse/{p.get("id")}',
+             "date": iso(p.get("modified") or p.get("created")), "source": "AlienVault OTX"} for p in d.get("results") or []]
+
+# ---------- Certificati (crt.sh) ----------
+def load_lines(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return [l.strip() for l in f if l.strip() and not l.lstrip().startswith("#")]
+    except FileNotFoundError:
+        return []
+
+def certificates(domains):
+    out = []
+    cutoff = (NOW - dt.timedelta(days=7)).isoformat().replace("+00:00", "Z")
+    for dom in domains:
+        def run(dom=dom):
+            rows = json.loads(get(f"https://crt.sh/?q={urllib.parse.quote('%.' + dom)}&output=json&exclude=expired", timeout=120) or b"[]")
+            res, seen = [], set()
+            for r in rows:
+                d = iso(r.get("entry_timestamp") or r.get("not_before"))
+                if not d or d < cutoff or r.get("id") in seen:
+                    continue
+                seen.add(r.get("id"))
+                res.append({"domain": dom, "name": (r.get("name_value") or "").replace("\n", ", ")[:300],
+                            "issuer": (r.get("issuer_name") or "").split("O=")[-1].split(",")[0][:80],
+                            "date": d, "url": f"https://crt.sh/?id={r.get('id')}", "title": r.get("common_name") or ""})
+            return res
+        out += source(f"crt.sh {dom}")(run)()
+        time.sleep(2)
+    return sorted(out, key=lambda x: x["date"], reverse=True)[:500]
+
 # ---------- Data breach (Have I Been Pwned) ----------
 @source("Have I Been Pwned")
 def hibp():
@@ -263,7 +419,7 @@ def hibp():
                     "date": iso(b.get("AddedDate")), "breach_date": b.get("BreachDate") or "",
                     "count": b.get("PwnCount") or 0, "data": b.get("DataClasses") or [],
                     "verified": bool(b.get("IsVerified")),
-                    "url": f"https://haveibeenpwned.com/Breach/{b.get('Name')}"})
+                    "url": f"https://haveibeenpwned.com/Breach/{b.get('Name')}", "source": "Have I Been Pwned"})
     out.sort(key=lambda x: x["date"] or "", reverse=True)
     return out
 
@@ -300,11 +456,15 @@ def watch_matches(terms, data):
         check("CVE", c, c["description"], f'{c["id"]} {c["severity"]}', "c:" + c["id"])
     for k in data["kev"]:
         check("KEV", k, " ".join([k["vendor"] or "", k["product"] or "", k["title"] or ""]), f'{k["id"]} {k["vendor"]} {k["product"]}', "k:" + k["id"])
-    for kind in ("advisories", "news", "intel"):
+    for kind in ("advisories", "news", "intel", "phishing"):
         for n in data[kind]:
             if kind == "advisories" and not n["source"].startswith("CSIRT"):
                 continue  # gli advisory di un vendor parlano sempre di quel vendor
             check(kind.capitalize(), n, n["title"], n["title"], "n:" + (n.get("url") or n["title"]))
+    for e in data["exploits"]:
+        check("Exploit", e, e["title"] + " " + (e.get("description") or ""), e["title"], "e:" + e["url"])
+    for c in data["certs"]:
+        out.append({"term": c["domain"], "kind": "Certificate", "title": c["name"], "date": c["date"], "url": c["url"], "key": "x:" + c["url"]})
     for b in data["breaches"]:
         check("Data breach", b, b["name"] + " " + b["domain"], b["name"], "b:" + b["name"])
     out.sort(key=lambda x: x["date"] or "", reverse=True)
@@ -451,13 +611,27 @@ HISTORY = "data/victims.json"  # storico salvato nel repo: le API danno solo le 
 def main(outpath):
     import os
     hist = load_history(HISTORY)
-    dedup = merge_victims(hist + ransomware_live() + ransomfeed())
+    dedup = merge_victims(hist + ransomware_live() + ransomfeed() + ransomlook())
     dedup = recent(dedup, 30)
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
         json.dump(dedup, f, ensure_ascii=False, indent=0)
     epss = epss_scores() or {}
-    cves, kev = nvd(), recent(cisa_kev(), 30)
+    cves = nvd()
+    kev = {}
+    for k in cisa_kev():
+        k["kev_sources"] = ["CISA"]; kev[k["id"]] = k
+    for k in vulncheck_kev():
+        if k["id"] in kev:
+            kev[k["id"]]["kev_sources"].append("VulnCheck")
+        else:
+            kev[k["id"]] = k
+    kev = sorted(recent(list(kev.values()), 30), key=lambda x: x["date"] or "", reverse=True)
+    exploits = sorted(recent(github_pocs() + exploitdb(), 14), key=lambda x: x["date"] or "", reverse=True)
+    poc = {e["cve"] for e in exploits if e.get("cve")}
+    for c in cves + kev:
+        if c["id"] in poc:
+            c["poc"] = True
     for c in cves + kev:
         if c["id"] in epss:
             c["epss"], c["epss_pct"] = epss[c["id"]]
@@ -467,13 +641,22 @@ def main(outpath):
         "stats": stats(dedup),
         "kev": kev,
         "cves": cves,
-        "advisories": advisories(),
-        "iocs": sorted(feodo() + threatfox() + urlhaus(), key=lambda x: x.get("date") or "", reverse=True),
-        "breaches": hibp()[:40],
+        "advisories": sorted(advisories() + recent(ghsa(), 30)[:150], key=lambda x: x.get("date") or "", reverse=True),
+        "exploits": exploits,
+        "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
+        "certs": certificates(load_lines("domains.txt")),
+        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank(),
+                       key=lambda x: x.get("date") or "", reverse=True),
+        "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
+                                          for b in recent(news(BREACH_NEWS), 30)],
+                           key=lambda x: x.get("date") or "", reverse=True),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
-        "intel": sorted(recent(news(INTEL), 30), key=lambda x: x.get("date") or "", reverse=True),
+        "intel": sorted(recent(news(INTEL), 30) + otx(), key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
+    from collections import Counter
+    data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
+                                    if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
     data["watch"] = watch_matches(load_watchlist(), data)
     send_alerts(data["watch"])
     data["errors"] = errors
