@@ -5,8 +5,8 @@ Dashboard che si aggiorna ogni giorno con:
 - **Ransomware**: nuove vittime da [ransomware.live](https://www.ransomware.live) e [Ransomfeed](https://ransomfeed.it) (CC BY 4.0), ultimi 7 giorni
 - **Nuove CVE**: pubblicate su [NVD](https://nvd.nist.gov) nelle ultime 48 ore, ordinate per CVSS
 - **CVE sfruttate**: aggiunte al catalogo [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) negli ultimi 30 giorni
-- **Threat intel**: blog di ricerca (Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops), ultimi 30 giorni
-- **Notizie**: BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, CISA Advisories
+- **Threat intel**: blog di ricerca (Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Trend Micro, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero), ultimi 30 giorni
+- **Notizie**: BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier, The Record, Dark Reading, Red Hot Cyber, Cybersecurity360, blog Ransomfeed, r/netsec, Hacker News (post sulla sicurezza con almeno 100 punti)
 - **AI threats**: notizie e report su attacchi che usano l'AI, più il confronto quotidiano degli IoC raccolti e dei domini delle vittime con le firme dei framework di attacco ad agenti AI (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI e altri) pubblicate da [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections). Una corrispondenza indica una sovrapposizione esatta di indicatori, non la prova che l'attacco sia stato eseguito da un'AI.
 
 ## Come funziona

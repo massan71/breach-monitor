@@ -236,6 +236,15 @@ FEEDS = {
     "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
     "Krebs on Security": "https://krebsonsecurity.com/feed/",
     "SecurityWeek": "https://www.securityweek.com/feed/",
+    "SANS ISC": ["https://isc.sans.edu/rssfeed_full.xml", "https://isc.sans.edu/rssfeed.xml"],
+    "Schneier on Security": ["https://www.schneier.com/feed/atom/", "https://www.schneier.com/feed/"],
+    "The Record": "https://therecord.media/feed",
+    "Dark Reading": "https://www.darkreading.com/rss.xml",
+    "Red Hot Cyber": "https://www.redhotcyber.com/feed/",
+    "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
+    "Ransomfeed blog": ["https://ransomfeed.it/feed/", "https://ransomfeed.it/blog/feed/", "https://www.ransomfeed.it/feed/"],
+    "r/netsec": ["https://www.reddit.com/r/netsec/top/.rss?t=week", "https://old.reddit.com/r/netsec/top/.rss?t=week"],
+    "Hacker News (security)": "https://hnrss.org/newest?points=100&q=security+OR+vulnerability+OR+ransomware+OR+exploit+OR+breach",
 }
 
 def parse_feed(name, raw):
@@ -283,6 +292,16 @@ INTEL = {
     "ESET WeLiveSecurity": "https://www.welivesecurity.com/en/rss/feed/",
     "The DFIR Report": "https://thedfirreport.com/feed/",
     "Sophos X-Ops": "https://news.sophos.com/en-us/category/threat-research/feed/",
+    "Huntress": ["https://www.huntress.com/blog/rss.xml", "https://www.huntress.com/blog/feed"],
+    "Red Canary": ["https://redcanary.com/feed/", "https://redcanary.com/blog/feed/"],
+    "CrowdStrike": ["https://www.crowdstrike.com/en-us/blog/feed", "https://www.crowdstrike.com/blog/feed/"],
+    "Proofpoint": ["https://www.proofpoint.com/us/threat-insight-blog.xml", "https://www.proofpoint.com/us/rss.xml"],
+    "Trend Micro Research": ["https://feeds.trendmicro.com/TrendMicroResearch", "https://www.trendmicro.com/en_us/research.rss.xml"],
+    "Kaspersky ICS-CERT": "https://ics-cert.kaspersky.com/feed/",
+    "Rapid7": ["https://www.rapid7.com/blog/rss/", "https://blog.rapid7.com/rss/"],
+    "Volexity": ["https://www.volexity.com/blog/feed/", "https://www.volexity.com/feed/"],
+    "Sekoia": "https://blog.sekoia.io/feed/",
+    "Google Project Zero": ["https://googleprojectzero.blogspot.com/feeds/posts/default", "https://projectzero.google/feed.xml"],
 }
 
 def fetch_feed(name, urls):
@@ -313,6 +332,7 @@ def epss_scores():
 # ---------- Advisory (CSIRT Italia / ACN e vendor) ----------
 AGENCIES = {
     "CSIRT Italia (ACN)": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
+    "CISA ICS": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
     "CISA (US)": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
     "NCSC (UK)": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
     "CERT-FR (ANSSI)": ["https://www.cert.ssi.gouv.fr/feed/", "https://www.cert.ssi.gouv.fr/alerte/feed/"],
@@ -327,6 +347,8 @@ AGENCIES = {
 
 ADVISORIES = {
     "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
+    "ZDI published": "https://www.zerodayinitiative.com/rss/published/",
+    "ZDI upcoming": "https://www.zerodayinitiative.com/rss/upcoming/",
     "Fortinet PSIRT": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
     "Cisco PSIRT": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
     "Palo Alto Networks": "https://security.paloaltonetworks.com/rss.xml",
@@ -335,11 +357,13 @@ ADVISORIES = {
 
 def advisories(per_source=100):
     """Ultimi 30 giorni, max 100 per fonte (MSRC pubblica una voce per ogni CVE)."""
-    out = []
+    out, seen = [], set()
     for cat, feeds in (("Agency", AGENCIES), ("Vendor", ADVISORIES)):
         for name, url in feeds.items():
             items = sorted(recent(source(name)(lambda n=name, u=url: fetch_feed(n, u))(), 30),
                            key=lambda x: x.get("date") or "", reverse=True)
+            items = [i for i in items if not (i.get("url") and i["url"] in seen)]
+            seen |= {i.get("url") for i in items}
             for i in items[:per_source]:
                 i["category"] = cat
             out += items[:per_source]
