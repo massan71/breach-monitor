@@ -2846,6 +2846,12 @@
 ],
 "facts": {
 "data": "288 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 26,
+"third_parties": 0,
+"total": 26
 }
 },
 {
@@ -2880,6 +2886,12 @@
 ],
 "facts": {
 "data": "13.6 MB"
+},
+"infostealer": {
+"employees": 26,
+"users": 63,
+"third_parties": 0,
+"total": 89
 }
 },
 {
@@ -2912,7 +2924,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39731"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "VD2E - 86K",
@@ -2944,7 +2962,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39732"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 206,
+"third_parties": 5,
+"total": 216
+}
 },
 {
 "victim": "Climb Up - 151K",
@@ -2978,6 +3002,12 @@
 ],
 "facts": {
 "data": "14.3 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
 }
 },
 {
@@ -3012,6 +3042,12 @@
 ],
 "facts": {
 "data": "6.8 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -3046,6 +3082,12 @@
 ],
 "facts": {
 "data": "2 MB"
+},
+"infostealer": {
+"employees": 3,
+"users": 0,
+"third_parties": 0,
+"total": 3
 }
 },
 {
@@ -3080,6 +3122,12 @@
 ],
 "facts": {
 "data": "1.2 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
 }
 },
 {
@@ -3112,7 +3160,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39737"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "La Rez - 3K",
@@ -3146,6 +3200,12 @@
 ],
 "facts": {
 "data": "2 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 0,
+"total": 8
 }
 },
 {
@@ -3180,6 +3240,12 @@
 ],
 "facts": {
 "data": "1.5 MB"
+},
+"infostealer": {
+"employees": 1,
+"users": 5,
+"third_parties": 1,
+"total": 7
 }
 },
 {
@@ -3212,7 +3278,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39740"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 47,
+"third_parties": 0,
+"total": 47
+}
 },
 {
 "victim": "Laboratoire pour la Santé Animale LAPSA - 80K",
@@ -3244,7 +3316,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39741"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 1,
+"third_parties": 2,
+"total": 5
+}
 },
 {
 "victim": "StoragePal - 1.9K",
@@ -3276,7 +3354,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39742"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 38,
+"third_parties": 4,
+"total": 43
+}
 },
 {
 "victim": "Ligue Nationale de Basket - 40K",
@@ -3308,7 +3392,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39743"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 5,
+"third_parties": 1,
+"total": 7
+}
 },
 {
 "victim": "COM Network (Région Sud) - 488K",
@@ -3340,7 +3430,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39744"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2081,
+"third_parties": 0,
+"total": 2081
+}
 },
 {
 "victim": "Toyota FR | B2B DATA - 15K",
@@ -3372,7 +3468,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39745"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 3,
+"total": 4
+}
 },
 {
 "victim": "Crystal Claire Cosmetics",
@@ -3511,7 +3613,13 @@
 }
 ],
 "attack_date": "2026-12-04T08:34:00Z",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 31,
+"third_parties": 4,
+"total": 39
+}
 },
 {
 "victim": "Banco de San Juan",
@@ -3550,6 +3658,12 @@
 "attack_date": "2026-12-04T08:38:21Z",
 "facts": {
 "data": "5 TB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -3587,7 +3701,13 @@
 }
 ],
 "attack_date": "2026-12-04T08:47:14Z",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "MailMak",
@@ -3626,6 +3746,12 @@
 "attack_date": "2026-12-04T07:53:05Z",
 "facts": {
 "employees": "100"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -3663,7 +3789,13 @@
 }
 ],
 "attack_date": "2026-12-04T07:56:47Z",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 10,
+"total": 11
+}
 },
 {
 "victim": "Jacobi Group",
@@ -3695,7 +3827,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39674"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 284,
+"third_parties": 13,
+"total": 299
+}
 },
 {
 "victim": "Bazaarvoice, Inc.",
@@ -3983,7 +4121,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39691"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "lafuente.es",
@@ -4015,7 +4154,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39692"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "4technology.net",
@@ -4047,7 +4187,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39694"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "cantorrandell.com",
@@ -4063,7 +4204,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39693"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "cantorrandell.com",
@@ -4111,7 +4253,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39695"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "sunways.com",
@@ -4143,7 +4286,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39696"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "kwanpen.com",
@@ -4175,7 +4319,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39697"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "kureharita.com.tr",
@@ -4207,7 +4352,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39698"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "pascongroup.com.au",
@@ -4239,7 +4385,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39699"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "vervaecke-nollet.be",
@@ -4271,7 +4418,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39701"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "rbmelectricite.ch",
@@ -4287,7 +4435,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39700"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "rbmelectricite.ch",
@@ -4335,7 +4484,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39702"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "wktecnologia.com.br",
@@ -4367,7 +4517,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39703"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "fitg.co.za",
@@ -4399,7 +4550,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39704"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "frigorificoforteboi.com.br",
@@ -4431,7 +4583,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39705"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "thele.de",
@@ -4463,7 +4616,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39706"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "lax.it",
@@ -4501,7 +4655,8 @@
 ],
 "attack_date": "2026-12-04T02:40:32.397027Z",
 "screenshot": "https://images.ransomware.live/victims/7ab4e5b21826caa4eb28aa49b8cce1e7.png",
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "progas.com.au",
