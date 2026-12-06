@@ -71,7 +71,7 @@ function render(){
   if(tab==="ransomware"){
     rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
     head="<th>Data</th><th>Vittima</th><th>Gruppo</th><th>Paese</th><th>Settore</th><th>Fonte</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.source)}</a>`:esc(v.source)}</td></tr>`);
+    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">nuovo</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${(v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}</td></tr>`);
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     head="<th>CVE</th><th>Gravità</th><th>Pubblicata</th><th>Descrizione</th>";
@@ -90,7 +90,7 @@ function render(){
 function stats(){
   const day=new Date(Date.now()-864e5).toISOString();
   const s=[["Vittime ransomware (24h)",D.ransomware.filter(v=>v.date>day).length],["Vittime ransomware (7gg)",D.ransomware.length],
-    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Threat intel (14gg)",(D.intel||[]).length],["Notizie (7gg)",D.news.length]];
+    ["Nuove CVE (48h)",D.cves.length],["CVE critiche",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV aggiunte (30gg)",D.kev.length],["Threat intel (30gg)",(D.intel||[]).length],["Notizie (7gg)",D.news.length]];
   $("#stats").innerHTML=s.map(([l,n])=>`<div class="stat"><span class="muted">${l}</span><b>${n}</b></div>`).join("");
 }
 document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));tab=b.dataset.t;setupFilters();render()});

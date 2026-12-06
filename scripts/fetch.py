@@ -75,7 +75,7 @@ def ransomware_live():
 
 @source("Ransomfeed")
 def ransomfeed():
-    data = get_json(f"https://api.ransomfeed.it/date/{NOW.year}")
+    data = get_json("https://api.ransomfeed.it/")
     if isinstance(data, dict):
         data = pick(data, "data", "results", "items", "victims") or []
     out = []
@@ -172,7 +172,7 @@ INTEL = {
     "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
     "Google Threat Intelligence": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
     "Securelist (Kaspersky)": "https://securelist.com/feed/",
-    "ESET WeLiveSecurity": "https://feeds.feedburner.com/eset/blog",
+    "ESET WeLiveSecurity": "https://www.welivesecurity.com/en/rss/feed/",
     "The DFIR Report": "https://thedfirreport.com/feed/",
     "Sophos X-Ops": "https://news.sophos.com/en-us/category/threat-research/feed/",
 }
@@ -183,26 +183,119 @@ def news(feeds=FEEDS):
         out += source(name)(lambda n=name, u=url: parse_feed(n, get(u)))()
     return out
 
+# ---------- Normalizzazione ----------
+COUNTRIES = {
+    "US": "United States", "USA": "United States", "UNITED STATES OF AMERICA": "United States",
+    "GB": "United Kingdom", "UK": "United Kingdom", "IT": "Italy", "DE": "Germany", "FR": "France",
+    "ES": "Spain", "PT": "Portugal", "NL": "Netherlands", "BE": "Belgium", "CH": "Switzerland",
+    "AT": "Austria", "IE": "Ireland", "SE": "Sweden", "NO": "Norway", "DK": "Denmark", "FI": "Finland",
+    "PL": "Poland", "CZ": "Czechia", "SK": "Slovakia", "HU": "Hungary", "RO": "Romania", "BG": "Bulgaria",
+    "GR": "Greece", "HR": "Croatia", "SI": "Slovenia", "RS": "Serbia", "UA": "Ukraine", "RU": "Russia",
+    "TR": "Turkey", "IL": "Israel", "AE": "UAE", "SA": "Saudi Arabia", "QA": "Qatar", "KW": "Kuwait",
+    "EG": "Egypt", "MA": "Morocco", "ZA": "South Africa", "NG": "Nigeria", "KE": "Kenya",
+    "IN": "India", "PK": "Pakistan", "BD": "Bangladesh", "CN": "China", "HK": "Hong Kong", "TW": "Taiwan",
+    "JP": "Japan", "KR": "South Korea", "SG": "Singapore", "MY": "Malaysia", "ID": "Indonesia",
+    "TH": "Thailand", "VN": "Vietnam", "PH": "Philippines", "AU": "Australia", "NZ": "New Zealand",
+    "CA": "Canada", "MX": "Mexico", "BR": "Brazil", "AR": "Argentina", "CL": "Chile", "CO": "Colombia",
+    "PE": "Peru", "EC": "Ecuador", "VE": "Venezuela", "UY": "Uruguay", "PR": "Puerto Rico",
+    "IR": "Iran", "IQ": "Iraq", "JO": "Jordan", "LB": "Lebanon", "PS": "Palestine", "LU": "Luxembourg",
+    "IO": "British Indian Ocean Territory", "LT": "Lithuania", "LV": "Latvia", "EE": "Estonia",
+    "IS": "Iceland", "MT": "Malta", "CY": "Cyprus", "KZ": "Kazakhstan", "LK": "Sri Lanka", "NP": "Nepal",
+    "UNITED ARAB EMIRATES": "UAE",
+}
+JUNK = {"", "none", "null", "n/a", "na", "-", "not found", "unknown", "no description.",
+        "no description", "non disponibile", "nd", "n.d."}
+
+def clean(v):
+    v = (v or "").strip() if isinstance(v, str) else (str(v) if v is not None else "")
+    return "" if v.lower() in JUNK else v
+
+def norm_country(c):
+    c = clean(c)
+    return COUNTRIES.get(c.upper(), c)
+
+def norm_group(g):
+    g = clean(g).lower()
+    for suf in (" ransomware", " group", " team"):
+        if g.endswith(suf) and len(g) > len(suf) + 2:
+            g = g[: -len(suf)]
+    return g.strip()
+
+def norm_domain(d):
+    d = clean(d).lower().split(",")[0].strip()
+    d = d.replace("https://", "").replace("http://", "").split("/")[0]
+    return d[4:] if d.startswith("www.") else d
+
+def normalize(v):
+    v["victim"] = clean(v.get("victim"))
+    v["group"] = norm_group(v.get("group"))
+    v["country"] = norm_country(v.get("country"))
+    v["sector"] = clean(v.get("sector"))
+    v["domain"] = norm_domain(v.get("domain"))
+    desc = clean(v.get("description"))
+    if v["domain"] and desc.lower().startswith(v["domain"]):
+        desc = desc[len(v["domain"]):].strip()
+    v["description"] = clean(desc)
+    return v
+
+def vkey(v):
+    import re
+    if v.get("domain"):
+        return "d:" + v["domain"]
+    return "n:" + re.sub(r"[^a-z0-9]", "", v["victim"].lower()) + "@" + v["group"]
+
+def merge_victims(lists):
+    """Unisce le fonti: una riga per vittima, con la data più vecchia e tutte le fonti."""
+    out = {}
+    for v in lists:
+        v = normalize(dict(v))
+        if not v["victim"] or not v.get("date"):
+            continue
+        k = vkey(v)
+        if k not in out:
+            v["sources"] = [{"name": v.pop("source"), "url": v.pop("url", "")}]
+            out[k] = v
+            continue
+        o = out[k]
+        srcs = v.get("sources") or [{"name": v.get("source"), "url": v.get("url", "")}]
+        for sr in srcs:
+            if sr["name"] not in {x["name"] for x in o["sources"]}:
+                o["sources"].append(sr)
+        o["date"] = min(o["date"], v["date"])
+        for f in ("country", "sector", "description", "domain", "group"):
+            if not o.get(f) and v.get(f):
+                o[f] = v[f]
+    return sorted(out.values(), key=lambda x: x["date"], reverse=True)
+
+def load_history(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return []
+
 # ---------- Main ----------
 def recent(items, days=DAYS):
     cutoff = (NOW - dt.timedelta(days=days)).isoformat().replace("+00:00", "Z")
     return [i for i in items if (i.get("date") or "") >= cutoff]
 
+HISTORY = "data/victims.json"  # storico salvato nel repo: le API danno solo le ultime ~100 vittime
+
 def main(outpath):
-    victims = ransomware_live() + ransomfeed()
-    seen, dedup = set(), []
-    for v in sorted(victims, key=lambda x: x.get("date") or "", reverse=True):
-        key = ((v.get("victim") or "").lower().strip(), (v.get("group") or "").lower().strip())
-        if not key[0] or key in seen:
-            continue
-        seen.add(key); dedup.append(v)
+    import os
+    hist = load_history(HISTORY)
+    dedup = merge_victims(hist + ransomware_live() + ransomfeed())
+    dedup = recent(dedup, 30)
+    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+    with open(HISTORY, "w", encoding="utf-8") as f:
+        json.dump(dedup, f, ensure_ascii=False, indent=0)
     data = {
         "generated": NOW.isoformat().replace("+00:00", "Z"),
         "ransomware": recent(dedup),
         "kev": recent(cisa_kev(), 30),
         "cves": nvd(),
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
-        "intel": sorted(recent(news(INTEL), 14), key=lambda x: x.get("date") or "", reverse=True),
+        "intel": sorted(recent(news(INTEL), 30), key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
     with open(outpath, "w", encoding="utf-8") as f:
