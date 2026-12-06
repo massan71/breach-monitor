@@ -206,6 +206,15 @@ ADVISORIES = {
     "Ivanti": "https://www.ivanti.com/blog/topics/security-advisory/rss",
 }
 
+def advisories(per_source=100):
+    """Ultimi 30 giorni, max 100 per fonte (MSRC pubblica una voce per ogni CVE)."""
+    out = []
+    for name, url in ADVISORIES.items():
+        items = sorted(recent(source(name)(lambda n=name, u=url: parse_feed(n, get(u)))(), 30),
+                       key=lambda x: x.get("date") or "", reverse=True)
+        out += items[:per_source]
+    return sorted(out, key=lambda x: x.get("date") or "", reverse=True)
+
 # ---------- IoC (abuse.ch) ----------
 ABUSE_KEY = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
 
@@ -293,6 +302,8 @@ def watch_matches(terms, data):
         check("KEV", k, " ".join([k["vendor"] or "", k["product"] or "", k["title"] or ""]), f'{k["id"]} {k["vendor"]} {k["product"]}', "k:" + k["id"])
     for kind in ("advisories", "news", "intel"):
         for n in data[kind]:
+            if kind == "advisories" and not n["source"].startswith("CSIRT"):
+                continue  # gli advisory di un vendor parlano sempre di quel vendor
             check(kind.capitalize(), n, n["title"], n["title"], "n:" + (n.get("url") or n["title"]))
     for b in data["breaches"]:
         check("Data breach", b, b["name"] + " " + b["domain"], b["name"], "b:" + b["name"])
@@ -453,7 +464,7 @@ def main(outpath):
         "stats": stats(dedup),
         "kev": kev,
         "cves": cves,
-        "advisories": sorted(recent(news(ADVISORIES), 30), key=lambda x: x.get("date") or "", reverse=True),
+        "advisories": advisories(),
         "iocs": sorted(feodo() + threatfox() + urlhaus(), key=lambda x: x.get("date") or "", reverse=True),
         "breaches": hibp()[:40],
         "news": sorted(recent(news()), key=lambda x: x.get("date") or "", reverse=True),
