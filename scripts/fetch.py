@@ -90,7 +90,7 @@ def ransomfeed():
             "date": iso(pick(v, "date", "discovered", "published", "created_at")),
             "domain": pick(v, "website", "domain") or "",
             "description": (pick(v, "description") or "")[:400],
-            "url": pick(v, "permalink", "link", "url") or "https://ransomfeed.it",
+            "url": pick(v, "permalink", "link", "url") or (f"https://ransomfeed.it/index.php?page=post_details&id_post={v['id']}" if v.get("id") else "https://ransomfeed.it"),
             "source": "Ransomfeed",
         })
     return out
@@ -423,8 +423,11 @@ def merge_victims(lists):
         o = out[k]
         srcs = v.get("sources") or [{"name": v.get("source"), "url": v.get("url", "")}]
         for sr in srcs:
-            if sr["name"] not in {x["name"] for x in o["sources"]}:
+            cur = next((x for x in o["sources"] if x["name"] == sr["name"]), None)
+            if cur is None:
                 o["sources"].append(sr)
+            elif sr.get("url") and (not cur.get("url") or cur["url"].rstrip("/") == "https://ransomfeed.it"):
+                cur["url"] = sr["url"]
         o["date"] = min(o["date"], v["date"])
         for f in ("country", "sector", "description", "domain", "group"):
             if not o.get(f) and v.get(f):

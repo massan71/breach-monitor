@@ -4,137 +4,205 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Breach Monitor</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
 <style>
-:root{--bg:#0f1115;--panel:#171a21;--line:#262b36;--text:#e6e8ec;--muted:#9aa3b2;--accent:#5b9cff;--crit:#ff5c5c;--high:#ff9f43;--med:#f6c945;--low:#4cc38a}
-@media (prefers-color-scheme:light){:root{--bg:#f6f7f9;--panel:#fff;--line:#e3e6eb;--text:#1b1f27;--muted:#5d6676}}
-*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text)}
-header{padding:20px 24px 8px;display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;justify-content:space-between}
-h1{font-size:20px;margin:0}.muted{color:var(--muted)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:8px 24px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
-.stat b{display:block;font-size:24px;font-variant-numeric:tabular-nums}
-nav{display:flex;gap:4px;padding:12px 24px 0;border-bottom:1px solid var(--line);overflow-x:auto}
-nav button{background:none;border:0;color:var(--muted);padding:10px 14px;font:inherit;cursor:pointer;border-bottom:2px solid transparent}
-nav button.on{color:var(--text);border-color:var(--accent)}
-.controls{display:flex;flex-wrap:wrap;gap:8px;padding:14px 24px}
+:root{--bg:#0d0f13;--panel:#151820;--panel2:#1b1f29;--line:#252a36;--text:#e8eaef;--muted:#8d96a8;--accent:#4f8cff;--accent-soft:rgba(79,140,255,.14);--crit:#e5484d;--high:#f2933c;--med:#e9c23f;--low:#3fb57f;--radius:12px}
+@media (prefers-color-scheme:light){:root{--bg:#f4f5f8;--panel:#fff;--panel2:#f8f9fb;--line:#e2e5eb;--text:#161a22;--muted:#5f6878;--accent-soft:rgba(79,140,255,.10)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1400px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:22px 0 14px}
+.brand{display:flex;align-items:center;gap:10px}.brand h1{font-size:20px;margin:0;letter-spacing:-.01em}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--crit);box-shadow:0 0 0 4px rgba(229,72,77,.2)}
+.muted{color:var(--muted)}.small{font-size:12px}
+.err{margin:0 0 12px;padding:10px 14px;border-radius:10px;background:rgba(229,72,77,.12);color:var(--crit);font-size:13px}
+/* watchlist */
+details.watch{margin:0 0 14px;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--high);border-radius:var(--radius)}
+details.watch summary{cursor:pointer;padding:12px 16px;font-weight:600;list-style:none;display:flex;align-items:center;gap:8px}
+details.watch summary::-webkit-details-marker{display:none}
+details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);transition:transform .15s}details.watch[open] summary::after{transform:rotate(180deg)}
+.wlist{max-height:260px;overflow:auto;border-top:1px solid var(--line)}
+.wrow{display:flex;gap:10px;align-items:baseline;padding:8px 16px;border-bottom:1px solid var(--line);cursor:pointer}.wrow:last-child{border:0}
+.wrow:hover{background:var(--accent-soft)}.wrow .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;transition:border-color .12s,transform .12s}
+.tile:hover{border-color:var(--accent);transform:translateY(-1px)}.tile:focus-visible{outline:2px solid var(--accent)}
+.tile span{display:block;font-size:12px;color:var(--muted)}.tile b{display:block;font-size:24px;font-weight:650;font-variant-numeric:tabular-nums;margin-top:2px}
+.tile.hot b{color:var(--crit)}
+/* sticky bar */
+.bar-sticky{position:sticky;top:0;z-index:5;background:var(--bg);padding-top:4px}
+nav{display:flex;gap:2px;border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
+nav button{background:none;border:0;color:var(--muted);padding:10px 12px;font:inherit;font-weight:500;cursor:pointer;border-bottom:2px solid transparent;white-space:nowrap;display:flex;gap:6px;align-items:center}
+nav button:hover{color:var(--text)}nav button.on{color:var(--text);border-color:var(--accent)}
+nav .n{font-size:11px;background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:0 7px;color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;padding:12px 0;align-items:center}
 input,select{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit}
+input:focus,select:focus{outline:none;border-color:var(--accent)}
 input[type=search]{flex:1;min-width:220px}
-main{padding:0 24px 40px}
-table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-th,td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-th{font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);font-weight:600}
-tr:last-child td{border-bottom:0}a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
-.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap}
-.CRITICAL{background:var(--crit);color:#fff}.HIGH{background:var(--high);color:#111}.MEDIUM{background:var(--med);color:#111}.LOW{background:var(--low);color:#111}.ND{background:var(--line);color:var(--muted)}
+.chip{display:inline-flex;gap:6px;align-items:center;background:var(--accent-soft);color:var(--accent);border-radius:99px;padding:4px 10px;font-size:12px;font-weight:600;cursor:pointer;border:0;font-family:inherit}
+.chip:hover{filter:brightness(1.2)}
+/* table */
+main{padding-bottom:48px}
+.count{margin:0 0 8px;font-size:12px;color:var(--muted)}
+table{width:100%;border-collapse:separate;border-spacing:0;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:600;background:var(--panel2)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr[data-href]{cursor:pointer;transition:background .1s}tbody tr[data-href]:hover{background:var(--accent-soft)}
+tbody tr[data-href]:hover .ttl{color:var(--accent)}
+.ttl{font-weight:600}.ext{opacity:0;margin-left:4px;font-size:11px;color:var(--accent)}tr:hover .ext{opacity:1}
+.desc{color:var(--muted);font-size:13px;max-width:80ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin-top:2px}
+tr:hover .desc{-webkit-line-clamp:6}
+.tag{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11.5px;font-weight:600;white-space:nowrap}
+.CRITICAL{background:var(--crit);color:#fff}.HIGH{background:var(--high);color:#111}.MEDIUM{background:var(--med);color:#111}.LOW{background:var(--low);color:#111}.ND{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
 .new{background:var(--accent);color:#fff;margin-left:6px}
-.desc{color:var(--muted);font-size:13px;max-width:70ch}
-.err{margin:0 24px 12px;padding:10px 14px;border-radius:8px;background:rgba(255,92,92,.12);color:var(--crit);font-size:13px}
-.nowrap{white-space:nowrap}
-.watch{margin:4px 24px 8px;background:var(--panel);border:1px solid var(--high);border-radius:10px;padding:12px 16px}
-.watch h2{font-size:15px;margin:0 0 8px}.watch li{margin:3px 0}.watch ul{margin:0;padding-left:18px;max-height:220px;overflow:auto}
-.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
-.chart{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.chart h3{margin:0 0 10px;font-size:14px}.bar{display:grid;grid-template-columns:130px 1fr 40px;gap:8px;align-items:center;margin:4px 0;font-size:13px}
-.bar span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bar i{display:block;height:12px;background:var(--accent);border-radius:3px}
-.bar b{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
-.cols{display:flex;align-items:flex-end;gap:3px;height:160px;padding-top:10px}.cols div{flex:1;background:var(--accent);border-radius:3px 3px 0 0;position:relative;min-height:2px}
-.cols div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;padding:2px 6px;border-radius:4px;white-space:nowrap}
-.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all}
+.src a{display:inline-block;margin-right:6px}
+.link{color:inherit}.link:hover{color:var(--accent)}
+.nowrap{white-space:nowrap}.mono{font-family:ui-monospace,Menlo,monospace;font-size:12px;word-break:break-all}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:var(--radius)}
+/* charts */
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:14px}
+.chart{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.chart h3{margin:0 0 10px;font-size:14px}
+.hbar{all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:140px 1fr 40px;gap:8px;align-items:center;padding:3px 4px;font-size:13px;cursor:pointer;border-radius:6px}
+.hbar:hover{background:var(--accent-soft)}.hbar span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hbar i{display:block;height:12px;background:var(--accent);border-radius:3px}.hbar b{text-align:right;font-variant-numeric:tabular-nums}
+.cols{display:flex;align-items:flex-end;gap:3px;height:170px;padding-top:12px}
+.cols div{flex:1;background:var(--accent);border-radius:3px 3px 0 0;position:relative;min-height:2px;opacity:.85}.cols div:hover{opacity:1}
+.cols div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;padding:2px 6px;border-radius:4px;white-space:nowrap;margin-bottom:4px}
+footer{padding:20px 0 40px;font-size:12px;color:var(--muted);border-top:1px solid var(--line)}
+@media (max-width:760px){.wrap{padding:0 12px}.hide-m{display:none}.tile b{font-size:20px}th,td{padding:8px}}
 </style>
 </head>
 <body>
-<header><h1>Breach Monitor</h1><span class="muted" id="gen">Loading…</span></header>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="dot"></span><h1>Breach Monitor</h1></div>
+  <span class="muted small" id="gen">Loading…</span>
+</header>
 <div id="errs"></div>
 <div id="watch"></div>
-<section class="stats" id="stats"></section>
-<nav id="tabs">
-  <button data-t="ransomware" class="on">Ransomware</button>
-  <button data-t="cves">New CVEs</button>
-  <button data-t="kev">Exploited CVEs (KEV)</button>
-  <button data-t="advisories">Advisories (ACN &amp; vendors)</button>
-  <button data-t="iocs">IoC</button>
-  <button data-t="breaches">Data breach</button>
-  <button data-t="intel">Threat intel</button>
-  <button data-t="news">News</button>
-  <button data-t="charts">Statistics</button>
-</nav>
-<div class="controls">
-  <input type="search" id="q" placeholder="Search victim, group, CVE, product…">
-  <select id="f1"></select><select id="f2"></select>
+<section class="tiles" id="tiles"></section>
+<div class="bar-sticky">
+  <nav id="tabs"></nav>
+  <div class="controls">
+    <input type="search" id="q" placeholder="Search victim, group, CVE, product…">
+    <select id="f1"></select><select id="f2"></select>
+    <span id="chips"></span>
+  </div>
 </div>
 <main id="out"></main>
+<footer>Sources: ransomware.live, Ransomfeed (CC BY 4.0), NVD, CISA KEV, FIRST EPSS, CSIRT Italia/ACN, vendor PSIRTs, abuse.ch, Have I Been Pwned, security research blogs and news. Updated daily. Click any row to open it at the source.</footer>
+</div>
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString("en-GB",{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-let D, tab="ransomware";
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["advisories","Advisories"],["iocs","IoCs"],["breaches","Data breaches"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+let D, tab="ransomware", since=null;
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
+const newTag=d=>isNew(d)?'<span class="tag new">new</span>':"";
 const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
-function opts(sel,label,vals){const cur=sel.value;sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=vals.includes(cur)?cur:"";sel.hidden=!vals.length}
-function setupFilters(){
+const ext='<span class="ext">↗</span>';
+const firstUrl=v=>safe(v.url)||safe((v.sources||[]).map(s=>s.url).find(safe));
+
+function opts(sel,label,vals,val){sel.innerHTML=`<option value="">${label}</option>`+vals.map(v=>`<option>${esc(v)}</option>`).join("");sel.value=val&&vals.includes(val)?val:"";sel.hidden=!vals.length}
+function setupFilters(p={}){
   const f1=$("#f1"),f2=$("#f2");
-  if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)));opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)))}
-  else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"]);opts(f2,"Sort by CVSS",["Sort by EPSS"])}
-  else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)));opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200))}
+  if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2)}
+  else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"],p.f1);opts(f2,"Sort by CVSS",["Sort by EPSS"],p.f2)}
+  else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)),p.f1);opts(f2,"Ransomware use: all",["Yes","No"],p.f2)}
+  else if(tab==="iocs"){opts(f1,"All sources",uniq(D.iocs.map(v=>v.source)),p.f1);opts(f2,"All malware",uniq(D.iocs.map(v=>v.malware)).slice(0,200),p.f2)}
   else if(tab==="breaches"||tab==="charts"){opts(f1,"",[]);opts(f2,"",[])}
-  else if(tab==="kev"){opts(f1,"All vendors",uniq(D.kev.map(v=>v.vendor)));opts(f2,"Ransomware use: all",["Yes","No"])}
-  else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)));opts(f2,"",[])}
+  else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)),p.f1);opts(f2,"",[])}
+  $("#q").hidden=tab==="charts";
 }
+function go(t,p={}){
+  tab=t;since=p.since||null;$("#q").value=p.q||"";
+  document.querySelectorAll("#tabs button").forEach(b=>b.classList.toggle("on",b.dataset.t===t));
+  history.replaceState(null,"","#"+t);setupFilters(p);render();
+  if(p.scroll)$(".bar-sticky").scrollIntoView({behavior:"smooth"});
+}
+function chips(){$("#chips").innerHTML=since?`<button class="chip" id="clr">Last ${since.label} ✕</button>`:"";if(since)$("#clr").onclick=()=>{since=null;render()}}
+function row(href,cells){return `<tr${href?` data-href="${esc(href)}"`:""}>${cells}</tr>`}
+function srcLinks(v){return (v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}
+function ep(v){if(v.epss==null)return'<span class="muted">–</span>';const p=(v.epss*100).toFixed(v.epss<.01?2:1);const c=v.epss>=.5?"CRITICAL":v.epss>=.1?"HIGH":v.epss>=.01?"MEDIUM":"ND";return `<span class="tag ${c}" title="Percentile ${(v.epss_pct*100).toFixed(0)}">${p}%</span>`}
+
 function render(){
-  const q=$("#q").value.toLowerCase(), a=$("#f1").value, b=$("#f2").value;
-  const match=o=>!q||JSON.stringify(o).toLowerCase().includes(q);
-  let rows, head;
+  chips();
+  if(tab==="charts")return charts();
+  const q=$("#q").value.toLowerCase().trim(), a=$("#f1").value, b=$("#f2").value;
+  const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
+  let rows=[], head="";
   if(tab==="ransomware"){
     rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b));
-    head="<th>Date</th><th>Victim</th><th>Group</th><th>Country</th><th>Sector</th><th>Source</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td><b>${esc(v.victim)}</b>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td>${esc(v.group)}</td><td>${esc(v.country)}</td><td>${esc(v.sector)}</td><td>${(v.sources||[{name:v.source,url:v.url}]).map(x=>safe(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:esc(x.name)).join("<br>")}</td></tr>`);
+    head="<th>Date</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a></td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
-    head="<th>CVE</th><th>Severity</th><th>EPSS</th><th>Published</th><th>Description</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap">${fmt(v.date)}</td><td class="desc">${esc(v.description)}</td></tr>`);
+    head="<th>CVE</th><th>Severity</th><th>EPSS</th><th class='hide-m'>Published</th><th>Description</th>";
+    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${newTag(v.date)}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap hide-m">${fmt(v.date)}</td><td><div class="desc">${esc(v.description)}</div></td>`));
   } else if(tab==="kev"){
     rows=D.kev.filter(v=>match(v)&&(!a||v.vendor===a)&&(!b||(b==="Yes")===v.ransomware));
-    head="<th>CVE</th><th>Added</th><th>EPSS</th><th>Product</th><th>Description</th><th>Due date</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.id)}</a>${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td class="nowrap">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap">${esc(v.due)}</td></tr>`);
+    head="<th>CVE</th><th class='hide-m'>Added</th><th>EPSS</th><th>Product</th><th class='hide-m'>Description</th><th class='hide-m'>Due</th>";
+    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${newTag(v.date)}</td><td class="nowrap hide-m">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td class="hide-m"><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap hide-m">${esc(v.due)}</td>`));
   } else if(tab==="iocs"){
     rows=D.iocs.filter(v=>match(v)&&(!a||v.source===a)&&(!b||v.malware===b));
-    head="<th>Seen</th><th>IoC</th><th>Type</th><th>Malware</th><th>Status</th><th>Source</th>";
-    if(!D.iocs.some(v=>v.source!=="Feodo Tracker"))$("#out").dataset.note="ThreatFox and URLhaus need a free abuse.ch key (see README).";
-    rows=rows.slice(0,1000).map(v=>`<tr><td class="nowrap">${fmt(v.date)}</td><td class="mono">${esc(v.ioc)}</td><td>${esc(v.type)}</td><td>${esc(v.malware)}</td><td>${esc(v.status)}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.source)}</a>`:esc(v.source)}</td></tr>`);
+    head="<th>Seen</th><th>IoC</th><th class='hide-m'>Type</th><th>Malware</th><th class='hide-m'>Status</th><th class='hide-m'>Source</th>";
+    rows=rows.slice(0,1000).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}</td><td class="mono">${esc(v.ioc)}${ext}</td><td class="hide-m">${esc(v.type)}</td><td>${esc(v.malware)}</td><td class="hide-m">${esc(v.status)}</td><td class="hide-m">${esc(v.source)}</td>`));
   } else if(tab==="breaches"){
     rows=D.breaches.filter(match);
-    head="<th>Added</th><th>Breach</th><th>Accounts</th><th>Breach date</th><th>Data exposed</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td><a href="${esc(v.url)}" target="_blank" rel="noopener"><b>${esc(v.name)}</b></a>${v.domain?`<div class="desc">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${Number(v.count).toLocaleString("en-GB")}</td><td class="nowrap">${esc(v.breach_date)}</td><td class="desc">${esc(v.data.join(", "))}</td></tr>`);
-  } else if(tab==="charts"){ return charts(); } else {
+    head="<th>Added</th><th>Breach</th><th>Accounts</th><th class='hide-m'>Breach date</th><th class='hide-m'>Data exposed</th>";
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.name)}</span>${ext}${v.domain?`<div class="muted small">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${Number(v.count).toLocaleString("en-GB")}</td><td class="nowrap hide-m">${esc(v.breach_date)}</td><td class="hide-m"><div class="desc">${esc(v.data.join(", "))}</div></td>`));
+  } else {
     rows=D[tab].filter(v=>match(v)&&(!a||v.source===a));
-    head="<th>Date</th><th>Title</th><th>Source</th>";
-    rows=rows.map(v=>`<tr><td class="nowrap">${fmt(v.date)}${isNew(v.date)?'<span class="tag new">new</span>':""}</td><td>${safe(v.url)?`<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a>`:esc(v.title)}</td><td>${esc(v.source)}</td></tr>`);
+    head="<th>Date</th><th>Title</th><th class='hide-m'>Source</th>";
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
-  const note=tab==="iocs"&&$("#out").dataset.note?` · ${$("#out").dataset.note}`:"";
-  $("#out").innerHTML=rows.length?`<p class="muted">${rows.length} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<p class="muted">No results.</p>';
+  const note=tab==="iocs"&&!D.iocs.some(v=>v.source!=="Feodo Tracker")?" · ThreatFox and URLhaus need a free abuse.ch key (see README)":"";
+  $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString("en-GB")} results${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
 }
-function ep(v){if(v.epss==null)return"–";const p=(v.epss*100).toFixed(v.epss<.01?2:1);const cls=v.epss>=.5?"CRITICAL":v.epss>=.1?"HIGH":v.epss>=.01?"MEDIUM":"ND";return `<span class="tag ${cls}" title="Percentile ${(v.epss_pct*100).toFixed(0)}">${p}%</span>`}
-function bars(title,list){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<div class="bar"><span title="${esc(k)}">${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></div>`).join("")}</div>`}
+function hbars(title,list,field){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<button class="hbar" ${field?`data-${field}="${esc(k)}"`:""} title="Show ${esc(k)}"><span>${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></button>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
-  $("#out").innerHTML=`<p class="muted">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each daily update.</p><div class="charts">
+  $("#out").innerHTML=`<p class="count">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each daily update. Click a bar to see those victims.</p><div class="charts">
   <div class="chart" style="grid-column:1/-1"><h3>Victims per day</h3><div class="cols">${S.days.map(([d,n])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n}"></div>`).join("")}</div></div>
-  ${bars("Most active groups",S.groups)}${bars("Most targeted countries",S.countries)}${bars("Most targeted sectors",S.sectors)}</div>`}
+  ${hbars("Most active groups",S.groups,"g")}${hbars("Most targeted countries",S.countries,"c")}${hbars("Most targeted sectors",S.sectors,"s")}</div>`}
 function watch(){const W=D.watch||[];if(!W.length)return;
-  $("#watch").innerHTML=`<div class="watch"><h2>Watchlist: ${W.length} matches</h2><ul>${W.slice(0,100).map(m=>`<li><span class="tag HIGH">${esc(m.term)}</span> <span class="muted">${esc(m.kind)} · ${fmt(m.date)}</span> ${safe(m.url)?`<a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.title)}</a>`:esc(m.title)}</li>`).join("")}</ul></div>`}
-function stats(){
+  $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ Watchlist <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit</span></summary><div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")}</div></details>`}
+function tiles(){
   const day=new Date(Date.now()-864e5).toISOString();
-  const s=[["Ransomware victims (24h)",D.ransomware.filter(v=>v.date>day).length],["Ransomware victims (7d)",D.ransomware.length],
-    ["New CVEs (48h)",D.cves.length],["Critical CVEs",D.cves.filter(v=>v.severity==="CRITICAL").length],["KEV added (30d)",D.kev.length],["Advisories (30d)",D.advisories.length],["Active IoCs",D.iocs.length],["Threat intel (30d)",(D.intel||[]).length],["News (7d)",D.news.length]];
-  $("#stats").innerHTML=s.map(([l,n])=>`<div class="stat"><span class="muted">${l}</span><b>${n}</b></div>`).join("");
+  const T=[["Ransomware (24h)",D.ransomware.filter(v=>v.date>day).length,"ransomware",{since:{iso:day,label:"24h"}},1],
+    ["Ransomware (7d)",D.ransomware.length,"ransomware",{}],["New CVEs (48h)",D.cves.length,"cves",{}],
+    ["Critical CVEs",D.cves.filter(v=>v.severity==="CRITICAL").length,"cves",{f1:"CRITICAL"},1],
+    ["High EPSS (≥10%)",D.cves.filter(v=>(v.epss||0)>=.1).length,"cves",{f2:"Sort by EPSS"}],
+    ["KEV added (30d)",D.kev.length,"kev",{}],["Advisories (30d)",D.advisories.length,"advisories",{}],
+    ["Active IoCs",D.iocs.length,"iocs",{}],["Data breaches",D.breaches.length,"breaches",{}],
+    ["Threat intel (30d)",D.intel.length,"intel",{}],["News (7d)",D.news.length,"news",{}]];
+  $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString("en-GB")}</b></button>`).join("");
+  document.querySelectorAll(".tile").forEach(el=>el.onclick=()=>{const [, ,t,p]=T[el.dataset.i];go(t,{...p,scroll:true})});
 }
-document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#tabs button").forEach(x=>x.classList.toggle("on",x===b));tab=b.dataset.t;setupFilters();render()});
+function tabsNav(){$("#tabs").innerHTML=TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
+  document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t))}
+
+// clicks: row opens source; group link and chart bars filter
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-g]");if(g){e.preventDefault();return go("ransomware",{f2:g.dataset.g,scroll:true})}
+  const c=e.target.closest("[data-c]");if(c)return go("ransomware",{f1:c.dataset.c,scroll:true});
+  const s=e.target.closest("[data-s]");if(s)return go("ransomware",{q:s.dataset.s==="N/A"?"":s.dataset.s,scroll:true});
+  if(e.target.closest("a,button,select,input,summary"))return;
+  const r=e.target.closest("[data-href]");if(r&&!window.getSelection().toString())window.open(r.dataset.href,"_blank","noopener");
+});
 ["#q","#f1","#f2"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  D=d;for(const k of ["intel","advisories","iocs","breaches","watch"])D[k]=D[k]||[];$("#gen").textContent="Updated: "+new Date(d.generated).toLocaleString("en-GB")+(lastVisit?" · last visit: "+new Date(lastVisit).toLocaleString("en-GB"):"");
+  D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware"])D[k]=D[k]||[];
+  $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"}):"");
   if(d.errors?.length)$("#errs").innerHTML=`<div class="err">Sources unreachable at last update: ${d.errors.map(esc).join(" · ")}</div>`;
-  watch();stats();setupFilters();render();
+  watch();tiles();tabsNav();
+  const h=location.hash.slice(1);go(TABS.some(t=>t[0]===h)?h:"ransomware");
   setTimeout(()=>localStorage.setItem("bm_last",d.generated),3000);
 }).catch(e=>$("#gen").textContent="Error loading data: "+e);
 </script>
