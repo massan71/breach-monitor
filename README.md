@@ -18,9 +18,9 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **New CVEs** | Published on [NVD](https://nvd.nist.gov) in the last 48 hours, sorted by CVSS, with [EPSS](https://www.first.org/epss/) exploit probability |
 | **Exploited (KEV)** | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) and VulnCheck KEV additions in the last 30 days |
 | **Exploits & PoCs** | Exploit-DB, public proof-of-concept repositories on GitHub, CIRCL Vulnerability-Lookup sightings |
-| **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS, #StopRansomware filter), FBI IC3 (PSA, FLASH, PIN), NSA, HHS HC3, NCSC UK, CERT-FR, CERT-Bund, CERT-EU, ENISA, NCSC NL, CERT Polska, NCSC-FI, CCN-CERT, ACSC, CCCS, JPCERT, CSA Singapore, NCSC NZ, KrCERT, HKCERT, Europol; vendor advisories (Microsoft, Fortinet, Cisco, Palo Alto, Ivanti, Oracle, SonicWall, Citrix, VMware/Broadcom, Atlassian, SAP, Apple, Adobe), Zero Day Initiative, GitHub Advisories, OSV |
+| **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS, #StopRansomware filter), FBI IC3 (PSA, FLASH, PIN), NCSC UK, CERT-FR, CERT-Bund, CERT-EU, NCSC NL, CERT Polska, NCSC-FI, ACSC, CCCS, JPCERT, NCSC NZ, KrCERT, HKCERT, Europol; vendor advisories (Microsoft, Fortinet, Cisco, Palo Alto, Ivanti, Oracle, SonicWall, Citrix, VMware/Broadcom, Atlassian, SAP, Apple, Adobe), Zero Day Initiative, GitHub Advisories, OSV |
 | **Phishing** | CERT-AGID and Cofense campaigns, OpenPhish and PhishTank URLs |
-| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL; C2 Tracker (Cobalt Strike, Sliver, Havoc and other C2 servers); Spamhaus DROP; Tor exit nodes tagged |
+| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL (C2 certificates); C2IntelFeeds (Cobalt Strike, Sliver, Metasploit and other C2 servers); Spamhaus DROP; Tor exit nodes tagged |
 | **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
 | **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
 | **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, with linked CVEs |

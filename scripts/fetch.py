@@ -360,15 +360,16 @@ def hn_security():
 # ---------- C2 infrastructure and blocklists ----------
 @source("abuse.ch SSLBL")
 def sslbl():
+    """Malicious SSL certificates (SHA1) used by botnet C2 servers."""
     out = []
-    for line in get("https://sslbl.abuse.ch/blacklist/sslipblacklist.csv").decode().splitlines():
+    for line in get("https://sslbl.abuse.ch/blacklist/sslblacklist.csv").decode().splitlines():
         if line.startswith("#") or not line.strip():
             continue
-        p = line.split(",")
-        if len(p) >= 3:
-            out.append({"type": "ip:port", "ioc": f"{p[1]}:{p[2]}", "malware": "botnet C2 (SSL)", "date": iso(p[0]),
-                        "country": "", "status": "C2", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ip/{p[1]}/"})
-    return out[:500]
+        p = line.split(",", 2)
+        if len(p) == 3 and iso(p[0]) and iso(p[0]) >= (NOW - dt.timedelta(days=90)).isoformat()[:10]:
+            out.append({"type": "sha1 (TLS cert)", "ioc": p[1], "malware": p[2].replace(" C&C", "").strip(), "date": iso(p[0]),
+                        "country": "", "status": "C2 certificate", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ssl-certificates/sha1/{p[1]}/"})
+    return out[:300]
 
 @source("Spamhaus DROP")
 def spamhaus_drop():
@@ -383,24 +384,19 @@ def spamhaus_drop():
                         "status": "do not route", "source": "Spamhaus DROP", "url": f"https://check.spamhaus.org/results/?query={r['cidr'].split('/')[0]}"})
     return out
 
-C2_TOOLS = ["Cobalt Strike C2 IPs", "Sliver C2 IPs", "Metasploit Framework C2 IPs", "Havoc C2 IPs",
-            "Brute Ratel C4 IPs", "Mythic C2 IPs", "Posh C2 IPs", "Deimos C2 IPs"]
-
-@source("C2 Tracker")
-def c2_tracker():
+@source("C2IntelFeeds")
+def c2_intel():
+    """Active C2 servers (Cobalt Strike, Sliver, Metasploit…) seen in the last 30 days, from drb-ra/C2IntelFeeds."""
     out = []
-    for t in C2_TOOLS:
-        try:
-            raw = get("https://raw.githubusercontent.com/montysecurity/C2-Tracker/main/data/" + urllib.parse.quote(t) + ".txt").decode()
-        except Exception:
+    raw = get("https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv").decode("utf-8", "replace")
+    for line in raw.splitlines():
+        if line.startswith("#") or "," not in line:
             continue
-        tool = t.replace(" C2 IPs", "").replace(" IPs", "")
-        for ip in [l.strip() for l in raw.splitlines() if l.strip()][:300]:
-            out.append({"type": "ip", "ioc": ip, "malware": tool, "date": None, "country": "", "status": "C2 server",
-                        "source": "C2 Tracker", "url": "https://github.com/montysecurity/C2-Tracker"})
-    if not out:
-        raise ValueError("no data")
-    return out
+        ip, desc = line.split(",", 1)
+        tool = re.sub(r"^Possible\s+|\s+C2 IP$|\s+IP$", "", desc.strip())
+        out.append({"type": "ip", "ioc": ip.strip(), "malware": tool or "C2", "date": None, "country": "", "status": "C2 server",
+                    "source": "C2IntelFeeds", "url": "https://github.com/drb-ra/C2IntelFeeds"})
+    return out[:1500]
 
 @source("Tor exit nodes")
 def tor_exits():
@@ -454,15 +450,8 @@ AGENCIES = {
     "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
     "FBI IC3 (industry alerts, FLASH/PIN)": ["https://www.ic3.gov/CSA/RSS", "https://www.ic3.gov/rss.xml"],
     "FBI IC3 (public alerts)": ["https://www.ic3.gov/PSA/RSS", "https://www.ic3.gov/rss/news.xml"],
-    "NSA Cybersecurity": ["https://www.nsa.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=920&max=30",
-                          "https://www.nsa.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=919&max=30"],
-    "HHS HC3 (health sector)": ["https://www.hhs.gov/rss/hc3.xml", "https://www.hhs.gov/about/agencies/asa/ocio/hc3/rss.xml"],
-    "ENISA": ["https://www.enisa.europa.eu/media/news-items/news-wires/RSS", "https://www.enisa.europa.eu/rss.xml",
-              "https://www.enisa.europa.eu/news/rss"],
     "CERT Polska": ["https://cert.pl/en/rss.xml", "https://cert.pl/rss.xml"],
     "NCSC-FI (Finland)": ["https://www.kyberturvallisuuskeskus.fi/en/feed/rss", "https://www.kyberturvallisuuskeskus.fi/feed/rss/en"],
-    "CCN-CERT (Spain)": ["https://www.ccn-cert.cni.es/es/?format=feed&type=rss", "https://www.ccn-cert.cni.es/component/obrss/rss-ultimas-vulnerabilidades.feed"],
-    "CSA Singapore": ["https://www.csa.gov.sg/rss/alerts-and-advisories", "https://www.csa.gov.sg/alerts-and-advisories/rss"],
     "NCSC (New Zealand)": ["https://www.ncsc.govt.nz/rss/news", "https://www.ncsc.govt.nz/news/rss", "https://www.ncsc.govt.nz/rss.xml"],
     "KrCERT/KISA (Korea)": ["https://www.boho.or.kr/kr/rss.do?bbsId=B0000133", "https://knvd.krcert.or.kr/rss/securityNotice.do"],
     "HKCERT (Hong Kong)": ["https://www.hkcert.org/getrss/security-bulletin", "https://www.hkcert.org/getrss/security-alert"],
@@ -1325,7 +1314,7 @@ def main(outpath):
         "exploits": exploits,
         "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
         "certs": certificates(load_lines("domains.txt")),
-        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_tracker() + spamhaus_drop(),
+        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
