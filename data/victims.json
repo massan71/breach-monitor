@@ -1,44 +1,42 @@
 [
 {
-"victim": "Unknown - Spain",
-"group": "vexy",
-"country": "Spain",
+"victim": "Destin Solutions Ltd",
+"group": "spirals",
+"country": "",
 "sector": "",
-"date": "2026-12-06T22:23:02.572829Z",
+"date": "2026-12-07T04:16:42.918491Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vexy"
+"url": "https://www.ransomlook.io/group/spirals"
 }
 ],
-"facts": {},
-"country_src": "text"
+"facts": {}
 },
 {
-"victim": "Unknown - Belgium",
-"group": "vexy",
-"country": "Belgium",
+"victim": "Lauderdale County",
+"group": "soul",
+"country": "",
 "sector": "",
-"date": "2026-12-06T22:23:01.607987Z",
+"date": "2026-12-07T04:16:41.799580Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vexy"
+"url": "https://www.ransomlook.io/group/soul"
 }
 ],
-"facts": {},
-"country_src": "text"
+"facts": {}
 },
 {
-"victim": "Nestle",
+"victim": "ShipMonk",
 "group": "emperador",
 "country": "",
 "sector": "",
-"date": "2026-12-06T20:57:00Z",
+"date": "2026-12-07T03:10:00Z",
 "domain": "",
 "description": "",
 "sources": [
@@ -48,6 +46,149 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Nycers.org",
+"group": "inc ransom",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-07T00:22:12.379890Z",
+"domain": "nycers.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 323,
+"third_parties": 13,
+"total": 338
+}
+},
+{
+"victim": "Kotak",
+"group": "medusalocker",
+"country": "India",
+"sector": "Financial Services",
+"date": "2026-12-06T22:12:10.293953Z",
+"domain": "kotak.com",
+"description": "Organization with 474 emails extracted. Domain: kotak.com",
+"attack_date": "2026-12-06T22:11:56.693821Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8155a6b9637bb2b27483d1115f98ff33.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S290YWtAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 920,
+"users": 106154,
+"third_parties": 0,
+"total": 107074
+}
+},
+{
+"victim": "Learnboost",
+"group": "medusalocker",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-06T22:11:34.798422Z",
+"domain": "learnboost.com",
+"description": "Organization with 106 emails extracted. Domain: learnboost.com",
+"attack_date": "2026-12-06T22:11:18.024406Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f592fa3ebc0f51fd5a7220153311edba.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGVhcm5ib29zdEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 517,
+"third_parties": 0,
+"total": 517
+}
+},
+{
+"victim": "Unknown - Spain",
+"group": "vexy",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-06T21:03:14.904313Z",
+"domain": "",
+"description": "Data that is not linked or affiliated with any company, organization, or entity.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ=="
+}
+],
+"facts": {},
+"country_src": "text",
+"attack_date": "2026-12-06T14:23:47Z"
+},
+{
+"victim": "Unknown - Belgium",
+"group": "vexy",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-06T21:02:54.756509Z",
+"domain": "",
+"description": "Data that is not linked or affiliated with any company, organization, or entity.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl"
+}
+],
+"facts": {},
+"country_src": "text",
+"attack_date": "2026-12-06T18:34:01Z"
+},
+{
+"victim": "Nestle",
+"group": "emperador",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-06T20:57:00Z",
+"domain": "",
+"description": "Nestlé is a Swiss multinational food and drink corporation, the world's largest. Founded in 1866, it produces products like baby food, coffee (Nescafé), chocolate, bottled water, and pet food, operating thousands of brands across nearly every country globally.\n\nWe hold Nestlé's Azure AD, 987,909 employee records with 138,421 ID photos, full payment logs (24.4M messages), OSCAR financials (€281 bil",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-06T20:57:00Z",
+"screenshot": "https://images.ransomware.live/victims/b2490f7b580ecfc15c6df0e4dd4d4929.png"
 },
 {
 "victim": "Estia Health Pty Ltd",
@@ -3059,6 +3200,29 @@
 "country_src": "ransomware.live"
 },
 {
+"victim": "logangrowth.com",
+"group": "inc ransom",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-04T15:16:48.447097Z",
+"domain": "logangrowth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
 "victim": "Fly Timber Company",
 "group": "doommageddon",
 "country": "United States",
@@ -4060,6 +4224,29 @@
 "country_src": "ransomware.live"
 },
 {
+"victim": "Banco de San Juan",
+"group": "the gentlemen",
+"country": "Argentina",
+"sector": "Financial Services",
+"date": "2026-12-04T09:48:31.279616Z",
+"domain": "bancosanjuan.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 31,
+"third_parties": 4,
+"total": 39
+}
+},
+{
 "victim": "Jure Law Firm",
 "group": "thegentlemen",
 "country": "Greece",
@@ -4094,6 +4281,29 @@
 "country_src": "ransomware.live"
 },
 {
+"victim": "Jure Law Firm",
+"group": "the gentlemen",
+"country": "Greece",
+"sector": "Professional Services",
+"date": "2026-12-04T09:48:30.302978Z",
+"domain": "jure.gr",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "MailMak",
 "group": "thegentlemen",
 "country": "Turkey",
@@ -4124,6 +4334,29 @@
 "total": 2
 },
 "country_src": "ransomware.live"
+},
+{
+"victim": "MailMak",
+"group": "the gentlemen",
+"country": "Turkey",
+"sector": "Technology",
+"date": "2026-12-04T09:48:28.680508Z",
+"domain": "mailmak.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "The Best 3C",
@@ -4158,6 +4391,29 @@
 "total": 0
 },
 "country_src": "ransomware.live"
+},
+{
+"victim": "The Best 3C",
+"group": "the gentlemen",
+"country": "Portugal",
+"sector": "Not Found",
+"date": "2026-12-04T09:00:31.440864Z",
+"domain": "thebest3c.pt",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Jacobi Group",
@@ -7303,7 +7559,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Trueway Insurance",
@@ -7336,7 +7598,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Utah Partners for Health",
@@ -7353,7 +7621,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Fabritech",
@@ -7370,7 +7644,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Constructiv",
@@ -7387,7 +7667,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 1,
+"users": 60,
+"third_parties": 2,
+"total": 63
+}
 },
 {
 "victim": "Gajardo Consultores",
@@ -7404,7 +7690,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Simplifi Holdings",
@@ -7421,7 +7713,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 104,
+"third_parties": 25,
+"total": 129
+}
 },
 {
 "victim": "GERY VPS deposit operations",
@@ -7488,7 +7786,13 @@
 }
 ],
 "facts": {},
-"country_src": "domain"
+"country_src": "domain",
+"infostealer": {
+"employees": 0,
+"users": 37,
+"third_parties": 32,
+"total": 69
+}
 },
 {
 "victim": "dmf.med.sa/Update: Response to \"Limited Breach\" Statement",
@@ -7601,7 +7905,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Starwood Furniture Indonesia",
@@ -7618,7 +7928,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "JKS Architects Engineers",
@@ -7635,7 +7951,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Abu Dhabi National Industrial Projects",
@@ -7652,7 +7974,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Hino Motors Sales Sdn Bhd",
@@ -7669,7 +7997,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 11,
+"third_parties": 2,
+"total": 13
+}
 },
 {
 "victim": "TV9 Naveena",
@@ -7686,7 +8020,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 15,
+"users": 4,
+"third_parties": 45,
+"total": 64
+}
 },
 {
 "victim": "ACORD",
@@ -7703,7 +8043,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "K3 Learning",
@@ -7720,7 +8066,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Médicos de Olhos SA",
@@ -7737,7 +8089,13 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 28,
+"third_parties": 4,
+"total": 32
+}
 },
 {
 "victim": "Usina Porto Rico",
@@ -7754,7 +8112,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "AMTRAM",
@@ -7771,7 +8130,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Montfrisa",
@@ -7788,7 +8148,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Avis Mexico",
@@ -7805,7 +8166,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Praxis Stutz",
@@ -7822,7 +8184,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "PROTEKO",
@@ -7839,7 +8202,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "First Stem Cell and Genomics Laboratory",
@@ -7872,7 +8236,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Markus Knappe Innovative Elektrotechnik",
@@ -7889,7 +8254,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Scott County Hospital & Big South Fork Medical Center",
@@ -7906,7 +8272,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "HICRETE PRODUCTS TECHNOLOGY",
@@ -7923,7 +8290,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "ICP",
@@ -7956,7 +8324,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "GS1 Mexico",
@@ -7973,7 +8342,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Lekkerland Sareni",
@@ -7990,7 +8360,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Unifoil Corporation",
@@ -8007,7 +8378,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Nikkeypar Ferramentas",
@@ -8024,7 +8396,8 @@
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Tsibanoulis Partners",
