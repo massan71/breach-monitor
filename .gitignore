@@ -1,3 +1,15 @@
 __pycache__/
 *.pyc
 site/data.json
+
+# Never commit secrets or signing keys
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+LEGGIMI.md
+*KEYSTORE*.txt
