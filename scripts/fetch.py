@@ -1230,26 +1230,45 @@ def normalize(v):
     v["description"] = clean(desc)
     return v
 
-def vkey(v):
-    import re
+LEGAL = re.compile(r"\b(inc|llc|llp|ltd|limited|corp|corporation|company|gmbh|srl|s\.r\.l|spa|s\.p\.a|sas|bv|ag|plc|pty|the)\b\.?")
+
+def core_name(n):
+    """Victim name without punctuation, legal suffixes, TLDs or masking, for duplicate detection."""
+    n = (n or "").lower()
+    n = re.sub(r"https?://|www\.", "", n)
+    n = re.sub(r"\.(com|net|org|co|io|[a-z]{2})(\.[a-z]{2})?\b", "", n)
+    n = re.sub(r"\*+.*$", "", n)
+    n = LEGAL.sub("", n)
+    return re.sub(r"[^a-z0-9]", "", n)
+
+def vkeys(v):
+    ks = []
     if v.get("domain"):
-        return "d:" + v["domain"]
-    return "n:" + re.sub(r"[^a-z0-9]", "", v["victim"].lower()) + "@" + v["group"]
+        ks.append("d:" + v["domain"])
+    c = core_name(v.get("victim"))
+    if len(c) >= 3:
+        ks.append("n:" + c + "@" + (v.get("group") or ""))
+    return ks or ["r:" + (v.get("victim") or "") + "@" + (v.get("group") or "")]
+
+DUPES = {}
 
 def merge_victims(lists):
-    """Merge sources: one row per victim, with the earliest date and all sources."""
-    out = {}
+    """Merge sources: one row per victim (same domain, or same name and group), earliest date, all sources."""
+    rows, index, raw = [], {}, 0
     for v in lists:
         v = normalize(dict(v))
         if not v["victim"] or not v.get("date"):
             continue
-        k = vkey(v)
-        if k not in out:
+        raw += 1
+        ks = vkeys(v)
+        o = next((index[k] for k in ks if k in index), None)
+        if o is None:
             if not v.get("sources"):
                 v["sources"] = [{"name": v.pop("source", ""), "url": v.pop("url", "")}]
-            out[k] = v
+            rows.append(v)
+            for k in ks:
+                index[k] = v
             continue
-        o = out[k]
         srcs = v.get("sources") or [{"name": v.get("source"), "url": v.get("url", "")}]
         for sr in srcs:
             cur = next((x for x in o["sources"] if x["name"] == sr["name"]), None)
@@ -1259,10 +1278,53 @@ def merge_victims(lists):
                 cur["url"] = sr["url"]
         o["date"] = min(o["date"], v["date"])
         for f in ("country", "sector", "description", "domain", "group", "attack_date", "data_size", "ransom",
-                  "screenshot", "press", "city", "region", "published", "facts", "infostealer"):
+                  "screenshot", "press", "city", "region", "published", "facts", "infostealer", "country_src"):
             if not o.get(f) and v.get(f):
                 o[f] = v[f]
-    return sorted(out.values(), key=lambda x: x["date"], reverse=True)
+        for k in vkeys(o) + ks:
+            index[k] = o
+    DUPES["victim rows merged"] = raw - len(rows)
+    return sorted(rows, key=lambda x: x["date"], reverse=True)
+
+def _ukey(u):
+    u = (u or "").strip().lower()
+    u = re.sub(r"^https?://(www\.)?", "", u)
+    u = re.sub(r"[?&](utm_[^=]+|ref|source|rss)=[^&#]*", "", u)
+    return u.split("#")[0].rstrip("/?")
+
+def _tkey(t):
+    return re.sub(r"[^a-z0-9]", "", (t or "").lower())[:120]
+
+def dedupe_lists(data):
+    """Remove duplicates from every list after download; keep the first item and note the other sources."""
+    def run(name, items, keyfns):
+        seen, out = {}, []
+        for it in items:
+            ks = [k for k in (f(it) for f in keyfns) if k]
+            hit = next((seen[k] for k in ks if k in seen), None)
+            if hit is None:
+                out.append(it)
+                for k in ks:
+                    seen[k] = it
+            else:
+                src = it.get("source")
+                if src and src != hit.get("source") and src not in hit.setdefault("also", []):
+                    hit["also"].append(src)
+        DUPES[name] = len(items) - len(out)
+        return out
+    title_url = [lambda x: "u:" + _ukey(x.get("url")) if x.get("url") else None, lambda x: "t:" + _tkey(x.get("title")) if len(_tkey(x.get("title"))) > 15 else None]
+    for k in ("news", "intel", "advisories", "phishing", "ai", "takedowns"):
+        if k in data:
+            data[k] = run(k, data[k], title_url)
+    data["exploits"] = run("exploits", data["exploits"], [lambda x: "u:" + _ukey(x.get("url")) if x.get("url") else None])
+    data["breaches"] = run("breaches", data["breaches"], [lambda x: "u:" + _ukey(x.get("url")) if x.get("url") else None,
+                                                          lambda x: "n:" + _tkey(x.get("name")) if len(_tkey(x.get("name"))) > 3 else None])
+    data["cves"] = run("cves", data["cves"], [lambda x: x.get("id")])
+    data["kev"] = run("kev", data["kev"], [lambda x: x.get("id")])
+    data["iocs"] = run("iocs", data["iocs"], [lambda x: (x.get("type", "").split(":")[0] + "|" + (x.get("ioc") or "").strip().lower())])
+    data["certs"] = run("certs", data.get("certs", []), [lambda x: x.get("url")])
+    print("[ok] Duplicates removed: " + ", ".join(f"{k} {n}" for k, n in DUPES.items()), file=sys.stderr)
+    data["duplicates_removed"] = dict(DUPES)
 
 def load_history(path):
     try:
@@ -1565,6 +1627,7 @@ def main(outpath):
     for v in data["ransomware"]:
         v["confidence"], v["confidence_why"] = confidence(v, profiled)
     data["watch_terms"] = load_watchlist()
+    dedupe_lists(data)
     data["watch"] = watch_matches(data["watch_terms"], data)
     global WATCH_RE
     WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
