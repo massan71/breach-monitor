@@ -1674,7 +1674,7 @@ def anthropic_reports():
                     "url": "https://www.anthropic.com" + (href or "/threat-intelligence")})
     return out
 
-MISUSE_RE = re.compile(r"malicious use|misuse|disrupt|threat|influence operation|abuse|scam|adversar|espionage|cyber", re.I)
+MISUSE_RE = re.compile(r"malicious uses?|misuse|disrupting|threat (intelligence|report)|influence operation|scam|adversar|espionage|deceptive", re.I)
 AIID_RE = re.compile(r"scam|fraud|deepfake|phish|malware|hack|ransom|extort|impersonat|voice[- ]?clon|cyber|breach|stolen|"
                      r"jailbreak|prompt injection|exploit|crypto|sextortion|identity theft|espionage|disinformation|botnet", re.I)
 
