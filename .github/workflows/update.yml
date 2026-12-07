@@ -7,10 +7,8 @@ on:
   push:
     branches: [main]
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+# Least privilege: nothing by default, each job asks only for what it needs.
+permissions: {}
 
 concurrency:
   group: pages
@@ -19,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write   # commit data/victims.json
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -57,6 +57,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write      # publish the site
+      id-token: write   # required by deploy-pages
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
