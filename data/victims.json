@@ -1,7 +1,7 @@
 [
 {
 "victim": "www.paloaltou.edu",
-"group": "inc ransom",
+"group": "incransom",
 "country": "",
 "sector": "",
 "date": "2026-12-07T16:19:42.830304Z",
@@ -23,7 +23,7 @@
 },
 {
 "victim": "O’Briens",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T15:48:41.374485Z",
@@ -39,7 +39,7 @@
 },
 {
 "victim": "Long Island Paneling Centers",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T15:36:39.969209Z",
@@ -188,7 +188,7 @@
 },
 {
 "victim": "Avery Healthcare",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Healthcare",
 "date": "2026-12-07T11:50:38.592764Z",
@@ -209,7 +209,7 @@
 },
 {
 "victim": "valneva.com",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "France",
 "sector": "Healthcare",
 "date": "2026-12-07T11:50:14.918731Z",
@@ -252,7 +252,7 @@
 },
 {
 "victim": "Interaction Recruitment",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:37:07.955765Z",
@@ -268,7 +268,7 @@
 },
 {
 "victim": "Modular General Contracting LLC",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:25:16.133083Z",
@@ -284,7 +284,7 @@
 },
 {
 "victim": "Business Engineering Corporation",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:25:15.149440Z",
@@ -316,7 +316,7 @@
 },
 {
 "victim": "J H Honeycutt Sons Inc",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:12:30.733464Z",
@@ -332,7 +332,7 @@
 },
 {
 "victim": "Arab Union Glass",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:12:29.756069Z",
@@ -348,7 +348,7 @@
 },
 {
 "victim": "CAA Management",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:12:28.660111Z",
@@ -364,7 +364,7 @@
 },
 {
 "victim": "Brodersen Schacht",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:00:58.352133Z",
@@ -380,7 +380,7 @@
 },
 {
 "victim": "SUNGWOO",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T10:00:57.339401Z",
@@ -396,7 +396,7 @@
 },
 {
 "victim": "Grupo Etilux",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:48:22.612633Z",
@@ -443,7 +443,7 @@
 },
 {
 "victim": "TERMOTECNICA INDUSTRIALE",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:53.926036Z",
@@ -459,7 +459,7 @@
 },
 {
 "victim": "Louisiana Court of Appeal Third Circuit",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:52.926991Z",
@@ -475,7 +475,7 @@
 },
 {
 "victim": "Ascend",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:51.938207Z",
@@ -491,7 +491,7 @@
 },
 {
 "victim": "Sanchez Sanchez Sociedade de Advogados",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:50.958715Z",
@@ -507,7 +507,7 @@
 },
 {
 "victim": "Infinite Investment Systems",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:49.981799Z",
@@ -523,7 +523,7 @@
 },
 {
 "victim": "Kearfott Corporation",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-07T09:36:48.950661Z",
@@ -671,7 +671,7 @@
 "victim": "Elite Alliance",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-07T07:21:09.555774Z",
 "domain": "",
 "description": "",
@@ -960,7 +960,7 @@
 "victim": "Dave",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-07T07:20:52.603428Z",
 "domain": "",
 "description": "",
@@ -1086,7 +1086,7 @@
 },
 {
 "victim": "Nycers.org",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-07T00:22:12.379890Z",
@@ -1229,7 +1229,7 @@
 },
 {
 "victim": "Estia Health Pty Ltd",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-06T18:20:08.998518Z",
@@ -1281,7 +1281,7 @@
 },
 {
 "victim": "SUPERYACHTSCREW (MarineMax / Northrop and Johnson)",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "",
 "sector": "",
 "date": "2026-12-06T17:45:46.332696Z",
@@ -1348,7 +1348,7 @@
 },
 {
 "victim": "Arnold Thomas & Becker",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "Australia",
 "sector": "Professional Services",
 "date": "2026-12-06T14:59:01.748353Z",
@@ -1377,7 +1377,7 @@
 },
 {
 "victim": "Velocity Trade",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "Australia",
 "sector": "Financial Services",
 "date": "2026-12-06T14:58:47.521291Z",
@@ -1406,7 +1406,7 @@
 },
 {
 "victim": "Ackroyd Legal LLP",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-06T14:58:33.651471Z",
@@ -1435,7 +1435,7 @@
 },
 {
 "victim": "Ashtons Legal",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-06T14:58:19.985813Z",
@@ -1464,7 +1464,7 @@
 },
 {
 "victim": "Connective.ca",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "Canada",
 "sector": "Professional Services",
 "date": "2026-12-06T14:58:06.048441Z",
@@ -1493,7 +1493,7 @@
 },
 {
 "victim": "Berry Smith",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-06T14:57:51.183175Z",
@@ -1522,7 +1522,7 @@
 },
 {
 "victim": "42br.com",
-"group": "2027 dataleaks",
+"group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Technology",
 "date": "2026-12-06T14:57:37.138296Z",
@@ -2094,23 +2094,6 @@
 "infostealer": {}
 },
 {
-"victim": "Turkish Airlines Business Class Services",
-"group": "soul",
-"country": "Turkey",
-"sector": "Transportation",
-"date": "2026-12-05T06:16:52.155167Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/soul"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
 "victim": "University of Rochester Medical Center LEAK DATE: 2026-12-04",
 "group": "redwire",
 "country": "",
@@ -2160,16 +2143,17 @@
 },
 {
 "victim": "Turkish Airlines Business Class Services",
-"group": "soulgroup",
+"group": "soul",
 "country": "Turkey",
 "sector": "Transportation",
 "date": "2026-12-05T04:27:08.151868Z",
 "domain": "turkishairlines.com",
 "description": "Sector: Business (general) aviation | Location: Turkey | Employees: 183 | Revenue: $9.8 million | Deadline: 2026-12-06 04:25 UTC\nThis company maintains fixed-wing and rotary-wing aircraft. Its core services include aircraft management (AOC), aircraft maintenance, charter services, and hangar services.",
-"city": "",
-"region": "",
-"published": false,
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+},
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39812"
@@ -2184,18 +2168,19 @@
 "employees": "183",
 "deadline": "2026-12-06"
 },
+"country_src": "ransomware.live",
+"attack_date": "2026-12-05T04:26:38.170672Z",
+"screenshot": "https://images.ransomware.live/victims/4ee7c4654992b788501235af6bdb6a91.png",
 "infostealer": {
 "employees": 0,
 "users": 56416,
 "third_parties": 1,
 "total": 56417
-},
-"attack_date": "2026-12-05T04:26:38.170672Z",
-"screenshot": "https://images.ransomware.live/victims/4ee7c4654992b788501235af6bdb6a91.png"
+}
 },
 {
 "victim": "specialty-hospital.com",
-"group": "scarlettgroup",
+"group": "scarlett",
 "country": "Jordan",
 "sector": "Healthcare",
 "date": "2026-12-05T04:26:11.773100Z",
@@ -2352,7 +2337,7 @@
 },
 {
 "victim": "L... G...",
-"group": "silentransomgroup",
+"group": "silentransom",
 "country": "",
 "sector": "",
 "date": "2026-12-04T21:30:22.858791Z",
@@ -2562,7 +2547,7 @@
 },
 {
 "victim": "Bauer Engineering India Private",
-"group": "global secret",
+"group": "globalsecret",
 "country": "India",
 "sector": "Manufacturing",
 "date": "2026-12-04T19:20:23.995607Z",
@@ -3665,7 +3650,7 @@
 },
 {
 "victim": "Mooney S.P.A. - MyMooney",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "Italy",
 "sector": "Other",
 "date": "2026-12-04T18:34:43.157762Z",
@@ -3695,7 +3680,7 @@
 },
 {
 "victim": "MUFON",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "United States",
 "sector": "Other",
 "date": "2026-12-04T18:34:22.195125Z",
@@ -3723,7 +3708,7 @@
 },
 {
 "victim": "Burgess Yachts",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "United Kingdom",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-04T18:34:01.253488Z",
@@ -3748,7 +3733,7 @@
 },
 {
 "victim": "Pantaenius Yacht Insurance",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "Germany",
 "sector": "Financial Services",
 "date": "2026-12-04T18:33:40.108289Z",
@@ -3778,7 +3763,7 @@
 },
 {
 "victim": "Marinescence",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "France",
 "sector": "Other",
 "date": "2026-12-04T18:33:19.056907Z",
@@ -3808,7 +3793,7 @@
 },
 {
 "victim": "SUPERYACHTSCREW",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "British Indian Ocean Territory",
 "sector": "Hospitality",
 "date": "2026-12-04T18:32:58.124129Z",
@@ -3833,7 +3818,7 @@
 },
 {
 "victim": "Schmidt and Schmidt",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "Germany",
 "sector": "",
 "date": "2026-12-04T18:32:36.958223Z",
@@ -3864,7 +3849,7 @@
 },
 {
 "victim": "IYC",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "",
 "sector": "",
 "date": "2026-12-04T18:32:15.969632Z",
@@ -3894,7 +3879,7 @@
 },
 {
 "victim": "FRASERYACHTS",
-"group": "h4x0r laab",
+"group": "h4x0rlaab",
 "country": "United Kingdom",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-04T18:31:54.945309Z",
@@ -3993,7 +3978,7 @@
 },
 {
 "victim": "marinercapital.com",
-"group": "scarlettgroup",
+"group": "scarlett",
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-04T17:33:06.986933Z",
@@ -4021,7 +4006,7 @@
 },
 {
 "victim": "Bell Canada",
-"group": "the cabal",
+"group": "thecabal",
 "country": "Canada",
 "sector": "",
 "date": "2026-12-04T17:17:40.286685Z",
@@ -4053,7 +4038,7 @@
 },
 {
 "victim": "Komatsu",
-"group": "the cabal",
+"group": "thecabal",
 "country": "Japan",
 "sector": "",
 "date": "2026-12-04T17:17:39.365076Z",
@@ -4084,7 +4069,7 @@
 },
 {
 "victim": "Doordash - Sample",
-"group": "the cabal",
+"group": "thecabal",
 "country": "United States",
 "sector": "",
 "date": "2026-12-04T17:17:38.349886Z",
@@ -4115,7 +4100,7 @@
 },
 {
 "victim": "FIFA (Fédération Internationale de Football Association)",
-"group": "handsome boy hacking club",
+"group": "handsomeboyhackingclub",
 "country": "Switzerland",
 "sector": "Other",
 "date": "2026-12-04T17:03:06.688851Z",
@@ -4133,7 +4118,7 @@
 },
 {
 "victim": "ConnorGP",
-"group": "handsome boy hacking club",
+"group": "handsomeboyhackingclub",
 "country": "United States",
 "sector": "",
 "date": "2026-12-04T17:03:05.702612Z",
@@ -5110,8 +5095,8 @@
 "victim": "am***s.com",
 "group": "everstake",
 "country": "",
-"sector": "",
-"date": "2026-12-04T13:16:10.877948Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-04T12:35:58.658159Z",
 "domain": "",
 "description": "Category: Medical | Size: 185.01 GB | Release: 2026-12-14T12:07:00+00:00 | Status: Scheduled",
 "city": "",
@@ -5125,37 +5110,17 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everstake"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YW0qKioqKnMuY29tQGV2ZXJzdGFrZQ=="
 }
 ],
 "facts": {
 "data": "185.01 GB"
-}
 },
-{
-"victim": "am*****s.com",
-"group": "everstake",
-"country": "",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-04T12:35:58.658159Z",
-"domain": "",
-"description": "Medical",
-"sources": [
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/YW0qKioqKnMuY29tQGV2ZXJzdGFrZQ=="
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everstake"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39748"
-}
-],
 "attack_date": "2026-12-04T12:35:39.315964Z",
-"screenshot": "https://images.ransomware.live/victims/e2bbe0f32b3ffd09c3ee5a318bcb2536.png",
-"facts": {}
+"screenshot": "https://images.ransomware.live/victims/e2bbe0f32b3ffd09c3ee5a318bcb2536.png"
 },
 {
 "victim": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company",
@@ -5347,7 +5312,7 @@
 "group": "thegentlemen",
 "country": "Sweden",
 "sector": "Manufacturing",
-"date": "2026-12-04T09:00:30Z",
+"date": "2026-12-04T09:00:30.408076Z",
 "domain": "jacobi.net",
 "description": "Jacobi Group (Jacobi Carbons AB, Kalmar, Sweden, founded 1916) is the world's largest manufacturer of coconut-shell activated carbon and one of the top three producers globally, wholly owned by Japan's Osaka Gas Chemicals since 2014. It runs 20 manufacturing and processing sites, two European reactivation plants, 15 sales offices and serves customers in over 100 countries with carbons,",
 "sources": [
@@ -5358,6 +5323,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39711"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "attack_date": "2026-12-04T07:56:47Z",
@@ -5368,22 +5337,6 @@
 "third_parties": 10,
 "total": 11
 }
-},
-{
-"victim": "Jacobi Group",
-"group": "the gentlemen",
-"country": "",
-"sector": "",
-"date": "2026-12-04T09:00:30.408076Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
 },
 {
 "victim": "Bazaarvoice, Inc.",
@@ -6962,36 +6915,24 @@
 "victim": "semper solaris",
 "group": "incransom",
 "country": "United States",
-"sector": "",
-"date": "2026-12-03T17:21:52Z",
+"sector": "Energy & Utilities",
+"date": "2026-12-03T17:21:52.333668Z",
 "domain": "sempersolaris.com",
 "description": "300gb",
 "sources": [
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39641"
-}
-],
-"facts": {
-"data": "300 GB"
 },
-"infostealer": {}
-},
-{
-"victim": "semper solaris",
-"group": "inc ransom",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-12-03T17:21:52.333668Z",
-"domain": "",
-"description": "",
-"sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
-"facts": {},
+"facts": {
+"data": "300 GB"
+},
+"infostealer": {},
 "country_src": "ransomware.live"
 },
 {
@@ -7562,7 +7503,7 @@
 },
 {
 "victim": "willa*****?",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-03T09:24:23.057924Z",
@@ -7594,7 +7535,7 @@
 },
 {
 "victim": "nvidia.com",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-03T07:17:23.065647Z",
@@ -7612,7 +7553,7 @@
 },
 {
 "victim": "prairielube.ca",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "Canada",
 "sector": "",
 "date": "2026-12-03T07:17:15.732583Z",
@@ -7817,7 +7758,7 @@
 },
 {
 "victim": "Toronto Metropolitan University",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "Canada",
 "sector": "Education",
 "date": "2026-12-02T18:17:50.276107Z",
@@ -7835,7 +7776,7 @@
 },
 {
 "victim": "PrintersPlus",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "Canada",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-02T18:17:49.336605Z",
@@ -7852,7 +7793,7 @@
 },
 {
 "victim": "Btech C",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "Spain",
 "sector": "Other",
 "date": "2026-12-02T18:17:48.328751Z",
@@ -8058,7 +7999,7 @@
 },
 {
 "victim": "EquipmentShare",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Transportation",
 "date": "2026-12-02T14:12:20.454616Z",
@@ -8512,7 +8453,7 @@
 },
 {
 "victim": "ozBeanz Pty Ltd",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Australia",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-02T09:24:48.098399Z",
@@ -8535,7 +8476,7 @@
 },
 {
 "victim": "Utah Partners for Health",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-02T09:24:47.125565Z",
@@ -8558,7 +8499,7 @@
 },
 {
 "victim": "Fabritech",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-02T09:24:46.126807Z",
@@ -8581,7 +8522,7 @@
 },
 {
 "victim": "Constructiv",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Belgium",
 "sector": "Professional Services",
 "date": "2026-12-02T09:24:45.118536Z",
@@ -8604,7 +8545,7 @@
 },
 {
 "victim": "Gajardo Consultores",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Chile",
 "sector": "Professional Services",
 "date": "2026-12-02T09:24:44.139120Z",
@@ -8627,7 +8568,7 @@
 },
 {
 "victim": "Simplifi Holdings",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-02T09:24:43.154396Z",
@@ -8700,7 +8641,7 @@
 },
 {
 "victim": "dmf.med.sa",
-"group": "black eris",
+"group": "blackeris",
 "country": "Saudi Arabia",
 "sector": "",
 "date": "2026-12-02T08:40:45.419820Z",
@@ -8723,7 +8664,7 @@
 },
 {
 "victim": "dmf.med.sa/Update: Response to \"Limited Breach\" Statement",
-"group": "black eris",
+"group": "blackeris",
 "country": "",
 "sector": "",
 "date": "2026-12-02T08:40:44.497075Z",
@@ -8819,7 +8760,7 @@
 },
 {
 "victim": "Sci-Bono Discovery Centre NPC",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "South Africa",
 "sector": "Education",
 "date": "2026-12-02T08:36:58.684220Z",
@@ -8842,7 +8783,7 @@
 },
 {
 "victim": "Starwood Furniture Indonesia",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Indonesia",
 "sector": "Manufacturing",
 "date": "2026-12-02T08:24:27.872139Z",
@@ -8865,7 +8806,7 @@
 },
 {
 "victim": "JKS Architects Engineers",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "UAE",
 "sector": "Professional Services",
 "date": "2026-12-02T08:12:30.219665Z",
@@ -8888,7 +8829,7 @@
 },
 {
 "victim": "Abu Dhabi National Industrial Projects",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "UAE",
 "sector": "Manufacturing",
 "date": "2026-12-02T08:12:29.281027Z",
@@ -8911,7 +8852,7 @@
 },
 {
 "victim": "Hino Motors Sales Sdn Bhd",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Malaysia",
 "sector": "Transportation",
 "date": "2026-12-02T08:12:28.279434Z",
@@ -8934,7 +8875,7 @@
 },
 {
 "victim": "TV9 Naveena",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "India",
 "sector": "Other",
 "date": "2026-12-02T08:12:27.351288Z",
@@ -8957,7 +8898,7 @@
 },
 {
 "victim": "ACORD",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Poland",
 "sector": "Professional Services",
 "date": "2026-12-02T07:48:22.547646Z",
@@ -8980,7 +8921,7 @@
 },
 {
 "victim": "K3 Learning",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Education",
 "date": "2026-12-02T07:36:24.063239Z",
@@ -9003,7 +8944,7 @@
 },
 {
 "victim": "Médicos de Olhos SA",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Brazil",
 "sector": "Healthcare",
 "date": "2026-12-02T07:36:23.008461Z",
@@ -9026,7 +8967,7 @@
 },
 {
 "victim": "Usina Porto Rico",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Brazil",
 "sector": "Energy & Utilities",
 "date": "2026-12-02T07:36:22.033334Z",
@@ -9044,7 +8985,7 @@
 },
 {
 "victim": "AMTRAM",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Argentina",
 "sector": "Transportation",
 "date": "2026-12-02T07:24:26.759869Z",
@@ -9062,7 +9003,7 @@
 },
 {
 "victim": "Montfrisa",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Spain",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-02T07:24:25.805181Z",
@@ -9080,7 +9021,7 @@
 },
 {
 "victim": "Avis Mexico",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Mexico",
 "sector": "Transportation",
 "date": "2026-12-02T07:24:24.804262Z",
@@ -9098,7 +9039,7 @@
 },
 {
 "victim": "Praxis Stutz",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Germany",
 "sector": "Other",
 "date": "2026-12-02T07:24:23.815251Z",
@@ -9116,7 +9057,7 @@
 },
 {
 "victim": "PROTEKO",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Italy",
 "sector": "Technology",
 "date": "2026-12-02T07:24:22.792695Z",
@@ -9134,7 +9075,7 @@
 },
 {
 "victim": "First Stem Cell and Genomics Laboratory",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-02T07:24:21.838841Z",
@@ -9150,7 +9091,7 @@
 },
 {
 "victim": "CROZ",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Croatia",
 "sector": "Technology",
 "date": "2026-12-02T07:24:20.875228Z",
@@ -9168,7 +9109,7 @@
 },
 {
 "victim": "Markus Knappe Innovative Elektrotechnik",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Switzerland",
 "sector": "Manufacturing",
 "date": "2026-12-02T07:24:19.921376Z",
@@ -9186,7 +9127,7 @@
 },
 {
 "victim": "Scott County Hospital & Big South Fork Medical Center",
-"group": "dark project",
+"group": "darkproject",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-02T07:16:53.477868Z",
@@ -9204,7 +9145,7 @@
 },
 {
 "victim": "HICRETE PRODUCTS TECHNOLOGY",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Thailand",
 "sector": "Manufacturing",
 "date": "2026-12-02T06:36:40.674904Z",
@@ -9222,7 +9163,7 @@
 },
 {
 "victim": "ICP",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-02T06:36:39.728714Z",
@@ -9238,7 +9179,7 @@
 },
 {
 "victim": "Bringhen Group",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Switzerland",
 "sector": "",
 "date": "2026-12-02T06:36:38.752302Z",
@@ -9256,7 +9197,7 @@
 },
 {
 "victim": "GS1 Mexico",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Mexico",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-02T06:36:37.737071Z",
@@ -9274,7 +9215,7 @@
 },
 {
 "victim": "Lekkerland Sareni",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Italy",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-02T06:36:36.743844Z",
@@ -9292,7 +9233,7 @@
 },
 {
 "victim": "Unifoil Corporation",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-02T06:36:35.743534Z",
@@ -9310,7 +9251,7 @@
 },
 {
 "victim": "Nikkeypar Ferramentas",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Brazil",
 "sector": "Manufacturing",
 "date": "2026-12-02T06:36:34.773385Z",
@@ -9328,7 +9269,7 @@
 },
 {
 "victim": "Tsibanoulis Partners",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Greece",
 "sector": "Professional Services",
 "date": "2026-12-02T06:36:33.730807Z",
@@ -9351,7 +9292,7 @@
 },
 {
 "victim": "Casa Rojo",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Mexico",
 "sector": "Hospitality",
 "date": "2026-12-02T06:36:32.744336Z",
@@ -10404,7 +10345,7 @@
 },
 {
 "victim": "Accenture",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-02T01:17:05.422135Z",
@@ -10779,7 +10720,7 @@
 },
 {
 "victim": "Acutran Transformers",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-01T15:36:37.080704Z",
@@ -10802,7 +10743,7 @@
 },
 {
 "victim": "J. V*******",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-01T14:36:30.367548Z",
@@ -10905,7 +10846,7 @@
 },
 {
 "victim": "angleritech",
-"group": "inc ransom",
+"group": "incransom",
 "country": "India",
 "sector": "Technology",
 "date": "2026-12-01T14:19:18.262086Z",
@@ -10939,7 +10880,7 @@
 },
 {
 "victim": "Queensway Carleton Hospital",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Canada",
 "sector": "Healthcare",
 "date": "2026-12-01T14:00:23.198296Z",
@@ -11079,7 +11020,7 @@
 },
 {
 "victim": "Dim**** ******* de *******",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-12-01T13:12:32.636354Z",
@@ -11128,7 +11069,7 @@
 },
 {
 "victim": "Tarumã Distribuidora de Bebidas",
-"group": "space bears",
+"group": "spacebears",
 "country": "Brazil",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-01T07:18:42.996634Z",
@@ -11164,7 +11105,7 @@
 },
 {
 "victim": "Ningbo Gaofa",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "China",
 "sector": "Manufacturing",
 "date": "2026-12-01T05:17:40.156324Z",
@@ -11198,7 +11139,7 @@
 },
 {
 "victim": "ampex.com",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-01T01:17:38.328766Z",
@@ -11216,7 +11157,7 @@
 },
 {
 "victim": "familydaycare.com",
-"group": "inc ransom",
+"group": "incransom",
 "country": "Canada",
 "sector": "Healthcare",
 "date": "2026-12-01T01:17:37.414855Z",
@@ -11405,7 +11346,7 @@
 },
 {
 "victim": "Accenture, Inc.",
-"group": "black x",
+"group": "blackx",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-11-30T20:17:18.006460Z",
@@ -11525,7 +11466,7 @@
 },
 {
 "victim": "Interior Specialists",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-11-30T19:22:58.214079Z",
@@ -11542,7 +11483,7 @@
 },
 {
 "victim": "Dunn Solutions",
-"group": "aoqin leaks",
+"group": "aoqinleaks",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-11-30T19:22:56.951839Z",
@@ -11575,7 +11516,7 @@
 },
 {
 "victim": "amerifreightsystems.com",
-"group": "eraleign (apt73)",
+"group": "eraleign(apt73)",
 "country": "United States",
 "sector": "Transportation",
 "date": "2026-11-30T17:21:39.028367Z",
@@ -11756,7 +11697,7 @@
 },
 {
 "victim": "Serena",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "Italy",
 "sector": "",
 "date": "2026-11-30T13:24:23.887473Z",
@@ -11779,7 +11720,7 @@
 },
 {
 "victim": "Ziebart",
-"group": "the gentlemen",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
 "date": "2026-11-30T13:24:22.942456Z",
@@ -11834,7 +11775,7 @@
 },
 {
 "victim": "private(negotiating)",
-"group": "black x",
+"group": "blackx",
 "country": "Iran",
 "sector": "",
 "date": "2026-11-30T11:16:44.742920Z",
@@ -11874,7 +11815,7 @@
 },
 {
 "victim": "Porter Engigoneering",
-"group": "inc ransom",
+"group": "incransom",
 "country": "Canada",
 "sector": "Manufacturing",
 "date": "2026-11-30T10:17:27.242785Z",
@@ -11937,7 +11878,7 @@
 },
 {
 "victim": "Sakurai Trading Co., Ltd.",
-"group": "inc ransom",
+"group": "incransom",
 "country": "Japan",
 "sector": "Other",
 "date": "2026-11-30T02:17:36.006602Z",
@@ -11954,7 +11895,7 @@
 },
 {
 "victim": "Arrows Corporation Co., Ltd.",
-"group": "inc ransom",
+"group": "incransom",
 "country": "Japan",
 "sector": "Manufacturing",
 "date": "2026-11-30T02:17:35.044121Z",
@@ -11994,7 +11935,7 @@
 },
 {
 "victim": "NeedThese",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "",
 "date": "2026-11-30T01:17:38.639745Z",
@@ -12017,7 +11958,7 @@
 },
 {
 "victim": "Koba Kensetsu Co., Ltd.",
-"group": "inc ransom",
+"group": "incransom",
 "country": "Japan",
 "sector": "Manufacturing",
 "date": "2026-11-30T01:17:37.755011Z",
@@ -12034,7 +11975,7 @@
 },
 {
 "victim": "Myler & Szczypka",
-"group": "inc ransom",
+"group": "incransom",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-11-30T01:17:36.819456Z",
