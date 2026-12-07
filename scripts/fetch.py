@@ -1642,6 +1642,29 @@ def write_exports(data, outdir):
 # ---------- AI attack sources: MITRE ATLAS, AI-stack vulns, misuse reports, AIID, GreyNoise ----------
 ATLAS_BASE = "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/"
 
+@source("OpenAttacks.ai")
+def openattacks():
+    """Curated database of AI-enabled attacks and attacks on AI, each with sources, ATLAS techniques and IoCs."""
+    d = get_json("https://openattacks.ai/api/attacks.json")
+    return [a for a in (d if isinstance(d, list) else d.get("attacks", [])) if isinstance(a, dict) and a.get("id")]
+
+def _refang(x):
+    return (x or "").replace("[.]", ".").replace("hxxp", "http").replace("[:]", ":").strip()
+
+def openattacks_iocs(attacks):
+    out, kinds = [], {"ips": "ip", "domains": "domain", "urls": "url", "hashes": "sha256"}
+    for a in attacks:
+        for k, t in kinds.items():
+            for x in ((a.get("iocs") or {}).get(k) or []):
+                x = _refang(x)
+                if not x:
+                    continue
+                tt = t if t != "sha256" else {32: "md5", 40: "sha1"}.get(len(x), "sha256")
+                out.append({"type": tt, "ioc": x, "malware": "AI-enabled attack: " + (a.get("name") or "")[:80],
+                            "date": iso(a.get("date_reported")), "country": "", "status": "", "source": "OpenAttacks.ai",
+                            "url": ((a.get("sources") or [{}])[0].get("url")) or "https://openattacks.ai", "ai_sig": "OpenAttacks.ai"})
+    return out
+
 def _md_plain(s):
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s or "")
     return re.sub(r"\[\[[^\]]+\]\]", "", s).strip()
@@ -1772,8 +1795,31 @@ MISUSE_RE = re.compile(r"malicious uses?|misuse|disrupting|threat (intelligence|
 AIID_RE = re.compile(r"scam|fraud|deepfake|phish|malware|hack|ransom|extort|impersonat|voice[- ]?clon|cyber|breach|stolen|"
                      r"jailbreak|prompt injection|exploit|crypto|sextortion|identity theft|espionage|disinformation|botnet", re.I)
 
-def ai_sources(data, atl):
+def ai_sources(data, atl, oa=None, aliases=None):
     names = (atl or {}).get("names", {})
+    attacks = []
+    for a in oa or []:
+        src = [x for x in (a.get("sources") or []) if isinstance(x, dict) and x.get("url")]
+        att = a.get("attribution") or {}
+        io = a.get("iocs") or {}
+        attacks.append({"id": a["id"], "title": a.get("name") or a["id"], "date": iso(a.get("date_reported")),
+                        "url": src[0]["url"] if src else "https://openattacks.ai", "source": a.get("org") or "OpenAttacks.ai",
+                        "sources": [[x.get("publisher") or "", x["url"]] for x in src[:4]],
+                        "category": a.get("category") or "", "role": a.get("ai_role") or "",
+                        "ai_confidence": a.get("ai_involvement_confidence") or "", "actor": att.get("actor_name") or "",
+                        "regions": a.get("regions") or [], "borderline": bool(a.get("borderline")),
+                        "atlas": [[t.get("id"), names.get(t.get("id"), t.get("id"))] for t in (a.get("atlas_techniques") or []) if isinstance(t, dict) and t.get("id")][:6],
+                        "iocs": sum(len(io.get(k) or []) for k in ("ips", "domains", "urls", "hashes")),
+                        "detections": len(a.get("detections") or [])})
+    attacks.sort(key=lambda x: x["date"] or "", reverse=True)
+    oa_urls = {_ukey(u) for a in attacks for _, u in a["sources"]}
+    # link curated attacks to ransomware groups
+    for a in attacks:
+        for g, al in (aliases or {}).items():
+            if a["actor"] and any(re.search(r"(?<![\w])" + re.escape(x) + r"(?![\w])", a["actor"] + " " + a["title"], re.I) for x in al if x and len(x) >= 4):
+                ev = data.setdefault("ai_groups", {}).setdefault(g, [])
+                if not any(e.get("url") == a["url"] for e in ev):
+                    ev.insert(0, {"title": a["title"], "url": a["url"], "date": a["date"], "source": "OpenAttacks.ai", "kind": "curated"})
     misuse = recent(anthropic_reports(), 400)
     misuse += [dict(i, source="OpenAI") for i in recent(news({"OpenAI": "https://openai.com/news/rss.xml"}), 400) if MISUSE_RE.search(i["title"])]
     misuse += [i for i in data.get("intel", []) if "Google" in (i.get("source") or "") and AI_TITLE.search(i.get("title") or "")]
@@ -1783,6 +1829,17 @@ def ai_sources(data, atl):
     gn = [i for i in data.get("intel", []) + data.get("news", [])
           if "GreyNoise" in " ".join([i.get("source") or ""] + i.get("also", []))
           and (AI_TITLE.search(i.get("title") or "") or AI_STACK.search(i.get("title") or ""))]
+    def drop_dupes(lst):  # items already curated in OpenAttacks.ai stay there only
+        keep = []
+        for i in lst:
+            if _ukey(i.get("url")) in oa_urls:
+                continue
+            keep.append(i)
+        return keep
+    misuse, aiid, gn = drop_dupes(misuse), drop_dupes(aiid), drop_dupes(gn)
+    for i in data.get("ai", []):
+        if _ukey(i.get("url")) in oa_urls:
+            i["curated"] = True
     vulns = ai_stack_vulns(data)
     for lst in (misuse, aiid, gn, data.get("ai", [])):
         atlas_tag(lst, names)
@@ -1790,7 +1847,8 @@ def ai_sources(data, atl):
     a = dict(atl or {}); a.pop("names", None)
     if a.get("cases"):
         a["cases"] = a["cases"][:40]
-    return {"atlas": a, "vulns": vulns, "misuse": misuse[:60], "aiid": aiid[:80], "greynoise": gn[:40]}
+    print(f"[ok] OpenAttacks.ai: {len(attacks)} curated attacks", file=sys.stderr)
+    return {"atlas": a, "vulns": vulns, "misuse": misuse[:60], "aiid": aiid[:80], "greynoise": gn[:40], "openattacks": attacks[:120]}
 
 
 def main(outpath):
@@ -1823,6 +1881,7 @@ def main(outpath):
     for c in cves + kev:
         if c["id"] in epss:
             c["epss"], c["epss_pct"] = epss[c["id"]]
+    OA = openattacks()
     data = {
         "generated": NOW.isoformat().replace("+00:00", "Z"),
         "ransomware": recent(dedup),
@@ -1836,7 +1895,7 @@ def main(outpath):
         "exploits": exploits,
         "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
         "certs": certificates(load_lines("domains.txt")),
-        "iocs": sorted(feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
+        "iocs": sorted(openattacks_iocs(OA) + feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
@@ -1873,7 +1932,7 @@ def main(outpath):
             v["cves"] = own
     data["watch_terms"] = load_watchlist()
     dedupe_lists(data)
-    data["ai_sources"] = ai_sources(data, atlas())
+    data["ai_sources"] = ai_sources(data, atlas(), OA, aliases)
     data["watch"] = watch_matches(data["watch_terms"], data)
     global WATCH_RE
     WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
