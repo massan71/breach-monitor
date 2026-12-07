@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.RedPill" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/rp_bg</item>
+        <item name="android:statusBarColor">@color/rp_bg</item>
+        <item name="android:navigationBarColor">@color/rp_bg</item>
+        <item name="android:colorAccent">@color/rp_red</item>
+    </style>
+</resources>

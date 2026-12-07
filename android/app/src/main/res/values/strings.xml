@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Red Pill</string>
+    <string name="channel_watch">Watchlist alerts</string>
+    <string name="channel_watch_desc">New ransomware victims, CVEs, advisories and news matching your watchlist</string>
+    <string name="offline">You are offline. Red Pill will show the last copy it saved, or try again when you are back online.</string>
+    <string name="retry">Try again</string>
+</resources>
