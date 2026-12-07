@@ -27,6 +27,8 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **AI threats** | Reported AI-enabled attacks, plus a check, at every update, of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) |
 | **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
 | **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, Hacker News (security stories with 100+ points) |
+| **Insights** | Week-over-week trends by group, country and sector with spike alerts; "patch first" list of CVEs used by ransomware (CISA KEV crossed with active groups and their victims); takedowns, arrests and disruptions; exports |
+| **Heatmap** (separate page) | World map of victims with a 1–48 hour slider, group × day and sector × country grids |
 | **Statistics** | Charts by group, country, sector and day |
 
 If a source is unavailable on a given day, the dashboard shows a short notice naming it and displays everything else.
@@ -64,6 +66,14 @@ The ransomware APIs only return the latest ~100 victims, so the script keeps a 3
 
 Telegram instead: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 
+## Exports and API
+
+Every update also publishes, next to the dashboard:
+
+- `iocs.csv` and `iocs.stix.json` (STIX 2.1 bundle of indicators)
+- `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
+- `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
+
 ## Optional API keys (all free)
 
 | Secret | Enables | Where to get it |
@@ -72,6 +82,7 @@ Telegram instead: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 | `VULNCHECK_API_TOKEN` | VulnCheck KEV | https://vulncheck.com/ (community account) |
 | `OTX_API_KEY` | AlienVault OTX (pulses from sources you follow) | https://otx.alienvault.com/ |
 | `PHISHTANK_APP_KEY` | PhishTank | https://phishtank.org/ |
+| `SHODAN_API_KEY` | Exposure counts per CVE in "Patch first" (aggregate totals only; the `vuln:` filter needs a paid or academic Shodan plan) | https://account.shodan.io/ |
 
 Without keys these sources are skipped and everything else works.
 

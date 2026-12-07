@@ -682,11 +682,16 @@ def rl_month_index():
     for d in (NOW, first - dt.timedelta(days=1)):
         rows = get_json(f"https://api.ransomware.live/v2/victims/{d.year}/{d.month:02d}")
         for v in rows if isinstance(rows, list) else []:
-            info = {"country": v.get("country") or "", "sector": v.get("activity") or "", "domain": v.get("domain") or ""}
+            info = {"country": norm_country(v.get("country") or ""), "sector": v.get("activity") or "", "domain": v.get("domain") or "",
+                    "group": norm_group(v.get("group") or ""), "date": iso(v.get("discovered") or v.get("attackdate"))}
             for k in (_nkey(v.get("victim") or v.get("post_title")), _nkey(v.get("domain"))):
-                if k and len(k) > 3:
+                if k and len(k) > 3 and (k not in idx or (info["date"] or "9") < (idx[k]["date"] or "9")):
                     idx[k] = info
     return idx
+
+RL_INDEX = {}
+EPSS_CACHE = {}
+WATCH_RE = None
 
 def geo_enrich(victims):
     """Fill in missing countries: domain-like names, country TLDs, ransomware.live lookups, then text mentions."""
@@ -703,6 +708,7 @@ def geo_enrich(victims):
             v["country"], v["country_src"] = tld(v), "domain"
     idx = rl_month_index() if any(not v.get("country") for v in victims) else {}
     idx = idx if isinstance(idx, dict) else {}
+    RL_INDEX.clear(); RL_INDEX.update(idx)
     for v in victims:
         if v.get("country"):
             continue
@@ -1272,6 +1278,211 @@ def recent(items, days=DAYS):
 
 HISTORY = "data/victims.json"  # history kept in the repo: the APIs only return the latest ~100 victims
 
+# ---------- Context: group stats, trends, re-posts, takedowns, patch-first, exposure, third-party risk ----------
+LINEAGE = {  # publicly reported rebrands / successors (kept short, with a source to read)
+    "royal": ("BlackSuit", "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-061a"),
+    "blacksuit": ("Royal (predecessor); Chaos reported as successor", "https://blog.talosintelligence.com/new-chaos-ransomware/"),
+    "hive": ("Hunters International (reported successor)", "https://www.bleepingcomputer.com/news/security/hunters-international-ransomware-gang-rebrands-as-world-leaks/"),
+    "hunters": ("World Leaks (rebrand, 2025)", "https://www.bleepingcomputer.com/news/security/hunters-international-ransomware-gang-rebrands-as-world-leaks/"),
+    "worldleaks": ("Hunters International (predecessor)", "https://www.bleepingcomputer.com/news/security/hunters-international-ransomware-gang-rebrands-as-world-leaks/"),
+    "lockbit3": ("LockBit, disrupted by Operation Cronos (Feb 2024)", "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-disrupt-worlds-biggest-ransomware-operation"),
+    "lockbit5": ("LockBit, disrupted by Operation Cronos (Feb 2024)", "https://www.europol.europa.eu/media-press/newsroom/news/law-enforcement-disrupt-worlds-biggest-ransomware-operation"),
+    "alphv": ("ALPHV/BlackCat, exit scam March 2024", "https://www.bleepingcomputer.com/news/security/blackcat-ransomware-shuts-down-in-exit-scam-blames-the-feds/"),
+    "conti": ("Conti, split into several groups in 2022 (Black Basta, Royal and others reported)", "https://www.bleepingcomputer.com/news/security/conti-ransomware-finally-shuts-down-data-leak-negotiation-sites/"),
+}
+TAKEDOWN_RE = re.compile(r"takedown|taken down|seiz|arrest|dismantl|disrupt|sanction|indict|extradit|charged|law enforcement|operation [A-Z]|shut(?:s|ting)? down|decryptor", re.I)
+
+def _week_cmp(victims, field, now):
+    from collections import Counter
+    w1 = (now - dt.timedelta(days=7)).isoformat()[:19]
+    w2 = (now - dt.timedelta(days=14)).isoformat()[:19]
+    cur = Counter(v.get(field) for v in victims if v.get(field) and (v.get("date") or "") >= w1)
+    prev = Counter(v.get(field) for v in victims if v.get(field) and w2 <= (v.get("date") or "") < w1)
+    keys = sorted(set(cur) | set(prev), key=lambda k: -(cur[k] + prev[k]))[:25]
+    return [[k, cur[k], prev[k]] for k in keys]
+
+def context_features(data, victims):
+    from collections import Counter, defaultdict
+    now = NOW
+    # Baseline: ransomware.live's full monthly lists when available (our own history only starts when Red Pill started)
+    uniq = {id(x): x for x in RL_INDEX.values()}.values()
+    since30 = (now - dt.timedelta(days=30)).isoformat()[:19]
+    base = [x for x in uniq if (x.get("date") or "") >= since30]
+    trend_src = "ransomware.live" if len(base) >= 200 else "Red Pill history"
+    if len(base) < 200:
+        base = victims
+    data["trend_source"] = trend_src
+    # group stats over 30 days
+    gs = defaultdict(list)
+    for v in base:
+        if v.get("group"):
+            gs[v["group"]].append(v)
+    w1 = (now - dt.timedelta(days=7)).isoformat()[:19]
+    w2 = (now - dt.timedelta(days=14)).isoformat()[:19]
+    stats = {}
+    for g, vs in gs.items():
+        dates = sorted(v["date"] for v in vs if v.get("date"))
+        lin = LINEAGE.get(re.sub(r"[^a-z0-9]", "", g.lower()))
+        stats[g] = {"d30": len(vs), "d7": sum(1 for v in vs if (v.get("date") or "") >= w1),
+                    "prev7": sum(1 for v in vs if w2 <= (v.get("date") or "") < w1),
+                    "countries": Counter(v["country"] for v in vs if v.get("country")).most_common(5),
+                    "sectors": Counter(v["sector"] for v in vs if v.get("sector")).most_common(5),
+                    "first": dates[0] if dates else None, "last": dates[-1] if dates else None,
+                    "lineage": {"text": lin[0], "url": lin[1]} if lin else None}
+    data["group_stats"] = stats
+    # week over week trends and spikes
+    tr = {f: _week_cmp(base, f, now) for f in ("group", "country", "sector")}
+    spikes = []
+    for f, rows in tr.items():
+        for k, c, p in rows:
+            if c >= 5 and c >= 2 * max(p, 1):
+                spikes.append({"kind": f, "name": k, "cur": c, "prev": p})
+    total_cur = sum(1 for v in base if (v.get("date") or "") >= w1)
+    total_prev = sum(1 for v in base if w2 <= (v.get("date") or "") < w1)
+    data["trends"] = {"groups": tr["group"], "countries": tr["country"], "sectors": tr["sector"],
+                      "spikes": sorted(spikes, key=lambda x: -x["cur"])[:20], "total": [total_cur, total_prev]}
+    # re-posts: same victim already listed earlier on ransomware.live
+    reposts = 0
+    for v in data["ransomware"]:
+        r = RL_INDEX.get(_nkey(v.get("victim"))) or RL_INDEX.get(_nkey(v.get("domain")))
+        if r and r.get("date") and v.get("date") and r["date"] < (iso(v["date"][:10]) or v["date"]) and \
+                (dt.datetime.fromisoformat(v["date"].replace("Z", "+00:00")) - dt.datetime.fromisoformat(r["date"].replace("Z", "+00:00"))).days >= 14:
+            v["repost"] = {"date": r["date"], "group": r.get("group") or ""}
+            reposts += 1
+    # takedowns, arrests, disruptions
+    groups = {g for g in gs if len(g) >= 4}
+    pats = {g: re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", re.I) for g in groups}
+    tk = []
+    for kind in ("advisories", "news", "intel"):
+        for n in data.get(kind, []):
+            t = n.get("title") or ""
+            if TAKEDOWN_RE.search(t) and (re.search(r"ransom|botnet|malware|cyber|hack|dark ?web|leak|forum|crypt", t, re.I) or n.get("source") == "Europol"):
+                tk.append({"title": t, "url": n.get("url"), "date": n.get("date"), "source": n.get("source"),
+                           "groups": [g for g, p in pats.items() if p.search(t)]})
+    tk.sort(key=lambda x: x["date"] or "", reverse=True)
+    data["takedowns"] = tk[:60]
+    for x in tk:
+        for g in x["groups"]:
+            stats[g].setdefault("takedowns", []).append({"title": x["title"], "url": x["url"], "date": x["date"]})
+    # patch first: KEV CVEs with known ransomware use, ranked by link to active groups and EPSS
+    epss = EPSS_CACHE
+    gc = data.get("group_cves", {})
+    by_cve = defaultdict(set)
+    for g, lst in gc.items():
+        for c in lst:
+            by_cve[c["cve"]].add(g)
+    pf = []
+    for cid, k in KEV_ALL.items():
+        if not k.get("ransomware") and cid not in by_cve:
+            continue
+        gl = sorted(by_cve.get(cid, set()))
+        e = (epss.get(cid) or (None, None))
+        pf.append({"cve": cid, "vendor": k.get("vendor"), "product": k.get("product"), "title": k.get("title"),
+                   "kev_ransomware": bool(k.get("ransomware")), "added": k.get("date"), "epss": e[0], "epss_pct": e[1],
+                   "groups": gl, "victims30": sum(stats[g]["d30"] for g in gl if g in stats),
+                   "watch": bool(WATCH_RE and WATCH_RE.search(f'{k.get("vendor")} {k.get("product")}'))})
+    pf.sort(key=lambda x: (-x["victims30"], not x["watch"], -(x["epss"] or 0), x["added"] or ""), reverse=False)
+    data["patch_first"] = pf[:150]
+    # exposure (aggregate counts) when a Shodan key is configured
+    key = os.environ.get("SHODAN_API_KEY", "").strip()
+    if key:
+        n = 0
+        for x in data["patch_first"][:15]:
+            try:
+                r = get_json(f"https://api.shodan.io/shodan/host/count?key={key}&query=vuln:{x['cve']}")
+                x["exposed"] = r.get("total"); n += 1
+            except Exception as ex:
+                if n == 0:
+                    errors.append(f"Shodan: {ex}")
+                break
+            time.sleep(1)
+    # third-party risk: watchlist terms among ransomware victims
+    data["third_party"] = [m for m in data.get("watch", []) if m["kind"] == "Ransomware"]
+    print(f"[ok] Context: {len(stats)} groups, {len(spikes)} spikes, {reposts} re-posts, {len(tk)} takedown items, "
+          f"{len(pf)} patch-first CVEs", file=sys.stderr)
+
+# ---------- Exports: CSV, STIX 2.1, RSS, JSON API ----------
+def write_exports(data, outdir):
+    import uuid, csv as _csv, io as _io
+    from xml.sax.saxutils import escape as X
+    os.makedirs(os.path.join(outdir, "api"), exist_ok=True)
+    gen = data["generated"]
+    # IoCs CSV
+    buf = _io.StringIO(); w = _csv.writer(buf)
+    w.writerow(["type", "ioc", "malware", "first_seen", "status", "source", "reference"])
+    for i in data["iocs"]:
+        w.writerow([i.get("type"), i.get("ioc"), i.get("malware"), i.get("date") or "", i.get("status"), i.get("source"), i.get("url")])
+    open(os.path.join(outdir, "iocs.csv"), "w", encoding="utf-8").write(buf.getvalue())
+    # IoCs STIX 2.1
+    NS = uuid.UUID("2b1d1d27-0c1c-4b3a-9a3e-2f5b6f0e7a11")
+    def pattern(i):
+        t, v = (i.get("type") or "").lower(), (i.get("ioc") or "").replace("'", "\\'")
+        if t.startswith("ip:port"):
+            ip, port = v.rsplit(":", 1)
+            return f"[ipv4-addr:value = '{ip}' AND network-traffic:dst_port = {port}]" if port.isdigit() else f"[ipv4-addr:value = '{ip}']"
+        if t in ("ip", "ip_address") or re.fullmatch(r"\d+\.\d+\.\d+\.\d+", v):
+            return f"[ipv4-addr:value = '{v}']"
+        if t == "cidr":
+            return f"[ipv4-addr:value ISSUBSET '{v}']"
+        if "url" in t or v.startswith("http"):
+            return f"[url:value = '{v}']"
+        if "domain" in t:
+            return f"[domain-name:value = '{v}']"
+        if "sha256" in t:
+            return f"[file:hashes.'SHA-256' = '{v}']"
+        if "md5" in t:
+            return f"[file:hashes.MD5 = '{v}']"
+        if "sha1" in t:
+            return f"[x509-certificate:hashes.'SHA-1' = '{v}']"
+        return None
+    objs = [{"type": "identity", "spec_version": "2.1", "id": "identity--" + str(uuid.uuid5(NS, "red-pill")),
+             "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}]
+    for i in data["iocs"]:
+        pt = pattern(i)
+        if not pt:
+            continue
+        objs.append({"type": "indicator", "spec_version": "2.1", "id": "indicator--" + str(uuid.uuid5(NS, pt)),
+                     "created": gen, "modified": gen, "valid_from": i.get("date") or gen, "pattern_type": "stix",
+                     "pattern": pt, "name": f'{i.get("malware") or "malicious"} ({i.get("source")})',
+                     "indicator_types": ["malicious-activity"], "created_by_ref": objs[0]["id"],
+                     "external_references": [{"source_name": i.get("source") or "", "url": i.get("url") or ""}]})
+    json.dump({"type": "bundle", "id": "bundle--" + str(uuid.uuid5(NS, gen)), "objects": objs},
+              open(os.path.join(outdir, "iocs.stix.json"), "w"), separators=(",", ":"))
+    # RSS: new ransomware victims, new KEV, spikes, third-party hits
+    items = []
+    for v in data["ransomware"][:60]:
+        items.append((v.get("date"), f'Ransomware: {v["victim"]} ({v["group"]}{", " + v["country"] if v.get("country") else ""})',
+                      (v.get("sources") or [{}])[0].get("url") or "", v.get("description") or ""))
+    for k in data["kev"][:20]:
+        items.append((k.get("date"), f'KEV: {k["id"]} {k.get("vendor")} {k.get("product")}', k.get("url"), k.get("title") or ""))
+    for sp in data["trends"]["spikes"]:
+        items.append((gen, f'Spike: {sp["kind"]} {sp["name"]} {sp["cur"]} victims this week (was {sp["prev"]})', "", ""))
+    items.sort(key=lambda x: x[0] or "", reverse=True)
+    base = "https://massan71.github.io/breach-monitor/"
+    def rfc(d):
+        try:
+            return dt.datetime.fromisoformat((d or gen).replace("Z", "+00:00")).strftime("%a, %d %b %Y %H:%M:%S +0000")
+        except ValueError:
+            return ""
+    rss = ['<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Red Pill</title>',
+           f"<link>{base}</link><description>Ransomware victims, exploited CVEs and spikes</description>"]
+    for d, t, u, desc in items[:100]:
+        rss.append(f"<item><title>{X(t)}</title><link>{X(u or base)}</link><guid isPermaLink=\"false\">{X(t)}</guid>"
+                   f"<pubDate>{rfc(d)}</pubDate><description>{X(desc[:500])}</description></item>")
+    rss.append("</channel></rss>")
+    open(os.path.join(outdir, "feed.xml"), "w", encoding="utf-8").write("".join(rss))
+    # JSON API
+    api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
+           "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
+           "groups": data["group_stats"], "takedowns": data["takedowns"]}
+    for k, v in api.items():
+        json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
+                  ensure_ascii=False, separators=(",", ":"))
+    json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
+               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "rss": base + "feed.xml"},
+               "license": "Code MIT; data belongs to each source (see about.html)"},
+              open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
+
 def main(outpath):
     import os
     hist = load_history(HISTORY)
@@ -1283,6 +1494,7 @@ def main(outpath):
     from collections import Counter
     active_groups = [g for g, _ in Counter(v["group"] for v in dedup if v.get("group")).most_common(60)]
     epss = epss_scores() or {}
+    EPSS_CACHE.update(epss)
     cves = nvd()
     kev = {}
     for k in cisa_kev():
@@ -1354,7 +1566,11 @@ def main(outpath):
         v["confidence"], v["confidence_why"] = confidence(v, profiled)
     data["watch_terms"] = load_watchlist()
     data["watch"] = watch_matches(data["watch_terms"], data)
+    global WATCH_RE
+    WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
+    context_features(data, dedup)
     send_alerts(data["watch"])
+    write_exports(data, os.path.dirname(outpath) or ".")
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

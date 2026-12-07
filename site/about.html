@@ -50,6 +50,15 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 <h2>AI threats</h2>
 <p>Red Pill flags two kinds of evidence and never invents a probability. <b>AI use reported</b> means a news item, research post or group profile says AI was used. <b>AI signature</b> means an indicator in today’s data (IP, domain, URL or hash) exactly matches one published for an agentic attack framework such as ARTEX, CAIRN, PentAGI or HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. A match is a lead to investigate, not proof.</p>
 
+<h2>Context features</h2>
+<ul>
+<li><b>Trends:</b> victims this week compared with the previous week, by group, country and sector. A spike is flagged when a value reaches at least 5 and doubles. The baseline is ransomware.live’s full monthly list when available.</li>
+<li><b>Possible re-post:</b> a victim already listed more than two weeks earlier, often old data published again.</li>
+<li><b>Patch first:</b> CISA KEV vulnerabilities with known ransomware use or linked to an active group, ranked by the victims of the groups that exploit them.</li>
+<li><b>Takedowns:</b> agency and news items about arrests, seizures and disruptions, linked to the groups they name. Group lineage (rebrands, successors) links to public reporting.</li>
+<li><b>Third-party risk:</b> a warning when a ransomware victim matches your watchlist, for example a supplier.</li>
+<li><b>Exports:</b> <a href="iocs.csv">IoCs CSV</a>, <a href="iocs.stix.json">STIX 2.1</a>, <a href="feed.xml">RSS</a> and a <a href="api/index.json">JSON API</a>.</li>
+</ul>
 <h2>Your watchlist</h2>
 <p>Open the watchlist panel on the dashboard and click <b>edit</b> to track your own vendors, products, company or suppliers. Your list is saved only in your browser and is never sent anywhere. Email or Telegram alerts work for whoever runs their own copy: fork the repository, edit <code>watchlist.txt</code> and add the secrets listed in the README.</p>
 
@@ -105,6 +114,15 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 <h2>Minacce AI</h2>
 <p>Red Pill segnala due tipi di evidenza e non inventa mai una probabilità. <b>Uso di AI segnalato</b> significa che una notizia, una ricerca o il profilo di un gruppo dice che è stata usata l'AI. <b>Firma AI</b> significa che un indicatore nei dati di oggi (IP, dominio, URL o hash) corrisponde esattamente a uno pubblicato per un framework di attacco ad agenti AI come ARTEX, CAIRN, PentAGI o HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. Una corrispondenza è una pista da verificare, non una prova.</p>
 
+<h2>Funzioni di contesto</h2>
+<ul>
+<li><b>Trend:</b> vittime di questa settimana rispetto alla precedente, per gruppo, paese e settore. Un picco viene segnalato quando un valore arriva almeno a 5 e raddoppia.</li>
+<li><b>Possibile ripubblicazione:</b> vittima già pubblicata più di due settimane prima, spesso dati vecchi rimessi online.</li>
+<li><b>Da patchare per prime:</b> vulnerabilità del CISA KEV usate dai ransomware o collegate a un gruppo attivo, ordinate per vittime dei gruppi che le sfruttano.</li>
+<li><b>Takedown:</b> notizie e comunicati su arresti, sequestri e operazioni, collegati ai gruppi citati.</li>
+<li><b>Rischio terze parti:</b> avviso quando una vittima ransomware corrisponde alla tua watchlist, per esempio un fornitore.</li>
+<li><b>Export:</b> <a href="iocs.csv">IoC CSV</a>, <a href="iocs.stix.json">STIX 2.1</a>, <a href="feed.xml">RSS</a> e <a href="api/index.json">API JSON</a>.</li>
+</ul>
 <h2>La tua watchlist</h2>
 <p>Apri il pannello Watchlist nella dashboard e clicca <b>modifica</b> per seguire i tuoi vendor, prodotti, la tua azienda o i fornitori. La lista resta solo nel tuo browser e non viene mai inviata. Gli alert via email o Telegram funzionano per chi gestisce una propria copia: fai un fork del repository, modifica <code>watchlist.txt</code> e aggiungi i secret elencati nel README.</p>
 

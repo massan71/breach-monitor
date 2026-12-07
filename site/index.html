@@ -134,7 +134,7 @@ footer{font-size:11px}
   <span class="muted small"><span id="gen">Loading…</span> · <a href="heatmap.html">Heatmap</a> · <a href="about.html">About &amp; sources</a> · <select id="lang" class="lang" aria-label="Language" onchange="setLang(this.value)"><option value="en">English</option><option value="it">Italiano</option></select></span>
 </header>
 <div id="errs"></div>
-<div id="watch"></div>
+<div id="tp"></div><div id="watch"></div>
 <section class="tiles" id="tiles"></section>
 <div class="bar-sticky">
   <nav id="tabs"></nav>
@@ -187,7 +187,12 @@ const IT={
 "What's around this breach":"Cosa c'è intorno a questo breach","Threat intel reports this group using AI":"La threat intel segnala l'uso di AI da parte di questo gruppo","Group profile":"Profilo del gruppo",
 "Victim domain matches a published AI attack framework indicator":"Il dominio della vittima corrisponde a un indicatore pubblicato di un framework di attacco AI",
 "Matches a published AI attack framework indicator":"Corrisponde a un indicatore pubblicato di un framework di attacco AI","Public exploit or PoC":"Exploit o PoC pubblico",
-"Leak sites online / tracked by RansomLook":"Siti di leak online / monitorati da RansomLook","Language":"Lingua","This IP is currently a Tor exit node":"Questo IP è attualmente un nodo di uscita Tor","Heatmap":"Mappa di calore","Ransomware victims by country":"Vittime ransomware per paese","Last 7 days":"Ultimi 7 giorni","Last 30 days":"Ultimi 30 giorni",
+"Leak sites online / tracked by RansomLook":"Siti di leak online / monitorati da RansomLook","Language":"Lingua","Insights":"Approfondimenti","This week":"Questa settimana","Previous":"Precedente","Groups, week over week":"Gruppi, settimana su settimana","Countries, week over week":"Paesi, settimana su settimana","Sectors, week over week":"Settori, settimana su settimana",
+"Patch first: vulnerabilities used by ransomware":"Da patchare per prime: vulnerabilità usate dai ransomware","Groups":"Gruppi","Victims (30d)":"Vittime (30g)","Exposed":"Esposti","watchlist":"watchlist",
+"Takedowns, arrests and disruptions":"Takedown, arresti e operazioni","Nothing in the current window.":"Niente nel periodo attuale.","Exports and API":"Export e API","Use Red Pill data in other tools. Files are refreshed with every update.":"Usa i dati di Red Pill in altri strumenti. I file si aggiornano a ogni aggiornamento.",
+"IoCs (CSV)":"IoC (CSV)","IoCs (STIX 2.1)":"IoC (STIX 2.1)","RSS feed":"Feed RSS","JSON API":"API JSON","Law enforcement":"Forze dell'ordine","possible re-post":"possibile ripubblicazione","Re-post?":"Ripubblicazione?","Lineage:":"Origini:",
+"CISA KEV entries marked “known ransomware use”, or linked to an active group, ranked by the victims of the groups that exploit them, your watchlist and EPSS.":"Voci del CISA KEV con “uso noto da ransomware” o collegate a un gruppo attivo, ordinate per vittime dei gruppi che le sfruttano, watchlist ed EPSS.",
+" Exposure counts appear when a Shodan API key is configured.":" Il numero di sistemi esposti compare se è configurata una chiave API Shodan.","This IP is currently a Tor exit node":"Questo IP è attualmente un nodo di uscita Tor","Heatmap":"Mappa di calore","Ransomware victims by country":"Vittime ransomware per paese","Last 7 days":"Ultimi 7 giorni","Last 30 days":"Ultimi 30 giorni",
 "Loading map…":"Caricamento mappa…","Map unavailable.":"Mappa non disponibile.","Most active groups, day by day (30 days)":"Gruppi più attivi, giorno per giorno (30 giorni)","Sectors × most targeted countries (30 days)":"Settori × paesi più colpiti (30 giorni)",
 "Drag the slider from 1 to 48 hours, or pick 7 or 30 days. Click a country to see its victims. Dates are when the claim was first seen by the trackers. Map: Natural Earth.":"Trascina il cursore da 1 a 48 ore, oppure scegli 7 o 30 giorni. Clicca un paese per vederne le vittime. Le date sono quelle in cui i tracker hanno visto la rivendicazione per la prima volta. Mappa: Natural Earth."
 };
@@ -211,7 +216,9 @@ const RX=[
 [/^No watched domains yet\. Add your domains to$/,"Nessun dominio monitorato. Aggiungi i tuoi domini a"],
 [/^ in the repository \(one per line\) to monitor new certificates from crt\.sh\.$/," nel repository (uno per riga) per monitorare i nuovi certificati da crt.sh."],
 [/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
-[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^Last (\d+)h ✕$/,"Ultime $1h ✕"],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
+[/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^(\d+) victims in 30 days · (\d+) this week $/,"$1 vittime in 30 giorni · $2 questa settimana "],[/^ vs previous week · Top countries: /," rispetto alla settimana precedente · Paesi principali: "],[/ · Top sectors: /," · Settori principali: "],[/ · Active since /," · Attivo dal "],[/^ vs previous week$/," rispetto alla settimana precedente"],
+[/^Ransomware victims this week: $/,"Vittime ransomware questa settimana: "],[/^ vs (\d+) the week before\. Baseline: (.*)\.$/," rispetto a $1 la settimana prima. Base: $2."],[/^📈 $/,"📈 "],[/^Spikes this week:$/,"Picchi questa settimana:"],
+[/^Third-party risk:$/,"Rischio terze parti:"],[/^ (\d+) ransomware victims? match(es)? your watchlist: $/," $1 vittime ransomware corrispondono alla tua watchlist: "],[/^Already listed on (.*)$/,"Già pubblicata il $1"],[/^Last (\d+)h ✕$/,"Ultime $1h ✕"],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
 ];
 const SKIP=".ttl,.desc,.t,.mono,.src,.raw,#drawer h2,textarea,script,style";
 function tr(s){if(LANG!=="it"||!s)return s;const k=s.trim();if(!k)return s;
@@ -227,7 +234,7 @@ function setLang(l){localStorage.setItem("rp_lang",l);location.reload()}
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString(LOC,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["insights","Insights"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
 let D, tab="ransomware", since=null, mapped=new Set();
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
@@ -248,10 +255,10 @@ function setupFilters(p={}){
   else if(tab==="advisories"){opts(f1,"All sources",uniq(D.advisories.map(v=>v.source)),p.f1);opts(f2,"Agencies and vendors",["Agencies","Vendors","#StopRansomware"],p.f2)}
   else if(tab==="breaches"){opts(f1,"All sources",uniq(D.breaches.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else if(tab==="certs"){opts(f1,"All domains",uniq(D.certs.map(v=>v.domain)),p.f1);opts(f2,"",[])}
-  else if(tab==="charts"||tab==="mitre"){opts(f1,"",[]);opts(f2,"",[])}
+  else if(tab==="charts"||tab==="mitre"||tab==="insights"){opts(f1,"",[]);opts(f2,"",[])}
   else if(tab==="ai"){opts(f1,"All sources",uniq(D.ai.map(v=>v.source)),p.f1);opts(f2,"",[])}
   else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)),p.f1);opts(f2,"",[])}
-  $("#q").hidden=tab==="charts";
+  $("#q").hidden=tab==="charts"||tab==="insights";
 }
 function go(t,p={}){
   tab=t;since=p.since||null;$("#q").value=p.q||"";
@@ -279,9 +286,9 @@ function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
   <h2>${esc(v.victim)}</h2><div class="muted small">${[v.domain,v.country,v.sector,[v.city,v.region].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" · ")}</div>
   <div style="margin-top:8px">${conf(v).replace(/<\/?div[^>]*>/g,"")} ${facts(v).replace(/^<div[^>]*>|<\/div>$/g,"")}</div>
   ${v.description?`<p class="small raw">${esc(v.description)}</p>`:""}
-  <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span></div>
+  <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span>${v.repost?`<span>Re-post?</span><span>Already listed on ${fmt(v.repost.date)}${v.repost.group?" by "+esc(v.repost.group):""}</span>`:""}</div>
   ${(v.cves||[]).length?`<h4>CVEs mentioned in the claim</h4>${v.cves.map(c=>`<a class="tag ND" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join(" ")}`:""}
-  <h4>The group: ${esc(P?.name||M?.name||g)}</h4>
+  <h4>The group: ${esc(P?.name||M?.name||g)}</h4>${gstat(g)}
   <p class="small${RL?.meta||P?.description||M?.description?" raw":""}">${esc(RL?.meta||P?.description||M?.description||"No profile available yet.")}</p>
   <div class="kv">${same.length?`<span>Other victims (30d)</span><span>${same.length}</span><span>Top countries</span><span>${cnt(same,"country").map(([k,n])=>esc(k)+" "+n).join(", ")}</span><span>Top sectors</span><span>${cnt(same,"sector").map(([k,n])=>esc(k)+" "+n).join(", ")}</span>`:""}${RL?`<span>Leak sites</span><span>${RL.sites_up}/${RL.sites} online</span>`:""}${M?.actors?.length?`<span>Attributed to</span><span>${esc(M.actors.join(", "))}</span>`:""}${P?.software?.length?`<span>Software</span><span>${esc(P.software.join(", "))}</span>`:""}</div>
   <div class="btns" style="margin-top:10px">${P?`<a class="btn" href="${esc(P.url)}" target="_blank" rel="noopener">ATT&amp;CK</a><a class="btn" href="${esc(P.sigma)}" target="_blank" rel="noopener">Sigma</a><a class="btn" href="${esc(P.yara)}" target="_blank" rel="noopener">YARA</a>`:""}${M?`<a class="btn" href="${esc(M.url)}" target="_blank" rel="noopener">Malpedia · ${M.ref_count} reports</a>`:""}${RL?`<a class="btn" href="${esc(RL.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a></div>
@@ -316,13 +323,14 @@ function render(){
   chips();
   if(tab==="charts")return charts();
   if(tab==="mitre")return mitre();
+  if(tab==="insights")return insights();
   const q=$("#q").value.toLowerCase().trim(), a=$("#f1").value, b=$("#f2").value;
   const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
   let rows=[], head="";
   if(tab==="ransomware"){
     const mc=+$("#f3").value;rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b)&&(v.confidence??100)>=mc);
     head="<th>Date · reliability</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}<button class="ctx" data-ctx="${D.ransomware.indexOf(v)}" title="What's around this breach">context ▸</button>${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}${cvechip((D.group_cves||{})[v.group])}${(D.ai_groups||{})[v.group]?` <span class="tag HIGH" title="Threat intel reports this group using AI">AI use reported</span>`:""}${v.ai_sig?` <span class="tag CRITICAL" title="Victim domain matches a published AI attack framework indicator">AI signature: ${esc(v.ai_sig)}</span>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
+    rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}<button class="ctx" data-ctx="${D.ransomware.indexOf(v)}" title="What's around this breach">context ▸</button>${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}${facts(v)}${cvechip((D.group_cves||{})[v.group])}${(D.ai_groups||{})[v.group]?` <span class="tag HIGH" title="Threat intel reports this group using AI">AI use reported</span>`:""}${v.ai_sig?` <span class="tag CRITICAL" title="Victim domain matches a published AI attack framework indicator">AI signature: ${esc(v.ai_sig)}</span>`:""}${v.repost?` <span class="tag MEDIUM" title="Already listed on ${esc(fmt(v.repost.date))}${v.repost.group?" by "+esc(v.repost.group):""}: possibly old data re-posted">possible re-post</span>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
@@ -403,7 +411,7 @@ function watch(){const mine=myTerms();const terms=mine||D.watch_terms||[];const 
   const ed=`<div class="wedit" id="wedit" hidden><p class="muted small">One term per line: vendors, products, your company or suppliers. Saved only in this browser (nothing is sent anywhere). Email alerts use the shared list in the repository.</p><textarea id="wterms" rows="8">${esc(terms.join("\n"))}</textarea><div style="margin-top:6px"><button class="btn" id="wsave">Save</button> <button class="btn" id="wreset">Use default list</button></div></div>`;
   $("#watch").innerHTML=`<details class="watch" ${W.some(m=>isNew(m.date))?"open":""}><summary>⚑ ${mine?"My watchlist":"Watchlist"} <span class="tag HIGH">${W.length}</span><span class="muted small">${W.filter(m=>isNew(m.date)).length} new since last visit · ${terms.length} terms</span><a class="link small" href="#" id="wedbtn">edit</a></summary>${ed}<div class="wlist">${W.slice(0,150).map(m=>`<div class="wrow" ${safe(m.url)?`data-href="${esc(m.url)}"`:""}><span class="tag HIGH">${esc(m.term)}</span><span class="t">${esc(m.title)}</span><span class="muted small nowrap">${esc(m.kind)} · ${fmt(m.date)}</span>${newTag(m.date)}</div>`).join("")||'<div class="muted small" style="padding:8px 16px">No matches in the current data.</div>'}</div></details>`;
   $("#wedbtn").onclick=e=>{e.preventDefault();e.stopPropagation();$("#watch details").open=true;$("#wedit").hidden=!$("#wedit").hidden};
-  $("#wsave").onclick=()=>{const t=[...new Set($("#wterms").value.split("\n").map(x=>x.trim()).filter(Boolean))].slice(0,200);localStorage.setItem("rp_watch",JSON.stringify(t));watch();$("#watch details").open=true};
+  $("#wsave").onclick=()=>{const t=[...new Set($("#wterms").value.split("\n").map(x=>x.trim()).filter(Boolean))].slice(0,200);localStorage.setItem("rp_watch",JSON.stringify(t));watch();thirdParty();$("#watch details").open=true};
   $("#wreset").onclick=()=>{localStorage.removeItem("rp_watch");watch();$("#watch details").open=true}}
 function mitre(){
   const M=D.mitre||{profiles:[],unmatched:[]}, MP=D.malpedia||{}, RL=D.rl_groups||{};
@@ -422,7 +430,7 @@ function mitre(){
     return `<div class="mcard" id="m-${esc(g)}"><h3>${esc(title)}${p?` <a class="tag ND" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.id)} ↗</a>`:""}
       ${r?`<span class="tag ${r.sites_up?"CRITICAL":"ND"}" title="Leak sites online / tracked by RansomLook">${r.sites_up}/${r.sites} leak sites up</span>`:""}
       ${(D.ai_groups||{})[g]?'<span class="tag HIGH">AI use reported</span>':""}<a class="link small" href="#" data-g="${esc(g)}">${counts[g]} victims in 30 days</a></h3>
-      <div class="meta">${[aka.length?"Also known as "+esc(aka.join(", ")):"",p?.used_by?.length?"Used by "+esc(p.used_by.join(", ")):"",m?.actors?.length?"Attributed to "+esc(m.actors.join(", ")):"",p?.software?.length?"Software: "+esc(p.software.join(", ")):"",r?.last_seen?"Leak site last checked "+esc(r.last_seen):""].filter(Boolean).join(" · ")}</div>
+      ${gstat(g)}<div class="meta">${[aka.length?"Also known as "+esc(aka.join(", ")):"",p?.used_by?.length?"Used by "+esc(p.used_by.join(", ")):"",m?.actors?.length?"Attributed to "+esc(m.actors.join(", ")):"",p?.software?.length?"Software: "+esc(p.software.join(", ")):"",r?.last_seen?"Leak site last checked "+esc(r.last_seen):""].filter(Boolean).join(" · ")}</div>
       ${desc?`<div class="desc" style="-webkit-line-clamp:4">${esc(desc)}</div>`:""}
       <div class="btns">${p?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">ATT&amp;CK</a>`:""}${r?`<a class="btn" href="${esc(r.url)}" target="_blank" rel="noopener">RansomLook</a>`:""}<a class="btn" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">ransomware.live</a>${m?`<a class="btn" href="${esc(m.url)}" target="_blank" rel="noopener">Malpedia · ${m.ref_count} reports</a><a class="btn" href="${esc(m.url)}#yara" target="_blank" rel="noopener">YARA (Malpedia)</a>`:""}${p?`<a class="btn" href="${esc(p.sigma)}" target="_blank" rel="noopener">Sigma rules</a><a class="btn" href="${esc(p.yara)}" target="_blank" rel="noopener">YARA (signature-base)</a>`:""}</div>
       ${(D.group_cves||{})[g]?.length?`<div class="small" style="margin:6px 0">Exploited CVEs: ${(D.group_cves[g]).map(c=>`<a class="tag ${c.kev?"CRITICAL":"ND"}" href="https://nvd.nist.gov/vuln/detail/${esc(c.cve)}" target="_blank" rel="noopener" title="${esc(c.product||"")}">${esc(c.cve)}</a>`).join(" ")}</div>`:""}
@@ -434,6 +442,24 @@ function mitre(){
   ${rest.length?`<div class="chart"><h3>Other active groups</h3><p class="muted small">No profile yet in ATT&amp;CK, Malpedia or RansomLook.</p>${rest.map(g=>`<a class="btn" style="margin:3px" href="https://www.ransomware.live/group/${encodeURIComponent(g)}" target="_blank" rel="noopener">${esc(g)} · ${counts[g]}</a>`).join("")}</div>`:""}`;
 }
 
+
+function arrow(c,p){const d=c-p;return d>0?`<span style="color:var(--crit)">▲ ${d}</span>`:d<0?`<span style="color:var(--low)">▼ ${-d}</span>`:'<span class="muted">=</span>'}
+function gstat(g){const S=(D.group_stats||{})[g];if(!S)return"";
+  return `<div class="small" style="margin:6px 0">${S.d30} victims in 30 days · ${S.d7} this week ${arrow(S.d7,S.prev7)} vs previous week${S.countries.length?` · Top countries: ${S.countries.map(([k,n])=>esc(k)+" "+n).join(", ")}`:""}${S.sectors.length?` · Top sectors: ${S.sectors.map(([k,n])=>esc(k)+" "+n).join(", ")}`:""}${S.first?` · Active since ${fmt(S.first)}`:""}</div>
+  ${S.lineage?`<div class="small">Lineage: <a href="${esc(S.lineage.url)}" target="_blank" rel="noopener">${esc(S.lineage.text)}</a></div>`:""}
+  ${(S.takedowns||[]).length?`<div class="small"><span class="tag LOW">Law enforcement</span> ${S.takedowns.slice(0,3).map(t=>`<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a>`).join(" · ")}</div>`:""}`}
+function thirdParty(){const mine=myTerms();const W=mine?watchCompute(mine):(D.watch||[]);const hits=W.filter(m=>m.kind==="Ransomware");
+  $("#tp").innerHTML=hits.length?`<div class="notice" style="border-color:var(--crit);color:var(--text)">⚠ <b>Third-party risk:</b> ${hits.length} ransomware victim${hits.length>1?"s match":" matches"} your watchlist: ${hits.slice(0,6).map(m=>`<a href="${esc(m.url||"#")}" target="_blank" rel="noopener">${esc(m.title)}</a> <span class="muted">(${esc(m.term)})</span>`).join(", ")}</div>`:""}
+function insights(){const T=D.trends||{groups:[],countries:[],sectors:[],spikes:[],total:[0,0]},PF=D.patch_first||[],TK=D.takedowns||[];
+  const tbl=(title,rows)=>`<div class="chart"><h3>${title}</h3><table class="mini"><thead><tr><th></th><th>This week</th><th>Previous</th><th></th></tr></thead><tbody>${rows.slice(0,12).map(([k,c,p])=>`<tr><td>${esc(k)}</td><td><b>${c}</b></td><td class="muted">${p}</td><td>${arrow(c,p)}</td></tr>`).join("")}</tbody></table></div>`;
+  const sp=T.spikes||[];
+  $("#out").innerHTML=`${sp.length?`<div class="notice" style="border-color:var(--high)">📈 <b>Spikes this week:</b> ${sp.slice(0,8).map(x=>`${esc(x.name)} (${esc(x.kind)}) ${x.cur} vs ${x.prev}`).join(" · ")}</div>`:""}
+  <p class="count">Ransomware victims this week: <b>${T.total[0]}</b> ${arrow(T.total[0],T.total[1])} vs ${T.total[1]} the week before. Baseline: ${esc(D.trend_source||"")}.</p>
+  <div class="charts">${tbl("Groups, week over week",T.groups)}${tbl("Countries, week over week",T.countries)}${tbl("Sectors, week over week",T.sectors)}</div>
+  <div class="chart" style="margin-top:14px"><h3>Patch first: vulnerabilities used by ransomware</h3><p class="muted small" style="margin:0 0 8px">CISA KEV entries marked “known ransomware use”, or linked to an active group, ranked by the victims of the groups that exploit them, your watchlist and EPSS.${PF.some(x=>x.exposed!=null)?"":" Exposure counts appear when a Shodan API key is configured."}</p>
+  <table><thead><tr><th>CVE</th><th>Product</th><th>Groups</th><th>Victims (30d)</th><th>EPSS</th>${PF.some(x=>x.exposed!=null)?"<th>Exposed</th>":""}</tr></thead><tbody>${PF.slice(0,60).map(x=>row("https://nvd.nist.gov/vuln/detail/"+x.cve,`<td class="nowrap"><span class="ttl">${esc(x.cve)}</span>${ext}${x.kev_ransomware?' <span class="tag CRITICAL">ransomware use</span>':""}${x.watch?' <span class="tag HIGH">watchlist</span>':""}</td><td><b>${esc(x.vendor)}</b> ${esc(x.product)}<div class="desc">${esc(x.title)}</div></td><td>${x.groups.map(g=>`<a class="tag ND" href="#" data-g="${esc(g)}">${esc(g)}</a>`).join(" ")||'<span class="muted">–</span>'}</td><td>${x.victims30||'<span class="muted">–</span>'}</td><td>${ep(x)}</td>${PF.some(y=>y.exposed!=null)?`<td>${x.exposed!=null?Number(x.exposed).toLocaleString(LOC):"–"}</td>`:""}`)).join("")}</tbody></table></div>
+  <div class="chart" style="margin-top:14px"><h3>Takedowns, arrests and disruptions</h3>${TK.length?`<table class="mini">${TK.slice(0,40).map(n=>`<tr><td class="nowrap muted">${fmt(n.date)}</td><td><a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.title)}</a>${n.groups.map(g=>` <a class="tag ND" href="#" data-g="${esc(g)}">${esc(g)}</a>`).join("")}</td><td class="muted">${esc(n.source)}</td></tr>`).join("")}</table>`:'<p class="muted small">Nothing in the current window.</p>'}</div>
+  <div class="chart" style="margin-top:14px"><h3>Exports and API</h3><p class="small">Use Red Pill data in other tools. Files are refreshed with every update.</p><div class="btns"><a class="btn" href="iocs.csv">IoCs (CSV)</a><a class="btn" href="iocs.stix.json">IoCs (STIX 2.1)</a><a class="btn" href="feed.xml">RSS feed</a><a class="btn" href="api/index.json">JSON API</a></div></div>`}
 function tiles(){
   const day=new Date(Date.now()-864e5).toISOString();
   const T=[["Ransomware (24h)",D.ransomware.filter(v=>v.date>day).length,"ransomware",{since:{iso:day,label:"24h"}},1],
@@ -446,7 +472,7 @@ function tiles(){
   $("#tiles").innerHTML=T.map(([l,n,t,p,hot],i)=>`<button class="tile${hot&&n?" hot":""}" data-i="${i}"><span>${l}</span><b>${n.toLocaleString(LOC)}</b></button>`).join("");
   document.querySelectorAll(".tile").forEach(el=>el.onclick=()=>{const [, ,t,p]=T[el.dataset.i];go(t,{...p,scroll:true})});
 }
-function tabsNav(){$("#tabs").innerHTML=`<a class="navlink" href="heatmap.html">🗺 Heatmap</a>`+TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
+function tabsNav(){$("#tabs").innerHTML=`<a class="navlink" href="heatmap.html">🗺 Heatmap</a>`+TABS.map(([k,l])=>`<button data-t="${k}">${l}${k!=="charts"&&k!=="mitre"&&k!=="insights"?` <span class="n">${(D[k]||[]).length}</span>`:""}</button>`).join("");
   document.querySelectorAll("#tabs button").forEach(b=>b.onclick=()=>go(b.dataset.t))}
 
 // clicks: row opens source; group link and chart bars filter
@@ -470,7 +496,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
-  watch();tiles();tabsNav();
+  watch();thirdParty();tiles();tabsNav();
   const h=location.hash.slice(1),U=new URLSearchParams(location.search);
   if(U.get("country")||U.get("group")){const p={};if(U.get("country"))p.f1=U.get("country");if(U.get("group"))p.f2=U.get("group");
     const hh=+U.get("h");if(hh>0&&hh<=48)p.since={iso:new Date(new Date(D.generated).getTime()-hh*36e5).toISOString(),label:hh+"h"};
