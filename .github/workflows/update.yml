@@ -26,6 +26,11 @@ jobs:
           python-version: "3.12"
       - name: Install YAML parser (MITRE ATLAS)
         run: pip install pyyaml
+      - name: Load victim history from the data branch
+        run: |
+          # main is protected (only the owner can change it), so the bot keeps
+          # data/ on its own "data" branch. First run: fall back to main's copy.
+          if git fetch --depth=1 origin data; then git checkout FETCH_HEAD -- data/; fi
       - name: Fetch sources
         run: python scripts/fetch.py site/data.json
         env:
@@ -44,12 +49,21 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
-      - name: Save victim history
+      - name: Save victim history (to the data branch)
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          W="$RUNNER_TEMP/databranch"
+          if git fetch --depth=1 origin data; then
+            git worktree add --detach "$W" FETCH_HEAD
+          else
+            git worktree add --detach "$W"
+            (cd "$W" && git checkout -q --orphan data && git rm -rqf .)
+          fi
+          mkdir -p "$W/data" && cp -r data/. "$W/data/"
+          cd "$W"
           git add data/
-          git diff --cached --quiet || (git commit -m "Update victim history and alerts [skip ci]" && git push)
+          git diff --cached --quiet || (git commit -qm "Update victim history and alerts [skip ci]" && git push origin HEAD:refs/heads/data)
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
