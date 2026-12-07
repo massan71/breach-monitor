@@ -144,6 +144,35 @@ def ecrime():
                     "url": f"https://ecrime.ch/app/event/{v.get('id')}" if v.get("id") else "https://ecrime.ch", "source": "eCrime.ch"})
     return out
 
+# ---------- offensive.agency: exposed offensive AI agent consoles (data by ONYPHE, CC BY 4.0) ----------
+@source("offensive.agency")
+def offensive_agency():
+    rows = get_json("https://www.offensive.agency/api/hosts.json")
+    rows = rows if isinstance(rows, list) else rows.get("hosts", [])
+    since = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
+    return [r for r in rows if isinstance(r, dict) and r.get("ip") and str(r.get("last_seen") or "") >= since]
+
+def offensive_iocs(hosts):
+    out = []
+    for h in hosts:
+        tools = h.get("tools") or {}
+        fams = sorted(tools) or sorted(h.get("families") or {})
+        if not fams:
+            continue
+        conf = "confirmed" if "confirmed" in json.dumps(tools) else "probable"
+        label = "AI agent console: " + ", ".join(fams[:3]) + f" ({conf})"
+        base = {"malware": label, "date": iso(h.get("last_seen")), "country": h.get("country") or "", "status": conf,
+                "source": "offensive.agency", "url": "https://www.offensive.agency/", "ai_sig": fams[0]}
+        out.append(dict(base, type="ip", ioc=h["ip"]))
+        for d in (h.get("domains") or [])[:5]:
+            if isinstance(d, str) and "." in d:
+                out.append(dict(base, type="domain", ioc=d.lower()))
+    out.sort(key=lambda x: (x["status"] != "confirmed", x["date"] or ""))
+    return out[:3000]
+
+def _fwkey(x):
+    return re.sub(r"[^a-z0-9]", "", (x or "").lower())
+
 # ---------- CVE ----------
 KEV_ALL = {}
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
@@ -1922,6 +1951,7 @@ def main(outpath):
         if c["id"] in epss:
             c["epss"], c["epss_pct"] = epss[c["id"]]
     OA = openattacks()
+    OFF = offensive_agency()
     data = {
         "generated": NOW.isoformat().replace("+00:00", "Z"),
         "ransomware": recent(dedup),
@@ -1935,7 +1965,7 @@ def main(outpath):
         "exploits": exploits,
         "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
         "certs": certificates(load_lines("domains.txt")),
-        "iocs": sorted(openattacks_iocs(OA) + feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
+        "iocs": sorted(openattacks_iocs(OA) + offensive_iocs(OFF) + feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
@@ -1965,6 +1995,20 @@ def main(outpath):
         if (i.get("ioc") or "").rsplit(":", 1)[0] in tor:
             i["tor"] = True
     data["agentic"] = agentic_analysis(agentic_signatures(), data, aliases)
+    from collections import Counter as _C
+    live, conf_live = _C(), _C()
+    for h in OFF:
+        tools = h.get("tools") or {}
+        for f in (tools or h.get("families") or {}):
+            live[_fwkey(f)] += 1
+            if "confirmed" in json.dumps(tools.get(f, "")):
+                conf_live[_fwkey(f)] += 1
+    for f in data["agentic"].get("frameworks", []):
+        k = _fwkey(f["id"])
+        if live.get(k):
+            f["exposed"], f["exposed_confirmed"] = live[k], conf_live.get(k, 0)
+    data["agentic"]["exposed_total"] = len(OFF)
+    data["agentic"]["exposed_top"] = live.most_common(12)
     del data["_profile_texts"]
     for v in data["ransomware"]:
         own = sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")})
