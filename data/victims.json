@@ -102,29 +102,6 @@
 "facts": {}
 },
 {
-"victim": "IMPACT Arena, Exhibition and Convention Center",
-"group": "lamashtu",
-"country": "Thailand",
-"sector": "Hospitality",
-"date": "2026-12-07T14:16:17.511787Z",
-"domain": "www.impact.co.th",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lamashtu"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "cypress.com.tw",
 "group": "lockbit5",
 "country": "Taiwan",
@@ -146,6 +123,35 @@
 "third_parties": 7,
 "total": 24
 }
+},
+{
+"victim": "IMPACT Arena, Exhibition and Convention Center",
+"group": "lamashtu",
+"country": "Thailand",
+"sector": "Hospitality",
+"date": "2026-12-07T13:11:49.302952Z",
+"domain": "impact.co.th",
+"description": "IMPACT Exhibition Management Co., Ltd, proudly operate IMPACT Arena, Exhibition and Convention Center in Muang Thong Thani, Thailand’s leading integrated venue for exhibitions, conferences, and events of all scales.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SU1QQUNUIEFyZW5hLCBFeGhpYml0aW9uIGFuZCBDb252ZW50aW9uIENlbnRlckBsYW1hc2h0dQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-07T13:11:31.366243Z",
+"screenshot": "https://images.ransomware.live/victims/ffd45507b5a761a057078ee44efe9570.png"
 },
 {
 "victim": "homeinstead.co.uk",
