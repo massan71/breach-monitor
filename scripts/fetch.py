@@ -1378,7 +1378,47 @@ def merge_victims(lists):
         for k in vkeys(o) + ks:
             index[k] = o
     DUPES["victim rows merged"] = raw - len(rows)
+    rows = unmask_victims(rows)
     return sorted(rows, key=lambda x: x["date"], reverse=True)
+
+def unmask_victims(rows):
+    """Masked names (e.g. am***s.com) are never guessed. A masked row is merged into another row only when a
+    different source lists the full name for the same group within 3 days, the full name fits the mask, and
+    exactly one such row exists. Otherwise the name stays masked."""
+    def ts(v):
+        try:
+            return dt.datetime.fromisoformat(v["date"].replace("Z", "+00:00"))
+        except Exception:
+            return None
+    full = [v for v in rows if "*" not in (v.get("victim") or "")]
+    drop, n = set(), 0
+    for m in rows:
+        name = (m.get("victim") or "").strip().lower()
+        if "*" not in name:
+            continue
+        parts = [p for p in re.split(r"\*+", name)]
+        if sum(len(p) for p in parts) < 3:
+            continue  # too little of the name visible to match safely
+        rx = re.compile("".join(re.escape(p) + (".+" if i < len(parts) - 1 else "") for i, p in enumerate(parts)))
+        tm = ts(m)
+        cands = [v for v in full if v.get("group") == m.get("group") and tm and ts(v) and abs((ts(v) - tm).total_seconds()) <= 3 * 86400
+                 and (rx.fullmatch((v.get("victim") or "").strip().lower()) or (v.get("domain") and rx.fullmatch(v["domain"].lower())))
+                 and {s["name"] for s in v.get("sources") or []} - {s["name"] for s in m.get("sources") or []}]
+        if len(cands) != 1:
+            continue
+        o = cands[0]
+        for sr in m.get("sources") or []:
+            if not any(x["name"] == sr["name"] for x in o["sources"]):
+                o["sources"].append(sr)
+        o["date"] = min(o["date"], m["date"])
+        o.setdefault("masked_as", []).append(m["victim"])
+        for f in ("country", "sector", "description", "domain"):
+            if not o.get(f) and m.get(f):
+                o[f] = m[f]
+        drop.add(id(m)); n += 1
+    print(f"[ok] Masked names resolved by another source's full name: {n}", file=sys.stderr)
+    DUPES["masked names resolved"] = n
+    return [v for v in rows if id(v) not in drop]
 
 def _ukey(u):
     u = (u or "").strip().lower()
