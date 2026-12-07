@@ -1,5 +1,21 @@
 [
 {
+"victim": "Primadonna",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-07T17:15:56.587293Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "www.paloaltou.edu",
 "group": "incransom",
 "country": "",
@@ -88,10 +104,10 @@
 {
 "victim": "IMPACT Arena, Exhibition and Convention Center",
 "group": "lamashtu",
-"country": "",
-"sector": "",
+"country": "Thailand",
+"sector": "Hospitality",
 "date": "2026-12-07T14:16:17.511787Z",
-"domain": "",
+"domain": "www.impact.co.th",
 "description": "",
 "sources": [
 {
@@ -99,7 +115,14 @@
 "url": "https://www.ransomlook.io/group/lamashtu"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "cypress.com.tw",
