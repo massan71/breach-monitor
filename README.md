@@ -74,6 +74,14 @@ Every update also publishes, next to the dashboard:
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
 
+## Android app
+
+A native Android app lives in `android/`: the full dashboard in its own window (no browser bar, pull to refresh, works offline from the last saved copy) plus **notifications for new watchlist matches**. The phone checks the published `data.json` every few hours in the background (no server, no account, nothing sent anywhere). If you edited your personal watchlist in the app, those terms are used; otherwise the shared `watchlist.txt`.
+
+The workflow `.github/workflows/android.yml` builds a signed APK (install directly) and an AAB (for Google Play) on every change under `android/`. Builds from `main` are published as a [GitHub release](../../releases/latest).
+
+Signing uses these repository secrets: `ANDROID_KEYSTORE_B64` (base64 of the keystore), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` and optionally `ANDROID_KEY_PASSWORD` (defaults to the keystore password). Without them, builds are signed with a temporary debug key and marked as previews. Keep the keystore safe: every update must be signed with the same key.
+
 ## Optional API keys (all free)
 
 | Secret | Enables | Where to get it |
