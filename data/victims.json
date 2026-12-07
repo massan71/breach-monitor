@@ -1,5 +1,572 @@
 [
 {
+"victim": "www.paloaltou.edu",
+"group": "inc ransom",
+"country": "",
+"sector": "",
+"date": "2026-12-07T16:19:42.830304Z",
+"domain": "paloaltou.edu",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 3,
+"total": 11
+}
+},
+{
+"victim": "O’Briens",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T15:48:41.374485Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Long Island Paneling Centers",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T15:36:39.969209Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Genel Havacılık A.Ş.",
+"group": "soul",
+"country": "",
+"sector": "",
+"date": "2026-12-07T15:16:20.406748Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #8www.e****.ae",
+"group": "obsoft",
+"country": "",
+"sector": "",
+"date": "2026-12-07T15:16:16.054154Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"facts": {}
+},
+{
+"victim": "IMPACT Arena, Exhibition and Convention Center",
+"group": "lamashtu",
+"country": "",
+"sector": "",
+"date": "2026-12-07T14:16:17.511787Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+],
+"facts": {}
+},
+{
+"victim": "cypress.com.tw",
+"group": "lockbit5",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-07T13:16:53.605561Z",
+"domain": "cypress.com.tw",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 11,
+"users": 6,
+"third_parties": 7,
+"total": 24
+}
+},
+{
+"victim": "homeinstead.co.uk",
+"group": "lockbit5",
+"country": "United Kingdom",
+"sector": "Healthcare",
+"date": "2026-12-07T12:16:07.316544Z",
+"domain": "homeinstead.co.uk",
+"description": "Home Instead provides award-winning, personalized home care services aimed at helping older adults l...",
+"attack_date": "2026-12-07T11:15:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/78c486a0a7be5a692fde830bc20a14d0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aG9tZWluc3RlYWQuY28udWtAbG9ja2JpdDU="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 7,
+"users": 10,
+"third_parties": 4,
+"total": 21
+}
+},
+{
+"victim": "phmechanical.com",
+"group": "lockbit5",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-07T12:14:06.902166Z",
+"domain": "phmechanical.com",
+"description": "PH Mechanical specializes in the design, installation, and maintenance of HVAC and plumbing systems....",
+"attack_date": "2026-12-07T11:16:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d2eb433d65b994e07532e381475e4a7d.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cGhtZWNoYW5pY2FsLmNvbUBsb2NrYml0NQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Avery Healthcare",
+"group": "2027 dataleaks",
+"country": "United Kingdom",
+"sector": "Healthcare",
+"date": "2026-12-07T11:50:38.592764Z",
+"domain": "",
+"description": "Avery Healthcare’s exposed records include a November 2026 medical summary with a name, date of birth, address, NHS number, GP/contact details and issued medication.\n\nA form labelled as a blank clinical-meeting document is actually filled with named residents, weight/BMI, conditions, medication and clinical/dietetic actions dated 2023. Another review describes a 2025 roster with 62 populated name/",
+"attack_date": "2026-12-07T11:50:34.194148Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {}
+},
+{
+"victim": "valneva.com",
+"group": "2027 dataleaks",
+"country": "France",
+"sector": "Healthcare",
+"date": "2026-12-07T11:50:14.918731Z",
+"domain": "valneva.com",
+"description": "Valneva’s exposed material centres on suppliers, procurement and regulated quality operations. A quality-agreements register shows 74 visible agreement-entry rows, while Vienna and global GxP supplier registers contain 41 and 43 visible supplier rows.\n\nPayment files include affiliate approval matrices and invoices. An out-of-specification draft describes assay and stability testing, the kind of in",
+"attack_date": "2026-12-07T11:50:08.636904Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dmFsbmV2YS5jb21AMjAyNyBEYXRhbGVha3M="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 2,
+"total": 6
+}
+},
+{
+"victim": "Company #8 www.e****.ae",
+"group": "obsoft",
+"country": "",
+"sector": "",
+"date": "2026-12-07T11:16:11.859983Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"facts": {}
+},
+{
+"victim": "Interaction Recruitment",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:37:07.955765Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Modular General Contracting LLC",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:25:16.133083Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Business Engineering Corporation",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:25:15.149440Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #8  <br>www.e****.ae",
+"group": "obsoft",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:16:18.374262Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"facts": {}
+},
+{
+"victim": "J H Honeycutt Sons Inc",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:12:30.733464Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Arab Union Glass",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:12:29.756069Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "CAA Management",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:12:28.660111Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brodersen Schacht",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:00:58.352133Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "SUNGWOO",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T10:00:57.339401Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Grupo Etilux",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:48:22.612633Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Corex Finland Oy",
+"group": "qilin",
+"country": "Finland",
+"sector": "Manufacturing",
+"date": "2026-12-07T09:41:42.180011Z",
+"domain": "corexfinland.fi",
+"description": "",
+"attack_date": "2026-12-07T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/211fe6a07487b38402dc5a07ced6a4e1.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29yZXggRmlubGFuZCBPeUBxaWxpbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "TERMOTECNICA INDUSTRIALE",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:53.926036Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Louisiana Court of Appeal Third Circuit",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:52.926991Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ascend",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:51.938207Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sanchez Sanchez Sociedade de Advogados",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:50.958715Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Infinite Investment Systems",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:49.981799Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kearfott Corporation",
+"group": "the gentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T09:36:48.950661Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #8",
+"group": "obsoft",
+"country": "UAE",
+"sector": "",
+"date": "2026-12-07T09:22:25.016454Z",
+"domain": "e****.ae",
+"description": "Status: Pending\nDeadline: 2026-12-10T09:00:00.000Z",
+"attack_date": "2026-12-07T09:06:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjOEBPQlNPRlQ="
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "ZEB",
 "group": "n0n",
 "country": "",
@@ -16,26 +583,10 @@
 "facts": {}
 },
 {
-"victim": "Udo Renner & Associates",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-07T07:21:15.688536Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
 "victim": "Thomas Technology Partners",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Technology",
 "date": "2026-12-07T07:21:14.672926Z",
 "domain": "",
 "description": "",
@@ -45,13 +596,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Tractor Supply Company",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-07T07:21:13.676381Z",
 "domain": "",
 "description": "",
@@ -61,13 +613,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "The North Face",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:12.495543Z",
 "domain": "",
 "description": "",
@@ -77,13 +630,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Speedway Motors",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:11.523252Z",
 "domain": "",
 "description": "",
@@ -93,13 +647,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Road Runner Sports",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:10.534759Z",
 "domain": "",
 "description": "",
@@ -109,13 +664,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Elite Alliance",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-07T07:21:09.555774Z",
 "domain": "",
 "description": "",
@@ -125,13 +681,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Repco",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Australia",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:08.564725Z",
 "domain": "",
 "description": "",
@@ -141,13 +698,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "PTSolutions",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-07T07:21:07.597499Z",
 "domain": "",
 "description": "",
@@ -157,13 +715,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Pro:Direct Sport",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:06.613742Z",
 "domain": "",
 "description": "",
@@ -173,13 +732,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Orlow, Orlow & Orlow, P.C.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-07T07:21:05.550638Z",
 "domain": "",
 "description": "",
@@ -189,13 +749,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Oracle",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-07T07:21:04.559185Z",
 "domain": "",
 "description": "",
@@ -205,13 +766,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Neiman Marcus Group, Inc.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:03.579110Z",
 "domain": "",
 "description": "",
@@ -221,13 +783,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "The Transform Group",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-07T07:21:02.588824Z",
 "domain": "",
 "description": "",
@@ -237,13 +800,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "LuckyVitamin",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:01.613332Z",
 "domain": "",
 "description": "",
@@ -253,13 +817,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Living Spaces",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:00.635002Z",
 "domain": "",
 "description": "",
@@ -269,13 +834,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Leslie's",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:59.639194Z",
 "domain": "",
 "description": "",
@@ -285,13 +851,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Leen Bakker",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Netherlands",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:58.610142Z",
 "domain": "",
 "description": "",
@@ -301,13 +868,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "L'Agence",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:57.616802Z",
 "domain": "",
 "description": "",
@@ -317,13 +885,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Kohl's",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:56.614417Z",
 "domain": "",
 "description": "",
@@ -333,13 +902,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Hot Topic",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:55.589601Z",
 "domain": "",
 "description": "",
@@ -349,13 +919,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Global Industrial",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-07T07:20:54.573256Z",
 "domain": "",
 "description": "",
@@ -365,13 +936,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Farfetch (Coupang group)",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:53.593941Z",
 "domain": "",
 "description": "",
@@ -381,13 +953,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Dave",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-07T07:20:52.603428Z",
 "domain": "",
 "description": "",
@@ -397,13 +970,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Champion Machinery",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-07T07:20:51.594037Z",
 "domain": "",
 "description": "",
@@ -413,7 +987,30 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Udo Renner & Associates",
+"group": "n0n",
+"country": "Canada",
+"sector": "Professional Services",
+"date": "2026-12-07T06:31:07.994782Z",
+"domain": "",
+"description": "wealth management · Canada | The client records of a wealth management practice: know your client documents, banking detail records, retirement plans, beneficiary registrations and registered statements held under more than one hundred named client folders; Per client portfolio valuation reports, the newest dated February 2026; The practice's customer relationship program tree | [NOT PAID — EXPOSE",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VWRvIFJlbm5lciAmIEFzc29jaWF0ZXNATjBu"
+}
+],
+"facts": {},
+"attack_date": "2026-12-07T06:29:50.965463Z",
+"screenshot": "https://images.ransomware.live/victims/b2e67fb051682fce9912dc5d44300831.png"
 },
 {
 "victim": "ShipMonk",
@@ -3645,29 +4242,6 @@
 "country_src": "ransomware.live"
 },
 {
-"victim": "logangrowth.com",
-"group": "inc ransom",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-04T15:16:48.447097Z",
-"domain": "logangrowth.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 2,
-"total": 2
-}
-},
-{
 "victim": "Fly Timber Company",
 "group": "doommageddon",
 "country": "United States",
@@ -4669,29 +5243,6 @@
 "country_src": "ransomware.live"
 },
 {
-"victim": "Banco de San Juan",
-"group": "the gentlemen",
-"country": "Argentina",
-"sector": "Financial Services",
-"date": "2026-12-04T09:48:31.279616Z",
-"domain": "bancosanjuan.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 4,
-"users": 31,
-"third_parties": 4,
-"total": 39
-}
-},
-{
 "victim": "Jure Law Firm",
 "group": "thegentlemen",
 "country": "Greece",
@@ -4726,29 +5277,6 @@
 "country_src": "ransomware.live"
 },
 {
-"victim": "Jure Law Firm",
-"group": "the gentlemen",
-"country": "Greece",
-"sector": "Professional Services",
-"date": "2026-12-04T09:48:30.302978Z",
-"domain": "jure.gr",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "MailMak",
 "group": "thegentlemen",
 "country": "Turkey",
@@ -4779,29 +5307,6 @@
 "total": 2
 },
 "country_src": "ransomware.live"
-},
-{
-"victim": "MailMak",
-"group": "the gentlemen",
-"country": "Turkey",
-"sector": "Technology",
-"date": "2026-12-04T09:48:28.680508Z",
-"domain": "mailmak.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 1,
-"total": 2
-}
 },
 {
 "victim": "The Best 3C",
@@ -4836,29 +5341,6 @@
 "total": 0
 },
 "country_src": "ransomware.live"
-},
-{
-"victim": "The Best 3C",
-"group": "the gentlemen",
-"country": "Portugal",
-"sector": "Not Found",
-"date": "2026-12-04T09:00:31.440864Z",
-"domain": "thebest3c.pt",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Jacobi Group",
