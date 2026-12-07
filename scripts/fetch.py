@@ -121,6 +121,29 @@ def ransomlook():
                     "url": f"https://www.ransomlook.io/group/{urllib.parse.quote(g)}", "source": "RansomLook"})
     return out
 
+ECRIME_KEY = os.environ.get("ECRIME_API_KEY", "")
+
+@source("eCrime.ch")
+def ecrime():
+    """Optional: leak-site events from eCrime.ch (free key on request; secret ECRIME_API_KEY)."""
+    if not ECRIME_KEY:
+        return []
+    frm = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
+    d = json.loads(get(f"https://ecrime.ch/api/v1/events/list/from/{frm}/to/{NOW.strftime('%Y-%m-%d')}/",
+                       headers={"X-API-Key": ECRIME_KEY, "Accept": "application/json"}))
+    rows = d.get("data") if isinstance(d, dict) else d
+    out = []
+    for v in rows or []:
+        if not isinstance(v, dict):
+            continue
+        site = v.get("website") or ""
+        dom = re.sub(r"^https?://(www\.)?", "", site).split("/")[0] if site else ""
+        out.append({"victim": v.get("name") or v.get("leak_title"), "group": v.get("leak_site") or "",
+                    "country": v.get("country") or "", "sector": v.get("sector") or "", "domain": dom,
+                    "date": iso(v.get("first_seen")), "description": "",
+                    "url": f"https://ecrime.ch/app/event/{v.get('id')}" if v.get("id") else "https://ecrime.ch", "source": "eCrime.ch"})
+    return out
+
 # ---------- CVE ----------
 KEV_ALL = {}
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
@@ -948,28 +971,96 @@ def agentic_analysis(rows, data, aliases):
     return {"frameworks": out, "matches": matches[:200], "repo": AGENTIC_REPO, "indicators": len(index)}
 
 # ---------- Reliability ----------
-def confidence(v, profiled):
-    """Estimate 0-100 how well corroborated a claim is, with the reasons."""
-    score, why = 30, []
+CERT_SRC = re.compile(r"CERT|CSIRT|ACN|CISA|NCSC|BSI|ANSSI|CCCS|ACSC|IC3|FBI|Europol|JPCERT|KrCERT|HKCERT|INCIBE|CCB|Agency", re.I)
+
+def confirm_victims(data):
+    """Match victims to independent reports already collected: national CERT/agency advisories and news.
+    A match needs the full victim name (or its domain) in the report title. Leak-site aggregators don't count here."""
+    reports = []
+    for kind in ("advisories", "news", "breaches", "intel"):
+        for n in data.get(kind, []):
+            t = n.get("title") or n.get("name") or ""
+            if not t or not n.get("url"):
+                continue
+            cert = kind == "advisories" and (n.get("category") == "Agency" or bool(CERT_SRC.search(n.get("source") or "")))
+            if kind == "advisories" and not cert:
+                continue  # vendor advisories don't confirm victims
+            reports.append((t.lower(), {"title": t, "url": n["url"], "source": n.get("source") or kind, "date": n.get("date"),
+                                        "kind": "cert" if cert else "news"}))
+    hits = 0
+    for v in data["ransomware"]:
+        name = LEGAL.sub("", (v.get("victim") or "").lower())
+        name = re.sub(r"\s+", " ", re.sub(r"[^\w&' .-]", " ", name)).strip(" .-")
+        pats = []
+        if len(re.sub(r"[^a-z0-9]", "", name)) >= 6 and "*" not in (v.get("victim") or "") and not re.fullmatch(r"[\w-]+\.[a-z.]{2,6}", name):
+            pats.append(re.compile(r"(?<![\w])" + re.escape(name) + r"(?![\w])"))
+        if v.get("domain") and "." in v["domain"]:
+            pats.append(re.compile(r"(?<![\w.])" + re.escape(v["domain"].lower()) + r"(?![\w])"))
+            base = v["domain"].lower().split(".")[0]
+            if len(base) >= 6:
+                pats.append(re.compile(r"(?<![\w])" + re.escape(base) + r"(?![\w])"))
+        if not pats:
+            continue
+        found = [r for t, r in reports if any(p.search(t) for p in pats)]
+        seen, conf = set(), []
+        for r in found:
+            if r["url"] not in seen:
+                seen.add(r["url"]); conf.append(r)
+        conf += [{"title": "Press coverage", "url": u, "source": "ransomware.live press", "date": None, "kind": "news"}
+                 for u in (v.get("press") or []) if u not in seen]
+        if conf:
+            v["confirmations"] = conf[:6]
+            v["verified"] = "cert" if any(c["kind"] == "cert" for c in conf) else "news"
+            hits += 1
+    print(f"[ok] Victims confirmed by CERT advisories or news: {hits}", file=sys.stderr)
+
+def _clamp(x):
+    return max(0.0, min(1.0, x))
+
+# Fuzzy reliability: each rule fires with a strength 0..1 and pulls the score toward its output value.
+# Score = weighted average of rule outputs. Flag: green >= 75 (verified), yellow 50-74 (partial), red < 50 (low).
+FUZZY_OUT = {"verified": 95, "strong": 74, "partial": 60, "weak": 45, "low": 25, "bad": 15}
+
+def confidence(v, profiled, gcount=None):
+    """Fuzzy-logic reliability of a ransomware claim. Returns (score 0-100, list of fired rules)."""
     n = len({s["name"] for s in v.get("sources") or []})
-    score += 15 * min(n, 3); why.append(f"{n} tracker{'s' if n != 1 else ''} (+{15 * min(n, 3)})")
-    if v.get("press"):
-        score += 15; why.append("press coverage (+15)")
-    if v.get("published"):
-        score += 10; why.append("data published (+10)")
-    if v.get("domain"):
-        score += 5; why.append("victim domain identified (+5)")
-    if v.get("facts") or len(v.get("description") or "") > 80:
-        score += 5; why.append("detailed claim (+5)")
-    if (v.get("infostealer") or {}).get("employees"):
-        score += 5; why.append("infostealer exposure (+5)")
-    if v.get("group") in profiled:
-        score += 5; why.append("established group (+5)")
-    name = (v.get("victim") or "").strip()
-    if re.search(r"^unknown|\.\.\.|redacted|^\W*$", name, re.I):
-        score -= 25; why.append("victim not named (-25)")
-    score = max(5, min(98, score))
-    return score, why
+    kinds = {c["kind"] for c in v.get("confirmations") or []}
+    # memberships
+    corr_low, corr_med, corr_high = _clamp(2 - n), _clamp(1 - abs(n - 2)), _clamp(n - 2)
+    cert, news = (1.0 if "cert" in kinds else 0.0), (0.8 if "news" in kinds else 0.0)
+    detail = _clamp((0.4 if v.get("domain") else 0) + (0.3 if v.get("facts") or len(v.get("description") or "") > 80 else 0)
+                    + (0.3 if v.get("published") else 0) + (0.2 if (v.get("infostealer") or {}).get("employees") else 0))
+    g = v.get("group") or ""
+    track = 1.0 if g in profiled else _clamp((gcount or {}).get(g, 0) / 15)
+    try:
+        age = (NOW - dt.datetime.fromisoformat(v["date"].replace("Z", "+00:00"))).days
+    except Exception:
+        age = 0
+    stale = 0.0 if kinds else _clamp((age - 7) / 23)   # still unconfirmed after a week or more
+    repost = 1.0 if v.get("repost") else 0.0
+    unnamed = 1.0 if re.search(r"^unknown|\.\.\.|redacted|\*|^\W*$", (v.get("victim") or "").strip(), re.I) else 0.0
+    rules = [  # (label, strength, output, weight)
+        ("confirmed by a CERT/agency advisory", cert, "verified", 3),
+        ("confirmed by news reports", news, "verified", 3),
+        (f"{n} independent trackers", min(corr_high, 1), "strong", 1),
+        (f"{n} independent trackers", corr_med, "partial", 1),
+        ("only 1 tracker", corr_low, "weak", 1),
+        ("details in the claim (domain, data, facts)", detail, "partial", 1),
+        ("established group", track * 0.5, "partial", 1),
+        ("little-known group", (1 - track), "low", 1),
+        ("possible re-post of an old claim", repost, "low", 1.5),
+        ("victim not named", unnamed, "bad", 1.5),
+        ("unconfirmed for over a week", stale * 0.6, "low", 1),
+    ]
+    num = den = 0.0
+    why = []
+    for label, w, out, k in rules:
+        if w <= 0:
+            continue
+        num += w * k * FUZZY_OUT[out]; den += w * k
+        why.append(f"{label} → {out} ({w * k:.1f})")
+    score = round(num / den) if den else 30
+    return max(5, min(98, score)), why
 
 # ---------- Malpedia ----------
 def malpedia_profiles(groups):
@@ -1207,11 +1298,12 @@ def norm_country(c):
     return COUNTRIES.get(c.upper(), c)
 
 def norm_group(g):
-    g = clean(g).lower()
-    for suf in (" ransomware", " group", " team"):
+    """One spelling per group across sources: 'Inc Ransom' / 'incransom', 'The Gentlemen' / 'thegentlemen', 'soulgroup' / 'soul'."""
+    g = re.sub(r"[\s_\-]+", "", clean(g).lower())
+    for suf in ("ransomware", "group", "team"):
         if g.endswith(suf) and len(g) > len(suf) + 2:
             g = g[: -len(suf)]
-    return g.strip()
+    return g
 
 def norm_domain(d):
     d = clean(d).lower().split(",")[0].strip()
@@ -1248,6 +1340,8 @@ def vkeys(v):
     c = core_name(v.get("victim"))
     if len(c) >= 3:
         ks.append("n:" + c + "@" + (v.get("group") or ""))
+    if "*" in (v.get("victim") or ""):  # masked names, e.g. am***s.com vs am*****s.com from different trackers
+        ks.append("m:" + re.sub(r"\*+", "*", v["victim"].lower()) + "@" + (v.get("group") or ""))
     return ks or ["r:" + (v.get("victim") or "") + "@" + (v.get("group") or "")]
 
 DUPES = {}
@@ -1702,7 +1796,7 @@ def ai_sources(data, atl):
 def main(outpath):
     import os
     hist = load_history(HISTORY)
-    dedup = merge_victims(hist + ransomware_live() + ransomfeed() + ransomlook())
+    dedup = merge_victims(hist + ransomware_live() + ransomfeed() + ransomlook() + ecrime())
     dedup = enrich(geo_enrich(recent(dedup, 30)))
     os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
     with open(HISTORY, "w", encoding="utf-8") as f:
@@ -1777,9 +1871,6 @@ def main(outpath):
         own = sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")})
         if own:
             v["cves"] = own
-    profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
-    for v in data["ransomware"]:
-        v["confidence"], v["confidence_why"] = confidence(v, profiled)
     data["watch_terms"] = load_watchlist()
     dedupe_lists(data)
     data["ai_sources"] = ai_sources(data, atlas())
@@ -1787,6 +1878,13 @@ def main(outpath):
     global WATCH_RE
     WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
     context_features(data, dedup)
+    confirm_victims(data)
+    profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
+    gcount = Counter(v.get("group") for v in dedup)
+    for v in data["ransomware"]:
+        v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)
+    fl = Counter("green" if v["confidence"] >= 75 else "yellow" if v["confidence"] >= 50 else "red" for v in data["ransomware"])
+    print(f"[ok] Reliability flags: {dict(fl)}", file=sys.stderr)
     send_alerts(data["watch"])
     write_exports(data, os.path.dirname(outpath) or ".")
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log

@@ -37,15 +37,21 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 </ul>
 
 <h2>Reliability of ransomware claims</h2>
-<p>Ransomware groups sometimes exaggerate or recycle claims, so each victim has an estimated reliability from 5% to 98%:</p>
-<table><tr><th>Evidence</th><th>Points</th></tr>
-<tr><td>Starting value</td><td>30</td></tr>
-<tr><td>Each independent tracker that lists the claim (up to 3)</td><td>+15</td></tr>
-<tr><td>Press coverage of the attack</td><td>+15</td></tr>
-<tr><td>Stolen data already published</td><td>+10</td></tr>
-<tr><td>Victim domain identified, detailed claim, infostealer exposure, established group</td><td>+5 each</td></tr>
-<tr><td>Victim not named</td><td>−25</td></tr></table>
-<p class="muted">It measures how well corroborated a claim is, not whether the attack happened. Hover the badge on the dashboard to see the reasons.</p>
+<p>Ransomware groups sometimes exaggerate or recycle claims, so each victim gets a reliability flag computed with fuzzy logic. Each rule below fires with a strength from 0 to 1 and pulls the score toward its value; the score is the weighted average of the rules that fire.</p>
+<table><tr><th>Rule</th><th>Pulls toward</th><th>Weight</th></tr>
+<tr><td>Confirmed by a national CERT or agency advisory</td><td>95</td><td>×3</td></tr>
+<tr><td>Confirmed by news reports (Red Pill news feeds or press links from the trackers)</td><td>95</td><td>×3 × 0.8</td></tr>
+<tr><td>3 or more independent trackers (ransomware.live, Ransomfeed, RansomLook, eCrime.ch)</td><td>74</td><td>×1</td></tr>
+<tr><td>2 trackers</td><td>60</td><td>×1</td></tr>
+<tr><td>Only 1 tracker</td><td>45</td><td>×1</td></tr>
+<tr><td>Details in the claim (domain, data published, description, infostealer exposure)</td><td>60</td><td>0 to 1</td></tr>
+<tr><td>Established group (ATT&amp;CK, Malpedia, RansomLook profile or ≥15 victims in 30 days)</td><td>60</td><td>×0.5</td></tr>
+<tr><td>Little-known group</td><td>25</td><td>0 to 1</td></tr>
+<tr><td>Possible re-post of an old claim</td><td>25</td><td>×1.5</td></tr>
+<tr><td>Victim not named or masked</td><td>15</td><td>×1.5</td></tr>
+<tr><td>Still unconfirmed 1 to 4 weeks after the claim</td><td>25</td><td>rises with age, up to 0.6</td></tr></table>
+<p><span style="color:#1f9d55">⚑ Green, verified</span>: 75% or more (in practice needs a CERT or news confirmation). <span style="color:#d4a017">⚑ Yellow, partially verified</span>: 50–74%. <span style="color:#d64545">⚑ Red, low reliability</span>: under 50%.</p>
+<p class="muted">It measures how well corroborated a claim is, not whether the attack happened. Hover the flag on the dashboard to see which rules fired and how strongly.</p>
 
 <h2>AI threats</h2>
 <p>Red Pill flags two kinds of evidence and never invents a probability. <b>AI use reported</b> means a news item, research post or group profile says AI was used. <b>AI signature</b> means an indicator in today’s data (IP, domain, URL or hash) exactly matches one published for an agentic attack framework such as ARTEX, CAIRN, PentAGI or HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. A match is a lead to investigate, not proof.</p>
@@ -104,15 +110,21 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 </ul>
 
 <h2>Attendibilità delle rivendicazioni ransomware</h2>
-<p>I gruppi ransomware a volte esagerano o riciclano rivendicazioni, quindi ogni vittima ha un'attendibilità stimata dal 5% al 98%:</p>
-<table><tr><th>Evidenza</th><th>Punti</th></tr>
-<tr><td>Valore di partenza</td><td>30</td></tr>
-<tr><td>Ogni tracker indipendente che riporta la rivendicazione (fino a 3)</td><td>+15</td></tr>
-<tr><td>Copertura della stampa</td><td>+15</td></tr>
-<tr><td>Dati rubati già pubblicati</td><td>+10</td></tr>
-<tr><td>Dominio della vittima identificato, rivendicazione dettagliata, esposizione a infostealer, gruppo noto</td><td>+5 ciascuno</td></tr>
-<tr><td>Vittima non nominata</td><td>−25</td></tr></table>
-<p class="muted">Misura quanto è confermata una rivendicazione, non se l'attacco è avvenuto. Passa il mouse sul badge nella dashboard per vedere i motivi.</p>
+<p>I gruppi ransomware a volte esagerano o riciclano rivendicazioni, quindi ogni vittima riceve una bandiera di attendibilità calcolata con logica fuzzy. Ogni regola qui sotto si attiva con una forza da 0 a 1 e sposta il punteggio verso il suo valore; il punteggio è la media pesata delle regole attive.</p>
+<table><tr><th>Regola</th><th>Valore</th><th>Peso</th></tr>
+<tr><td>Confermata da un bollettino di un CERT nazionale o di un'agenzia</td><td>95</td><td>×3</td></tr>
+<tr><td>Confermata da notizie (feed di Red Pill o link stampa dei tracker)</td><td>95</td><td>×3 × 0,8</td></tr>
+<tr><td>3 o più tracker indipendenti (ransomware.live, Ransomfeed, RansomLook, eCrime.ch)</td><td>74</td><td>×1</td></tr>
+<tr><td>2 tracker</td><td>60</td><td>×1</td></tr>
+<tr><td>Un solo tracker</td><td>45</td><td>×1</td></tr>
+<tr><td>Dettagli nella rivendicazione (dominio, dati pubblicati, descrizione, esposizione a infostealer)</td><td>60</td><td>da 0 a 1</td></tr>
+<tr><td>Gruppo noto (profilo ATT&amp;CK, Malpedia, RansomLook o ≥15 vittime in 30 giorni)</td><td>60</td><td>×0,5</td></tr>
+<tr><td>Gruppo poco noto</td><td>25</td><td>da 0 a 1</td></tr>
+<tr><td>Possibile ripubblicazione di una vecchia rivendicazione</td><td>25</td><td>×1,5</td></tr>
+<tr><td>Vittima non nominata o mascherata</td><td>15</td><td>×1,5</td></tr>
+<tr><td>Ancora non confermata da 1 a 4 settimane dopo la rivendicazione</td><td>25</td><td>cresce con l'età, fino a 0,6</td></tr></table>
+<p><span style="color:#1f9d55">⚑ Verde, verificata</span>: 75% o più (in pratica serve una conferma da CERT o notizie). <span style="color:#d4a017">⚑ Gialla, parzialmente verificata</span>: 50–74%. <span style="color:#d64545">⚑ Rossa, poco attendibile</span>: sotto il 50%.</p>
+<p class="muted">Misura quanto è confermata una rivendicazione, non se l'attacco è avvenuto. Passa il mouse sulla bandiera nella dashboard per vedere quali regole si sono attivate e con che forza.</p>
 
 <h2>Minacce AI</h2>
 <p>Red Pill segnala due tipi di evidenza e non inventa mai una probabilità. <b>Uso di AI segnalato</b> significa che una notizia, una ricerca o il profilo di un gruppo dice che è stata usata l'AI. <b>Firma AI</b> significa che un indicatore nei dati di oggi (IP, dominio, URL o hash) corrisponde esattamente a uno pubblicato per un framework di attacco ad agenti AI come ARTEX, CAIRN, PentAGI o HexStrike in <a href="https://github.com/ThreatDefence/agentic-attack-detections">agentic-attack-detections</a>. Una corrispondenza è una pista da verificare, non una prova.</p>

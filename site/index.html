@@ -125,6 +125,7 @@ nav button{padding:9px 10px;font-size:13px}
 .hm-ctl input[type=range]{width:100%}.hm-ctl{gap:8px}
 footer{font-size:11px}
 }
+.tag.OK{background:#1f9d55;color:#fff}
 </style>
 </head>
 <body>
@@ -140,7 +141,7 @@ footer{font-size:11px}
   <nav id="tabs"></nav>
   <div class="controls">
     <input type="search" id="q" placeholder="Search victim, group, CVE, product…">
-    <select id="f1"></select><select id="f2"></select><select id="f3" title="Reliability"><option value="0">Any reliability</option><option value="50">Medium or high (≥50%)</option><option value="75">High only (≥75%)</option></select>
+    <select id="f1"></select><select id="f2"></select><select id="f3" title="Reliability"><option value="0">Any reliability</option><option value="50">Yellow or green flag (≥50%)</option><option value="75">Green flag only (verified)</option></select>
     <span id="chips"></span>
   </div>
 </div>
@@ -160,7 +161,7 @@ const IT={
 "Active IoCs":"IoC attivi","Threat intel (30d)":"Threat intel (30g)","News (7d)":"Notizie (7g)",
 "All countries":"Tutti i paesi","All groups":"Tutti i gruppi","All severities":"Tutte le gravità","Sort by CVSS":"Ordina per CVSS","Sort by EPSS":"Ordina per EPSS","All vendors":"Tutti i vendor",
 "Ransomware use: all":"Uso ransomware: tutti","Yes":"Sì","All sources":"Tutte le fonti","All malware":"Tutti i malware","Agencies and vendors":"Agenzie e vendor","Agencies":"Agenzie","Vendors":"Vendor",
-"All domains":"Tutti i domini","Any reliability":"Qualsiasi attendibilità","Medium or high (≥50%)":"Media o alta (≥50%)","High only (≥75%)":"Solo alta (≥75%)",
+"All domains":"Tutti i domini","Any reliability":"Qualsiasi attendibilità","Yellow or green flag (≥50%)":"Bandiera gialla o verde (≥50%)","Green flag only (verified)":"Solo bandiera verde (verificate)",
 "Search victim, group, CVE, product…":"Cerca vittima, gruppo, CVE, prodotto…","Reliability":"Attendibilità",
 "Date · reliability":"Data · attendibilità","Victim":"Vittima","Group":"Gruppo","Country":"Paese","Sector":"Settore","Source":"Fonte","Severity":"Gravità","Published":"Pubblicata","Description":"Descrizione",
 "Added":"Aggiunta","Product":"Prodotto","Due":"Scadenza","Seen":"Visto","Type":"Tipo","Status":"Stato","Accounts":"Account","Breach date":"Data del breach","Data exposed / source":"Dati esposti / fonte","Date":"Data",
@@ -177,6 +178,7 @@ const IT={
 "⚑ My watchlist":"⚑ La mia watchlist","edit":"modifica","Save":"Salva","Use default list":"Usa la lista predefinita","No matches in the current data.":"Nessuna corrispondenza nei dati attuali.",
 "One term per line: vendors, products, your company or suppliers. Saved only in this browser (nothing is sent anywhere). Email alerts use the shared list in the repository.":"Un termine per riga: vendor, prodotti, la tua azienda o i fornitori. Viene salvata solo in questo browser (non viene inviato nulla). Gli alert email usano la lista condivisa nel repository.",
 "No profiles.":"Nessun profilo.","Other active groups":"Altri gruppi attivi","No profile yet in ATT&CK, Malpedia or RansomLook.":"Ancora nessun profilo in ATT&CK, Malpedia o RansomLook.","Sigma rules":"Regole Sigma",
+"Verified":"Verificata","Partially verified":"Parzialmente verificata","Low reliability":"Poco attendibile","Confirmed by":"Confermata da",
 "Vulnerabilities in AI software":"Vulnerabilità nel software AI","MITRE ATLAS: real AI attack case studies":"MITRE ATLAS: casi reali di attacchi AI","AI misuse reports from AI providers":"Report sugli abusi dai fornitori di AI","GreyNoise: attacks on AI infrastructure":"GreyNoise: attacchi alle infrastrutture AI","AI Incident Database: cyber incidents":"AI Incident Database: incidenti cyber","Nothing in the current window.":"Niente nel periodo corrente.",
 "CVEs, KEV entries, advisories and exploits that name AI frameworks, model servers, agents or MCP servers (LangChain, Ollama, vLLM, Open WebUI, ComfyUI, n8n, MCP…). Filtered from NVD, CISA/VulnCheck KEV, GitHub Advisories, OSV, CIRCL and Exploit-DB.":"CVE, voci KEV, avvisi ed exploit che citano framework AI, server di modelli, agenti o server MCP (LangChain, Ollama, vLLM, Open WebUI, ComfyUI, n8n, MCP…). Filtrati da NVD, CISA/VulnCheck KEV, GitHub Advisories, OSV, CIRCL ed Exploit-DB.",
 "Anthropic Threat Intelligence, OpenAI “Disrupting malicious uses” and Google Threat Intelligence (GTIG) reports on attackers using their models.":"Report di Anthropic Threat Intelligence, OpenAI “Disrupting malicious uses” e Google Threat Intelligence (GTIG) sugli attaccanti che usano i loro modelli.",
@@ -221,7 +223,7 @@ const RX=[
 [/^Updated /,"Aggiornato "],[/ · last visit /," · ultima visita "],[/^Error loading data: /,"Errore nel caricamento dei dati: "],
 [/^No watched domains yet\. Add your domains to$/,"Nessun dominio monitorato. Aggiungi i tuoi domini a"],
 [/^ in the repository \(one per line\) to monitor new certificates from crt\.sh\.$/," nel repository (uno per riga) per monitorare i nuovi certificati da crt.sh."],
-[/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
+[/^Reliability (\d+)%: /,"Attendibilità $1%: "],[/^Reliability (\d+)% \(fuzzy logic\): /,"Attendibilità $1% (logica fuzzy): "],[/^⚑ Verified · CERT (\d+)%$/,"⚑ Verificata · CERT $1%"],[/^⚑ Verified · news (\d+)%$/,"⚑ Verificata · notizie $1%"],[/^⚑ Verified (\d+)%$/,"⚑ Verificata $1%"],[/^⚑ Partially verified (\d+)%$/,"⚑ Parzialmente verificata $1%"],[/^⚑ Low reliability (\d+)%$/,"⚑ Poco attendibile $1%"],[/(\d+) independent trackers/g,"$1 tracker indipendenti"],[/only 1 tracker/g,"un solo tracker"],[/details in the claim \(domain, data, facts\)/g,"dettagli nella rivendicazione (dominio, dati, fatti)"],[/established group/g,"gruppo noto"],[/little-known group/g,"gruppo poco noto"],[/possible re-post of an old claim/g,"possibile ripubblicazione di una vecchia rivendicazione"],[/victim not named/g,"vittima non nominata"],[/unconfirmed for over a week/g,"non confermata da oltre una settimana"],[/→ verified/g,"→ verificata"],[/→ strong/g,"→ forte"],[/→ partial/g,"→ parziale"],[/→ weak/g,"→ debole"],[/→ low/g,"→ bassa"],[/→ bad/g,"→ pessima"],[/confirmed by a CERT\/agency advisory/,"confermata da un bollettino CERT/agenzia"],[/confirmed by news reports/,"confermata da notizie"],[/press coverage/,"copertura stampa"],[/data published \(/,"dati pubblicati ("],[/victim domain identified/,"dominio della vittima identificato"],
 [/detailed claim/,"rivendicazione dettagliata"],[/infostealer exposure/,"esposizione a infostealer"],[/established group/,"gruppo noto"],[/victim not named/,"vittima non nominata"],[/^Show /,"Mostra "],[/^(\d+) victims in 30 days · (\d+) this week $/,"$1 vittime in 30 giorni · $2 questa settimana "],[/^ vs previous week · Top countries: /," rispetto alla settimana precedente · Paesi principali: "],[/ · Top sectors: /," · Settori principali: "],[/ · Active since /," · Attivo dal "],[/^ vs previous week$/," rispetto alla settimana precedente"],
 [/^Ransomware victims this week: $/,"Vittime ransomware questa settimana: "],[/^ vs (\d+) the week before\. Baseline: (.*)\.$/," rispetto a $1 la settimana prima. Base: $2."],[/^📈 $/,"📈 "],[/^Spikes this week:$/,"Picchi questa settimana:"],
 [/^Third-party risk:$/,"Rischio terze parti:"],[/^ (\d+) ransomware victims? match(es)? your watchlist: $/," $1 vittime ransomware corrispondono alla tua watchlist: "],[/^Already listed on (.*)$/,"Già pubblicata il $1"],[/^Last (\d+)h ✕$/,"Ultime $1h ✕"],[/^Last (\d+) hours$/,"Ultime $1 ore"],[/^(\d+) victims · (\d+) countries$/,"$1 vittime · $2 paesi"],[/^Not on map: /,"Fuori mappa: "],[/^Seen with: /,"Visto con: "]
@@ -293,7 +295,7 @@ function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
   <h2>${esc(v.victim)}</h2><div class="muted small">${[v.domain,v.country,v.sector,[v.city,v.region].filter(Boolean).join(", ")].filter(Boolean).map(esc).join(" · ")}</div>
   <div style="margin-top:8px">${conf(v).replace(/<\/?div[^>]*>/g,"")} ${facts(v).replace(/^<div[^>]*>|<\/div>$/g,"")}</div>
   ${v.description?`<p class="small raw">${esc(v.description)}</p>`:""}
-  <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span>${v.repost?`<span>Re-post?</span><span>Already listed on ${fmt(v.repost.date)}${v.repost.group?" by "+esc(v.repost.group):""}</span>`:""}</div>
+  <h4>Claim</h4><div class="kv"><span>Discovered</span><span>${fmt(v.date)}</span>${v.attack_date?`<span>Attack date</span><span>${fmt(v.attack_date)}</span>`:""}<span>Group</span><span><a href="#" data-g="${esc(g)}">${esc(g)}</a></span><span>Seen by</span><span class="src">${srcLinks(v)}</span><span>Reliability</span><span>${esc((v.confidence_why||[]).join(", "))}</span>${(v.confirmations||[]).length?`<span>Confirmed by</span><span>${v.confirmations.map(c=>`${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.source)}</a>`:esc(c.source)}${c.kind==="cert"?' <span class="tag OK">CERT</span>':""}`).join("<br>")}</span>`:""}${v.repost?`<span>Re-post?</span><span>Already listed on ${fmt(v.repost.date)}${v.repost.group?" by "+esc(v.repost.group):""}</span>`:""}</div>
   ${(v.cves||[]).length?`<h4>CVEs mentioned in the claim</h4>${v.cves.map(c=>`<a class="tag ND" href="https://nvd.nist.gov/vuln/detail/${esc(c)}" target="_blank" rel="noopener">${esc(c)}</a>`).join(" ")}`:""}
   <h4>The group: ${esc(P?.name||M?.name||g)}</h4>${gstat(g)}
   <p class="small${RL?.meta||P?.description||M?.description?" raw":""}">${esc(RL?.meta||P?.description||M?.description||"No profile available yet.")}</p>
@@ -309,8 +311,10 @@ function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
   $("#drawer").classList.add("on");$("#dbg").classList.add("on");$("#drawer").scrollTop=0;$("#dx").onclick=closeCtx;
 }
 function closeCtx(){$("#drawer").classList.remove("on");$("#dbg").classList.remove("on")}
-function conf(v){if(v.confidence==null)return"";const c=v.confidence,k=c>=75?"LOW":c>=50?"MEDIUM":"HIGH";
-  return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}%: ${esc((v.confidence_why||[]).join(", "))}">${c}% ${c>=75?"high":c>=50?"medium":"low"}</span></div>`}
+function flagOf(c){return c>=75?["OK","Verified"]:c>=50?["MEDIUM","Partially verified"]:["CRITICAL","Low reliability"]}
+function conf(v){if(v.confidence==null)return"";const c=v.confidence,[k,t]=flagOf(c);
+  const src=v.verified?(v.verified==="cert"?" · CERT":" · news"):"";
+  return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}% (fuzzy logic): ${esc((v.confidence_why||[]).join("; "))}">⚑ ${t}${src} ${c}%</span></div>`}
 function facts(v){const f=v.facts||{},i=v.infostealer||{},c=[];
   if(f.revenue)c.push(["Revenue "+f.revenue]);if(f.employees)c.push([f.employees+" employees"]);
   if(v.data_size||f.data)c.push(["Data "+(v.data_size||f.data)]);if(v.ransom)c.push(["Ransom "+v.ransom,"HIGH"]);

@@ -80,6 +80,7 @@ Every update also publishes, next to the dashboard:
 |---|---|---|
 | `ABUSECH_AUTH_KEY` | ThreatFox, URLhaus, MalwareBazaar | https://auth.abuse.ch/ |
 | `VULNCHECK_API_TOKEN` | VulnCheck KEV | https://vulncheck.com/ (community account) |
+| `ECRIME_API_KEY` | eCrime.ch leak-site events (extra victim source, merged with the others) | free on request at https://ecrime.ch |
 | `OTX_API_KEY` | AlienVault OTX (pulses from sources you follow) | https://otx.alienvault.com/ |
 | `PHISHTANK_APP_KEY` | PhishTank | https://phishtank.org/ |
 | `SHODAN_API_KEY` | Exposure counts per CVE in "Patch first" (aggregate totals only; the `vuln:` filter needs a paid or academic Shodan plan) | https://account.shodan.io/ |
