@@ -1545,6 +1545,160 @@ def write_exports(data, outdir):
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
 
+# ---------- AI attack sources: MITRE ATLAS, AI-stack vulns, misuse reports, AIID, GreyNoise ----------
+ATLAS_BASE = "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/"
+
+def _md_plain(s):
+    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s or "")
+    return re.sub(r"\[\[[^\]]+\]\]", "", s).strip()
+
+@source("MITRE ATLAS")
+def atlas():
+    import posixpath
+    import yaml  # installed by the workflow (pip install pyyaml)
+    path = "ATLAS-latest.yaml"
+    for _ in range(5):  # the "latest" files are git symlinks; raw.githubusercontent serves their target path
+        raw = get(ATLAS_BASE + path, timeout=120)
+        if len(raw) < 300 and raw.strip().endswith(b".yaml"):
+            path = posixpath.normpath(posixpath.join(posixpath.dirname(path), raw.decode().strip()))
+            continue
+        break
+    d = yaml.safe_load(raw)
+    techs = {k: v["name"] for k, v in d["techniques"].items()}
+    ents = {k: v["name"] for k, v in (d.get("entities") or {}).items()}
+    rel = d.get("relationships") or {}
+    cases = []
+    for k, v in d["case-studies"].items():
+        steps = [e for e in (rel.get(k) or {}).get("employs", []) if e.get("target") in techs]
+        tids = list(dict.fromkeys(e["target"] for e in steps))
+        ref = next((r.get("url") for r in (v.get("references") or []) if r.get("url")), None)
+        actor = v.get("actor") or next((ents[e] for e in re.findall(r"/entities/(AML\.E\d+)", v.get("description", "")) if e in ents), "")
+        cases.append({"id": k, "name": v["name"], "type": v.get("type", ""), "actor": actor, "target": v.get("target", ""),
+                      "reporter": v.get("reporter", ""), "date": str(v.get("start-date") or v.get("created-date") or ""),
+                      "added": str(v.get("created-date") or ""), "url": f"https://atlas.mitre.org/studies/{k}", "ref": ref,
+                      "desc": _md_plain(v.get("description"))[:700],
+                      "techniques": [[t, techs[t]] for t in tids]})
+    cases.sort(key=lambda c: (c["added"], c["date"]), reverse=True)
+    coll = d.get("collection") or {}
+    print(f"[ok] ATLAS {coll.get('version')}: {len(techs)} techniques, {len(cases)} case studies", file=sys.stderr)
+    return {"version": coll.get("version"), "modified": str(coll.get("modified-date") or ""), "techniques": len(techs),
+            "tactics": len(d.get("tactics") or {}), "software": [v["name"] for v in (d.get("software") or {}).values()],
+            "cases": cases, "names": techs}
+
+# Keyword -> ATLAS technique (shown as a keyword match, never as a confirmed mapping)
+ATLAS_KW = [
+    (r"prompt[- ]injection", "AML.T0051"), (r"jailbr(e|o)ak", "AML.T0054"),
+    (r"deepfake[- ]?(assisted )?phish|vishing|voice[- ]?clon", "AML.T0052.001"),
+    (r"deepfake|face[- ]?swap|synthetic (video|voice|identity)", "AML.T0088"),
+    (r"(AI|LLM|GPT)[- ](generated|written|powered|crafted) phish|phishing .*(AI|LLM)", "AML.T0052.000"),
+    (r"RAG poison", "AML.T0070"), (r"(data|training|model) poison", "AML.T0020"),
+    (r"(MCP|tool) poison|malicious MCP|rug[- ]pull", "AML.T0110"),
+    (r"malicious (AI )?models?|pickle|poisoned model|hugging ?face", "AML.T0148"),
+    (r"distillation|model (extraction|theft|stealing)", "AML.T0024"),
+    (r"(AI|LLM)[- ](generated|written|powered|assisted) malware|malware .*(LLM|AI-generated)|PromptLock|LAMEHUG", "AML.T0017.003"),
+    (r"autonomous|agentic attack|AI[- ]orchestrated|orchestrat", "AML.T0124"),
+    (r"AI agent|agentic", "AML.T0108"),
+    (r"LLMjacking|stolen (API|LLM) keys|exposed (API )?keys", "AML.T0055"),
+]
+ATLAS_KW = [(re.compile(p, re.I), t) for p, t in ATLAS_KW]
+
+def atlas_tag(items, names):
+    for i in items:
+        t = (i.get("title") or "") + " " + (i.get("description") or "")
+        hit = list(dict.fromkeys(tid for rx, tid in ATLAS_KW if tid in names and rx.search(t)))
+        if hit:
+            i["atlas"] = [[x, names[x]] for x in hit[:3]]
+
+AI_STACK = re.compile(r"(?<![\w.-])(langchain|langflow|langgraph|langsmith|llama[_ -]?index|ollama|vllm|sglang|llama\.cpp|"
+                      r"open[- ]?webui|comfyui|n8n|flowise|dify|anythingllm|localai|lobe-?chat|librechat|text-generation-webui|"
+                      r"gradio|mlflow|chromadb|qdrant|milvus|weaviate|torchserve|triton inference|kserve|bentoml|litellm|autogen|auto-?gpt|crewai|semantic[- ]kernel|"
+                      r"hugging ?face|transformers|safetensors|pytorch|tensorflow|keras|onnx|nvidia nim|"
+                      r"model context protocol|mcp[- ]server|mcp|copilot|claude code|codex cli|gemini cli|openclaw|cursor ide|"
+                      r"chatgpt|openai|anthropic|llm|ai agent)(?![\w-])", re.I)
+
+def ai_stack_vulns(data):
+    out = []
+    for kind in ("kev", "cves", "advisories", "exploits"):
+        for i in data.get(kind, []):
+            t = " ".join(str(i.get(f) or "") for f in ("title", "vendor", "product", "description"))
+            m = AI_STACK.search(t)
+            if not m:
+                continue
+            out.append({"id": i.get("id") or i.get("cve") or "", "title": i.get("title") if kind not in ("cves",) else (i.get("description") or "")[:220],
+                        "url": i.get("url"), "date": i.get("date"), "source": i.get("source") or {"kev": "KEV", "cves": "NVD"}.get(kind, kind),
+                        "kind": kind, "product": m.group(1), "score": i.get("score"), "epss": i.get("epss"),
+                        "kev": kind == "kev", "poc": bool(i.get("poc"))})
+    seen, res = set(), []
+    for o in sorted(out, key=lambda x: x.get("date") or "", reverse=True):
+        k = o["id"] or _ukey(o["url"]) or _tkey(o["title"])
+        if k in seen:
+            continue
+        seen.add(k); res.append(o)
+    print(f"[ok] AI-stack vulnerabilities: {len(res)}", file=sys.stderr)
+    return res[:200]
+
+@source("Anthropic Threat Intelligence")
+def anthropic_reports():
+    t = get("https://www.anthropic.com/threat-intelligence").decode("utf-8", "replace").replace('\\"', '"')
+    out, seen = [], set()
+    def obj(pos):  # the JSON object that holds this title (field order differs between page blocks)
+        depth, i = 0, pos
+        while i > 0 and pos - i < 6000:
+            i -= 1
+            if t[i] == "}": depth += 1
+            elif t[i] == "{":
+                if depth == 0: break
+                depth -= 1
+        depth, j = 0, pos
+        while j < len(t) and j - pos < 6000:
+            if t[j] == "{": depth += 1
+            elif t[j] == "}":
+                if depth == 0: break
+                depth -= 1
+            j += 1
+        return t[i:j + 1]
+    def near(pat, pos):
+        m2 = re.search(pat, obj(pos))
+        return m2.group(1) if m2 else None
+    for m in re.finditer(r'"title":"([^"]{10,160})"', t):
+        title = m.group(1).strip().replace("\\u0026", "&")
+        if title in seen or not re.search(r"misuse|malicious|threat|espionage|distillation|ATT&CK|cyber|fraud|abuse|influence", title, re.I):
+            continue
+        date = near(r'"(?:publishedOn|date)":"(\d{4}-\d\d-\d\d)', m.start())
+        if not date:
+            continue
+        seen.add(title)
+        href = near(r'"slug":\{"current":"([^"]+)"', m.start())
+        href = "/news/" + href if href else near(r'"href":"(/[^"]+)"', m.start())
+        out.append({"title": title, "date": iso(date), "source": "Anthropic",
+                    "url": "https://www.anthropic.com" + (href or "/threat-intelligence")})
+    return out
+
+MISUSE_RE = re.compile(r"malicious use|misuse|disrupt|threat|influence operation|abuse|scam|adversar|espionage|cyber", re.I)
+AIID_RE = re.compile(r"scam|fraud|deepfake|phish|malware|hack|ransom|extort|impersonat|voice[- ]?clon|cyber|breach|stolen|"
+                     r"jailbreak|prompt injection|exploit|crypto|sextortion|identity theft|espionage|disinformation|botnet", re.I)
+
+def ai_sources(data, atl):
+    names = (atl or {}).get("names", {})
+    misuse = recent(anthropic_reports(), 400)
+    misuse += [dict(i, source="OpenAI") for i in recent(news({"OpenAI": "https://openai.com/news/rss.xml"}), 400) if MISUSE_RE.search(i["title"])]
+    misuse += [i for i in data.get("intel", []) if "Google" in (i.get("source") or "") and AI_TITLE.search(i.get("title") or "")]
+    misuse.sort(key=lambda x: x.get("date") or "", reverse=True)
+    aiid = [dict(i, source="AI Incident Database") for i in recent(news({"AI Incident Database": "https://incidentdatabase.ai/rss.xml"}), 120)
+            if AIID_RE.search(i["title"] + " " + (i.get("description") or ""))]
+    gn = [i for i in data.get("intel", []) + data.get("news", [])
+          if "GreyNoise" in " ".join([i.get("source") or ""] + i.get("also", []))
+          and (AI_TITLE.search(i.get("title") or "") or AI_STACK.search(i.get("title") or ""))]
+    vulns = ai_stack_vulns(data)
+    for lst in (misuse, aiid, gn, data.get("ai", [])):
+        atlas_tag(lst, names)
+    print(f"[ok] AI sources: misuse {len(misuse)}, AIID {len(aiid)}, GreyNoise AI {len(gn)}, vulns {len(vulns)}", file=sys.stderr)
+    a = dict(atl or {}); a.pop("names", None)
+    if a.get("cases"):
+        a["cases"] = a["cases"][:40]
+    return {"atlas": a, "vulns": vulns, "misuse": misuse[:60], "aiid": aiid[:80], "greynoise": gn[:40]}
+
+
 def main(outpath):
     import os
     hist = load_history(HISTORY)
@@ -1628,6 +1782,7 @@ def main(outpath):
         v["confidence"], v["confidence_why"] = confidence(v, profiled)
     data["watch_terms"] = load_watchlist()
     dedupe_lists(data)
+    data["ai_sources"] = ai_sources(data, atlas())
     data["watch"] = watch_matches(data["watch_terms"], data)
     global WATCH_RE
     WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
