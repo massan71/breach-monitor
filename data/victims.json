@@ -330,8 +330,8 @@
 {
 "victim": "Nhôm An Lập Phát",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "Vietnam",
+"sector": "Manufacturing",
 "date": "2026-12-08T18:20:05.017662Z",
 "domain": "",
 "description": "",
@@ -339,6 +339,28 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Nhôm An Lập Phát",
+"group": "aoqin",
+"country": "Vietnam",
+"sector": "Manufacturing",
+"date": "2026-12-08T17:20:32.240897Z",
+"domain": "",
+"description": "Nhôm An Lập Phát is a leading Vietnamese brand specializing in multi-functional aluminum solutions for residential and commercial applications. The company offers a range of aluminum profiles, including popular systems like DT55, 700, and 1000, known for their modern designs and versatility. Their products are widely used in high-end projects such as luxury apartments, hotels, and hospitals across",
+"attack_date": "2026-12-08T17:20:16.685037Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmjDtG0gQW4gTOG6rXAgUGjDoXRAQW9xaW4="
 }
 ],
 "facts": {}
