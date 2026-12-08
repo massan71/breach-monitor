@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<title>Knowledge graph · Red Pill</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<link rel="stylesheet" href="rp-graph.css">
+<style>
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.ctl input[type=search]{flex:1;min-width:220px}
+.stage{display:grid;grid-template-columns:1fr 340px;gap:14px;height:calc(100vh - 190px);min-height:480px}
+.canvas-wrap{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:4px}
+.zoom .btn{width:32px;text-align:center;padding:4px 0}
+.tip{position:absolute;pointer-events:none;background:var(--text);color:var(--bg);font-size:12px;padding:4px 8px;border-radius:6px;white-space:nowrap;display:none;z-index:2}
+.side{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;overflow:auto}
+.side h2{margin:4px 0 2px;font-size:18px}.side h4{margin:16px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.kv{display:grid;grid-template-columns:120px 1fr;gap:3px 10px;font-size:13px}.kv span:nth-child(odd){color:var(--muted)}
+.legend{margin-top:8px}
+#sugg{position:absolute;z-index:5;background:var(--panel);border:1px solid var(--line);border-radius:8px;max-height:280px;overflow:auto;min-width:280px;display:none}
+#sugg a{display:block;padding:6px 10px;color:var(--text)}#sugg a:hover,#sugg a.on{background:var(--accent-soft);text-decoration:none}
+@media (max-width:900px){.stage{grid-template-columns:1fr;height:auto}.canvas-wrap{height:65vh}.side{max-height:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="dot"></span><h1><a href="./">Red Pill</a></h1><span class="muted" data-t>Knowledge graph</span></div>
+  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="heatmap.html" data-t>Heatmap</a> · <a href="about.html" data-t>About &amp; sources</a> · <a href="api/graph.stix.json" data-t>Download STIX 2.1 bundle</a></span>
+</header>
+<div class="ctl">
+  <span style="position:relative;flex:1;display:flex;min-width:220px"><input type="search" id="q" autocomplete="off" placeholder="Search a group, CVE, malware, sector or country…" style="flex:1"><div id="sugg"></div></span>
+  <select id="top" aria-label="Top groups"><option value="15">Top 15 groups</option><option value="30" selected>Top 30 groups</option><option value="60">Top 60 groups</option><option value="0">All groups</option></select>
+  <label class="small muted"><span data-t>Min. victims per link</span> <select id="minw"><option>1</option><option selected>2</option><option>3</option><option>5</option><option>10</option></select></label>
+  <span id="types"></span>
+  <button class="btn" id="reset" data-t>Reset view</button>
+</div>
+<div class="stage">
+  <div class="canvas-wrap"><canvas id="cv" aria-label="Knowledge graph"></canvas>
+    <div class="zoom"><button class="btn" id="zin" aria-label="Zoom in">+</button><button class="btn" id="zout" aria-label="Zoom out">−</button><button class="btn" id="zfit" aria-label="Fit">⤢</button></div>
+    <div class="tip" id="tip"></div></div>
+  <aside class="side" id="side"><p class="muted" data-t>Loading…</p></aside>
+</div>
+<div class="legend" id="legend"></div>
+<footer><span data-t>Each link shows the sources that support it. Targets links count victims in the last 30 days.</span> <span data-t>Group → uses → malware → exploits → CVE; group → targets → sector / country. Relationship types follow STIX 2.1.</span></footer>
+</div>
+<script src="rp-graph.js"></script>
+<script>
+const {t,$,esc,fmt,TYPES,REV,entityUrl,srcLinks}=RP;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));document.querySelectorAll("#top option").forEach(o=>o.textContent=o.value==="0"?t("All groups"):`${t("Top groups")}: ${o.value}`);$("#q").placeholder=t($("#q").placeholder);
+let M, view=null;
+const show=new Set(["intrusion-set","malware","tool","vulnerability","identity","location"]);
+const groupsToggle=[["intrusion-set","Groups"],["malware","Malware & tools"],["vulnerability","CVEs"],["identity","Sectors"],["location","Countries"]];
+$("#types").innerHTML=groupsToggle.map(([k,l])=>`<button class="btn on" data-ty="${k}"><span style="color:${TYPES[k].color}">${TYPES[k].icon}</span> ${esc(t(l))}</button>`).join(" ");
+$("#legend").innerHTML=Object.entries(TYPES).filter(([k])=>k!=="tool").map(([k,v])=>`<span><i style="background:${v.color}"></i>${esc(t(v.label))}</span>`).join("")+
+  `<span><i style="background:#a970ff;height:2px"></i>${t("uses")}</span><span><i style="background:repeating-linear-gradient(90deg,#f2933c 0 4px,transparent 4px 6px);height:2px"></i>${t("exploits")}</span><span><i style="background:var(--muted);height:2px"></i>${t("targets")}</span>`;
+const tip=$("#tip");
+const GR=RP.Graph($("#cv"),{
+  onSelect:n=>{panel(n);history.replaceState(null,"",n?"#"+encodeURIComponent(n.id):location.pathname+location.search)},
+  onOpen:n=>location.href=entityUrl(n.id),
+  onHover:(n,x,y)=>{if(!n){tip.style.display="none";return}tip.textContent=`${TYPES[n.type].icon} ${n.name}${n.victims?` · ${n.victims} ${t("victims")}`:""}`;tip.style.display="block";tip.style.left=(x+12)+"px";tip.style.top=(y+12)+"px"}
+});
+function build(){
+  const minw=+$("#minw").value, top=+$("#top").value;
+  let groups=M.G.nodes.filter(n=>n.type==="intrusion-set").sort((a,b)=>(b.victims||0)-(a.victims||0));
+  if(top)groups=groups.slice(0,top);
+  const keep=new Set(groups.map(g=>g.id));
+  if(view){const h=RP.hood(M,view,2,1);h.nodes.forEach(n=>keep.add(n.id))}
+  const edges=M.G.edges.filter(e=>{
+    if(!keep.has(e.source)&&!(M.byId.get(e.source).type!=="intrusion-set"&&keep.has(e.source)))return false;
+    return e.type!=="targets"||e.weight>=minw||e.source===view||e.target===view});
+  // pull in software and CVEs used by kept groups, malware's CVEs, and targets above the threshold
+  const ids=new Set(keep);
+  for(const e of edges)if(keep.has(e.source))ids.add(e.target);
+  for(const e of M.G.edges)if(ids.has(e.source)&&M.byId.get(e.source).type!=="intrusion-set"&&e.type==="exploits")ids.add(e.target);
+  const ns=M.G.nodes.filter(n=>ids.has(n.id)&&show.has(n.type==="tool"?"malware":n.type));
+  const nset=new Set(ns.map(n=>n.id));
+  const es=M.G.edges.filter(e=>nset.has(e.source)&&nset.has(e.target)&&(e.type!=="targets"||e.weight>=minw||e.source===view||e.target===view));
+  // drop orphans except the focused node
+  const used=new Set();es.forEach(e=>{used.add(e.source);used.add(e.target)});
+  GR.set(ns.filter(n=>used.has(n.id)||n.id===view),es);
+}
+function rels(n){
+  const out={};
+  for(const {e,other,dir} of M.adj.get(n.id)||[]){const k=dir==="out"?e.type:REV[e.type];(out[k]=out[k]||[]).push({e,o:M.byId.get(other)})}
+  for(const k in out)out[k].sort((a,b)=>b.e.weight-a.e.weight||a.o.name.localeCompare(b.o.name));
+  return out;
+}
+function chip(o,w){return `<a class="ent" href="#${encodeURIComponent(o.id)}" data-sel="${esc(o.id)}"><i style="color:${TYPES[o.type].color}">${TYPES[o.type].icon}</i>${esc(o.name)}${w?` <b>${w}</b>`:""}</a>`}
+function panel(n){
+  if(!n){$("#side").innerHTML=`<p class="muted small">${esc(t("Click a node to see its relationships. Double-click to open its page. Drag to move, scroll or use + / − to zoom."))}</p>${overview()}`;return}
+  const R=rels(n), ty=TYPES[n.type];
+  const facts=[];
+  if(n.victims!=null)facts.push([t("Victims (30d)"),n.victims]);
+  if(n.d7!=null)facts.push([t("This week"),`${n.d7} (${t("Previous week").toLowerCase()} ${n.prev7??0})`]);
+  if(n.last)facts.push([t("Last seen"),fmt(n.last)]);
+  if(n.aliases?.length)facts.push([t("Also known as"),esc(n.aliases.join(", "))]);
+  if(n.type==="vulnerability"){if(n.product)facts.push([t("Product"),esc(n.product)]);
+    facts.push(["",[n.kev?'<span class="tag CRITICAL">KEV</span>':"",n.kev_ransomware?'<span class="tag HIGH">ransomware use</span>':"",n.poc?'<span class="tag HIGH">PoC</span>':"",n.epss!=null?`<span class="tag ND">EPSS ${(n.epss*100).toFixed(1)}%</span>`:""].join(" ")])}
+  if(n.iocs)facts.push([t("IoCs"),n.iocs]);
+  $("#side").innerHTML=`<span class="tag ND" style="color:${ty.color}">${ty.icon} ${esc(t(ty.label))}</span><h2>${esc(n.name)}</h2>
+   <div class="kv" style="margin-top:6px">${facts.map(([k,v])=>`<span>${esc(k)}</span><span>${v}</span>`).join("")}</div>
+   <p style="margin:12px 0"><a class="btn" href="${entityUrl(n.id)}">${esc(t("Open entity page →"))}</a></p>
+   ${Object.entries(R).map(([k,L])=>`<h4>${esc(t(k))} · ${L.length}</h4><div>${L.slice(0,40).map(({e,o})=>chip(o,e.type==="targets"?e.weight:"")).join("")}${L.length>40?` <span class="muted small">+${L.length-40} ${t("more")}</span>`:""}</div>
+     ${k!=="targets"&&k!=="targeted by"?`<div class="muted small">${L.slice(0,8).map(({e,o})=>`${esc(o.name)}: ${srcLinks(e.sources)}`).join("<br>")}</div>`:""}`).join("")}`;
+}
+function overview(){
+  const c=t=>M.G.nodes.filter(n=>n.type===t).length;
+  const top=M.G.nodes.filter(n=>n.type==="intrusion-set").sort((a,b)=>(b.victims||0)-(a.victims||0)).slice(0,12);
+  const cves=M.G.nodes.filter(n=>n.type==="vulnerability").sort((a,b)=>(b.kev?1:0)-(a.kev?1:0)||(b.epss||0)-(a.epss||0)).slice(0,12);
+  return `<h4>${t("Overview")}</h4><div class="kv"><span>${t("Groups")}</span><span>${c("intrusion-set")}</span><span>${t("Malware & tools")}</span><span>${c("malware")+c("tool")}</span><span>${t("CVEs")}</span><span>${c("vulnerability")}</span><span>${t("Sectors")}</span><span>${c("identity")}</span><span>${t("Countries")}</span><span>${c("location")}</span></div>
+   <h4>${t("Groups")}</h4>${top.map(o=>chip(o,o.victims)).join("")}<h4>${t("CVEs")}</h4>${cves.map(o=>chip(o)).join("")||'<span class="muted small">–</span>'}`;
+}
+function focus(id){view=id;build();GR.select(id)}
+document.addEventListener("click",e=>{const a=e.target.closest("[data-sel]");if(a){e.preventDefault();focus(a.dataset.sel)}
+  const b=e.target.closest("[data-ty]");if(b){b.classList.toggle("on");const k=b.dataset.ty;show.has(k)?show.delete(k):show.add(k);build()}});
+$("#top").onchange=build;$("#minw").onchange=build;
+$("#reset").onclick=()=>{view=null;$("#q").value="";build();GR.select(null);history.replaceState(null,"",location.pathname)};
+$("#zin").onclick=()=>GR.zoom(1.3);$("#zout").onclick=()=>GR.zoom(1/1.3);$("#zfit").onclick=()=>GR.fit();
+// search with suggestions
+const sugg=$("#sugg");let sIdx=0,sList=[];
+$("#q").addEventListener("input",()=>{const q=$("#q").value.trim().toLowerCase();
+  sList=q?M.G.nodes.filter(n=>(n.name+" "+(n.key||"")+" "+(n.aliases||[]).join(" ")+" "+(n.product||"")).toLowerCase().includes(q)).sort((a,b)=>(b.victims||0)-(a.victims||0)).slice(0,12):[];
+  sIdx=0;sugg.innerHTML=sList.map((n,i)=>`<a href="#" data-sel="${esc(n.id)}" class="${i?"":"on"}"><span style="color:${TYPES[n.type].color}">${TYPES[n.type].icon}</span> ${esc(n.name)} <span class="muted small">${esc(t(TYPES[n.type].label))}${n.victims?` · ${n.victims}`:""}</span></a>`).join("");
+  sugg.style.display=sList.length?"block":"none"});
+$("#q").addEventListener("keydown",e=>{if(e.key==="Enter"&&sList[sIdx]){focus(sList[sIdx].id);sugg.style.display="none"}
+  if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sIdx=(sIdx+(e.key==="ArrowDown"?1:-1)+sList.length)%sList.length;[...sugg.children].forEach((a,i)=>a.classList.toggle("on",i===sIdx))}
+  if(e.key==="Escape")sugg.style.display="none"});
+document.addEventListener("click",e=>{if(!e.target.closest("#sugg")&&e.target!==$("#q"))sugg.style.display="none"});
+RP.load(false).then(m=>{M=m;$("#gen").textContent=t("Updated ")+fmt(M.G.generated);
+  const h=decodeURIComponent(location.hash.slice(1)),p=new URLSearchParams(location.search),id=M.byId.has(h)?h:RP.resolve(M,p);
+  if(id&&M.byId.has(id))focus(id);else{build();panel(null)}
+}).catch(e=>$("#side").innerHTML=`<p class="muted">${esc(t("Error loading data: "))}${esc(e.message)}</p>`);
+</script>
+</body>
+</html>
