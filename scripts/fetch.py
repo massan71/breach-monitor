@@ -1164,9 +1164,120 @@ def write_exports(data, outdir):
                   ensure_ascii=False, separators=(",", ":"))
     json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
                "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
-                           "attack_matrix": base + "attack.json", "attack_navigator_layer": base + "api/attack/active-groups.json"},
+                           "attack_matrix": base + "attack.json", "misp_feed": base + "misp/manifest.json", "attack_navigator_layer": base + "api/attack/active-groups.json"},
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
+
+# ---------- MISP feed ----------
+# A MISP instance can add Red Pill as a feed (Sync Actions > Feeds > Add feed, input "Network",
+# source format "MISP Feed", URL .../misp/): manifest.json, one JSON file per event, hashes.csv.
+# One event per day for IoCs, ransomware claims and KEV additions; TLP and Admiralty tags from the
+# confidence assessment (MISP taxonomies "tlp" and "admiralty-scale").
+def _misp_ioc(i):
+    t, v = (i.get("type") or "").lower(), (i.get("ioc") or "").strip()
+    if not v:
+        return None
+    if t.startswith("ip:port") or re.fullmatch(r"\d+\.\d+\.\d+\.\d+:\d+", v):
+        ip, port = v.rsplit(":", 1)
+        return ("ip-dst|port", "Network activity", f"{ip}|{port}")
+    if t in ("ip", "ip_address", "cidr") or re.fullmatch(r"\d+\.\d+\.\d+\.\d+(/\d+)?", v):
+        return ("ip-dst", "Network activity", v)
+    if "url" in t or v.startswith("http"):
+        return ("url", "Network activity", v)
+    if "domain" in t:
+        return ("domain", "Network activity", v.lower())
+    if "sha256" in t:
+        return ("sha256", "Payload delivery", v.lower())
+    if "md5" in t:
+        return ("md5", "Payload delivery", v.lower())
+    if "sha1" in t and "cert" in t:
+        return ("x509-fingerprint-sha1", "Network activity", v.lower())
+    if "sha1" in t:
+        return ("sha1", "Payload delivery", v.lower())
+    return None
+
+def write_misp(data, outdir, days=7):
+    import uuid, hashlib
+    from collections import defaultdict
+    NS = uuid.UUID("2b1d1d27-0c1c-4b3a-9a3e-2f5b6f0e7a11")
+    d = os.path.join(outdir, "misp")
+    os.makedirs(d, exist_ok=True)
+    for f in os.listdir(d):  # rebuilt every update
+        if f.endswith(".json") or f == "hashes.csv":
+            os.remove(os.path.join(d, f))
+    org = {"name": "Red Pill", "uuid": str(uuid.uuid5(NS, "red-pill-org"))}
+    gen_ts = str(int(NOW.timestamp()))
+    cutoff = (NOW - dt.timedelta(days=days)).strftime("%Y-%m-%d")
+    def ts(x):
+        try:
+            return str(int(dt.datetime.fromisoformat((x or "").replace("Z", "+00:00")).timestamp()))
+        except ValueError:
+            return gen_ts
+    def tags(it):
+        out = [{"name": "tlp:" + it.get("tlp", "clear")}]
+        a = it.get("admiralty") or ""
+        if len(a) == 2:
+            out.append({"name": f'admiralty-scale:source-reliability="{a[0].lower()}"'})
+            out.append({"name": f'admiralty-scale:information-credibility="{a[1]}"'})
+        if it.get("confidence") is not None:
+            out.append({"name": f'redpill:confidence="{it["confidence"]}"'})
+        return out
+    events = defaultdict(list)  # (kind, day) -> attributes
+    for i in data.get("iocs", []):
+        m = _misp_ioc(i)
+        day = (i.get("date") or data["generated"])[:10]
+        if not m or day < cutoff:
+            continue
+        typ, cat, val = m
+        src = ", ".join([i.get("source") or ""] + list(i.get("also") or []))
+        events[("iocs", day)].append({"type": typ, "category": cat, "value": val, "to_ids": not i.get("tor"),
+            "comment": f'{i.get("malware") or "malicious"} · {src}' + (f' · {i["url"]}' if i.get("url") else ""),
+            "timestamp": ts(i.get("date")), "Tag": tags(i)})
+    for v in data.get("ransomware", []):
+        day = (v.get("date") or "")[:10]
+        if not day or day < cutoff:
+            continue
+        srcs = ", ".join(x["name"] for x in v.get("sources") or [])
+        base = {"timestamp": ts(v.get("date")), "to_ids": False, "Tag": tags(v) + [{"name": f'redpill:ransomware-group="{v.get("group") or ""}"'}]}
+        cm = f'Claimed by {v.get("group")} · {srcs} · reliability {v.get("confidence")}% (as published; masked names are never guessed)'
+        events[("ransomware", day)].append(dict(base, type="target-org", category="Targeting data", value=v.get("victim") or "", comment=cm))
+        if v.get("domain") and "." in v["domain"]:
+            events[("ransomware", day)].append(dict(base, type="domain", category="Targeting data", value=v["domain"].lower(), comment=cm))
+        if v.get("country"):
+            events[("ransomware", day)].append(dict(base, type="target-location", category="Targeting data", value=v["country"], comment=cm))
+    for k in data.get("kev", []):
+        day = (k.get("date") or "")[:10]
+        if not day or day < cutoff:
+            continue
+        events[("kev", day)].append({"type": "vulnerability", "category": "External analysis", "value": k["id"], "to_ids": False,
+            "comment": f'{k.get("vendor")} {k.get("product")}: {k.get("title") or ""}' + (" · known ransomware use" if k.get("ransomware") else ""),
+            "timestamp": ts(k.get("date")), "Tag": tags(k)})
+    INFO = {"iocs": "Red Pill: indicators of compromise", "ransomware": "Red Pill: ransomware leak-site claims", "kev": "Red Pill: known exploited vulnerabilities added"}
+    manifest, hashes = {}, []
+    for (kind, day), attrs in sorted(events.items()):
+        eu = str(uuid.uuid5(NS, f"misp-{kind}-{day}"))
+        seen, A = set(), []
+        for a in attrs:
+            key = (a["type"], a["value"])
+            if not a["value"] or key in seen:
+                continue
+            seen.add(key)
+            a = dict(a, uuid=str(uuid.uuid5(NS, f"{eu}|{a['type']}|{a['value']}")), distribution="5", disable_correlation=False)
+            A.append(a)
+            for part in a["value"].split("|"):
+                hashes.append(f'{hashlib.md5(part.encode()).hexdigest()},{eu}')
+        ev_tags = [{"name": "tlp:clear"}]
+        ev = {"uuid": eu, "info": f"{INFO[kind]} {day}", "date": day, "threat_level_id": "1" if kind == "kev" else "2", "analysis": "2",
+              "distribution": "3", "published": True, "timestamp": max([a["timestamp"] for a in A] or [gen_ts]), "publish_timestamp": gen_ts,
+              "Orgc": org, "Tag": ev_tags, "Attribute": A}
+        with open(os.path.join(d, eu + ".json"), "w", encoding="utf-8") as f:
+            json.dump({"Event": ev}, f, ensure_ascii=False, separators=(",", ":"))
+        manifest[eu] = {k: ev[k] for k in ("info", "date", "threat_level_id", "analysis", "timestamp", "publish_timestamp", "Orgc", "Tag")}
+    with open(os.path.join(d, "manifest.json"), "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False, separators=(",", ":"))
+    with open(os.path.join(d, "hashes.csv"), "w") as f:
+        f.write("\n".join(hashes) + ("\n" if hashes else ""))
+    print(f"[ok] MISP feed: {len(manifest)} events, {len(hashes)} attributes", file=sys.stderr)
 
 # ---------- Knowledge graph (STIX 2.1-style) and entity data ----------
 # Nodes use STIX 2.1 object types: intrusion-set (ransomware group), malware/tool, vulnerability (CVE),
@@ -1588,6 +1699,11 @@ def main(outpath):
         print(f"[error] ATT&CK matrix: {e}", file=sys.stderr)
     data["mitre"].pop("catalog", None)
     write_exports(data, os.path.dirname(outpath) or ".")
+    try:  # MISP feed: an extra, never blocks the update
+        write_misp(data, os.path.dirname(outpath) or ".")
+    except Exception as e:
+        errors.append(f"MISP export: {e}")
+        print(f"[error] MISP export: {e}", file=sys.stderr)
     # knowledge graph over the 30-day history (victims older than the dashboard window get the same checks)
     try:
         older = [v for v in dedup if "confidence" not in v]
