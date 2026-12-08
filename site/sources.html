@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<title>Sources · Red Pill</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<link rel="stylesheet" href="rp-graph.css">
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px}
+.tile span{display:block;font-size:12px;color:var(--muted)}.tile b{display:block;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.st{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0}
+.st.ok{background:var(--low)}.st.error{background:var(--crit)}.st.nokey,.st.disabled{background:var(--muted)}
+.runs{display:inline-flex;gap:1px;vertical-align:middle}.runs i{display:inline-block;width:4px;height:12px;border-radius:1px;background:var(--line)}
+.runs i.o{background:var(--low)}.runs i.e{background:var(--crit)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}.ctl input{flex:1;min-width:200px}
+#out table.mini{table-layout:fixed}#out td{overflow-wrap:anywhere}
+@media (max-width:700px){table.mini{min-width:640px}.hscroll{overflow-x:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="dot"></span><h1><a href="./">Red Pill</a></h1><span class="muted" data-t>Sources</span></div>
+  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="graph.html" data-t>Knowledge graph</a> · <a href="matrix.html" data-t>ATT&amp;CK matrix</a> · <a href="about.html" data-t>About &amp; sources</a> · <a href="api/connectors.json">JSON</a></span>
+</header>
+<p class="muted small" style="max-width:90ch" data-t>Every source is a separate connector. This page shows how each one did in the last update and over the last 7 days (28 updates). A source that fails never stops the others: the dashboard shows everything else.</p>
+<div class="tiles" id="tiles"></div>
+<div class="ctl"><input type="search" id="q" placeholder="Filter sources…" autocomplete="off"><select id="st"><option value="">All statuses</option><option value="ok">OK</option><option value="error">Error</option><option value="no key">No API key</option><option value="disabled">Disabled</option></select></div>
+<div id="out"><p class="muted" data-t>Loading…</p></div>
+<footer><span data-t>Add or switch off a source: see connectors.json and scripts/connectors/README.md in the repository.</span> <a href="https://github.com/massan71/breach-monitor/tree/main/scripts/connectors" target="_blank" rel="noopener">GitHub</a></footer>
+</div>
+<script src="rp-graph.js"></script>
+<script>
+const {t,$,esc,fmt,safe}=RP;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
+document.querySelectorAll("#st option").forEach(o=>o.textContent=t(o.textContent));$("#q").placeholder=t($("#q").placeholder);
+const KIND={ransomware:"Ransomware",vulnerabilities:"Vulnerabilities",exploits:"Exploits & PoCs",advisories:"Agencies & advisories",phishing:"Phishing",iocs:"IoCs",breaches:"Data breaches",certificates:"Certificates",intel:"Threat intel",news:"News",ai:"AI threats",enrichment:"Enrichment (profiles)",other:"Other"};
+const ST={ok:"OK",error:"Error","no key":"No API key",disabled:"Disabled"};
+let C=[];
+fetch("api/connectors.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  C=d.data;$("#gen").textContent=t("Updated ")+fmt(d.generated);
+  const n=s=>C.filter(c=>c.status===s).length;
+  $("#tiles").innerHTML=[[t("Sources"),C.length],[t("OK"),n("ok")],[t("Error"),n("error")],[t("No API key"),n("no key")],[t("Disabled"),n("disabled")]].map(([k,v])=>`<div class="tile"><span>${esc(k)}</span><b>${v}</b></div>`).join("");
+  draw();
+}).catch(e=>$("#out").innerHTML=`<p class="muted">${esc(t("Error loading data: "))}${esc(e.message)}</p>`);
+$("#q").oninput=draw;$("#st").onchange=draw;
+function draw(){
+  const q=$("#q").value.toLowerCase(),s=$("#st").value;
+  const L=C.filter(c=>(!s||c.status===s)&&(!q||c.name.toLowerCase().includes(q)||(c.kind||"").includes(q)));
+  const by={};L.forEach(c=>(by[c.kind]=by[c.kind]||[]).push(c));
+  $("#out").innerHTML=Object.keys(KIND).filter(k=>by[k]).map(k=>`<div class="card"><h3>${esc(t(KIND[k]))} <span class="muted small">${by[k].length}</span></h3><div class="hscroll"><table class="mini"><colgroup><col style="width:30%"><col style="width:22%"><col style="width:9%"><col style="width:15%"><col style="width:16%"><col style="width:8%"></colgroup>
+   <tr><th>${t("Source")}</th><th>${t("Status")}</th><th>${t("Items")}</th><th>${t("Last success")}</th><th>${t("Last 7 days")}</th><th></th></tr>
+   ${by[k].map(c=>`<tr><td>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}${c.license?` <span class="muted small">${esc(c.license)}</span>`:""}</td>
+     <td class="nowrap"><span class="st ${c.status.replace(" ","")}"></span>${esc(t(ST[c.status]||c.status))}${c.status==="no key"&&c.key_env?` <span class="muted small mono">${esc(c.key_env)}</span>`:""}</td>
+     <td>${c.count??""}</td><td class="nowrap small muted">${c.last_ok?esc(fmt(c.last_ok)):"–"}</td>
+     <td class="nowrap"><span class="runs">${(c.runs||[]).map(r=>`<i class="${r}"></i>`).join("")}</span> <span class="small muted">${c.uptime!=null&&c.status!=="no key"&&c.status!=="disabled"?c.uptime+"%":""}</span></td>
+     <td class="small muted">${c.plugin?'<span class="tag ND">plugin</span> ':""}${esc(c.module||"")}</td></tr>`).join("")}</table></div></div>`).join("")||`<p class="muted">${esc(t("Nothing in the current window."))}</p>`;
+}
+</script>
+</body>
+</html>
