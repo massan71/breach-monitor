@@ -1,35 +1,515 @@
 [
 {
-"victim": "ExxonMobil",
-"group": "whitearmor",
+"victim": "alvandigroup.com",
+"group": "braincipher",
 "country": "",
 "sector": "",
-"date": "2026-12-08T03:20:15.152804Z",
+"date": "2026-12-08T17:15:52.956568Z",
+"domain": "alvandigroup.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "dubinlawoffice.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T17:15:51.942986Z",
+"domain": "dubinlawoffice.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "bestlawyers.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T17:15:50.949425Z",
+"domain": "bestlawyers.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 17,
+"third_parties": 0,
+"total": 17
+}
+},
+{
+"victim": "ceto.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T17:15:49.934756Z",
+"domain": "ceto.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "chs.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T17:15:48.886244Z",
+"domain": "chs.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 2,
+"total": 3
+}
+},
+{
+"victim": "FISOTEC",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-08T16:16:09.250295Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ],
 "facts": {}
 },
 {
-"victim": "SkyNet Italia",
-"group": "emperador",
+"victim": "1stmile.com",
+"group": "braincipher",
 "country": "",
 "sector": "",
-"date": "2026-12-08T01:40:00Z",
+"date": "2026-12-08T16:15:40.543079Z",
+"domain": "1stmile.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 3,
+"third_parties": 1,
+"total": 5
+}
+},
+{
+"victim": "axis.bc.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T16:15:39.364386Z",
+"domain": "axis.bc.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "alanbiller.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T16:15:38.331167Z",
+"domain": "alanbiller.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Energo",
+"group": "aurora",
+"country": "",
+"sector": "",
+"date": "2026-12-08T15:16:59.735277Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/emperador"
+"url": "https://www.ransomlook.io/group/aurora"
 }
 ],
 "facts": {}
+},
+{
+"victim": "H.J. Langdon & Co Pty Ltd",
+"group": "aurora",
+"country": "Australia",
+"sector": "Other",
+"date": "2026-12-08T12:31:35.075066Z",
+"domain": "h.j. langdon & co pty ltd",
+"description": "[food] H.J. Langdon & Co Pty Ltd, trading as Langdon Ingredients, is a family-owned food-ingredient importer, blender and packer established in Melbourne in 1852 by Henry Langdon. Its head office and 26,000 m² humidity-controlled warehouse sit at 525 Mt Derrimut Rd, Derrimut VIC 3026, Australia, with further offices in Sydney, Brisbane, Perth and Adelaide, Auckland, London (90 Great Suffolk St), D",
+"attack_date": "2026-12-08T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9abf3e72ae284773803ee14d2877eae7.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SC5KLiBMYW5nZG9uICYgQ28gUHR5IEx0ZEBhdXJvcmE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "M-Powered Solutions",
+"group": "ailock",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-08T10:50:09.915450Z",
+"domain": "mpoweredhawaii.com",
+"description": "M-Powered Solutions is a Hawaii-based IT company providing support to local businesses. Its services include cybersecurity, cloud solutions and network management.",
+"attack_date": "2026-12-08T10:50:08.614962Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TS1Qb3dlcmVkIFNvbHV0aW9uc0BBaUxvY2s="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ailock"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Benigar Corporación",
+"group": "wallstreet",
+"country": "Spain",
+"sector": "Other",
+"date": "2026-12-08T08:58:32.281676Z",
+"domain": "",
+"description": "Benigar is a premium mobility solutions provider that offers innovative and sustainable options, ensuring a unique customer experience. Established in 2023, the company has over 40 years of partnership with BMW, MINI, and BMW Motorrad in Alicante and southern Valencia.",
+"attack_date": "2026-12-08T08:27:43Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmVuaWdhciBDb3Jwb3JhY2nDs25AV2FsbHN0cmVldA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+],
+"facts": {}
+},
+{
+"victim": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
+"group": "morpheus",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-08T07:39:22.069654Z",
+"domain": "savantcare.com",
+"description": "**Website**: savantcare.com\n\n**Website**: ovlg.com\n\n**Website**: grmtech.com\n\n**Website**: forumandlex.com\n\n**Website**: oakviewdebtrelief.com\n\n**Revenue**: $42 Million\n\n\n**Data**:\n\nSAVANTCARE — psych",
+"attack_date": "2026-12-08T07:18:05.916000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U0FWQU5UIENBUkUgLyBPQUsgVklFVyBMQVcgR1JPVVAgLyBHUk1URUNIIEdST1VQQG1vcnBoZXVz"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/morpheus"
+}
+],
+"facts": {
+"revenue": "$42 Million"
+},
+"infostealer": {
+"employees": 7,
+"users": 20,
+"third_parties": 6,
+"total": 33
+}
+},
+{
+"victim": "SAATI Deutschland GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-08T06:45:06.267372Z",
+"domain": "saati.com",
+"description": "SAATI Deutschland GmbH is a German manufacturing company and part of the Italian SAATI Group, specializing in the production of high-tech technical fabrics, synthetic meshes, and filtration materials for industrial applications.",
+"attack_date": "2026-12-08T06:44:27.297021Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 6,
+"total": 8
+}
+},
+{
+"victim": "CeCon Computer Systems GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Technology",
+"date": "2026-12-08T06:44:08.693559Z",
+"domain": "cecon.de",
+"description": "CeCon provides IT services to Docdens, B1 Zahnärzte, and SC Dental, including the setup, administration, maintenance, and technical support of their computer networks and IT infrastructure.",
+"attack_date": "2026-12-08T06:43:30.560381Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2VDb24gQ29tcHV0ZXIgU3lzdGVtcyBHbWJIQHBheWxvYWQ="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-08T06:43:11.772285Z",
+"domain": "haecker-plan.de",
+"description": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG is a German engineering and planning company specializing in the design, technical consulting, inspection, and implementation of elevator and vertical transportation systems, including projects for Deutsche Bahn (German Railways). The company is based in Weingarten, Germany.",
+"attack_date": "2026-12-08T06:42:06.084907Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/be1a3fd1afdcb747793956aa827ad52c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SMOkY2tlciBQbGFudW5nc2LDvHJvIGbDvHIgQXVmenVncy0gdW5kIEbDtnJkZXJ0ZWNobmlrIEdtYkggJiBDby4gS0dAcGF5bG9hZA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "familywall.com",
+"group": "kotik",
+"country": "United Kingdom",
+"sector": "Technology",
+"date": "2026-12-08T05:52:53.950624Z",
+"domain": "familywall.com",
+"description": "Status: Active | Publication date: 2026-12-08",
+"attack_date": "2026-12-08T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9f6a1a3020ad5aac17c0f1c4b6ad5043.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmFtaWx5d2FsbC5jb21AS290aWs="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+],
+"facts": {
+"deadline": "2026-12-08"
+},
+"infostealer": {
+"employees": 0,
+"users": 4033,
+"third_parties": 0,
+"total": 4033
+}
+},
+{
+"victim": "ExxonMobil",
+"group": "whitearmor",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-08T02:00:14.228833Z",
+"domain": "exxonmobil.com",
+"description": "ExxonMobil is the largest Western oil supermajor, an American multinational spanning upstream exploration (Guyana, Permian), refining, chemicals, and low-carbon ventures, operating on six continents. Descended from Rockefeller's Standard Oil. Annual revenue: $332.2 billion (2025), net income $28.8 billion.\n\nWe hold ExxonMobil's 3,024 contactable personnel and 27,290 identities including their Term",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXh4b25Nb2JpbEBXaGl0ZWFybW9y"
+}
+],
+"facts": {},
+"attack_date": "2026-12-08T01:24:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"infostealer": {
+"employees": 30,
+"users": 1051,
+"third_parties": 181,
+"total": 1262
+}
+},
+{
+"victim": "SkyNet Italia",
+"group": "emperador",
+"country": "Italy",
+"sector": "Technology",
+"date": "2026-12-08T01:40:00Z",
+"domain": "skynetitalia.net",
+"description": "The breach includes a significant volume of personal and operational data tied to shippers, recipients, and freight activity at Skynet Italia.\n\nThe collection spans 25,000 records of sensitive personal, contact, and operational details covering customers, delivery recipients, and internal employees.\nThe personal data covers full names of individuals and companies, home and business street addresse",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2t5TmV0IEl0YWxpYUBlbXBlcmFkb3I="
+}
+],
+"facts": {},
+"attack_date": "2026-12-08T01:40:00Z",
+"screenshot": "https://images.ransomware.live/victims/1a0795072ecdd717a96f9089c9a6578c.png",
+"infostealer": {
+"employees": 3,
+"users": 226,
+"third_parties": 0,
+"total": 229
+}
 },
 {
 "victim": "U****t",
@@ -70,7 +550,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-07T22:58:18.819965Z",
-"domain": "",
+"domain": "meridianbioscience.com",
 "description": "Deadline: 2026-12-10T22:30:25Z",
 "attack_date": "2026-12-07T22:57:44.859449Z",
 "data_size": "",
@@ -89,33 +569,12 @@
 ],
 "facts": {
 "deadline": "2026-12-10"
-}
 },
-{
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-07T22:56:21.019161Z",
-"domain": "",
-"description": "Status: Not paid | Data size: 351.8 MB",
-"attack_date": "2026-12-07T00:00:00Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png",
-"press": [],
-"sources": [
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/TmVzdGxlIC0gUGFydGlhbEBUaGVDYWJhbA=="
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"facts": {
-"data": "351.8 MB"
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -193,7 +652,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:52:26.978104Z",
-"domain": "",
+"domain": "healthcareregis.com",
 "description": "Regis Healthcare’s records expose 11,888 populated PeopleHub rows with USERIDs and a separate 16,193-row employee report containing 13,303 employee IDs. That is a substantial window into the workforce behind a national care operator.\n\nResident records include 98 bariatric-resident rows across 47 home labels, detailing mobility, presentation and equipment needs. Incident files add 24 sexual-harassm",
 "attack_date": "2026-12-07T21:52:11.102605Z",
 "data_size": "",
@@ -206,7 +665,13 @@
 "url": "https://www.ransomware.live/id/UmVnaXMgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "4Cyte Pathology",
@@ -214,7 +679,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:51:52.447076Z",
-"domain": "",
+"domain": "4cyte.com.au",
 "description": "4Cyte’s staff records expose 357 named rows and 351 name pairs, with 351 DOB/address entries and 342 emergency-contact entries. COVID and Hepatitis B fields sit alongside historical visa and employee-detail documents, giving the leak a very personal workforce dimension.\n\nThe laboratory side is larger still: 11,504 request/test rows carrying 10,639 request IDs and 10,268 name/DOB tuples. Monthly la",
 "attack_date": "2026-12-07T21:51:48.545548Z",
 "data_size": "",
@@ -227,7 +692,13 @@
 "url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Albury Wodonga Health",
@@ -235,7 +706,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:51:29.868076Z",
-"domain": "",
+"domain": "awh.org.au",
 "description": "Albury Wodonga Health’s clinical files expose 162,755 pathology rows tied to 16,492 URNs, complete with identity, address, date-of-birth, clinical and billing details. That is a detailed record of people’s health, not a list of appointments.\n\nThe exposure also includes 4,473 birth episodes, with 4,443 baby URNs and 4,119 maternal URNs. Paediatric presentations, sepsis flags, Medicare fields, emerg",
 "attack_date": "2026-12-07T21:51:14.619501Z",
 "data_size": "",
@@ -248,7 +719,13 @@
 "url": "https://www.ransomware.live/id/QWxidXJ5IFdvZG9uZ2EgSGVhbHRoQDIwMjcgRGF0YWxlYWtz"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 12,
+"third_parties": 1,
+"total": 14
+}
 },
 {
 "victim": "Latrobe Community Health Service",
@@ -256,7 +733,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:50:56.014119Z",
-"domain": "",
+"domain": "lchs.com.au",
 "description": "Latrobe Community Health Service’s records cover 4,729 employee leave and account lines representing 1,605 employee IDs, alongside salary and departmental staffing data.\n\nThe clinical side includes 301 client-monitoring rows with 300 UR values, a 347-row historical clinical waitlist and 198 falls-risk records, including 16 High and 16 Medium risk labels. Historical testing files contain 192 positi",
 "attack_date": "2026-12-07T21:50:29.633367Z",
 "data_size": "",
@@ -269,7 +746,13 @@
 "url": "https://www.ransomware.live/id/TGF0cm9iZSBDb21tdW5pdHkgSGVhbHRoIFNlcnZpY2VAMjAyNyBEYXRhbGVha3M="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 1,
+"total": 4
+}
 },
 {
 "victim": "Everlight Radiology",
@@ -277,7 +760,7 @@
 "country": "",
 "sector": "Healthcare",
 "date": "2026-12-07T21:50:10.766840Z",
-"domain": "",
+"domain": "everlightradiology.com",
 "description": "Everlight Radiology’s exposed material includes 4,812 distinct accession-shaped identifiers spread across 47 register emails. Those identifiers point to imaging workflows and the people inside them, not just to abstract study numbers.\n\nThe reviewed sample also contains 46 populated governance handovers and 17 patient-specific report, referral or imaging emails. \nEverlight’s files show the imaging",
 "attack_date": "2026-12-07T21:50:06.518926Z",
 "data_size": "",
@@ -290,7 +773,13 @@
 "url": "https://www.ransomware.live/id/RXZlcmxpZ2h0IFJhZGlvbG9neUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 2,
+"total": 4
+}
 },
 {
 "victim": "H...n",
@@ -346,7 +835,7 @@
 "country": "Germany",
 "sector": "Healthcare",
 "date": "2026-12-07T20:57:00.054325Z",
-"domain": "",
+"domain": "cgm.com",
 "description": "Deadline: 2026-12-10T20:39:04Z",
 "attack_date": "2026-12-07T20:56:42.646642Z",
 "data_size": "",
@@ -365,6 +854,12 @@
 ],
 "facts": {
 "deadline": "2026-12-10"
+},
+"infostealer": {
+"employees": 55,
+"users": 96,
+"third_parties": 81,
+"total": 232
 }
 },
 {
@@ -373,7 +868,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-07T20:56:23.828118Z",
-"domain": "",
+"domain": "halozyme.com",
 "description": "Deadline: 2026-12-10T20:39:04Z",
 "attack_date": "2026-12-07T20:56:06.978114Z",
 "data_size": "",
@@ -392,6 +887,12 @@
 ],
 "facts": {
 "deadline": "2026-12-10"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
 }
 },
 {
@@ -572,7 +1073,7 @@
 "country": "United Kingdom",
 "sector": "Manufacturing",
 "date": "2026-12-07T19:20:42.562352Z",
-"domain": "www.accuratefasteners.com",
+"domain": "accuratefasteners.com",
 "description": "",
 "sources": [
 {
@@ -595,7 +1096,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-07T19:20:41.478162Z",
-"domain": "www.swrecovery.com",
+"domain": "swrecovery.com",
 "description": "",
 "sources": [
 {
@@ -2081,6 +2582,39 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-06T20:57:00Z",
+"domain": "nestle.com",
+"description": "Status: Not paid | Data size: 351.8 MB",
+"attack_date": "2026-12-07T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmVzdGxlIC0gUGFydGlhbEBUaGVDYWJhbA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"facts": {
+"data": "351.8 MB"
+},
+"infostealer": {
+"employees": 1594,
+"users": 5724,
+"third_parties": 1505,
+"total": 8823
+}
+},
+{
 "victim": "Nestle",
 "group": "emperador",
 "country": "Switzerland",
@@ -3097,6 +3631,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "attack_date": "2026-12-05T04:25:08.639989Z",
