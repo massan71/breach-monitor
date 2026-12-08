@@ -1,11 +1,578 @@
 [
 {
-"victim": "ACCURATE FASTENERS LTD",
-"group": "ransomhouse",
+"victim": "ExxonMobil",
+"group": "whitearmor",
 "country": "",
 "sector": "",
-"date": "2026-12-07T19:20:42.562352Z",
+"date": "2026-12-08T03:20:15.152804Z",
 "domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {}
+},
+{
+"victim": "SkyNet Italia",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-08T01:40:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "U****t",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-08T00:20:55.201211Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mandom (Malaysia) Sdn. Bhd",
+"group": "deadlock",
+"country": "Malaysia",
+"sector": "Manufacturing",
+"date": "2026-12-08T00:20:28.050723Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/deadlock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "Meridian Bioscience",
+"group": "vortex",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-07T22:58:18.819965Z",
+"domain": "",
+"description": "Deadline: 2026-12-10T22:30:25Z",
+"attack_date": "2026-12-07T22:57:44.859449Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVyaWRpYW4gQmlvc2NpZW5jZUBWb3J0ZXg="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-07T22:56:21.019161Z",
+"domain": "",
+"description": "Status: Not paid | Data size: 351.8 MB",
+"attack_date": "2026-12-07T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmVzdGxlIC0gUGFydGlhbEBUaGVDYWJhbA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"facts": {
+"data": "351.8 MB"
+}
+},
+{
+"victim": "Certara, Inc.",
+"group": "vortex",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-07T22:03:52.984448Z",
+"domain": "",
+"description": "Deadline: 2026-12-10T21:31:20Z",
+"attack_date": "2026-12-07T22:03:34.753528Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9dc0b6657df5c8d211fb6efdd1921d6b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2VydGFyYSwgSW5jLkBWb3J0ZXg="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+}
+},
+{
+"victim": "Cabrini Health Australia",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:53:34.220015Z",
+"domain": "",
+"description": "Cabrini’s hospital records expose 89,312 encounter rows from FY18 and 89,257 from FY19, carrying 49,148 and 49,718 UR values. That is a deep view into patient care across a major health group.\n\nThe same material includes 3,087 deceased-list entries with dates of birth and 3,049 emergency-contact names, as well as clinical-review claims, patient-credit files and reimbursement records. A device regi",
+"attack_date": "2026-12-07T21:53:19.178754Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e9747d23bf350248acc1d07e65e56088.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGggQXVzdHJhbGlhQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mind Australia",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:53:00.591171Z",
+"domain": "",
+"description": "Mind Australia’s records put vulnerable clients, their families and the organisation’s workforce in the same frame. A client workbook holds 9,522 distinct Contact IDs and 11,535 journey rows, while a Mindlink dataset contains 127,821 billing and service entries, 1,685 NDIS IDs and 42,075 claim references.\n\nThe clinical files describe at least 11 separately identifiable clients, many of them minors",
+"attack_date": "2026-12-07T21:52:45.710399Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d5826352bd8c58dea3847c85ee99eef0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M="
+}
+],
+"facts": {}
+},
+{
+"victim": "Regis Healthcare",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:52:26.978104Z",
+"domain": "",
+"description": "Regis Healthcare’s records expose 11,888 populated PeopleHub rows with USERIDs and a separate 16,193-row employee report containing 13,303 employee IDs. That is a substantial window into the workforce behind a national care operator.\n\nResident records include 98 bariatric-resident rows across 47 home labels, detailing mobility, presentation and equipment needs. Incident files add 24 sexual-harassm",
+"attack_date": "2026-12-07T21:52:11.102605Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/7536148a99719e15f53cc231d39b22be.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVnaXMgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {}
+},
+{
+"victim": "4Cyte Pathology",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:51:52.447076Z",
+"domain": "",
+"description": "4Cyte’s staff records expose 357 named rows and 351 name pairs, with 351 DOB/address entries and 342 emergency-contact entries. COVID and Hepatitis B fields sit alongside historical visa and employee-detail documents, giving the leak a very personal workforce dimension.\n\nThe laboratory side is larger still: 11,504 request/test rows carrying 10,639 request IDs and 10,268 name/DOB tuples. Monthly la",
+"attack_date": "2026-12-07T21:51:48.545548Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {}
+},
+{
+"victim": "Albury Wodonga Health",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:51:29.868076Z",
+"domain": "",
+"description": "Albury Wodonga Health’s clinical files expose 162,755 pathology rows tied to 16,492 URNs, complete with identity, address, date-of-birth, clinical and billing details. That is a detailed record of people’s health, not a list of appointments.\n\nThe exposure also includes 4,473 birth episodes, with 4,443 baby URNs and 4,119 maternal URNs. Paediatric presentations, sepsis flags, Medicare fields, emerg",
+"attack_date": "2026-12-07T21:51:14.619501Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a1e16ca3662d1b4cdc2ae8bd0a9ab8e7.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWxidXJ5IFdvZG9uZ2EgSGVhbHRoQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {}
+},
+{
+"victim": "Latrobe Community Health Service",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T21:50:56.014119Z",
+"domain": "",
+"description": "Latrobe Community Health Service’s records cover 4,729 employee leave and account lines representing 1,605 employee IDs, alongside salary and departmental staffing data.\n\nThe clinical side includes 301 client-monitoring rows with 300 UR values, a 347-row historical clinical waitlist and 198 falls-risk records, including 16 High and 16 Medium risk labels. Historical testing files contain 192 positi",
+"attack_date": "2026-12-07T21:50:29.633367Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/338906d133ecfd4632d1e6f8006dae38.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGF0cm9iZSBDb21tdW5pdHkgSGVhbHRoIFNlcnZpY2VAMjAyNyBEYXRhbGVha3M="
+}
+],
+"facts": {}
+},
+{
+"victim": "Everlight Radiology",
+"group": "2027dataleaks",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-07T21:50:10.766840Z",
+"domain": "",
+"description": "Everlight Radiology’s exposed material includes 4,812 distinct accession-shaped identifiers spread across 47 register emails. Those identifiers point to imaging workflows and the people inside them, not just to abstract study numbers.\n\nThe reviewed sample also contains 46 populated governance handovers and 17 patient-specific report, referral or imaging emails. \nEverlight’s files show the imaging",
+"attack_date": "2026-12-07T21:50:06.518926Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXZlcmxpZ2h0IFJhZGlvbG9neUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {}
+},
+{
+"victim": "H...n",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-07T21:16:13.246982Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
+"victim": "C... G...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-07T21:16:12.252452Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
+"victim": "Allianz Life Insurance Company of North America",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-07T21:01:22.262785Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "CompuGroup Medical",
+"group": "vortex",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-07T20:57:00.054325Z",
+"domain": "",
+"description": "Deadline: 2026-12-10T20:39:04Z",
+"attack_date": "2026-12-07T20:56:42.646642Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/31d88add8b20a4b01cf2ee0e340e3e35.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcHVHcm91cCBNZWRpY2FsQFZvcnRleA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+}
+},
+{
+"victim": "Halozyme",
+"group": "vortex",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-07T20:56:23.828118Z",
+"domain": "",
+"description": "Deadline: 2026-12-10T20:39:04Z",
+"attack_date": "2026-12-07T20:56:06.978114Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b0537727671aef31405b4f3910ad28c3.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFsb3p5bWVAVm9ydGV4"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+}
+},
+{
+"victim": "Climate Pros",
+"group": "vortex",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-07T20:55:48.076906Z",
+"domain": "",
+"description": "Deadline: 2026-12-10T20:39:04Z",
+"attack_date": "2026-12-07T20:55:30.312620Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d0b79fbf09b810ef361b403f7c40d830.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2xpbWF0ZSBQcm9zQFZvcnRleA=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {
+"deadline": "2026-12-10"
+}
+},
+{
+"victim": "MULA - 8.3K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-07T20:15:58.775700Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Venus Beauty Pte Ltd",
+"group": "lamashtu",
+"country": "Singapore",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-07T20:13:30.207881Z",
+"domain": "venusbeauty.com.sg",
+"description": "Singapore-based beauty retail company operating multiple outlets across the island.",
+"attack_date": "2026-12-07T20:13:12.992258Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/886572200d6f1caf564b7eb4958ba424.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmVudXMgQmVhdXR5IFB0ZSBMdGRAbGFtYXNodHU="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 81,
+"third_parties": 0,
+"total": 81
+}
+},
+{
+"victim": "Collischan GmbH & Co. KG",
+"group": "lamashtu",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-07T20:12:52.359054Z",
+"domain": "collischan.de",
+"description": "Collischan GmbH & Co. KG is a manufacturer of industrial weighing and filling technology based in Nuremberg, Germany. Founded in 1928, the company produces weigh fillers, checkweighers, counting machines, and complete packaging lines for industries s",
+"attack_date": "2026-12-07T20:12:34.589656Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6e02fa85c1b032c546ce2dfc94d7e1d0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29sbGlzY2hhbiBHbWJIICYgQ28uIEtHQGxhbWFzaHR1"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lamashtu"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Maerki Baumann & Co. AG",
+"group": "incransom",
+"country": "Switzerland",
+"sector": "Financial Services",
+"date": "2026-12-07T20:11:46.845561Z",
+"domain": "",
+"description": "# Maerki Baumann & Co. AG\r\n\r\n**Maerki Baumann & Co. AG** is an independent, family-owned Swiss private bank founded in 1932 and headquartered in Zurich. Guided by its core philosophy of *\"safety over return,\"* the bank specializes in traditional wealth management alongside modern digital asset services.\r\n\r\n## Key Facts & Figures\r\n\r\n* **Founded:** 1932\r\n* **Headquarters:** Dreikönigstrasse 6, 8002",
+"attack_date": "2026-12-07T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFlcmtpIEJhdW1hbm4gJiBDby4gQUdAaW5jcmFuc29t"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
+"victim": "H...n",
+"group": "silentransom",
+"country": "",
+"sector": "",
+"date": "2026-12-07T20:00:10.238912Z",
+"domain": "",
+"description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
+"attack_date": "2026-12-07T20:00:05.746365Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SC4uLm5AU2lsZW50UmFuc29tR3JvdXA="
+}
+],
+"facts": {}
+},
+{
+"victim": "C... G...",
+"group": "silentransom",
+"country": "",
+"sector": "",
+"date": "2026-12-07T19:59:46.583343Z",
+"domain": "",
+"description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
+"attack_date": "2026-12-07T19:59:40.927757Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qy4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw"
+}
+],
+"facts": {}
+},
+{
+"victim": "ACCURATE FASTENERS LTD",
+"group": "ransomhouse",
+"country": "United Kingdom",
+"sector": "Manufacturing",
+"date": "2026-12-07T19:20:42.562352Z",
+"domain": "www.accuratefasteners.com",
 "description": "",
 "sources": [
 {
@@ -13,20 +580,55 @@
 "url": "https://www.ransomlook.io/group/ransomhouse"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Southwest Recovery Services",
 "group": "ransomhouse",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-07T19:20:41.478162Z",
-"domain": "",
+"domain": "www.swrecovery.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "ForHealth Group Australia",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "Healthcare",
+"date": "2026-12-07T19:20:09.347145Z",
+"domain": "",
+"description": "ForHealth’s network is sitting on a patient-history trove that covers 936,094 service rows and 111,664 centre/patient-ID pairs across ten centre labels. That is a huge map of who received care, where and when.\n\nThe same exposure includes 982 dementia-screening records across 14 clinics, complete with scores and status, plus 40 named referrals carrying dates of birth. Veteran-care files, immunisati",
+"attack_date": "2026-12-07T19:20:04.967526Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rm9ySGVhbHRoIEdyb3VwIEF1c3RyYWxpYUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {}
@@ -35,14 +637,18 @@
 "victim": "kkh-hagen.de",
 "group": "braincipher",
 "country": "Germany",
-"sector": "",
-"date": "2026-12-07T19:20:11.853791Z",
+"sector": "Healthcare",
+"date": "2026-12-07T18:21:44.436053Z",
 "domain": "kkh-hagen.de",
-"description": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about \"kkh-hagen.de\" to provide an accurate factual description. The domain name suggests it could be related to a hospital (\"Katholisches Krankenhaus\") in Hagen, Germany, but I cannot confirm this with confidence or provide specific details about its operations, services, or current status without risking inaccurate information.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/a2toLWhhZ2VuLmRlQEJyYWluQ2lwaGVy"
 }
 ],
 "country_src": "domain",
@@ -52,20 +658,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-07T18:21:26.594757Z",
+"screenshot": "https://images.ransomware.live/victims/55603db0a0bc78e68b4747408dc7b892.png"
 },
 {
 "victim": "goldsteinlawfirm.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-07T19:20:10.812242Z",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-07T18:21:06.777704Z",
 "domain": "goldsteinlawfirm.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z29sZHN0ZWlubGF3ZmlybS5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -74,7 +686,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-07T18:20:50.734935Z",
+"screenshot": "https://images.ransomware.live/victims/0d34346d99a8c50e567f082e650778c3.png"
 },
 {
 "victim": "[DISCLOSED]Zimmer + Rohde",
@@ -93,33 +707,91 @@
 "facts": {}
 },
 {
-"victim": "SelviCie",
-"group": "incransom",
+"victim": "baaahae",
+"group": "medusalocker",
 "country": "",
 "sector": "",
-"date": "2026-12-07T18:19:59.752695Z",
+"date": "2026-12-07T17:46:53.947071Z",
 "domain": "",
-"description": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-07T17:46:40.299150Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b991afa3803aa7b8ef4e3917ef389513.png",
+"press": [],
 "sources": [
 {
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFhYWhhZUBtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
 },
 {
-"victim": "Cardialysis B.V.",
+"victim": "SelviCie",
 "group": "incransom",
-"country": "",
+"country": "Switzerland",
 "sector": "",
-"date": "2026-12-07T18:19:58.715494Z",
-"domain": "",
-"description": "",
+"date": "2026-12-07T17:44:41.734074Z",
+"domain": "selvi.ch",
+"description": "https://www.selvi.ch\r\nSWISS PRIVATE BANKING BOUTIQUE\r\n50 gb",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2VsdmlDaWVAaW5jcmFuc29t"
+}
+],
+"facts": {},
+"attack_date": "2026-12-07T08:50:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Cardialysis B.V.",
+"group": "incransom",
+"country": "Netherlands",
+"sector": "Healthcare",
+"date": "2026-12-07T17:44:22.318771Z",
+"domain": "",
+"description": "www.cardialysis.nl\r\n150 gb",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FyZGlhbHlzaXMgQi5WLkBpbmNyYW5zb20="
+}
+],
+"facts": {},
+"attack_date": "2026-12-07T09:00:00Z"
+},
+{
+"victim": "rixujiw",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-07T16:47:09.429400Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-07T16:46:54.876736Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b991afa3803aa7b8ef4e3917ef389513.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cml4dWppd0BtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
@@ -127,18 +799,23 @@
 {
 "victim": "Primadonna",
 "group": "incransom",
-"country": "",
-"sector": "",
-"date": "2026-12-07T17:15:56.587293Z",
+"country": "Italy",
+"sector": "Other",
+"date": "2026-12-07T16:09:45.316635Z",
 "domain": "",
-"description": "",
+"description": "PRIMADONNA SpA is an Italian fashion brand that creates women's shoes and accessories for style-conscious shoppers. They design trendy footwear and matching bags that help women look and feel great. From casual sneakers to dressy heels, PRIMADONNA offers affordable fashion pieces that work for everyday wear and special occasions. Their collections blend current trends with comfortable designs that",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJpbWFkb25uYUBpbmNyYW5zb20="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-07T15:29:00Z"
 },
 {
 "victim": "O’Briens",
@@ -384,7 +1061,7 @@
 "country": "United Kingdom",
 "sector": "Healthcare",
 "date": "2026-12-07T11:50:38.592764Z",
-"domain": "",
+"domain": "averyhealthcare.co.uk",
 "description": "Avery Healthcare’s exposed records include a November 2026 medical summary with a name, date of birth, address, NHS number, GP/contact details and issued medication.\n\nA form labelled as a blank clinical-meeting document is actually filled with named residents, weight/BMI, conditions, medication and clinical/dietetic actions dated 2023. Another review describes a 2025 roster with 62 populated name/",
 "attack_date": "2026-12-07T11:50:34.194148Z",
 "data_size": "",
@@ -397,7 +1074,13 @@
 "url": "https://www.ransomware.live/id/QXZlcnkgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 276,
+"third_parties": 0,
+"total": 276
+}
 },
 {
 "victim": "valneva.com",
