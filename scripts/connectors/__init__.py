@@ -1,9 +1,9 @@
 """Red Pill connectors. Built-in connectors live in the modules below; any other .py file in this
 folder is loaded as a drop-in plugin (see README.md). Status of every connector: core.REGISTRY."""
 import importlib, os, pkgutil, sys
-from . import core, ransomware, vulns, feeds, iocs, breaches, ai  # noqa: F401  (built-in connectors)
+from . import core, ransomware, vulns, feeds, iocs, breaches, ai, groupintel  # noqa: F401  (built-in connectors)
 
-BUILTIN = {"core", "ransomware", "vulns", "feeds", "iocs", "breaches", "ai"}
+BUILTIN = {"core", "ransomware", "vulns", "feeds", "iocs", "breaches", "ai", "groupintel"}
 
 def load_plugins():
     """Import every other module in this folder; their @source(..., output=...) connectors register themselves."""

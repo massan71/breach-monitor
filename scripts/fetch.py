@@ -17,6 +17,7 @@ from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_poc
 from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
 from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, urlhaus, malwarebazaar, openphish, phishtank)
 from connectors.breaches import (certificates, hibp)
+from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
@@ -166,17 +167,17 @@ def ransomlook_groups(groups, limit=30):
     return out
 
 # ---------- Group ↔ CVE links ----------
-def group_cves(data, epss):
+def group_cves(data, epss, report_cves=None, rvm=None, resolve=None):
     links = {}
-    def add(g, cve, src, url):
+    def add(g, cve, src, url, rel=None):
         cve = cve.upper()
         d = links.setdefault(g, {})
         if cve not in d:
             k = KEV_ALL.get(cve)
             d[cve] = {"cve": cve, "sources": [], "kev": bool(k), "kev_ransomware": bool(k and k.get("ransomware")),
                       "product": f'{k["vendor"]} {k["product"]}' if k else "", "epss": (epss.get(cve) or (None,))[0]}
-        if not any(x["name"] == src for x in d[cve]["sources"]):
-            d[cve]["sources"].append({"name": src, "url": url})
+        if not any(x["name"] == src and x["url"] == url for x in d[cve]["sources"]):
+            d[cve]["sources"].append({"name": src, "url": url, "rel": rel or {"MITRE ATT&CK": "A", "Malpedia": "B", "RansomLook": "C"}.get(src) or meta_of(src)[0]})
     for p in data["mitre"]["profiles"]:
         for c in p.get("cves", []):
             add(p["group"], c, "MITRE ATT&CK", p["url"])
@@ -197,9 +198,31 @@ def group_cves(data, epss):
                 if pt.search(n["title"]):
                     for c in cs:
                         add(g, c, n.get("source") or kind, n.get("url") or "")
+    # Ransomware Vulnerability Matrix: each row names the groups and the reports (same order when the counts match)
+    for row in rvm or []:
+        gs = [resolve(x) for x in row["groups"]] if resolve else []
+        aligned = len(gs) == len(row["sources"])
+        for i, g in enumerate(gs):
+            if not g:
+                continue
+            for c in row["cves"]:
+                if aligned and row["sources"][i]["url"]:  # the report behind this group's entry
+                    s = row["sources"][i]
+                    name, rel = report_source(s["url"])
+                    add(g, c, name, s["url"], rel)
+                if not any(x["name"] == "Ransomware Vulnerability Matrix" for x in links.get(g, {}).get(c, {}).get("sources", [])):
+                    add(g, c, "Ransomware Vulnerability Matrix", row["url"], "C")
+    # CVEs printed in agency advisories and research reports about the group (vendor reports: KEV CVEs only)
+    for g, d in (report_cves or {}).items():
+        for c, srcs in d.items():
+            for s in srcs:
+                add(g, c, s["name"], s["url"], s["rel"])
     out = {}
     for g, d in links.items():
-        out[g] = sorted(d.values(), key=lambda x: (not x["kev"], -(x["epss"] or 0), x["cve"]))[:25]
+        for x in d.values():  # the matrix is an index of the reports, not an extra independent source
+            x["confidence"], x["admiralty"] = grade([s for s in x["sources"] if s["name"] != "Ransomware Vulnerability Matrix"] or x["sources"],
+                                                    5 if x["kev_ransomware"] else 0)
+        out[g] = sorted(d.values(), key=lambda x: (not x["kev"], -(x["epss"] or 0), x["cve"]))[:40]
     print(f"[ok] Groups linked to CVEs: {len(out)}", file=sys.stderr)
     return out
 
@@ -559,8 +582,8 @@ def mitre_profiles(victims):
             unmatched.append([g, n])
             continue
         o = objs[oid]
-        if o["type"] != "intrusion-set" and not re.search(r"ransom|extort|leak", o.get("description") or "", re.I):
-            unmatched.append([g, n])  # same name as unrelated software (e.g. "Aurora" is an alias of Hydraq)
+        if not re.search(r"ransom|extort|leak", o.get("description") or "", re.I):
+            unmatched.append([g, n])  # same name as unrelated software or APT (e.g. "Aurora" is an alias of Hydraq, "Inception" an espionage group)
             continue
         mid, url = ext(o)
         targets = uses.get(oid, [])
@@ -582,7 +605,8 @@ def mitre_profiles(victims):
             "group": g, "victims": n, "name": o["name"], "type": o["type"], "id": mid, "url": url,
             "aliases": sorted(set((o.get("aliases") or []) + (o.get("x_mitre_aliases") or [])) - {o["name"]})[:8],
             "description": re.sub(r"\s*\(Citation:[^)]*\)", "", o.get("description") or "")[:600].strip(),
-            "techniques": techs, "by_tactic": {k: v for k, v in by_tactic.items() if v},
+            "techniques": [dict(x, sources=[{"name": "MITRE ATT&CK", "url": url, "rel": "A"}]) for x in techs],
+            "by_tactic": {k: v for k, v in by_tactic.items() if v},
             "software": sorted(set(software))[:20], "used_by": sorted(set(groups))[:10],
             "software_refs": [software_refs[n] for n in sorted(software_refs)][:20],
             "sigma": "https://github.com/search?type=code&q=" + q("repo:SigmaHQ/sigma " + o["name"]),
@@ -602,6 +626,13 @@ def mitre_profiles(victims):
                 mitigates.setdefault(o["target_ref"], set()).add(mid)
                 c = objs[o["source_ref"]]
                 catalog["mitigations"][mid] = {"name": c["name"], "url": ext(c)[1]}
+    for o in objs.values():  # ATT&CK software by name, to link tools named in reports to their ATT&CK entry
+        if o.get("type") in ("malware", "tool"):
+            sid, surl = ext(o)
+            for n in [o.get("name")] + (o.get("x_mitre_aliases") or []):
+                k = re.sub(r"[^a-z0-9]", "", (n or "").lower())
+                if len(k) >= 4:
+                    catalog.setdefault("software", {}).setdefault(k, {"name": o["name"], "type": o["type"], "id": sid, "url": surl})
     for o in objs.values():
         if o.get("type") != "attack-pattern":
             continue
@@ -623,7 +654,18 @@ def write_attack(data, victims30, outdir):
     groups = {}
     for p in data["mitre"]["profiles"]:
         groups[p["group"]] = {"name": p["name"], "type": p["type"], "id": p["id"], "url": p["url"], "victims": vcount.get(p["group"], p["victims"]),
-                              "techniques": [t["id"] for t in p["techniques"] if t["id"] in cat["techniques"]]}
+                              "techniques": [t["id"] for t in p["techniques"] if t["id"] in cat["techniques"]],
+                              "origin": p.get("origin") or "mitre",
+                              # sources of each technique: index into "refs"
+                              "refs": [], "src": {}}
+        refs = groups[p["group"]]["refs"]
+        for t in p["techniques"]:
+            for s_ in t.get("sources") or []:
+                r = {"name": s_["name"], "url": s_.get("url") or ""}
+                if r not in refs:
+                    refs.append(r)
+                groups[p["group"]]["src"].setdefault(t["id"], []).append(refs.index(r))
+    cat.pop("software", None)
     out = dict(cat, generated=data["generated"], groups=groups,
                unmatched=[[g, vcount.get(g, n)] for g, n in data["mitre"].get("unmatched", [])])
     os.makedirs(os.path.join(outdir, "api", "attack"), exist_ok=True)
@@ -638,25 +680,226 @@ def write_attack(data, victims30, outdir):
         return {"name": name, "versions": {"attack": ver, "navigator": "5.1.0", "layer": "4.5"}, "domain": "enterprise-attack",
                 "description": desc, "sorting": 3, "hideDisabled": False, "techniques": techs,
                 "gradient": {"colors": ["#fde2e2", "#e5484d"], "minValue": 0, "maxValue": mx},
-                "legendItems": [], "metadata": [{"name": "generated", "value": data["generated"]}, {"name": "source", "value": "Red Pill (MITRE ATT&CK data)"}],
+                "legendItems": [], "metadata": [{"name": "generated", "value": data["generated"]}, {"name": "source", "value": "Red Pill (MITRE ATT&CK and public reports)"}],
                 "links": [{"label": "Red Pill", "url": link}], "showTacticRowBackground": False, "selectTechniquesAcrossTactics": True}
     layers = {}
     allsc = {}
     for g, G in groups.items():
-        sc = {t: (1, f'{G["name"]} ({G["id"]})') for t in G["techniques"]}
+        sc = {t: (1, f'{G["name"]}: ' + ", ".join(G["refs"][i]["name"] for i in G["src"].get(t, []))) for t in G["techniques"]}
         if not sc:
             continue
         slug = _slug(g)
-        json.dump(layer(f'{G["name"]} · Red Pill', f'Techniques of {G["name"]} ({G["id"]}) in MITRE ATT&CK, {G["victims"]} ransomware victims claimed in the last 30 days.',
+        json.dump(layer(f'{G["name"]} · Red Pill', f'Techniques of {G["name"]}' + (f' ({G["id"]}) from MITRE ATT&CK and public reports' if G["id"] else ' printed in public reports (agency advisories, vendor research)')
+                        + f'; the comment of each technique names its sources. {G["victims"]} ransomware victims claimed in the last 30 days.',
                         sc, base + "entity.html?id=intrusion-set--" + slug),
                   open(os.path.join(outdir, "api", "attack", slug + ".json"), "w"), separators=(",", ":"))
         layers[g] = base + "api/attack/" + slug + ".json"
         for t in G["techniques"]:
             allsc.setdefault(t, []).append(G["name"])
-    json.dump(layer("Active ransomware groups · Red Pill", f"Score = number of ransomware groups active in the last 30 days that use the technique ({len(groups)} groups with an ATT&CK profile).",
+    json.dump(layer("Active ransomware groups · Red Pill", f"Score = number of ransomware groups active in the last 30 days that use the technique ({len(groups)} groups with techniques from MITRE ATT&CK or public reports).",
                     {t: (len(v), ", ".join(sorted(v))) for t, v in allsc.items()}, base + "matrix.html"),
               open(os.path.join(outdir, "api", "attack", "active-groups.json"), "w"), separators=(",", ":"))
     print(f"[ok] ATT&CK matrix: {len(cat['techniques'])} techniques, {len(groups)} groups, {len(layers)} Navigator layers", file=sys.stderr)
+
+# ---------- Group TTPs, tools and CVEs from public reports (sourced; nothing inferred) ----------
+# Names used by the leak-site trackers vs. names in reports. Only same-brand spellings and versions:
+# rebrands and successors are NOT merged (see LINEAGE), so their techniques stay separate.
+GROUP_ALIASES = {"lockbit5": ["lockbit", "lockbit30", "lockbit3"], "lockbit3": ["lockbit", "lockbit30"], "clop": ["cl0p"], "cl0p": ["clop"],
+                 "alphv": ["blackcat", "alphvblackcat"], "blackcat": ["alphv"], "incransom": ["inc"], "hunters": ["huntersinternational"],
+                 "play": ["playcrypt"], "thegentlemen": ["gentlemen"], "medusa": ["medusaransomware"]}
+AGENCY_HOSTS = ("cisa.gov", "ic3.gov", "fbi.gov", "ncsc.gov.uk", "cyber.gov.au", "ccb.belgium.be", "cyber.gc.ca", "bsi.bund.de",
+                "cert.ssi.gouv.fr", "acn.gov.it", "csirt.gov.it", "jpcert.or.jp", "europol.europa.eu", "nsa.gov", "hhs.gov")
+REPORT_HOSTS = {"cisa.gov": "CISA", "ic3.gov": "FBI IC3", "fbi.gov": "FBI", "ncsc.gov.uk": "NCSC UK", "cyber.gov.au": "ACSC",
+                "ccb.belgium.be": "CCB Belgium", "hhs.gov": "HHS HC3", "thedfirreport.com": "The DFIR Report", "trendmicro.com": "Trend Micro",
+                "sophos.com": "Sophos", "talosintelligence.com": "Cisco Talos", "unit42.paloaltonetworks.com": "Unit 42",
+                "checkpoint.com": "Check Point Research", "sentinelone.com": "SentinelOne", "microsoft.com": "Microsoft Threat Intelligence",
+                "cloud.google.com": "Google Threat Intelligence", "mandiant.com": "Mandiant", "securelist.com": "Kaspersky Securelist",
+                "welivesecurity.com": "ESET", "huntress.com": "Huntress", "crowdstrike.com": "CrowdStrike", "secureworks.com": "Secureworks",
+                "bitdefender.com": "Bitdefender", "security.com": "Symantec", "symantec-enterprise-blogs.security.com": "Symantec",
+                "arcticwolf.com": "Arctic Wolf", "rapid7.com": "Rapid7", "esentire.com": "eSentire", "team-cymru.com": "Team Cymru",
+                "kelacyber.com": "KELA", "group-ib.com": "Group-IB", "fortinet.com": "FortiGuard Labs", "proofpoint.com": "Proofpoint",
+                "zscaler.com": "Zscaler ThreatLabz", "elastic.co": "Elastic Security Labs", "darktrace.com": "Darktrace",
+                "redcanary.com": "Red Canary", "cybereason.com": "Cybereason", "trellix.com": "Trellix", "morphisec.com": "Morphisec",
+                "s-rminform.com": "S-RM", "forescout.com": "Forescout", "stairwell.com": "Stairwell", "picussecurity.com": "Picus",
+                "redpiranha.net": "Red Piranha", "ransom-isac.com": "Ransom-ISAC", "ctrlaltintel.com": "ctrlaltintel"}
+RESEARCH_B = {"The DFIR Report", "Trend Micro", "Sophos", "Cisco Talos", "Unit 42", "Check Point Research", "SentinelOne", "Microsoft Threat Intelligence",
+              "Google Threat Intelligence", "Mandiant", "Kaspersky Securelist", "ESET", "Huntress", "CrowdStrike", "Secureworks", "Bitdefender",
+              "Symantec", "Arctic Wolf", "Rapid7", "eSentire", "Team Cymru", "KELA", "Group-IB", "FortiGuard Labs", "Proofpoint",
+              "Zscaler ThreatLabz", "Elastic Security Labs", "Darktrace", "Red Canary", "Cybereason", "Trellix", "Morphisec", "Forescout"}
+
+def _mn(n):
+    return re.sub(r"[^a-z0-9]", "", re.sub(r"\s+ransomware\s*$", "", (n or "").lower().strip()))
+
+def _host(u):
+    return (urllib.parse.urlsplit(u).hostname or "").lower().removeprefix("www.")
+
+def report_source(url, feed=None):
+    """(name, Admiralty letter) of a report, from its host (agency A, established research team B, other C)."""
+    h = _host(url)
+    name = next((n for k, n in REPORT_HOSTS.items() if h == k or h.endswith("." + k)), None)
+    if any(h == k or h.endswith("." + k) for k in AGENCY_HOSTS):
+        m = re.search(r"/(aa\d{2}-\d{3}[a-z])\b", url, re.I)
+        return (f"{name or h} {m.group(1).upper()}" if m else (name or h)), "A"
+    if name:
+        return name, ("B" if name in RESEARCH_B else "C")
+    if feed:
+        return feed, meta_of(feed)[0]
+    return h or "report", "C"
+
+def grade(sources, extra=0):
+    """Confidence 0-100 and Admiralty code of a link, from its independent sources (same scale as assess())."""
+    by = {}
+    for s in sources:
+        k = _host(s.get("url") or "") or s.get("name")
+        by[k] = min(by.get(k, "F"), s.get("rel") or "C")
+    if not by:
+        return None, None
+    best, n = min(by.values()), len(by)
+    return max(5, min(98, REL_BASE.get(best, 50) + 10 * (n - 1) + extra)), best + str(1 if n >= 3 else 2 if n == 2 or best == "A" else 3)
+
+def group_resolver(active, data):
+    """Function: name as written in a report or collection → tracker group key, or None."""
+    keys = {}
+    profiles = {p["group"]: p for p in data["mitre"]["profiles"]}
+    for g in active:
+        P, M = profiles.get(g), data["malpedia"].get(g)
+        cand = [g] + ([P["name"]] + P.get("aliases", []) if P else []) + ([M["name"]] + M.get("alt_names", []) if M else [])
+        cand += GROUP_ALIASES.get(_mn(g), [])
+        base = re.sub(r"\d+$", "", _mn(g))
+        if len(base) >= 5 and base != _mn(g):
+            cand.append(base)
+        for c in cand:
+            k = _mn(c)
+            if len(k) >= 3:
+                keys.setdefault(k, g)
+    def resolve(name):
+        n = (name or "").strip()
+        if not n or n.startswith("*") or n.endswith(("*", "+")):
+            return None  # initial access brokers, affiliates and state actors: not the ransomware group itself
+        for part in re.split(r"/|\(aka\s+|\(|\)", n):
+            g = keys.get(_mn(part))
+            if g:
+                return g
+        return None
+    return resolve
+
+def group_intel(data, victims30):
+    """Adds sourced techniques to data["mitre"]["profiles"] (new profiles for groups without an ATT&CK entry),
+    and returns ({group: [tools]}, {group: {cve: [sources]}})."""
+    from collections import Counter, defaultdict
+    cat = data["mitre"].get("catalog") or {}
+    techs = cat.get("techniques") or {}
+    sw = cat.get("software") or {}
+    vcount = Counter(v["group"] for v in victims30 if v.get("group"))
+    active = [g for g, _ in vcount.most_common(80)]
+    resolve = group_resolver(active, data)
+    rtm, rvm = tool_matrix(), vuln_matrix()
+    # 1. report URLs about one group: the collections' per-group report lists, and feed items naming one group
+    wanted = defaultdict(dict)  # group -> {url: feed name or None}
+    for r in rtm:
+        if r["kind"] == "report":
+            g = resolve(r["group"])
+            if g:
+                wanted[g].setdefault(r["url"], None)
+    for row in rvm:
+        gs = [resolve(x) for x in row["groups"]]
+        if len(gs) == len(row["sources"]):  # sources listed in the same order as the groups
+            for g, s in zip(gs, row["sources"]):
+                if g:
+                    wanted[g].setdefault(s["url"], None)
+    pats = {g: re.compile(r"(?<![\w])" + re.escape(g) + r"(?![\w])", re.I) for g in active if len(g) >= 4}
+    for kind in ("intel", "advisories", "news"):
+        for n in data.get(kind, []):
+            t, u = n.get("title") or "", n.get("url") or ""
+            if not u.startswith("http") or not re.search(r"ransom|extortion|gang|affiliate|threat actor", t, re.I):
+                continue
+            hit = [g for g, p in pats.items() if p.search(t)]
+            if len(hit) == 1:
+                wanted[hit[0]].setdefault(u, n.get("source"))
+    # fetch order (new pages are capped per run): agency advisories first, then by the group's victims
+    urls = list(dict.fromkeys(u for _, u in sorted(((report_source(u)[1], -vcount.get(g, 0), u), u) for g, d in wanted.items() for u in d)))
+    reports = read_reports(urls) or {}
+    # 2. techniques and CVEs printed in those reports
+    found = defaultdict(lambda: defaultdict(list))
+    rcves = defaultdict(lambda: defaultdict(list))
+    used = defaultdict(list)
+    for g, d in wanted.items():
+        for u, feed in d.items():
+            r = reports.get(u)
+            if not r:
+                continue
+            name, rel = report_source(u, feed)
+            src = {"name": name, "url": u, "rel": rel, "title": r.get("title") or ""}
+            valid = [t for t in r.get("ttps", []) if t in techs]
+            if 3 <= len(valid) <= 150:  # an ATT&CK table or list; one-off mentions and full-matrix pages are ignored
+                for t in valid:
+                    found[g][t].append(src)
+                used[g].append(dict(src, techniques=len(valid)))
+            agency = rel == "A"
+            if agency or len(r.get("cves", [])) <= 30:
+                for c in r.get("cves", []):
+                    if agency or c in KEV_ALL:  # vendor reports: only CVEs known to be exploited, to skip "see also" mentions
+                        rcves[g][c].append(src)
+    # 3. merge into the ATT&CK profiles
+    profiles = {p["group"]: p for p in data["mitre"]["profiles"]}
+    q = urllib.parse.quote
+    order = [t["short"] for t in cat.get("tactics", [])] or TACTIC_ORDER
+    added = new = 0
+    for g, tmap in found.items():
+        P = profiles.get(g)
+        if not P:
+            P = {"group": g, "victims": vcount.get(g, 0), "name": g, "type": "intrusion-set", "id": None, "url": None, "origin": "reports",
+                 "aliases": [], "description": "", "techniques": [], "by_tactic": {}, "software": [], "used_by": [], "software_refs": [], "cves": [],
+                 "sigma": "https://github.com/search?type=code&q=" + q("repo:SigmaHQ/sigma " + g),
+                 "yara": "https://github.com/search?type=code&q=" + q("repo:Neo23x0/signature-base " + g),
+                 "malpedia": "https://malpedia.caad.fkie.fraunhofer.de/search?q=" + q(g)}
+            data["mitre"]["profiles"].append(P)
+            profiles[g] = P
+            new += 1
+        have = {t["id"]: t for t in P["techniques"]}
+        for tid, srcs in tmap.items():
+            T = have.get(tid)
+            if not T:
+                c = techs[tid]
+                T = {"id": tid, "name": c["name"], "url": c.get("url"), "tactics": c.get("tactics", []), "sources": []}
+                P["techniques"].append(T)
+                have[tid] = T
+                added += 1
+            for s in srcs:
+                if not any(x.get("url") == s["url"] for x in T["sources"]):
+                    T["sources"].append({k: s[k] for k in ("name", "url", "rel")})
+        P["techniques"].sort(key=lambda x: x["id"])
+        P["by_tactic"] = {k: v for k, v in {o: [x["id"] for x in P["techniques"] if o in x["tactics"]] for o in order}.items() if v}
+        P["reports"] = sorted({s["url"]: s for s in used[g]}.values(), key=lambda s: (s["rel"], s["name"]))[:30]
+    for P in data["mitre"]["profiles"]:
+        for T in P["techniques"]:
+            T["confidence"], T["admiralty"] = grade(T.get("sources") or [])
+    if data["mitre"].get("unmatched"):
+        data["mitre"]["unmatched"] = [[g, n] for g, n in data["mitre"]["unmatched"] if g not in profiles]
+    # 4. tools (Ransomware Tool Matrix), linked to their ATT&CK software entry when there is one
+    tools = defaultdict(dict)
+    for r in rtm:
+        if r["kind"] != "tool":
+            continue
+        for x in r["groups"]:
+            g = resolve(x)
+            if not g:
+                continue
+            name = re.sub(r"\s*\(.*?\)\s*$", "", r["tool"]).strip() or r["tool"]
+            m = sw.get(re.sub(r"[^a-z0-9]", "", name.lower()))
+            t = tools[g].setdefault(_mn(name), {"name": m["name"] if m else name, "category": r["category"], "source": "Ransomware Tool Matrix", "url": r["url"]})
+            if m:
+                t.update(mitre=m["id"], mitre_url=m["url"], type=m["type"])
+            if "GroupProfiles/" in r["url"]:
+                t["url"] = r["url"]  # the group's own page in the matrix lists the reports behind it
+    out_tools = {g: sorted(d.values(), key=lambda t: (t["category"], t["name"].lower())) for g, d in tools.items()}
+    for g, ts in out_tools.items():
+        P = profiles.get(g)
+        if P:
+            P["software"] = (P.get("software") or []) + [t["name"] for t in ts if t["name"] not in (P.get("software") or [])][:25]
+    print(f"[ok] Group intel: {len(found)} groups with techniques from {sum(len(v) for v in used.values())} reports "
+          f"({added} techniques added, {new} new profiles), tools for {len(out_tools)} groups, CVEs from reports for {len(rcves)} groups", file=sys.stderr)
+    return out_tools, {g: dict(d) for g, d in rcves.items()}, rvm, resolve
 
 # ---------- Statistics ----------
 def stats(victims):
@@ -1302,7 +1545,7 @@ def build_graph(data, victims30):
     def edge(src, rel, dst, source=None, url=None, w=1, first=None, last=None):
         e = edges.setdefault((src, rel, dst), {"source": src, "type": rel, "target": dst, "weight": 0, "sources": []})
         e["weight"] += w
-        if source and not any(x["name"] == source for x in e["sources"]):
+        if source and not any(x["name"] == source and x["url"] == (url or "") for x in e["sources"]):
             e["sources"].append({"name": source, "url": url or ""})
         if first and (not e.get("first") or first < e["first"]):
             e["first"] = first
@@ -1341,6 +1584,9 @@ def build_graph(data, victims30):
         if M:
             mid = node("malware", _slug(M["name"]), M["name"], malpedia=M["url"], family=M["family"], platforms=M.get("platforms"))
             edge(gid(g), "uses", mid, "Malpedia", M["url"])
+        for t in data.get("group_tools", {}).get(g, []):  # Ransomware Tool Matrix (tools seen in intrusions, with reports)
+            mid = node(t.get("type") or "tool", _slug(t["name"]), t["name"], mitre=t.get("mitre"), mitre_url=t.get("mitre_url"), category=t.get("category"))
+            edge(gid(g), "uses", mid, t["source"], t["url"])
     # vulnerabilities: group ↔ CVE links with their sources (Malpedia text describes the malware family)
     poc = {e["cve"] for e in data.get("exploits", []) if e.get("cve")}
     def cve_node(c):
@@ -1360,6 +1606,9 @@ def build_graph(data, victims30):
                     edge(f"malware--{_slug(M['name'])}", "exploits", vid, "Malpedia", s["url"])
                 else:
                     edge(gid(g), "exploits", vid, s["name"], s["url"])
+                    e = edges[(gid(g), "exploits", vid)]
+                    if c.get("confidence") is not None:
+                        e["confidence"], e["admiralty"] = c["confidence"], c["admiralty"]
     for v in victims30:  # CVEs named in the leak-site claim itself
         for c in sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")}):
             if v.get("group"):
@@ -1444,7 +1693,8 @@ def write_graph(graph, outdir):
     for e in graph["edges"]:
         o = {"type": "relationship", "spec_version": "2.1", "id": "relationship--" + str(uuid.uuid5(NS, f'{e["source"]}|{e["type"]}|{e["target"]}')),
              "created": gen, "modified": gen, "source_ref": sid(e["source"]), "target_ref": sid(e["target"]),
-             "created_by_ref": me, "object_marking_refs": tlp, "confidence": min(100, 40 + 20 * len(e["sources"])) if e["sources"] else None}
+             "created_by_ref": me, "object_marking_refs": tlp,
+             "confidence": e.get("confidence") or (min(100, 40 + 20 * len(e["sources"])) if e["sources"] else None)}
         # STIX 2.1: malware "exploits" a vulnerability; for an intrusion-set the defined relationship is "targets"
         o["relationship_type"] = "targets" if e["type"] == "exploits" and e["source"].startswith("intrusion-set--") else e["type"]
         if e["type"] == "exploits" and o["relationship_type"] == "targets":
@@ -1640,7 +1890,13 @@ def main(outpath):
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
-    data["group_cves"] = group_cves(data, epss)
+    try:  # techniques, tools and CVEs from public reports: an extra, never blocks the update
+        data["group_tools"], rcves, rvm, resolve = group_intel(data, dedup)
+    except Exception as e:
+        errors.append(f"Group intel: {e}")
+        print(f"[error] Group intel: {e}", file=sys.stderr)
+        data["group_tools"], rcves, rvm, resolve = {}, {}, [], None
+    data["group_cves"] = group_cves(data, epss, rcves, rvm, resolve)
     aliases, texts = {}, {}
     for g in active_groups:
         names = {g}

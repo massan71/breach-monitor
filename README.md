@@ -23,7 +23,7 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL (C2 certificates); C2IntelFeeds (Cobalt Strike, Sliver, Metasploit and other C2 servers); Spamhaus DROP; Tor exit nodes tagged |
 | **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
 | **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
-| **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, with linked CVEs |
+| **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, plus techniques, tools and exploited CVEs taken from public reports about each group (CISA #StopRansomware, vendor research, the [Ransomware Tool Matrix](https://github.com/BushidoUK/Ransomware-Tool-Matrix) and [Ransomware Vulnerability Matrix](https://github.com/BushidoUK/Ransomware-Vulnerability-Matrix)); every link keeps its reports, with confidence and Admiralty code |
 | **AI threats** | Reported AI-enabled attacks, plus a check, at every update, of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections). Also: [MITRE ATLAS](https://atlas.mitre.org) case studies and technique tags, vulnerabilities in AI software (LangChain, Ollama, vLLM, Open WebUI, ComfyUI, n8n, MCP servers…), misuse reports from Anthropic, OpenAI and Google GTIG, cyber incidents from the [AI Incident Database](https://incidentdatabase.ai), GreyNoise research on attacks against AI infrastructure, and curated cases with IoCs from [OpenAttacks.ai](https://openattacks.ai), and exposed offensive AI agent consoles from [offensive.agency](https://www.offensive.agency/) (data by ONYPHE, CC BY 4.0) |
 | **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
 | **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, Hacker News (security stories with 100+ points) |
@@ -79,7 +79,7 @@ Every update also publishes, next to the dashboard:
 
 - `iocs.csv` and `iocs.stix.json` (STIX 2.1 bundle of indicators)
 - `graph.json` and `api/graph.stix.json`: the knowledge graph (groups, malware, CVEs, sectors, countries and their relationships) as JSON and as a STIX 2.1 bundle
-- `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them)
+- `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them); each technique carries its sources (MITRE ATT&CK or the reports that print it)
 - `misp/`: MISP feed (`manifest.json`, one event per day for IoCs, ransomware claims and KEV additions, `hashes.csv`), with TLP and Admiralty tags. Add it in MISP as a *MISP Feed* from the network
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
@@ -107,6 +107,6 @@ Issues and pull requests are welcome: new public sources, better parsing, transl
 
 ## License and sources
 
-The code is released under the [MIT License](LICENSE). The data belongs to the respective sources, each with its own license and terms (for example Ransomfeed and Have I Been Pwned under CC BY 4.0, Malpedia under CC BY-SA 4.0, MITRE ATT&CK® under its terms of use). The full list, the method and the reliability scoring are on the [About page](https://massan71.github.io/breach-monitor/about.html).
+The code is released under the [MIT License](LICENSE). The data belongs to the respective sources, each with its own license and terms (for example Ransomfeed and Have I Been Pwned under CC BY 4.0, Malpedia under CC BY-SA 4.0, the Ransomware Tool and Vulnerability Matrices under CC BY 4.0, MITRE ATT&CK® under its terms of use). The full list, the method and the reliability scoring are on the [About page](https://massan71.github.io/breach-monitor/about.html).
 
 Red Pill is provided as is, without warranty. Verify important findings at the source before acting on them.
