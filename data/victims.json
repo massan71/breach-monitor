@@ -332,13 +332,17 @@
 "group": "braincipher",
 "country": "United States",
 "sector": "Professional Services",
-"date": "2026-12-08T17:15:50.949425Z",
+"date": "2026-12-08T16:52:03.787133Z",
 "domain": "bestlawyers.com",
-"description": "",
+"description": "[AI generated] Best Lawyers is a legal industry referral and recognition organization based in the United States, operating primarily from Augusta, Georgia. It specializes in peer-reviewed attorney rankings, publishing annual lists that recognize top legal professionals across numerous practice areas and countries. The company operates in the legal services and professional publishing industry, of",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmVzdGxhd3llcnMuY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -348,20 +352,26 @@
 "third_parties": 0,
 "total": 17
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-08T16:51:47.163215Z",
+"screenshot": "https://images.ransomware.live/victims/cbdde7c6ae7f052ecbc8176ca78461f1.png"
 },
 {
 "victim": "ceto.com",
 "group": "braincipher",
 "country": "Mexico",
 "sector": "Technology",
-"date": "2026-12-08T17:15:49.934756Z",
+"date": "2026-12-08T16:51:27.437462Z",
 "domain": "ceto.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2V0by5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -371,7 +381,9 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-08T16:51:13.003397Z",
+"screenshot": "https://images.ransomware.live/victims/b26118683e6f773b7942cc272f7fd204.png"
 },
 {
 "victim": "chs.ca",
