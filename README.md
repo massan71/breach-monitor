@@ -84,6 +84,18 @@ Every update also publishes, next to the dashboard:
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
 
+## Firewalla integration (FirewallaDock)
+
+Red Pill's indicators can be checked against a Firewalla network with [FirewallaDock](https://github.com/massan71/FirewallaDock), a free macOS app by the same author. Its **Red Pill** section downloads `api/iocs.json` and `graph.json` and matches them, locally on the Mac, against the remote IPs and domains of Firewalla alarms and flows, showing the threat, confidence, Admiralty code, TLP, sources and the linked groups and CVEs. Nothing about the network is sent to Red Pill and nothing is blocked automatically.
+
+You need:
+
+- **FirewallaDock** installed (`brew install --cask massan71/tap/firewalladock`)
+- **A Firewalla box** managed through Firewalla MSP, with an MSP API token (Read Only is enough)
+- **A Mac** with macOS 14 or later, where FirewallaDock runs
+
+See the [FirewallaDock README](https://github.com/massan71/FirewallaDock#red-pill-integration) for details.
+
 ## Optional API keys (all free)
 
 | Secret | Enables | Where to get it |
