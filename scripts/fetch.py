@@ -1122,7 +1122,7 @@ def malpedia_profiles(groups):
     return out
 
 # ---------- MITRE ATT&CK ----------
-TACTIC_ORDER = ["reconnaissance", "resource-development", "initial-access", "execution", "persistence",
+TACTIC_ORDER = ["reconnaissance", "resource-development", "initial-access", "execution", "persistence",  # fallback only
                 "privilege-escalation", "defense-evasion", "credential-access", "discovery", "lateral-movement",
                 "collection", "command-and-control", "exfiltration", "impact"]
 
@@ -1145,6 +1145,10 @@ def mitre_profiles(victims):
     def ext(o):
         r = next((r for r in o.get("external_references", []) if r.get("source_name") == "mitre-attack"), {})
         return r.get("external_id"), r.get("url")
+    # tactic order from the matrix itself (ATT&CK v18 split defense-evasion into stealth and defense-impairment)
+    matrix = next((o for o in objs.values() if o.get("type") == "x-mitre-matrix"), None)
+    tactic_objs = [objs[t] for t in (matrix or {}).get("tactic_refs", []) if t in objs]
+    order = [o["x_mitre_shortname"] for o in tactic_objs] or TACTIC_ORDER
     uses, rel_cves = {}, {}
     for o in bundle["objects"]:
         if o.get("type") == "relationship" and o.get("relationship_type") == "uses" and not o.get("revoked"):
@@ -1175,6 +1179,9 @@ def mitre_profiles(victims):
             unmatched.append([g, n])
             continue
         o = objs[oid]
+        if o["type"] != "intrusion-set" and not re.search(r"ransom|extort|leak", o.get("description") or "", re.I):
+            unmatched.append([g, n])  # same name as unrelated software (e.g. "Aurora" is an alias of Hydraq)
+            continue
         mid, url = ext(o)
         targets = uses.get(oid, [])
         techs = technique_list(targets)
@@ -1184,7 +1191,7 @@ def mitre_profiles(victims):
         groups = [objs[r]["name"] for r, ts in uses.items() if oid in ts and r in objs and objs[r].get("type") == "intrusion-set"]
         if o["type"] != "intrusion-set":  # software: only its own techniques, not those of the groups using it
             pass
-        by_tactic = {t: [x["id"] for x in techs if t in x["tactics"]] for t in TACTIC_ORDER}
+        by_tactic = {t: [x["id"] for x in techs if t in x["tactics"]] for t in order}
         q = urllib.parse.quote
         cves = set(rel_cves.get(oid, set())) | {c.upper() for c in CVE_RE.findall(o.get("description") or "")}
         for r, ts in uses.items():  # CVEs used by groups that use this software
@@ -1202,7 +1209,74 @@ def mitre_profiles(victims):
             "yara": "https://github.com/search?type=code&q=" + q("repo:Neo23x0/signature-base " + o["name"]),
             "malpedia": "https://malpedia.caad.fkie.fraunhofer.de/search?q=" + q(o["name"]),
         })
-    return {"profiles": profiles, "unmatched": unmatched}
+    # full Enterprise matrix for the ATT&CK matrix page and entity pages (written to attack.json, not data.json)
+    catalog = {"version": next((o.get("x_mitre_version") for o in objs.values() if o.get("type") == "x-mitre-collection"), None),
+               "tactics": [{"id": ext(o)[0], "short": o["x_mitre_shortname"], "name": o["name"], "url": ext(o)[1]} for o in tactic_objs],
+               "techniques": {}, "mitigations": {}}
+    mitigates = {}
+    for o in bundle["objects"]:
+        if o.get("type") == "relationship" and o.get("relationship_type") == "mitigates" and not o.get("revoked") \
+                and o["source_ref"] in objs and o["target_ref"] in objs:
+            mid = ext(objs[o["source_ref"]])[0]
+            if mid and mid.startswith("M"):
+                mitigates.setdefault(o["target_ref"], set()).add(mid)
+                c = objs[o["source_ref"]]
+                catalog["mitigations"][mid] = {"name": c["name"], "url": ext(c)[1]}
+    for o in objs.values():
+        if o.get("type") != "attack-pattern":
+            continue
+        tid, url = ext(o)
+        if not tid:
+            continue
+        tac = [p["phase_name"] for p in o.get("kill_chain_phases", []) if p.get("kill_chain_name") == "mitre-attack"]
+        catalog["techniques"][tid] = {k: v for k, v in {"name": o["name"], "tactics": tac, "url": url,
+                                      "m": sorted(mitigates.get(o["id"], [])) or None}.items() if v}
+    return {"profiles": profiles, "unmatched": unmatched, "catalog": catalog}
+
+def write_attack(data, victims30, outdir):
+    """attack.json (Enterprise matrix + techniques of each active group) and ATT&CK Navigator layers in api/attack/."""
+    cat = data["mitre"].pop("catalog", None)
+    if not cat or not cat.get("techniques"):
+        return
+    from collections import Counter
+    vcount = Counter(v.get("group") for v in victims30 if v.get("group"))
+    groups = {}
+    for p in data["mitre"]["profiles"]:
+        groups[p["group"]] = {"name": p["name"], "type": p["type"], "id": p["id"], "url": p["url"], "victims": vcount.get(p["group"], p["victims"]),
+                              "techniques": [t["id"] for t in p["techniques"] if t["id"] in cat["techniques"]]}
+    out = dict(cat, generated=data["generated"], groups=groups,
+               unmatched=[[g, vcount.get(g, n)] for g, n in data["mitre"].get("unmatched", [])])
+    os.makedirs(os.path.join(outdir, "api", "attack"), exist_ok=True)
+    json.dump(out, open(os.path.join(outdir, "attack.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    base = "https://massan71.github.io/breach-monitor/"
+    ver = str(cat.get("version") or "").split(".")[0] or "18"
+    def layer(name, desc, scores, link):
+        mx = max((v[0] for v in scores.values()), default=1)
+        techs = []
+        for tid, (sc, cm) in sorted(scores.items()):
+            techs.append({"techniqueID": tid, "score": sc, "comment": cm, "enabled": True, "showSubtechniques": "." not in tid})
+        return {"name": name, "versions": {"attack": ver, "navigator": "5.1.0", "layer": "4.5"}, "domain": "enterprise-attack",
+                "description": desc, "sorting": 3, "hideDisabled": False, "techniques": techs,
+                "gradient": {"colors": ["#fde2e2", "#e5484d"], "minValue": 0, "maxValue": mx},
+                "legendItems": [], "metadata": [{"name": "generated", "value": data["generated"]}, {"name": "source", "value": "Red Pill (MITRE ATT&CK data)"}],
+                "links": [{"label": "Red Pill", "url": link}], "showTacticRowBackground": False, "selectTechniquesAcrossTactics": True}
+    layers = {}
+    allsc = {}
+    for g, G in groups.items():
+        sc = {t: (1, f'{G["name"]} ({G["id"]})') for t in G["techniques"]}
+        if not sc:
+            continue
+        slug = _slug(g)
+        json.dump(layer(f'{G["name"]} · Red Pill', f'Techniques of {G["name"]} ({G["id"]}) in MITRE ATT&CK, {G["victims"]} ransomware victims claimed in the last 30 days.',
+                        sc, base + "entity.html?id=intrusion-set--" + slug),
+                  open(os.path.join(outdir, "api", "attack", slug + ".json"), "w"), separators=(",", ":"))
+        layers[g] = base + "api/attack/" + slug + ".json"
+        for t in G["techniques"]:
+            allsc.setdefault(t, []).append(G["name"])
+    json.dump(layer("Active ransomware groups · Red Pill", f"Score = number of ransomware groups active in the last 30 days that use the technique ({len(groups)} groups with an ATT&CK profile).",
+                    {t: (len(v), ", ".join(sorted(v))) for t, v in allsc.items()}, base + "matrix.html"),
+              open(os.path.join(outdir, "api", "attack", "active-groups.json"), "w"), separators=(",", ":"))
+    print(f"[ok] ATT&CK matrix: {len(cat['techniques'])} techniques, {len(groups)} groups, {len(layers)} Navigator layers", file=sys.stderr)
 
 # ---------- Statistics ----------
 def stats(victims):
@@ -1707,7 +1781,8 @@ def write_exports(data, outdir):
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
     json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
-               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml"},
+               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
+                           "attack_matrix": base + "attack.json", "attack_navigator_layer": base + "api/attack/active-groups.json"},
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
 
@@ -2215,6 +2290,12 @@ def main(outpath):
     fl = Counter("green" if v["confidence"] >= 75 else "yellow" if v["confidence"] >= 50 else "red" for v in data["ransomware"])
     print(f"[ok] Reliability flags: {dict(fl)}", file=sys.stderr)
     send_alerts(data["watch"])
+    try:  # ATT&CK matrix data and Navigator layers: an extra, never blocks the update
+        write_attack(data, dedup, os.path.dirname(outpath) or ".")
+    except Exception as e:
+        errors.append(f"ATT&CK matrix: {e}")
+        print(f"[error] ATT&CK matrix: {e}", file=sys.stderr)
+    data["mitre"].pop("catalog", None)
     write_exports(data, os.path.dirname(outpath) or ".")
     # knowledge graph over the 30-day history (victims older than the dashboard window get the same checks)
     try:
