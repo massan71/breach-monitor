@@ -28,6 +28,8 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
 | **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, Hacker News (security stories with 100+ points) |
 | **Insights** | Week-over-week trends by group, country and sector with spike alerts; "patch first" list of CVEs used by ransomware (CISA KEV crossed with active groups and their victims); takedowns, arrests and disruptions; exports |
+| **Knowledge graph** (separate page) | STIX 2.1-style graph: group → *uses* → malware → *exploits* → CVE, group → *targets* → sector / country. Every link lists its sources. Click a node for its relationships |
+| **Entity pages** | One page per group, malware, CVE, sector and country: relationships, 30-day timeline, victims with reliability flag, ATT&CK techniques, CVEs, IoCs and reports (`entity.html?id=intrusion-set--akira`, `?cve=CVE-2024-40766`, `?sector=Healthcare`) |
 | **Heatmap** (separate page) | World map of victims with a 1–48 hour slider, group × day and sector × country grids |
 | **Statistics** | Charts by group, country, sector and day |
 
@@ -71,6 +73,7 @@ Telegram instead: `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
 Every update also publishes, next to the dashboard:
 
 - `iocs.csv` and `iocs.stix.json` (STIX 2.1 bundle of indicators)
+- `graph.json` and `api/graph.stix.json`: the knowledge graph (groups, malware, CVEs, sectors, countries and their relationships) as JSON and as a STIX 2.1 bundle
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
 

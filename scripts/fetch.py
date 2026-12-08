@@ -1179,6 +1179,8 @@ def mitre_profiles(victims):
         targets = uses.get(oid, [])
         techs = technique_list(targets)
         software = [objs[t]["name"] for t in targets if t in objs and objs[t].get("type") in ("malware", "tool")]
+        software_refs = {objs[t]["name"]: {"name": objs[t]["name"], "type": objs[t]["type"], "id": ext(objs[t])[0], "url": ext(objs[t])[1]}
+                         for t in targets if t in objs and objs[t].get("type") in ("malware", "tool")}
         groups = [objs[r]["name"] for r, ts in uses.items() if oid in ts and r in objs and objs[r].get("type") == "intrusion-set"]
         if o["type"] != "intrusion-set":  # software: only its own techniques, not those of the groups using it
             pass
@@ -1195,6 +1197,7 @@ def mitre_profiles(victims):
             "description": re.sub(r"\s*\(Citation:[^)]*\)", "", o.get("description") or "")[:600].strip(),
             "techniques": techs, "by_tactic": {k: v for k, v in by_tactic.items() if v},
             "software": sorted(set(software))[:20], "used_by": sorted(set(groups))[:10],
+            "software_refs": [software_refs[n] for n in sorted(software_refs)][:20],
             "sigma": "https://github.com/search?type=code&q=" + q("repo:SigmaHQ/sigma " + o["name"]),
             "yara": "https://github.com/search?type=code&q=" + q("repo:Neo23x0/signature-base " + o["name"]),
             "malpedia": "https://malpedia.caad.fkie.fraunhofer.de/search?q=" + q(o["name"]),
@@ -1704,9 +1707,192 @@ def write_exports(data, outdir):
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
     json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
-               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "rss": base + "feed.xml"},
+               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml"},
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
+
+# ---------- Knowledge graph (STIX 2.1-style) and entity data ----------
+# Nodes use STIX 2.1 object types: intrusion-set (ransomware group), malware/tool, vulnerability (CVE),
+# identity with identity_class "class" (sector) and location (country). Edges are STIX relationships:
+# uses, exploits, targets. Every edge keeps the sources that support it; nothing is inferred beyond them.
+def _slug(x):
+    return re.sub(r"[^a-z0-9]+", "-", (x or "").lower()).strip("-")
+
+def _vflag(c):
+    return "green" if c >= 75 else "yellow" if c >= 50 else "red"
+
+def build_graph(data, victims30):
+    from collections import Counter, defaultdict
+    nodes, edges = {}, {}
+    def node(t, nkey, name, **props):
+        nid = f"{t}--{nkey}"
+        n = nodes.setdefault(nid, {"id": nid, "type": t, "name": name})
+        for k, v in props.items():
+            if v not in (None, "", [], {}):
+                n[k] = v
+        return nid
+    def edge(src, rel, dst, source=None, url=None, w=1, first=None, last=None):
+        e = edges.setdefault((src, rel, dst), {"source": src, "type": rel, "target": dst, "weight": 0, "sources": []})
+        e["weight"] += w
+        if source and not any(x["name"] == source for x in e["sources"]):
+            e["sources"].append({"name": source, "url": url or ""})
+        if first and (not e.get("first") or first < e["first"]):
+            e["first"] = first
+        if last and (not e.get("last") or last > e["last"]):
+            e["last"] = last
+    profiles = {p["group"]: p for p in data["mitre"]["profiles"]}
+    gstats = data.get("group_stats", {})
+    by_group = defaultdict(list)
+    for v in victims30:
+        if v.get("group"):
+            by_group[v["group"]].append(v)
+    groups = set(by_group) | set(data.get("group_cves", {}))
+    # groups
+    for g in groups:
+        P, M, R, S = profiles.get(g), data["malpedia"].get(g), data["rl_groups"].get(g), gstats.get(g, {})
+        vs = by_group.get(g, [])
+        dates = sorted(v["date"] for v in vs if v.get("date"))
+        aliases = sorted({a for a in (P or {}).get("aliases", []) + (M or {}).get("alt_names", []) if a and a.lower() != g.lower()})[:10]
+        # display name: the ATT&CK group name when the group itself is in ATT&CK, else the tracker's name
+        node("intrusion-set", _slug(g), P["name"] if P and P.get("type") == "intrusion-set" else g, key=g, aliases=aliases,
+             victims=len(vs), d7=S.get("d7"), prev7=S.get("prev7"), first=dates[0] if dates else None, last=dates[-1] if dates else None,
+             mitre=(P or {}).get("id"), mitre_url=(P or {}).get("url"), malpedia=(M or {}).get("url"), ransomlook=(R or {}).get("url"),
+             leak_sites=[R["sites_up"], R["sites"]] if R else None, raas=(R or {}).get("raas"),
+             lineage=S.get("lineage"), takedowns=len(S.get("takedowns", [])) or None,
+             ai=bool(data.get("ai_groups", {}).get(g)) or None)
+    gid = lambda g: f"intrusion-set--{_slug(g)}"
+    # malware and tools: MITRE ATT&CK software used by the group, Malpedia family of the group
+    for g in groups:
+        P, M = profiles.get(g), data["malpedia"].get(g)
+        if P and P.get("type") in ("malware", "tool"):  # the group name matched ATT&CK software directly
+            mid = node(P["type"], _slug(P["name"]), P["name"], mitre=P.get("id"), mitre_url=P.get("url"))
+            edge(gid(g), "uses", mid, "MITRE ATT&CK", P.get("url"))
+        for sw in (P or {}).get("software_refs", []):
+            mid = node(sw["type"], _slug(sw["name"]), sw["name"], mitre=sw.get("id"), mitre_url=sw.get("url"))
+            edge(gid(g), "uses", mid, "MITRE ATT&CK", P.get("url"))
+        if M:
+            mid = node("malware", _slug(M["name"]), M["name"], malpedia=M["url"], family=M["family"], platforms=M.get("platforms"))
+            edge(gid(g), "uses", mid, "Malpedia", M["url"])
+    # vulnerabilities: group ↔ CVE links with their sources (Malpedia text describes the malware family)
+    poc = {e["cve"] for e in data.get("exploits", []) if e.get("cve")}
+    def cve_node(c):
+        k = KEV_ALL.get(c) or next((x for x in data["kev"] if x["id"] == c), None)
+        nv = next((x for x in data["cves"] if x["id"] == c), None)
+        e = EPSS_CACHE.get(c) or (None, None)
+        return node("vulnerability", c, c, kev=bool(k) or None, kev_ransomware=bool(k and k.get("ransomware")) or None,
+                    kev_added=(k or {}).get("date"), product=f'{k["vendor"]} {k["product"]}' if k else None,
+                    title=(k or {}).get("title"), cvss=(nv or {}).get("score"), severity=(nv or {}).get("severity"),
+                    epss=e[0], epss_pct=e[1], poc=(c in poc) or None)
+    for g, lst in data.get("group_cves", {}).items():
+        M = data["malpedia"].get(g)
+        for c in lst:
+            vid = cve_node(c["cve"])
+            for s in c["sources"]:
+                if s["name"] == "Malpedia" and M:
+                    edge(f"malware--{_slug(M['name'])}", "exploits", vid, "Malpedia", s["url"])
+                else:
+                    edge(gid(g), "exploits", vid, s["name"], s["url"])
+    for v in victims30:  # CVEs named in the leak-site claim itself
+        for c in sorted({c.upper() for c in CVE_RE.findall(v.get("description") or "")}):
+            if v.get("group"):
+                edge(gid(v["group"]), "exploits", cve_node(c), "claim text", (v.get("sources") or [{}])[0].get("url"))
+    # targets: sectors and countries, weighted by victims in the window
+    for g, vs in by_group.items():
+        for field, t in (("sector", "identity"), ("country", "location")):
+            cnt = Counter(v.get(field) for v in vs if v.get(field) and v.get(field) not in ("Other", "N/A", "Unknown"))
+            for k, n in cnt.items():
+                ds = sorted(v["date"] for v in vs if v.get(field) == k and v.get("date"))
+                tid = node(t, _slug(k), k, **({"identity_class": "class"} if t == "identity" else {}))
+                edge(gid(g), "targets", tid, None, None, n, ds[0] if ds else None, ds[-1] if ds else None)
+    for t, field in (("identity", "sector"), ("location", "country")):
+        cnt = Counter(v.get(field) for v in victims30 if v.get(field))
+        for nid, n in nodes.items():
+            if n["type"] == t:
+                n["victims"] = cnt.get(n["name"], 0)
+    # IoC counts for malware nodes (same normalized name in the IoC feeds)
+    ioc_cnt = Counter()
+    for i in data.get("iocs", []):
+        for m in re.split(r"[,;/]", i.get("malware") or ""):
+            if _norm(m):
+                ioc_cnt[_norm(m)] += 1
+    for n in nodes.values():
+        if n["type"] in ("malware", "tool", "intrusion-set"):
+            c = ioc_cnt.get(_norm(n["name"])) or (ioc_cnt.get(_norm(n.get("key"))) if n.get("key") else 0)
+            if c:
+                n["iocs"] = c
+    # victims in the window (as published: masked names are never resolved here)
+    vic = []
+    for v in sorted(victims30, key=lambda x: x.get("date") or "", reverse=True):
+        c = v.get("confidence")
+        vic.append({k: x for k, x in {"victim": v.get("victim"), "domain": v.get("domain"), "group": v.get("group"),
+                    "country": v.get("country"), "sector": v.get("sector"), "date": v.get("date"), "attack_date": v.get("attack_date"),
+                    "confidence": c, "flag": _vflag(c) if c is not None else None, "verified": v.get("verified"),
+                    "sources": v.get("sources"), "cves": sorted({x.upper() for x in CVE_RE.findall(v.get("description") or "")}) or None,
+                    "published": v.get("published")}.items() if x not in (None, "", [])})
+    out = {"generated": data["generated"], "window_days": 30, "nodes": sorted(nodes.values(), key=lambda n: (n["type"], n["id"])),
+           "edges": sorted(edges.values(), key=lambda e: (e["source"], e["type"], e["target"])), "victims": vic}
+    print(f"[ok] Graph: {len(nodes)} nodes, {len(edges)} edges, {len(vic)} victims", file=sys.stderr)
+    return out
+
+def write_graph(graph, outdir):
+    """graph.json for the site, plus api/graph.stix.json: the same graph as a STIX 2.1 bundle."""
+    import uuid
+    os.makedirs(os.path.join(outdir, "api"), exist_ok=True)
+    json.dump(graph, open(os.path.join(outdir, "graph.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    NS = uuid.UUID("2b1d1d27-0c1c-4b3a-9a3e-2f5b6f0e7a11")
+    gen = graph["generated"]
+    sid = lambda nid: nid.split("--")[0] + "--" + str(uuid.uuid5(NS, nid))
+    me = "identity--" + str(uuid.uuid5(NS, "red-pill"))
+    objs = [{"type": "identity", "spec_version": "2.1", "id": me, "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}]
+    for n in graph["nodes"]:
+        o = {"type": n["type"], "spec_version": "2.1", "id": sid(n["id"]), "created": gen, "modified": gen,
+             "name": n["name"], "created_by_ref": me}
+        refs = []
+        if n["type"] == "intrusion-set":
+            o["aliases"] = n.get("aliases") or []
+            o["primary_motivation"] = "personal-gain"
+            if n.get("first"): o["first_seen"] = n["first"]
+            if n.get("last"): o["last_seen"] = n["last"]
+        elif n["type"] == "malware":
+            o["is_family"] = True
+            o["malware_types"] = ["ransomware"] if n.get("family") else []
+        elif n["type"] == "vulnerability":
+            refs.append({"source_name": "cve", "external_id": n["name"], "url": f"https://nvd.nist.gov/vuln/detail/{n['name']}"})
+        elif n["type"] == "identity":
+            o["identity_class"] = "class"; o["sectors"] = [_slug(n["name"])]
+        elif n["type"] == "location":
+            code = next((k for k, v in COUNTRIES.items() if v == n["name"] and len(k) == 2), None)
+            if code:
+                o["country"] = code
+            else:
+                o["region"] = "unknown"  # STIX needs country, region or coordinates; the name is kept in "name"
+        for k, src in (("mitre_url", "mitre-attack"), ("malpedia", "malpedia"), ("ransomlook", "ransomlook")):
+            if n.get(k):
+                refs.append({"source_name": src, "url": n[k], **({"external_id": n["mitre"]} if src == "mitre-attack" and n.get("mitre") else {})})
+        if refs:
+            o["external_references"] = refs
+        objs.append(o)
+    for e in graph["edges"]:
+        o = {"type": "relationship", "spec_version": "2.1", "id": "relationship--" + str(uuid.uuid5(NS, f'{e["source"]}|{e["type"]}|{e["target"]}')),
+             "created": gen, "modified": gen, "source_ref": sid(e["source"]), "target_ref": sid(e["target"]),
+             "created_by_ref": me, "confidence": min(100, 40 + 20 * len(e["sources"])) if e["sources"] else None}
+        # STIX 2.1: malware "exploits" a vulnerability; for an intrusion-set the defined relationship is "targets"
+        o["relationship_type"] = "targets" if e["type"] == "exploits" and e["source"].startswith("intrusion-set--") else e["type"]
+        if e["type"] == "exploits" and o["relationship_type"] == "targets":
+            o["description"] = "Known to exploit this vulnerability"
+        if e["type"] == "targets":
+            o["description"] = f'{e["weight"]} victims claimed in the last {graph["window_days"]} days'
+            if e.get("first"): o["start_time"] = e["first"]
+            if e.get("last"): o["stop_time"] = e["last"]
+            o.pop("confidence")
+        if o.get("confidence") is None:
+            o.pop("confidence", None)
+        refs = [{"source_name": s["name"], **({"url": s["url"]} if s.get("url") else {})} for s in e["sources"]]
+        if refs:
+            o["external_references"] = refs
+        objs.append(o)
+    json.dump({"type": "bundle", "id": "bundle--" + str(uuid.uuid5(NS, "graph" + gen)), "objects": objs},
+              open(os.path.join(outdir, "api", "graph.stix.json"), "w"), separators=(",", ":"))
 
 # ---------- AI attack sources: MITRE ATLAS, AI-stack vulns, misuse reports, AIID, GreyNoise ----------
 ATLAS_BASE = "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/"
@@ -2030,6 +2216,16 @@ def main(outpath):
     print(f"[ok] Reliability flags: {dict(fl)}", file=sys.stderr)
     send_alerts(data["watch"])
     write_exports(data, os.path.dirname(outpath) or ".")
+    # knowledge graph over the 30-day history (victims older than the dashboard window get the same checks)
+    try:
+        older = [v for v in dedup if "confidence" not in v]
+        confirm_victims(dict(data, ransomware=older))
+        for v in older:
+            v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)
+        write_graph(build_graph(data, dedup), os.path.dirname(outpath) or ".")
+    except Exception as e:  # the graph is an extra: never block the dashboard update
+        errors.append(f"Knowledge graph: {e}")
+        print(f"[error] Knowledge graph: {e}", file=sys.stderr)
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

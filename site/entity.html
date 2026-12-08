@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<title>Entity · Red Pill</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<link rel="stylesheet" href="rp-graph.css">
+<style>
+.hero{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+.hero h2{margin:4px 0 2px;font-size:26px;letter-spacing:-.01em}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px}
+.tile span{display:block;font-size:12px;color:var(--muted)}.tile b{display:block;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.cols2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px}
+.mini-graph{height:380px;position:relative;background:var(--panel2);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.mini-graph canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.bars{display:flex;align-items:flex-end;gap:2px;height:120px;padding-top:10px}
+.bars div{flex:1;background:var(--accent);border-radius:2px 2px 0 0;min-height:1px;position:relative;opacity:.85}.bars div.z{background:var(--line)}
+.bars div:hover{opacity:1}.bars div:hover::after{content:attr(data-t);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--text);color:var(--bg);font-size:11px;padding:2px 6px;border-radius:4px;white-space:nowrap;margin-bottom:4px}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:4px}
+.ev{display:grid;grid-template-columns:110px 18px 1fr;gap:8px;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;align-items:baseline}.ev:last-child{border:0}
+.ev i{font-style:normal;text-align:center}
+.desc{color:var(--muted);font-size:13px;max-width:90ch}
+.scroll{max-height:520px;overflow:auto}
+.hscroll{overflow-x:auto}
+@media (max-width:700px){.scroll table.mini,.hscroll table.mini{min-width:620px}.tiles{grid-template-columns:repeat(2,1fr)}.hero h2{font-size:22px}.mini-graph{height:300px}}
+@media (max-width:900px){.cols2{grid-template-columns:1fr}.ev{grid-template-columns:90px 16px 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="dot"></span><h1><a href="./">Red Pill</a></h1></div>
+  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="graph.html" data-t>Knowledge graph</a> · <a href="heatmap.html" data-t>Heatmap</a> · <a href="about.html" data-t>About &amp; sources</a></span>
+</header>
+<main id="out"><p class="muted" data-t>Loading…</p></main>
+<footer><span data-t>Each link shows the sources that support it. Targets links count victims in the last 30 days.</span> <span data-t>Masked names are shown exactly as the source publishes them and are never guessed.</span></footer>
+</div>
+<script src="rp-graph.js"></script>
+<script>
+const {t,$,esc,safe,fmt,fmtDay,TYPES,REV,flag,entityUrl,srcLinks}=RP;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
+const norm=s=>String(s||"").toLowerCase().replace(/ ransomware| team| group| locker/g,"").replace(/[^a-z0-9]/g,"");
+const rxOf=terms=>{terms=[...new Set(terms.filter(x=>x&&x.length>=4).map(x=>x.toLowerCase()))];return terms.length?new RegExp("(^|[^a-z0-9])("+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")([^a-z0-9]|$)","i"):null};
+const chip=(o,w)=>`<a class="ent" href="${entityUrl(o.id)}"><i style="color:${TYPES[o.type].color}">${TYPES[o.type].icon}</i>${esc(o.name)}${w!=null&&w!==""?` <b>${w}</b>`:""}</a>`;
+const ext=(u,l)=>safe(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l);
+
+RP.load(true).then(M=>{
+  $("#gen").textContent=t("Updated ")+fmt(M.G.generated);
+  const id=RP.resolve(M,new URLSearchParams(location.search)), n=M.byId.get(id);
+  if(!n){$("#out").innerHTML=`<div class="card"><p>${esc(t("Not found in the current data."))}</p><p class="small muted">${esc(id||"")}</p><a class="btn" href="graph.html">${esc(t("Knowledge graph"))}</a></div>`;return}
+  render(M,n);
+}).catch(e=>$("#out").innerHTML=`<p class="muted">${esc(t("Error loading data: "))}${esc(e.message)}</p>`);
+
+function render(M,n){
+  const D=M.D||{}, ty=TYPES[n.type], G=M.G;
+  document.title=`${n.name} · Red Pill`;
+  const rel={};for(const {e,other,dir} of M.adj.get(n.id)||[]){const k=dir==="out"?e.type:REV[e.type];(rel[k]=rel[k]||[]).push({e,o:M.byId.get(other)})}
+  for(const k in rel)rel[k].sort((a,b)=>b.e.weight-a.e.weight||a.o.name.localeCompare(b.o.name));
+  const nb=(k,type)=>(rel[k]||[]).filter(x=>!type||x.o.type===type).map(x=>x.o);
+  // groups related to this entity (the ones whose victims, TTPs and CVEs give it context)
+  let groups=[];
+  if(n.type==="intrusion-set")groups=[n];
+  else if(n.type==="malware"||n.type==="tool")groups=nb("used by","intrusion-set");
+  else if(n.type==="vulnerability"){groups=nb("exploited by","intrusion-set");for(const m of nb("exploited by"))if(m.type!=="intrusion-set")groups.push(...(M.adj.get(m.id)||[]).filter(x=>x.dir==="in"&&x.e.type==="uses").map(x=>M.byId.get(x.other)))}
+  else groups=nb("targeted by","intrusion-set");
+  groups=[...new Map(groups.map(g=>[g.id,g])).values()];
+  const gkeys=new Set(groups.map(g=>g.key||g.name));
+  // victims
+  const V=G.victims.filter(v=>n.type==="identity"?v.sector===n.name:n.type==="location"?v.country===n.name:gkeys.has(v.group));
+  // names used to find this entity in reports and IoC feeds
+  const prof=g=>(D.mitre?.profiles||[]).find(p=>p.group===(g.key||g.name));
+  const terms=n.type==="vulnerability"?[n.name]:n.type==="identity"||n.type==="location"?[n.name]:[n.name,n.key,...(n.aliases||[])];
+  const rx=rxOf(terms);
+  const ctxRx=n.type==="identity"||n.type==="location"?/ransom|breach|attack|hack|cyber|leak|extort/i:null;
+  const reports=rx?[...(D.advisories||[]),...(D.intel||[]),...(D.news||[]),...(n.type==="vulnerability"?[]:D.exploits||[]),...(D.phishing||[])].filter(r=>rx.test(r.title||"")&&(!ctxRx||ctxRx.test(r.title||""))):[];
+  const seen=new Set();const rep=reports.filter(r=>!seen.has(r.url)&&seen.add(r.url)).sort((a,b)=>(b.date||"").localeCompare(a.date||""));
+  // tiles
+  const tiles=[];
+  if(n.type==="intrusion-set"||n.type==="identity"||n.type==="location")tiles.push([t("Victims (30d)"),n.victims??V.length]);
+  else tiles.push([t("Victims of linked groups (30d)"),V.length]);
+  if(n.d7!=null)tiles.push([t("This week"),n.d7],[t("Previous week"),n.prev7??0]);
+  if(n.type!=="intrusion-set")tiles.push([t("Groups"),groups.length]);
+  const cveSet=new Map();
+  const addC=(o,via)=>{if(o.type==="vulnerability"){const c=cveSet.get(o.id)||{o,via:new Set()};via&&c.via.add(via);cveSet.set(o.id,c)}};
+  if(n.type==="intrusion-set"||n.type==="malware"||n.type==="tool"){nb("exploits").forEach(o=>addC(o,n.name));for(const m of nb("uses"))(M.adj.get(m.id)||[]).filter(x=>x.dir==="out"&&x.e.type==="exploits").forEach(x=>addC(M.byId.get(x.other),m.name))}
+  if(n.type==="identity"||n.type==="location")for(const g of groups){for(const x of M.adj.get(g.id)||[])if(x.dir==="out"&&x.e.type==="exploits")addC(M.byId.get(x.other),g.name);
+    for(const m of (M.adj.get(g.id)||[]).filter(x=>x.dir==="out"&&x.e.type==="uses"))for(const x of M.adj.get(m.other)||[])if(x.dir==="out"&&x.e.type==="exploits")addC(M.byId.get(x.other),g.name)}
+  if(cveSet.size)tiles.push([t("CVEs"),cveSet.size]);
+  const iocs=n.type==="vulnerability"||n.type==="identity"||n.type==="location"?[]:(D.iocs||[]).filter(i=>(i.malware||"").split(/[,;/]/).some(m=>{const k=norm(m);return k.length>=3&&[n.name,n.key,...(n.aliases||[])].some(x=>x&&norm(x)===k)}));
+  if(iocs.length)tiles.push([t("IoCs"),iocs.length]);
+  if(n.type==="vulnerability"&&n.epss!=null)tiles.push(["EPSS",(n.epss*100).toFixed(1)+"%"]);
+  if(n.leak_sites)tiles.push([t("Leak sites up"),`${n.leak_sites[0]}/${n.leak_sites[1]}`]);
+  // description and external links
+  const P=n.type==="intrusion-set"?prof(n):null, MP=n.type==="intrusion-set"?(D.malpedia||{})[n.key]:null, RL=n.type==="intrusion-set"?(D.rl_groups||{})[n.key]:null;
+  const K=n.type==="vulnerability"?((D.kev||[]).find(k=>k.id===n.name)||{}):{}, NV=n.type==="vulnerability"?((D.cves||[]).find(c=>c.id===n.name)||{}):{};
+  const desc=RL?.meta||P?.description||MP?.description||K.description||NV.description||"";
+  const links=[];
+  if(n.mitre_url)links.push(ext(n.mitre_url,"ATT&CK "+(n.mitre||"")));
+  if(n.malpedia)links.push(ext(n.malpedia,"Malpedia"));
+  if(n.ransomlook)links.push(ext(n.ransomlook,"RansomLook"));
+  if(n.type==="intrusion-set")links.push(ext("https://www.ransomware.live/group/"+encodeURIComponent(n.key||n.name),"ransomware.live"));
+  if(n.type==="vulnerability")links.push(ext("https://nvd.nist.gov/vuln/detail/"+n.name,"NVD"),ext("https://www.cve.org/CVERecord?id="+n.name,"CVE.org"),ext("https://www.first.org/epss/","EPSS"));
+  if(P){links.push(ext(P.sigma,"Sigma"),ext(P.yara,"YARA"))}
+  links.push(`<a href="graph.html#${encodeURIComponent(n.id)}">${esc(t("Open in graph"))}</a>`);
+  const badges=[];
+  if(n.kev)badges.push('<span class="tag CRITICAL">CISA KEV</span>');if(n.kev_ransomware)badges.push('<span class="tag HIGH">known ransomware use</span>');
+  if(n.poc)badges.push(`<span class="tag HIGH">${esc(t("Public exploit or PoC"))}</span>`);if(n.severity&&n.cvss)badges.push(`<span class="tag ${esc(n.severity)}">CVSS ${n.cvss}</span>`);
+  if(n.ai)badges.push(`<span class="tag HIGH">${esc(t("AI use reported"))}</span>`);if(n.raas)badges.push('<span class="tag ND">RaaS</span>');
+  if(n.lineage)badges.push(`<span class="tag ND">${esc(t("Lineage"))}: ${ext(n.lineage.url,n.lineage.text)}</span>`);
+  // timeline: victims per day
+  const days=[];const now=new Date(G.generated);for(let i=29;i>=0;i--){const d=new Date(now-i*864e5).toISOString().slice(0,10);days.push(d)}
+  const byDay={};V.forEach(v=>{const d=(v.date||"").slice(0,10);byDay[d]=(byDay[d]||0)+1});const mx=Math.max(1,...days.map(d=>byDay[d]||0));
+  // events
+  const EV=[];
+  V.slice(0,200).forEach(v=>EV.push({d:v.date,i:"◆",c:"#e5484d",h:`${t("Claim")}: <b>${esc(v.victim)}</b>${n.type!=="intrusion-set"?` · <a href="${entityUrl("intrusion-set--"+RP.slug(v.group))}">${esc(v.group)}</a>`:""}${v.country&&n.type!=="location"?` · ${esc(v.country)}`:""} ${flag(v)}`}));
+  rep.slice(0,60).forEach(r=>EV.push({d:r.date,i:"✎",c:"#4f8cff",h:`${ext(r.url,r.title)} <span class="muted small">${esc(r.source||"")}</span>`}));
+  if(n.kev_added)EV.push({d:n.kev_added,i:"⚠",c:"#f2933c",h:`${t("KEV added")}${n.title?": "+esc(n.title):""}`});
+  if(n.type==="vulnerability")(D.exploits||[]).filter(x=>x.cve===n.name).forEach(x=>EV.push({d:x.date,i:"⚡",c:"#f2933c",h:`${t("Public exploit or PoC")}: ${ext(x.url,x.title||x.source)} <span class="muted small">${esc(x.source||"")}</span>`}));
+  if(n.type==="intrusion-set")(D.group_stats?.[n.key]?.takedowns||[]).forEach(x=>EV.push({d:x.date,i:"⚖",c:"#3fb57f",h:`${t("Takedown")}: ${ext(x.url,x.title)}`}));
+  EV.sort((a,b)=>(b.d||"").localeCompare(a.d||""));
+  // TTPs: own profile, or aggregated over related groups
+  let ttp="";
+  const profs=(n.type==="intrusion-set"?[P]:groups.map(prof)).filter(Boolean);
+  if(profs.length){const cnt={},T={};profs.forEach(p=>p.techniques.forEach(x=>{T[x.id]=x;cnt[x.id]=(cnt[x.id]||0)+1}));
+    const order=["reconnaissance","resource-development","initial-access","execution","persistence","privilege-escalation","defense-evasion","credential-access","discovery","lateral-movement","collection","command-and-control","exfiltration","impact"];
+    const by={};Object.values(T).forEach(x=>x.tactics.forEach(tc=>(by[tc]=by[tc]||[]).push(x.id)));
+    ttp=`<div class="card"><h3>${esc(t(n.type==="intrusion-set"?"Techniques (MITRE ATT&CK)":n.type==="identity"||n.type==="location"?"Techniques most used against it":"Techniques of the linked groups"))}${n.type!=="intrusion-set"?` <span class="muted small">MITRE ATT&amp;CK · ${n.type==="identity"||n.type==="location"?esc(t("by groups that target it"))+" · ":""}${profs.length} ${t(profs.length===1?"group":"groups")}</span>`:""}</h3>
+     <div class="tactics">${order.filter(o=>by[o]).map(o=>`<div class="tactic"><b>${esc(o.replace(/-/g," "))}</b>${by[o].sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b)).map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}${profs.length>1&&cnt[i]>1?" ×"+cnt[i]:""}</a>`).join("")}</div>`).join("")}</div></div>`}
+  // relationships table with evidence
+  const relHtml=Object.entries(rel).map(([k,L])=>`<h4 style="margin:12px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t(k))} · ${L.length}</h4>`+
+    (k==="targets"||k==="targeted by"?`<div>${L.slice(0,60).map(({e,o})=>chip(o,e.weight)).join("")}${L.length>60?` <span class="muted small">+${L.length-60}</span>`:""}</div>`:
+    `<table class="mini">${L.map(({e,o})=>`<tr><td>${chip(o)}</td><td class="small muted">${t("Evidence")}: ${srcLinks(e.sources)||"–"}</td></tr>`).join("")}</table>`)).join("");
+  // CVE table
+  const cveRows=[...cveSet.values()].sort((a,b)=>(b.o.kev?1:0)-(a.o.kev?1:0)||(b.via.size-a.via.size)||(b.o.epss||0)-(a.o.epss||0));
+  const cveHtml=cveRows.length?`<div class="card"><h3>${esc(t(n.type==="identity"||n.type==="location"?"CVEs to patch first here":"Exploited CVEs"))}${n.type==="identity"||n.type==="location"?` <span class="muted small">${esc(t("exploited by groups active against it"))}</span>`:""}</h3><div class="hscroll"><table class="mini"><tr><th>CVE</th><th></th><th>${t("Product")}</th><th>${t("Groups")}</th></tr>${cveRows.map(({o,via})=>`<tr><td class="nowrap">${chip(o)}</td><td>${o.kev?'<span class="tag CRITICAL">KEV</span> ':""}${o.kev_ransomware?'<span class="tag HIGH">ransomware</span> ':""}${o.poc?'<span class="tag HIGH">PoC</span> ':""}${o.epss!=null?`<span class="tag ND">EPSS ${(o.epss*100).toFixed(1)}%</span>`:""}</td><td>${esc(o.product||"")}</td><td class="small">${esc([...via].join(", "))}</td></tr>`).join("")}</table></div></div>`:"";
+  const masked=V.some(v=>/\*|\.\.\./.test(v.victim||""));
+  $("#out").innerHTML=`
+  <div class="hero"><div><span class="tag ND" style="color:${ty.color}">${ty.icon} ${esc(t(ty.label))}</span><h2>${esc(n.name)}</h2>
+    ${n.aliases?.length?`<div class="muted small">${esc(t("Also known as"))} ${esc(n.aliases.join(", "))}</div>`:""}
+    ${n.product?`<div class="muted small">${esc(n.product)}${n.title?" · "+esc(n.title):""}</div>`:""}
+    <div style="margin-top:6px;display:flex;flex-wrap:wrap;gap:4px">${badges.join(" ")}</div></div>
+    <div class="small">${links.join(" · ")}</div></div>
+  ${desc?`<p class="desc">${esc(desc)}</p>`:""}
+  <div class="tiles">${tiles.map(([k,v])=>`<div class="tile"><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div>
+  <div class="cols2">
+    <div class="card"><h3>${esc(t("Relationships"))}</h3><div class="mini-graph"><canvas id="mg"></canvas></div>${relHtml||`<p class="muted small">${t("Nothing in the current window.")}</p>`}</div>
+    <div><div class="card"><h3>${esc(t(n.type==="vulnerability"||n.type==="malware"||n.type==="tool"?"Victims of linked groups per day (30 days)":"Victims per day (30 days)"))}</h3><div class="bars">${days.map(d=>`<div class="${byDay[d]?"":"z"}" style="height:${(byDay[d]||0)/mx*100}%" data-t="${esc(fmtDay(d))}: ${byDay[d]||0}"></div>`).join("")}</div><div class="axis"><span>${esc(fmtDay(days[0]))}</span><span>${esc(fmtDay(days[29]))}</span></div></div>
+    <div class="card"><h3>${esc(t("Timeline"))} <span class="muted small">${EV.length}</span></h3><div class="scroll">${EV.map(x=>`<div class="ev"><span class="muted small nowrap">${esc(fmt(x.d))}</span><i style="color:${x.c}">${x.i}</i><span>${x.h}</span></div>`).join("")||`<p class="muted small">${t("Nothing in the current window.")}</p>`}</div></div></div>
+  </div>
+  ${cveHtml}
+  ${ttp}
+  ${V.length?`<div class="card"><h3>${esc(t(n.type==="vulnerability"||n.type==="malware"||n.type==="tool"?"Victims of linked groups (30d)":"Victims"))} <span class="muted small">${V.length}</span></h3>${n.type==="vulnerability"?`<p class="muted small">${esc(t("Claims by groups known to exploit this CVE. The claims do not say how each victim was breached."))}</p>`:""}${masked?`<p class="muted small">${esc(t("Masked names are shown exactly as the source publishes them and are never guessed."))}</p>`:""}<div class="scroll"><table class="mini"><tr><th>${t("Date")}</th><th>${t("Victim")}</th><th>${n.type==="intrusion-set"?t("Country"):t("Group")}</th><th>${n.type==="identity"?t("Country"):t("Sector")}</th><th>${t("Reliability")}</th><th>${t("Seen by")}</th></tr>
+    ${V.map(v=>`<tr><td class="nowrap muted small">${esc(fmt(v.date))}</td><td><b>${esc(v.victim)}</b>${v.domain&&v.domain!==v.victim?`<div class="muted small">${esc(v.domain)}</div>`:""}${(v.cves||[]).map(c=>` <a class="tag ND" href="${entityUrl("vulnerability--"+c)}">${esc(c)}</a>`).join("")}</td>
+      <td>${n.type==="intrusion-set"?(v.country?`<a href="${entityUrl("location--"+RP.slug(v.country))}">${esc(v.country)}</a>`:""):`<a href="${entityUrl("intrusion-set--"+RP.slug(v.group))}">${esc(v.group)}</a>`}</td>
+      <td>${(()=>{const f=n.type==="identity"?"country":"sector",ty2=f==="country"?"location":"identity";return v[f]?`<a href="${entityUrl(ty2+"--"+RP.slug(v[f]))}">${esc(v[f])}</a>`:""})()}</td>
+      <td>${flag(v)}</td><td class="small">${srcLinks(v.sources)}</td></tr>`).join("")}</table></div></div>`:""}
+  ${iocs.length?`<div class="card"><h3>${esc(t("IoCs"))} <span class="muted small">${iocs.length}</span></h3><div class="scroll"><table class="mini">${iocs.slice(0,300).map(i=>`<tr><td class="mono">${esc(i.ioc)}</td><td class="small">${esc(i.type)}</td><td class="small">${esc(i.malware)}</td><td class="nowrap small muted">${esc(fmt(i.date))}</td><td class="small">${ext(i.url,i.source)}</td></tr>`).join("")}</table></div></div>`:(n.type==="intrusion-set"||n.type==="malware"||n.type==="tool")?`<div class="card"><h3>${esc(t("IoCs"))}</h3><p class="muted small">${esc(t("No matching IoCs in today's feeds."))}</p></div>`:""}
+  ${rep.length?`<div class="card"><h3>${esc(t("Related reports"))} <span class="muted small">${rep.length}</span></h3><div class="scroll"><table class="mini">${rep.slice(0,80).map(r=>`<tr><td class="nowrap muted small">${esc(fmt(r.date))}</td><td>${ext(r.url,r.title)}</td><td class="small muted">${esc(r.source||"")}</td></tr>`).join("")}</table></div></div>`:""}`;
+  // neighbourhood graph (1 hop; for groups also malware → CVE)
+  const h=RP.hood(M,n.id,n.type==="intrusion-set"?2:1,1);
+  if(n.type!=="intrusion-set"&&h.nodes.length>80){const keep=new Set([n.id,...(rel["targeted by"]||rel["used by"]||rel["exploited by"]||[]).slice(0,40).map(x=>x.o.id)]);
+    for(const L of Object.values(rel))L.slice(0,40).forEach(x=>keep.add(x.o.id));h.nodes=h.nodes.filter(x=>keep.has(x.id));h.edges=h.edges.filter(e=>keep.has(e.source)&&keep.has(e.target))}
+  if(n.type==="intrusion-set"){const keep=new Set(h.nodes.filter(x=>x.id===n.id||(M.adj.get(n.id)||[]).some(a=>a.other===x.id)||x.type==="vulnerability").map(x=>x.id));h.nodes=h.nodes.filter(x=>keep.has(x.id));h.edges=h.edges.filter(e=>keep.has(e.source)&&keep.has(e.target))}
+  const g=RP.Graph($("#mg"),{onOpen:o=>location.href=entityUrl(o.id),onSelect:o=>{if(o&&o.id!==n.id)$("#mg").title=o.name}});
+  g.set(h.nodes,h.edges);g.select(n.id,false);
+}
+</script>
+</body>
+</html>
