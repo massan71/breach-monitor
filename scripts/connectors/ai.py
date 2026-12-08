@@ -4,7 +4,7 @@ import xml.etree.ElementTree as ET
 from .core import get, get_json, iso, pick, source, recent, load_lines, errors, NOW, DAYS, CVE_RE
 
 # ---------- offensive.agency: exposed offensive AI agent consoles (data by ONYPHE, CC BY 4.0) ----------
-@source("offensive.agency", kind="ai", url="https://www.offensive.agency/", license="CC BY 4.0 (ONYPHE)")
+@source("offensive.agency", kind="ai", url="https://www.offensive.agency/", license="CC BY 4.0 (ONYPHE)", reliability="B")
 def offensive_agency():
     rows = get_json("https://www.offensive.agency/api/hosts.json")
     rows = rows if isinstance(rows, list) else rows.get("hosts", [])
@@ -36,7 +36,7 @@ def _fwkey(x):
 # ---------- AI attack sources: MITRE ATLAS, AI-stack vulns, misuse reports, AIID, GreyNoise ----------
 ATLAS_BASE = "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/"
 
-@source("OpenAttacks.ai", kind="ai", url="https://openattacks.ai")
+@source("OpenAttacks.ai", kind="ai", url="https://openattacks.ai", reliability="C")
 def openattacks():
     """Curated database of AI-enabled attacks and attacks on AI, each with sources, ATLAS techniques and IoCs."""
     d = get_json("https://openattacks.ai/api/attacks.json")
@@ -63,7 +63,7 @@ def _md_plain(s):
     s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s or "")
     return re.sub(r"\[\[[^\]]+\]\]", "", s).strip()
 
-@source("MITRE ATLAS", kind="ai", url="https://atlas.mitre.org")
+@source("MITRE ATLAS", kind="ai", url="https://atlas.mitre.org", reliability="A")
 def atlas():
     import posixpath
     import yaml  # installed by the workflow (pip install pyyaml)
@@ -97,7 +97,7 @@ def atlas():
             "cases": cases, "names": techs}
 
 # Keyword -> ATLAS technique (shown as a keyword match, never as a confirmed mapping)
-@source("Anthropic Threat Intelligence", kind="ai", url="https://www.anthropic.com/threat-intelligence")
+@source("Anthropic Threat Intelligence", kind="ai", url="https://www.anthropic.com/threat-intelligence", reliability="B")
 def anthropic_reports():
     t = get("https://www.anthropic.com/threat-intelligence").decode("utf-8", "replace").replace('\\"', '"')
     out, seen = [], set()

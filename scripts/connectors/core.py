@@ -72,17 +72,31 @@ def _load_config(path=os.environ.get("REDPILL_CONNECTORS", "connectors.json")):
         with open(path, encoding="utf-8") as f:
             c = json.load(f)
     except (FileNotFoundError, ValueError):
-        return {"disabled": []}
-    return {"disabled": [str(x).lower() for x in c.get("disabled") or []]}
+        return {"disabled": [], "tlp": {}, "reliability": {}}
+    return {"disabled": [str(x).lower() for x in c.get("disabled") or []],
+            "tlp": {str(k).lower(): str(v).lower().replace("tlp:", "") for k, v in (c.get("tlp") or {}).items()},
+            "reliability": {str(k).lower(): str(v).upper()[:1] for k, v in (c.get("reliability") or {}).items()}}
 
 CONFIG = _load_config()
 
-def source(name, kind=None, url=None, key_env=None, output=None, license=None):
+# Source reliability (Admiralty scale A-F) by kind, when a connector does not set its own.
+# A = authoritative (agency, vendor PSIRT, official catalogue), B = usually reliable (established
+# research team or tracker), C = fairly reliable (aggregators, press), D = not usually reliable
+# (unvetted community content), F = cannot be judged.
+KIND_RELIABILITY = {"vulnerabilities": "A", "advisories": "A", "exploits": "C", "iocs": "B", "phishing": "B",
+                    "breaches": "C", "certificates": "A", "intel": "B", "news": "C", "ai": "C", "ransomware": "C",
+                    "enrichment": "B"}
+TLP_LEVELS = ("clear", "green", "amber", "amber+strict", "red")
+
+def source(name, kind=None, url=None, key_env=None, output=None, license=None, reliability=None, tlp=None):
     """Register a connector. kind: one of KINDS. url: homepage shown on the Sources page.
     key_env: environment variable with the API key; without it the connector is skipped ("no key").
-    output: name of the data list a plugin appends to (only for drop-in plugins)."""
+    output: name of the data list a plugin appends to (only for drop-in plugins).
+    reliability: Admiralty letter A-F (default by kind). tlp: marking of its data (default "clear";
+    connectors.json can override it). Only TLP:CLEAR data is published on the public site."""
     meta = REGISTRY.setdefault(name, {"name": name})
-    for k, v in (("kind", kind), ("url", url), ("key_env", key_env), ("output", output), ("license", license)):
+    for k, v in (("kind", kind), ("url", url), ("key_env", key_env), ("output", output), ("license", license),
+                 ("reliability", reliability), ("tlp", tlp)):
         if v:
             meta[k] = v
     def wrap(fn):
@@ -114,6 +128,13 @@ def source(name, kind=None, url=None, key_env=None, output=None, license=None):
         return run
     return wrap
 
+def meta_of(name):
+    """Reliability letter and TLP of a source, by connector name (connectors.json overrides first)."""
+    m = REGISTRY.get(name or "", {})
+    rel = CONFIG["reliability"].get((name or "").lower()) or m.get("reliability") or KIND_RELIABILITY.get(m.get("kind"), "F")
+    tlp = CONFIG["tlp"].get((name or "").lower()) or m.get("tlp") or "clear"
+    return rel, (tlp if tlp in TLP_LEVELS else "amber")
+
 def record(name, kind, url, ok, count=None):
     """Status of a source that is not a plain @source function (enrichment done inside fetch.py)."""
     m = REGISTRY.setdefault(name, {"name": name})
@@ -139,7 +160,7 @@ def write_status(outdir, generated, keep=28):
         ok = [r for r in runs if r[1] == "ok"]
         out.append({k: v for k, v in {
             "name": name, "kind": m.get("kind") or "other", "url": m.get("url"), "license": m.get("license"), "module": m.get("module"),
-            "key_env": m.get("key_env"), "plugin": bool(m.get("output")) or None, "status": m["status"], "count": m.get("count"),
+            "key_env": m.get("key_env"), "plugin": bool(m.get("output")) or None, "reliability": meta_of(name)[0], "tlp": meta_of(name)[1], "status": m["status"], "count": m.get("count"),
             "seconds": m.get("seconds"), "last_ok": last_ok, "uptime": round(len(ok) / len(runs) * 100) if runs else None,
             "runs": [r[1][0] for r in runs]}.items() if v not in (None, "")})
     os.makedirs(os.path.dirname(STATE), exist_ok=True)

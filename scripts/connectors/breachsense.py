@@ -8,7 +8,7 @@ Disabled by default in connectors.json (it reads an HTML page, not an API): remo
 import re, datetime as dt
 from .core import get, source
 
-@source("Breachsense", kind="breaches", url="https://www.breachsense.com/breaches/", output="breaches")
+@source("Breachsense", kind="breaches", url="https://www.breachsense.com/breaches/", output="breaches", reliability="C")
 def breachsense():
     html = get("https://www.breachsense.com/breaches/").decode("utf-8", errors="ignore")
     out, seen = [], set()

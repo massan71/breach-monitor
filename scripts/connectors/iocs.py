@@ -17,7 +17,7 @@ def sslbl():
                         "country": "", "status": "C2 certificate", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ssl-certificates/sha1/{p[1]}/"})
     return out[:300]
 
-@source("Spamhaus DROP", kind="iocs", url="https://www.spamhaus.org/blocklists/do-not-route-or-peer/")
+@source("Spamhaus DROP", kind="iocs", url="https://www.spamhaus.org/blocklists/do-not-route-or-peer/", reliability="A")
 def spamhaus_drop():
     out = []
     for line in get("https://www.spamhaus.org/drop/drop_v4.json").decode().splitlines():
@@ -30,7 +30,7 @@ def spamhaus_drop():
                         "status": "do not route", "source": "Spamhaus DROP", "url": f"https://check.spamhaus.org/results/?query={r['cidr'].split('/')[0]}"})
     return out
 
-@source("C2IntelFeeds", kind="iocs", url="https://github.com/drb-ra/C2IntelFeeds")
+@source("C2IntelFeeds", kind="iocs", url="https://github.com/drb-ra/C2IntelFeeds", reliability="C")
 def c2_intel():
     """Active C2 servers (Cobalt Strike, Sliver, Metasploit…) seen in the last 30 days, from drb-ra/C2IntelFeeds."""
     out = []
@@ -44,7 +44,7 @@ def c2_intel():
                     "source": "C2IntelFeeds", "url": "https://github.com/drb-ra/C2IntelFeeds"})
     return out[:1500]
 
-@source("Tor exit nodes", kind="iocs", url="https://check.torproject.org/torbulkexitlist")
+@source("Tor exit nodes", kind="iocs", url="https://check.torproject.org/torbulkexitlist", reliability="A")
 def tor_exits():
     return {l.strip() for l in get("https://check.torproject.org/torbulkexitlist").decode().splitlines() if l.strip()}
 

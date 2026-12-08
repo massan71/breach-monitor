@@ -42,7 +42,7 @@
 <script src="rp-graph.js"></script>
 <script src="rp-attack.js"></script>
 <script>
-const {t,$,esc,safe,fmt,fmtDay,TYPES,REV,flag,entityUrl,srcLinks}=RP;
+const {t,$,esc,safe,fmt,fmtDay,TYPES,REV,flag,conf,entityUrl,srcLinks}=RP;
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
 const norm=s=>String(s||"").toLowerCase().replace(/ ransomware| team| group| locker/g,"").replace(/[^a-z0-9]/g,"");
 const rxOf=terms=>{terms=[...new Set(terms.filter(x=>x&&x.length>=4).map(x=>x.toLowerCase()))];return terms.length?new RegExp("(^|[^a-z0-9])("+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")([^a-z0-9]|$)","i"):null};
@@ -159,8 +159,8 @@ function render(M,n){
       <td>${n.type==="intrusion-set"?(v.country?`<a href="${entityUrl("location--"+RP.slug(v.country))}">${esc(v.country)}</a>`:""):`<a href="${entityUrl("intrusion-set--"+RP.slug(v.group))}">${esc(v.group)}</a>`}</td>
       <td>${(()=>{const f=n.type==="identity"?"country":"sector",ty2=f==="country"?"location":"identity";return v[f]?`<a href="${entityUrl(ty2+"--"+RP.slug(v[f]))}">${esc(v[f])}</a>`:""})()}</td>
       <td>${flag(v)}</td><td class="small">${srcLinks(v.sources)}</td></tr>`).join("")}</table></div></div>`:""}
-  ${iocs.length?`<div class="card"><h3>${esc(t("IoCs"))} <span class="muted small">${iocs.length}</span></h3><div class="scroll"><table class="mini">${iocs.slice(0,300).map(i=>`<tr><td class="mono">${esc(i.ioc)}</td><td class="small">${esc(i.type)}</td><td class="small">${esc(i.malware)}</td><td class="nowrap small muted">${esc(fmt(i.date))}</td><td class="small">${ext(i.url,i.source)}</td></tr>`).join("")}</table></div></div>`:(n.type==="intrusion-set"||n.type==="malware"||n.type==="tool")?`<div class="card"><h3>${esc(t("IoCs"))}</h3><p class="muted small">${esc(t("No matching IoCs in today's feeds."))}</p></div>`:""}
-  ${rep.length?`<div class="card"><h3>${esc(t("Related reports"))} <span class="muted small">${rep.length}</span></h3><div class="scroll"><table class="mini">${rep.slice(0,80).map(r=>`<tr><td class="nowrap muted small">${esc(fmt(r.date))}</td><td>${ext(r.url,r.title)}</td><td class="small muted">${esc(r.source||"")}</td></tr>`).join("")}</table></div></div>`:""}`;
+  ${iocs.length?`<div class="card"><h3>${esc(t("IoCs"))} <span class="muted small">${iocs.length}</span></h3><div class="scroll"><table class="mini">${iocs.slice(0,300).map(i=>`<tr><td class="mono">${esc(i.ioc)}</td><td class="small">${esc(i.type)}</td><td class="small">${esc(i.malware)}</td><td class="nowrap small muted">${esc(fmt(i.date))}</td><td class="small">${ext(i.url,i.source)}${i.also?.length?` <span class="muted">+${i.also.length}</span>`:""}</td><td>${conf(i)}</td></tr>`).join("")}</table></div></div>`:(n.type==="intrusion-set"||n.type==="malware"||n.type==="tool")?`<div class="card"><h3>${esc(t("IoCs"))}</h3><p class="muted small">${esc(t("No matching IoCs in today's feeds."))}</p></div>`:""}
+  ${rep.length?`<div class="card"><h3>${esc(t("Related reports"))} <span class="muted small">${rep.length}</span></h3><div class="scroll"><table class="mini">${rep.slice(0,80).map(r=>`<tr><td class="nowrap muted small">${esc(fmt(r.date))}</td><td>${ext(r.url,r.title)}</td><td class="small muted">${esc(r.source||"")}${r.also?.length?` +${r.also.length}`:""}</td><td>${conf(r)}</td></tr>`).join("")}</table></div></div>`:""}`;
   // neighbourhood graph (1 hop; for groups also malware → CVE)
   const h=RP.hood(M,n.id,n.type==="intrusion-set"?2:1,1);
   if(n.type!=="intrusion-set"&&h.nodes.length>80){const keep=new Set([n.id,...(rel["targeted by"]||rel["used by"]||rel["exploited by"]||[]).slice(0,40).map(x=>x.o.id)]);

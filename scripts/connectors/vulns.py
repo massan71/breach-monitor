@@ -49,7 +49,7 @@ def gh_headers():
         h["Authorization"] = f"Bearer {GH_TOKEN}"
     return h
 
-@source("GitHub Advisories", kind="advisories", url="https://github.com/advisories")
+@source("GitHub Advisories", kind="advisories", url="https://github.com/advisories", reliability="B")
 def ghsa():
     out = []
     for a in json.loads(get("https://api.github.com/advisories?per_page=100&type=reviewed&sort=published&direction=desc", headers=gh_headers())):
@@ -59,7 +59,7 @@ def ghsa():
                     "severity": (a.get("severity") or "").upper()})
     return out
 
-@source("GitHub PoC", kind="exploits", url="https://github.com/search?q=CVE-&type=repositories")
+@source("GitHub PoC", kind="exploits", url="https://github.com/search?q=CVE-&type=repositories", reliability="D")
 def github_pocs():
     since = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
     q = urllib.parse.quote(f"CVE- in:name created:>={since}")
@@ -74,7 +74,7 @@ def github_pocs():
                     "source": "GitHub PoC"})
     return out
 
-@source("Exploit-DB", kind="exploits", url="https://www.exploit-db.com")
+@source("Exploit-DB", kind="exploits", url="https://www.exploit-db.com", reliability="B")
 def exploitdb():
     out = []
     for it in parse_feed("Exploit-DB", get("https://www.exploit-db.com/rss.xml")):
@@ -114,7 +114,7 @@ def nvd():
 
 
 # ---------- Vulnerability sightings and open-source advisories ----------
-@source("CIRCL sightings", kind="exploits", url="https://vulnerability.circl.lu")
+@source("CIRCL sightings", kind="exploits", url="https://vulnerability.circl.lu", reliability="B")
 def circl_sightings():
     items = parse_feed("CIRCL Vulnerability-Lookup", get("https://vulnerability.circl.lu/sightings/feed.rss?per_page=50"))
     for i in items:
@@ -123,7 +123,7 @@ def circl_sightings():
         i["description"] = "Sighting reported on Vulnerability-Lookup (exploitation, PoC or mention)"
     return items
 
-@source("OSV", kind="advisories", url="https://osv.dev")
+@source("OSV", kind="advisories", url="https://osv.dev", reliability="B")
 def osv_recent():
     raw = get("https://osv-vulnerabilities.storage.googleapis.com/modified_id.csv", headers={"Range": "bytes=0-12000"}).decode("utf-8", "replace")
     out = []

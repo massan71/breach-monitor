@@ -11,7 +11,7 @@ from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import connectors
-from connectors.core import (UA, NOW, errors, CVE_RE, get, get_json, iso, source, recent, load_lines)
+from connectors.core import (meta_of, UA, NOW, errors, CVE_RE, get, get_json, iso, source, recent, load_lines)
 from connectors.ransomware import (ransomware_live, ransomfeed, ransomlook, ecrime)
 from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_pocs, exploitdb, nvd, circl_sightings, osv_recent, epss_scores)
 from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
@@ -412,6 +412,64 @@ def confidence(v, profiled, gcount=None):
         why.append(f"{label} → {out} ({w * k:.1f})")
     score = round(num / den) if den else 30
     return max(5, min(98, score)), why
+
+# ---------- Confidence (0-100) and TLP for every item ----------
+# Base = reliability of the best source (Admiralty A-F), +10 for each other independent source that
+# reports the same item, then a few type-specific signals. Same bands as the victim flag:
+# green >= 75, yellow 50-74, red < 50. "admiralty" = source letter + information digit
+# (1 confirmed: 3+ sources or an agency, 2 probably true: 2 sources or an authoritative source, 3 possibly true).
+REL_BASE = {"A": 90, "B": 75, "C": 60, "D": 40, "E": 25, "F": 50}
+TLP_ORDER = {"clear": 0, "green": 1, "amber": 2, "amber+strict": 3, "red": 4}
+LIST_SOURCE = {"cves": "NVD", "certs": None}
+
+def victim_tlp(v):
+    return max((meta_of(x["name"])[1] for x in v.get("sources") or []) or ["clear"], key=lambda x: TLP_ORDER.get(x, 2))
+
+def assess(data):
+    from collections import Counter
+    kev_ids = {k["id"] for k in data.get("kev", [])}
+    def mark(it, srcs, extra=0, digit=None):
+        srcs = list(dict.fromkeys(x for x in srcs if x))
+        metas = [meta_of(x) for x in srcs] or [("F", "clear")]
+        best = min(m[0] for m in metas)
+        n = len(srcs)
+        it["confidence"] = max(5, min(98, REL_BASE.get(best, 50) + 10 * (n - 1) + extra))
+        it["admiralty"] = best + str(digit or (1 if n >= 3 else 2 if n == 2 or best == "A" else 3))
+        it["tlp"] = max((m[1] for m in metas), key=lambda x: TLP_ORDER.get(x, 2))
+        it["sources_n"] = n
+    for k in data.get("kev", []):
+        srcs = [{"CISA": "CISA KEV", "VulnCheck": "VulnCheck KEV"}.get(x, x) for x in k.get("kev_sources") or ["CISA"]]
+        mark(k, srcs, digit=1)  # exploitation confirmed by the catalogue owner
+    for name in ("cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs"):
+        for it in data.get(name, []):
+            srcs = [it.get("source") or LIST_SOURCE.get(name) or (f'crt.sh {it.get("domain")}' if name == "certs" else None)] + list(it.get("also") or [])
+            extra = 0
+            if name == "exploits" and it.get("cve") in kev_ids:
+                extra = 15  # exploitation of this CVE confirmed by a KEV catalogue
+            if name == "iocs":
+                st = (it.get("status") or "").lower()
+                extra = 5 if st in ("online", "verified", "confirmed") else -10 if st == "offline" else 0
+            if name == "cves" and it.get("id") in kev_ids:
+                extra = 8
+            mark(it, srcs, extra)
+    for v in data.get("ransomware", []):  # the fuzzy reliability score is the confidence of a claim
+        srcs = [x["name"] for x in v.get("sources") or []]
+        metas = [meta_of(x) for x in srcs] or [("C", "clear")]
+        n = len(set(srcs))
+        v["admiralty"] = min(m[0] for m in metas) + ("1" if v.get("verified") == "cert" or n >= 3 else "2" if v.get("verified") or n == 2 else "3")
+        v["tlp"] = victim_tlp(v)
+    # TLP: the site is public, so only TLP:CLEAR data is published
+    dropped = Counter()
+    for name in ("ransomware", "kev", "cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs"):
+        if name in data:
+            keep = [it for it in data[name] if it.get("tlp", "clear") == "clear"]
+            dropped[name] = len(data[name]) - len(keep)
+            data[name] = keep
+    bands = Counter(("green" if it["confidence"] >= 75 else "yellow" if it["confidence"] >= 50 else "red")
+                    for name in ("kev", "cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs")
+                    for it in data.get(name, []) if "confidence" in it)
+    print(f"[ok] Confidence bands {dict(bands)}; not TLP:CLEAR, kept off the site: {sum(dropped.values())}", file=sys.stderr)
+    data["tlp_withheld"] = {k: n for k, n in dropped.items() if n}
 
 # ---------- Malpedia ----------
 def malpedia_profiles(groups):
@@ -1023,6 +1081,9 @@ def context_features(data, victims):
           f"{len(pf)} patch-first CVEs", file=sys.stderr)
 
 # ---------- Exports: CSV, STIX 2.1, RSS, JSON API ----------
+# STIX 2.1 predefined TLP marking (TLP:WHITE in TLP 1.0 = TLP:CLEAR in TLP 2.0): everything published is CLEAR.
+TLP_CLEAR_STIX = {"type": "marking-definition", "spec_version": "2.1", "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
+                  "created": "2017-01-20T00:00:00.000Z", "definition_type": "tlp", "name": "TLP:WHITE", "definition": {"tlp": "white"}}
 def write_exports(data, outdir):
     import uuid, csv as _csv, io as _io
     from xml.sax.saxutils import escape as X
@@ -1030,9 +1091,10 @@ def write_exports(data, outdir):
     gen = data["generated"]
     # IoCs CSV
     buf = _io.StringIO(); w = _csv.writer(buf)
-    w.writerow(["type", "ioc", "malware", "first_seen", "status", "source", "reference"])
+    w.writerow(["type", "ioc", "malware", "first_seen", "status", "source", "reference", "confidence", "admiralty", "tlp"])
     for i in data["iocs"]:
-        w.writerow([i.get("type"), i.get("ioc"), i.get("malware"), i.get("date") or "", i.get("status"), i.get("source"), i.get("url")])
+        w.writerow([i.get("type"), i.get("ioc"), i.get("malware"), i.get("date") or "", i.get("status"), i.get("source"), i.get("url"),
+                    i.get("confidence", ""), i.get("admiralty", ""), "TLP:" + i.get("tlp", "clear").upper()])
     open(os.path.join(outdir, "iocs.csv"), "w", encoding="utf-8").write(buf.getvalue())
     # IoCs STIX 2.1
     NS = uuid.UUID("2b1d1d27-0c1c-4b3a-9a3e-2f5b6f0e7a11")
@@ -1057,7 +1119,7 @@ def write_exports(data, outdir):
             return f"[x509-certificate:hashes.'SHA-1' = '{v}']"
         return None
     objs = [{"type": "identity", "spec_version": "2.1", "id": "identity--" + str(uuid.uuid5(NS, "red-pill")),
-             "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}]
+             "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}, TLP_CLEAR_STIX]
     for i in data["iocs"]:
         pt = pattern(i)
         if not pt:
@@ -1066,6 +1128,7 @@ def write_exports(data, outdir):
                      "created": gen, "modified": gen, "valid_from": i.get("date") or gen, "pattern_type": "stix",
                      "pattern": pt, "name": f'{i.get("malware") or "malicious"} ({i.get("source")})',
                      "indicator_types": ["malicious-activity"], "created_by_ref": objs[0]["id"],
+                     "confidence": i.get("confidence"), "object_marking_refs": [TLP_CLEAR_STIX["id"]],
                      "external_references": [{"source_name": i.get("source") or "", "url": i.get("url") or ""}]})
     json.dump({"type": "bundle", "id": "bundle--" + str(uuid.uuid5(NS, gen)), "objects": objs},
               open(os.path.join(outdir, "iocs.stix.json"), "w"), separators=(",", ":"))
@@ -1237,10 +1300,11 @@ def write_graph(graph, outdir):
     gen = graph["generated"]
     sid = lambda nid: nid.split("--")[0] + "--" + str(uuid.uuid5(NS, nid))
     me = "identity--" + str(uuid.uuid5(NS, "red-pill"))
-    objs = [{"type": "identity", "spec_version": "2.1", "id": me, "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}]
+    objs = [{"type": "identity", "spec_version": "2.1", "id": me, "created": gen, "modified": gen, "name": "Red Pill", "identity_class": "system"}, TLP_CLEAR_STIX]
+    tlp = [TLP_CLEAR_STIX["id"]]
     for n in graph["nodes"]:
         o = {"type": n["type"], "spec_version": "2.1", "id": sid(n["id"]), "created": gen, "modified": gen,
-             "name": n["name"], "created_by_ref": me}
+             "name": n["name"], "created_by_ref": me, "object_marking_refs": tlp}
         refs = []
         if n["type"] == "intrusion-set":
             o["aliases"] = n.get("aliases") or []
@@ -1269,7 +1333,7 @@ def write_graph(graph, outdir):
     for e in graph["edges"]:
         o = {"type": "relationship", "spec_version": "2.1", "id": "relationship--" + str(uuid.uuid5(NS, f'{e["source"]}|{e["type"]}|{e["target"]}')),
              "created": gen, "modified": gen, "source_ref": sid(e["source"]), "target_ref": sid(e["target"]),
-             "created_by_ref": me, "confidence": min(100, 40 + 20 * len(e["sources"])) if e["sources"] else None}
+             "created_by_ref": me, "object_marking_refs": tlp, "confidence": min(100, 40 + 20 * len(e["sources"])) if e["sources"] else None}
         # STIX 2.1: malware "exploits" a vulnerability; for an intrusion-set the defined relationship is "targets"
         o["relationship_type"] = "targets" if e["type"] == "exploits" and e["source"].startswith("intrusion-set--") else e["type"]
         if e["type"] == "exploits" and o["relationship_type"] == "targets":
@@ -1515,6 +1579,7 @@ def main(outpath):
         v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)
     fl = Counter("green" if v["confidence"] >= 75 else "yellow" if v["confidence"] >= 50 else "red" for v in data["ransomware"])
     print(f"[ok] Reliability flags: {dict(fl)}", file=sys.stderr)
+    assess(data)
     send_alerts(data["watch"])
     try:  # ATT&CK matrix data and Navigator layers: an extra, never blocks the update
         write_attack(data, dedup, os.path.dirname(outpath) or ".")
@@ -1529,7 +1594,7 @@ def main(outpath):
         confirm_victims(dict(data, ransomware=older))
         for v in older:
             v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)
-        write_graph(build_graph(data, dedup), os.path.dirname(outpath) or ".")
+        write_graph(build_graph(data, [v for v in dedup if victim_tlp(v) == "clear"]), os.path.dirname(outpath) or ".")
     except Exception as e:  # the graph is an extra: never block the dashboard update
         errors.append(f"Knowledge graph: {e}")
         print(f"[error] Knowledge graph: {e}", file=sys.stderr)

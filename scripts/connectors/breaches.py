@@ -25,7 +25,7 @@ def certificates(domains):
     return sorted(out, key=lambda x: x["date"], reverse=True)[:500]
 
 # ---------- Data breach (Have I Been Pwned) ----------
-@source("Have I Been Pwned", kind="breaches", url="https://haveibeenpwned.com")
+@source("Have I Been Pwned", kind="breaches", url="https://haveibeenpwned.com", reliability="A")
 def hibp():
     out = []
     for b in get_json("https://haveibeenpwned.com/api/v3/breaches"):

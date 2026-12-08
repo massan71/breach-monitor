@@ -47,6 +47,7 @@ const RP = (() => {
     "Add or switch off a source: see connectors.json and scripts/connectors/README.md in the repository.": "Per aggiungere o disattivare una fonte: vedi connectors.json e scripts/connectors/README.md nel repository.",
     "Vulnerabilities": "Vulnerabilità", "Exploits & PoCs": "Exploit e PoC", "Agencies & advisories": "Agenzie e advisory", "Phishing": "Phishing", "Data breaches": "Data breach",
     "Certificates": "Certificati", "Threat intel": "Threat intel", "News": "Notizie", "AI threats": "Minacce AI", "Enrichment (profiles)": "Arricchimento (profili)", "Other": "Altro", "Ransomware": "Ransomware",
+    "Confidence": "Confidenza", "source": "fonte", "sources": "fonti", "Reliability (A-F)": "Affidabilità (A-F)",
   };
   const t = s => (LANG === "it" && IT[s]) || s;
   if (LANG === "it") document.documentElement.lang = "it";
@@ -67,6 +68,7 @@ const RP = (() => {
   const REV = { uses: "used by", exploits: "exploited by", targets: "targeted by" };
   const flagOf = c => c >= 75 ? ["OK", "Verified"] : c >= 50 ? ["MEDIUM", "Partially verified"] : ["CRITICAL", "Low reliability"];
   const flag = v => v.confidence == null ? "" : (() => { const [k, l] = flagOf(v.confidence); return `<span class="tag ${k}" title="${esc(t("Reliability"))} ${v.confidence}%">⚑ ${esc(t(l))}${v.verified ? (v.verified === "cert" ? " · CERT" : " · news") : ""} ${v.confidence}%</span>`; })();
+  const conf = it => it.confidence == null ? "" : `<span class="tag ${flagOf(it.confidence)[0]}" title="${esc(t("Confidence"))} ${it.confidence}/100${it.admiralty ? " · Admiralty " + esc(it.admiralty) : ""}${it.sources_n ? " · " + it.sources_n + " " + esc(t(it.sources_n === 1 ? "source" : "sources")) : ""} · TLP:${esc((it.tlp || "clear").toUpperCase())}">${it.confidence}${it.admiralty ? " · " + esc(it.admiralty) : ""}</span>`;
   const entityUrl = id => "entity.html?id=" + encodeURIComponent(id);
   const srcLinks = list => (list || []).map(s => safe(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>` : esc(s.name)).join(", ");
 
@@ -236,5 +238,5 @@ const RP = (() => {
     return { nodes: M.G.nodes.filter(n => keep.has(n.id)), edges };
   }
 
-  return { LANG, LOC, t, $, esc, safe, fmt, fmtDay, slug, TYPES, REV, flag, flagOf, entityUrl, srcLinks, load, resolve, Graph, hood };
+  return { LANG, LOC, t, $, esc, safe, fmt, fmtDay, slug, TYPES, REV, flag, flagOf, conf, entityUrl, srcLinks, load, resolve, Graph, hood };
 })();

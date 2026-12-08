@@ -42,6 +42,10 @@ Red Pill never scrapes leak sites or the dark web directly: it only uses public 
 
 Each ransomware claim gets an estimated reliability (5–98%): 30 base points, +15 for each independent tracker (up to 3), +15 press coverage, +10 data already published, +5 each for identified domain, detailed claim, infostealer exposure and established group, −25 if the victim is not named. It measures how well corroborated a claim is, not whether the attack happened. Details on the [About page](https://massan71.github.io/breach-monitor/about.html).
 
+## Confidence and TLP
+
+Every item gets a confidence from 0 to 100 (same green / yellow / red bands as the victim flag): reliability of the best source on the Admiralty scale (A 90, B 75, C 60, D 40), +10 for each other independent source, plus a few signals; an Admiralty code such as `B2` is shown next to it. Each source has a TLP marking; only TLP:CLEAR data is published. Details on the About page; per-source reliability and TLP on the Sources page and in `connectors.json`.
+
 ## How it works
 
 A GitHub Action (`.github/workflows/update.yml`) runs every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC). It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
