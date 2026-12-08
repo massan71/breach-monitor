@@ -90,7 +90,7 @@ const RA = (() => {
       <h2>${esc(T.name)}</h2>
       <div class="small">${(T.tactics || []).map(x => esc((A.tactics.find(tc => tc.short === x) || {}).name || x)).join(" · ")} · <a href="${esc(T.url)}" target="_blank" rel="noopener">attack.mitre.org</a></div>
       <h4>${esc(t("Used by"))} · ${gs.length}</h4>
-      ${gs.length ? gs.map(({ g, G }) => `<a class="ent" href="${RP.entityUrl("intrusion-set--" + RP.slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(G?.name || g)} <b>${G?.victims ?? ""}</b></a>`).join("") : `<p class="muted small">${esc(t("No group in the current selection uses it directly."))}</p>`}
+      ${gs.length ? gs.map(({ g, G }) => `<a class="ent" href="${RP.entityUrl("intrusion-set--" + RP.slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(G?.name || g)} <b>${G?.victims ?? ""}</b></a>${(G?.src?.[id] || []).length ? `<span class="small muted"> ${(G.src[id]).map(i => G.refs[i]).filter(Boolean).map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(", ")}</span>` : ""}`).join("") : `<p class="muted small">${esc(t("No group in the current selection uses it directly."))}</p>`}
       ${subsUsed.length ? `<h4>${esc(t("Sub-techniques used"))}</h4>${subsUsed.map(x => `<div><a href="#" data-pick="${x}">${esc(x)}</a> ${esc(A.techniques[x].name)} <span class="muted small">${S.get(x).groups.length}</span></div>`).join("")}` : ""}
       ${T.m?.length ? `<h4>${esc(t("Mitigations"))}</h4>${T.m.map(m => `<div class="small"><a href="${esc(A.mitigations[m]?.url)}" target="_blank" rel="noopener">${esc(m)}</a> ${esc(A.mitigations[m]?.name || "")}</div>`).join("")}` : ""}`;
   }

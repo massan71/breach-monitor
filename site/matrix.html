@@ -100,10 +100,10 @@ function mit(){
 }
 function cov(k,val,W){
   const vic={};for(const v of G.victims)if(v.group&&(k==="all"||k==="group"||v[k]===val))vic[v.group]=(vic[v.group]||0)+1;
-  if(k==="group"){$("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${esc(A.groups[val]?.name||val)}: <a href="${esc(A.groups[val]?.url)}" target="_blank" rel="noopener">${esc(A.groups[val]?.id||"")}</a> · ${A.groups[val]?.techniques.length||0} ${esc(t("techniques"))}</p>`;return}
+  if(k==="group"){$("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${esc(A.groups[val]?.name||val)}: ${A.groups[val]?.id?`<a href="${esc(A.groups[val].url)}" target="_blank" rel="noopener">${esc(A.groups[val].id)}</a>`:esc(t("from public reports"))} · ${A.groups[val]?.techniques.length||0} ${esc(t("techniques"))}</p>${A.groups[val]?.refs?.length?`<p class="small">${esc(t("Sources"))}: ${A.groups[val].refs.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(" · ")}</p>`:""}`;return}
   const all=Object.entries(vic).sort((a,b)=>b[1]-a[1]), tot=all.reduce((s,[,n])=>s+n,0), inA=all.filter(([g])=>A.groups[g]), cv=inA.reduce((s,[,n])=>s+n,0), miss=all.filter(([g])=>!A.groups[g]);
-  $("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${inA.length} ${esc(t("of"))} ${all.length} ${esc(t("groups with victims have an ATT&CK profile"))} · <b>${tot?Math.round(cv/tot*100):0}%</b> ${esc(t("of the victims"))}.</p>
-   ${miss.length?`<h4 style="margin:10px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Without an ATT&CK profile"))}</h4><div>${miss.slice(0,40).map(([g,n])=>`<a class="ent" href="${entityUrl("intrusion-set--"+slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(g)} <b>${n}</b></a>`).join("")}${miss.length>40?` <span class="muted small">+${miss.length-40}</span>`:""}</div>`:""}`;
+  $("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${inA.length} ${esc(t("of"))} ${all.length} ${esc(t("groups with victims have ATT&CK techniques (MITRE or public reports)"))} · <b>${tot?Math.round(cv/tot*100):0}%</b> ${esc(t("of the victims"))}.</p>
+   ${miss.length?`<h4 style="margin:10px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Without ATT&CK techniques"))}</h4><div>${miss.slice(0,40).map(([g,n])=>`<a class="ent" href="${entityUrl("intrusion-set--"+slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(g)} <b>${n}</b></a>`).join("")}${miss.length>40?` <span class="muted small">+${miss.length-40}</span>`:""}</div>`:""}`;
 }
 </script>
 </body>
