@@ -52,11 +52,11 @@ function draw(){
   const q=$("#q").value.toLowerCase(),s=$("#st").value;
   const L=C.filter(c=>(!s||c.status===s)&&(!q||c.name.toLowerCase().includes(q)||(c.kind||"").includes(q)));
   const by={};L.forEach(c=>(by[c.kind]=by[c.kind]||[]).push(c));
-  $("#out").innerHTML=Object.keys(KIND).filter(k=>by[k]).map(k=>`<div class="card"><h3>${esc(t(KIND[k]))} <span class="muted small">${by[k].length}</span></h3><div class="hscroll"><table class="mini"><colgroup><col style="width:30%"><col style="width:22%"><col style="width:9%"><col style="width:15%"><col style="width:16%"><col style="width:8%"></colgroup>
-   <tr><th>${t("Source")}</th><th>${t("Status")}</th><th>${t("Items")}</th><th>${t("Last success")}</th><th>${t("Last 7 days")}</th><th></th></tr>
+  $("#out").innerHTML=Object.keys(KIND).filter(k=>by[k]).map(k=>`<div class="card"><h3>${esc(t(KIND[k]))} <span class="muted small">${by[k].length}</span></h3><div class="hscroll"><table class="mini"><colgroup><col style="width:27%"><col style="width:19%"><col style="width:8%"><col style="width:8%"><col style="width:13%"><col style="width:15%"><col style="width:10%"></colgroup>
+   <tr><th>${t("Source")}</th><th>${t("Status")}</th><th>${t("Items")}</th><th title="Admiralty A-F · TLP">${t("Reliability (A-F)")}</th><th>${t("Last success")}</th><th>${t("Last 7 days")}</th><th></th></tr>
    ${by[k].map(c=>`<tr><td>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}${c.license?` <span class="muted small">${esc(c.license)}</span>`:""}</td>
      <td class="nowrap"><span class="st ${c.status.replace(" ","")}"></span>${esc(t(ST[c.status]||c.status))}${c.status==="no key"&&c.key_env?` <span class="muted small mono">${esc(c.key_env)}</span>`:""}</td>
-     <td>${c.count??""}</td><td class="nowrap small muted">${c.last_ok?esc(fmt(c.last_ok)):"–"}</td>
+     <td>${c.count??""}</td><td><b>${esc(c.reliability||"")}</b> <span class="tag ${c.tlp==="clear"?"ND":"HIGH"}">TLP:${esc((c.tlp||"clear").toUpperCase())}</span></td><td class="nowrap small muted">${c.last_ok?esc(fmt(c.last_ok)):"–"}</td>
      <td class="nowrap"><span class="runs">${(c.runs||[]).map(r=>`<i class="${r}"></i>`).join("")}</span> <span class="small muted">${c.uptime!=null&&c.status!=="no key"&&c.status!=="disabled"?c.uptime+"%":""}</span></td>
      <td class="small muted">${c.plugin?'<span class="tag ND">plugin</span> ':""}${esc(c.module||"")}</td></tr>`).join("")}</table></div></div>`).join("")||`<p class="muted">${esc(t("Nothing in the current window."))}</p>`;
 }

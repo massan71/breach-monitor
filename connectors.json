@@ -1,4 +1,6 @@
 {
-  "_help": "Connectors (data sources) listed by name, as on the Sources page (sources.html). Put a name in 'disabled' to switch it off without touching code. Plugins: see scripts/connectors/README.md.",
-  "disabled": ["Breachsense"]
+  "_help": "Connectors (data sources) listed by name, as on the Sources page (sources.html). 'disabled': switch a source off without touching code. 'tlp': mark a source other than clear (its items are then kept off the public site and exports). 'reliability': override a source's Admiralty letter (A-F). Plugins: see scripts/connectors/README.md.",
+  "disabled": ["Breachsense"],
+  "tlp": {},
+  "reliability": {}
 }

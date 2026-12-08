@@ -108,6 +108,10 @@ def fetch_feed(name, urls):
             last = e
     raise last
 
+# Feeds whose reliability differs from the default of their kind (Admiralty A-F)
+FEED_RELIABILITY = {"CERT-AGID": "A", "ZDI published": "B", "ZDI upcoming": "B", "DataBreaches.net": "C",
+                    "Shadowserver": "A", "OpenAI": "B"}
+
 def _first(urls):
     return urls if isinstance(urls, str) else urls[0]
 
@@ -115,10 +119,10 @@ def news(feeds=FEEDS, kind=None):
     kind = kind or {id(FEEDS): "news", id(PHISHING): "phishing", id(BREACH_NEWS): "breaches", id(INTEL): "intel"}.get(id(feeds), "intel")
     out = []
     for name, urls in feeds.items():
-        out += source(name, kind=kind, url=_first(urls))(lambda n=name, u=urls: fetch_feed(n, u))()
+        out += source(name, kind=kind, url=_first(urls), reliability=FEED_RELIABILITY.get(name))(lambda n=name, u=urls: fetch_feed(n, u))()
     return out
 
-@source("Hacker News (security)", kind="news", url="https://news.ycombinator.com")
+@source("Hacker News (security)", kind="news", url="https://news.ycombinator.com", reliability="D")
 def hn_security():
     """Security stories on Hacker News with at least 100 points (Algolia API)."""
     since = int((NOW - dt.timedelta(days=7)).timestamp())
@@ -184,7 +188,7 @@ def advisories(per_source=100):
     out, seen = [], set()
     for cat, feeds in (("Agency", AGENCIES), ("Vendor", ADVISORIES)):
         for name, url in feeds.items():
-            items = sorted(recent(source(name, kind="advisories", url=_first(url))(lambda n=name, u=url: fetch_feed(n, u))(), 30),
+            items = sorted(recent(source(name, kind="advisories", url=_first(url), reliability=FEED_RELIABILITY.get(name))(lambda n=name, u=url: fetch_feed(n, u))(), 30),
                            key=lambda x: x.get("date") or "", reverse=True)
             items = [i for i in items if not (i.get("url") and i["url"] in seen)]
             if name in TITLE_FILTER:
@@ -197,7 +201,7 @@ def advisories(per_source=100):
 
 
 # ---------- Threat intel with an API key (OTX) ----------
-@source("AlienVault OTX", kind="intel", url="https://otx.alienvault.com", key_env="OTX_API_KEY")
+@source("AlienVault OTX", kind="intel", url="https://otx.alienvault.com", key_env="OTX_API_KEY", reliability="C")
 def otx():
     key = os.environ.get("OTX_API_KEY", "").strip()
     if not key:
