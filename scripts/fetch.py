@@ -1,701 +1,23 @@
 #!/usr/bin/env python3
 """Red Pill: collector (runs every 6 hours) for ransomware victims, CVEs, advisories, IoCs and security news.
-Writes site/data.json for the dashboard. Python standard library only."""
+Writes site/data.json for the dashboard. Python standard library only.
+
+Data sources are modular connectors in scripts/connectors/ (one function per source, registered with
+@source); this file merges, enriches and correlates what they return, then writes the site data."""
 import json, os, re, sys, time, gzip, io, csv, smtplib, datetime as dt, urllib.request, urllib.parse
 from email.message import EmailMessage
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
-UA = "red-pill/1.0 (+https://github.com)"
-NOW = dt.datetime.now(dt.timezone.utc)
-DAYS = 7  # window shown on the dashboard
-errors = []
-
-def get(url, timeout=60, headers=None, data=None):
-    h = {"User-Agent": UA, "Accept": "*/*"}
-    h.update(headers or {})
-    req = urllib.request.Request(url, headers=h, data=data)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
-
-def get_json(url):
-    return json.loads(get(url))
-
-def iso(s):
-    """Normalise a date to ISO 8601 UTC, or None."""
-    if not s:
-        return None
-    s = str(s).strip()
-    try:
-        d = parsedate_to_datetime(s)
-    except Exception:
-        d = None
-    if d is None:
-        try:
-            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
-        except ValueError:
-            d = None
-    if d is None:
-        for fmt in ("%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S.%f",
-                    "%Y-%m-%d %H:%M:%S", "%Y-%m-%d"):
-            try:
-                d = dt.datetime.strptime(s.replace("Z", "").split("+")[0], fmt); break
-            except ValueError:
-                pass
-    if d is None:
-        return None
-    if d.tzinfo is None:
-        d = d.replace(tzinfo=dt.timezone.utc)
-    return d.astimezone(dt.timezone.utc).isoformat().replace("+00:00", "Z")
-
-def pick(d, *keys):
-    for k in keys:
-        if isinstance(d, dict) and d.get(k) not in (None, ""):
-            return d[k]
-    return None
-
-def source(name):
-    def wrap(fn):
-        def run():
-            try:
-                out = fn()
-                print(f"[ok] {name}: {len(out)}", file=sys.stderr)
-                return out
-            except Exception as e:
-                errors.append(f"{name}: {e}")
-                print(f"[error] {name}: {e}", file=sys.stderr)
-                return []
-        return run
-    return wrap
-
-# ---------- Ransomware ----------
-@source("ransomware.live")
-def ransomware_live():
-    out = []
-    for v in get_json("https://api.ransomware.live/v2/recentvictims"):
-        out.append({
-            "victim": v.get("victim"), "group": v.get("group"),
-            "country": v.get("country") or "", "sector": v.get("activity") or "",
-            "date": iso(v.get("discovered") or v.get("attackdate")),
-            "domain": v.get("domain") or "", "description": (v.get("description") or "")[:400],
-            "url": v.get("url") or "", "source": "ransomware.live",
-            "attack_date": iso(v.get("attackdate")), "data_size": v.get("data_size") or "",
-            "ransom": v.get("ransom") or "", "screenshot": v.get("screenshot") or "",
-            "press": [p if isinstance(p, str) else (p.get("url") or p.get("link") or "") for p in (v.get("press") or [])
-                      if p][:5] if isinstance(v.get("press"), list) else [],
-        })
-    return out
-
-@source("Ransomfeed")
-def ransomfeed():
-    data = get_json("https://api.ransomfeed.it/")
-    if isinstance(data, dict):
-        data = pick(data, "data", "results", "items", "victims") or []
-    out = []
-    for v in data:
-        out.append({
-            "victim": pick(v, "victim", "victim_name", "name", "title"),
-            "group": pick(v, "gang", "group", "gang_name") or "",
-            "country": pick(v, "country") or "", "sector": pick(v, "work_sector", "sector") or "",
-            "date": iso(pick(v, "date", "discovered", "published", "created_at")),
-            "domain": pick(v, "website", "domain") or "",
-            "description": (pick(v, "description") or "")[:400],
-            "url": pick(v, "permalink", "link", "url") or (f"https://ransomfeed.it/index.php?page=post_details&id_post={v['id']}" if v.get("id") else "https://ransomfeed.it"),
-            "source": "Ransomfeed",
-            "city": pick(v, "city") or "", "region": pick(v, "region") or "",
-            "published": str(pick(v, "dataset_pub") or "").lower() in ("1", "true", "yes", "si"),
-        })
-    return out
-
-@source("RansomLook")
-def ransomlook():
-    out = []
-    d = get_json("https://www.ransomlook.io/api/posts?days=7")
-    posts = d.get("posts", []) if isinstance(d, dict) else d
-    for v in posts:
-        if not isinstance(v, dict):
-            continue
-        g = v.get("group_name") or ""
-        out.append({"victim": v.get("post_title"), "group": g, "country": "", "sector": "",
-                    "date": iso(v.get("discovered")), "domain": "", "description": (v.get("description") or "")[:400],
-                    "url": f"https://www.ransomlook.io/group/{urllib.parse.quote(g)}", "source": "RansomLook"})
-    return out
-
-ECRIME_KEY = os.environ.get("ECRIME_API_KEY", "")
-
-@source("eCrime.ch")
-def ecrime():
-    """Optional: leak-site events from eCrime.ch (free key on request; secret ECRIME_API_KEY)."""
-    if not ECRIME_KEY:
-        return []
-    frm = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
-    d = json.loads(get(f"https://ecrime.ch/api/v1/events/list/from/{frm}/to/{NOW.strftime('%Y-%m-%d')}/",
-                       headers={"X-API-Key": ECRIME_KEY, "Accept": "application/json"}))
-    rows = d.get("data") if isinstance(d, dict) else d
-    out = []
-    for v in rows or []:
-        if not isinstance(v, dict):
-            continue
-        site = v.get("website") or ""
-        dom = re.sub(r"^https?://(www\.)?", "", site).split("/")[0] if site else ""
-        out.append({"victim": v.get("name") or v.get("leak_title"), "group": v.get("leak_site") or "",
-                    "country": v.get("country") or "", "sector": v.get("sector") or "", "domain": dom,
-                    "date": iso(v.get("first_seen")), "description": "",
-                    "url": f"https://ecrime.ch/app/event/{v.get('id')}" if v.get("id") else "https://ecrime.ch", "source": "eCrime.ch"})
-    return out
-
-# ---------- offensive.agency: exposed offensive AI agent consoles (data by ONYPHE, CC BY 4.0) ----------
-@source("offensive.agency")
-def offensive_agency():
-    rows = get_json("https://www.offensive.agency/api/hosts.json")
-    rows = rows if isinstance(rows, list) else rows.get("hosts", [])
-    since = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
-    return [r for r in rows if isinstance(r, dict) and r.get("ip") and str(r.get("last_seen") or "") >= since]
-
-def offensive_iocs(hosts):
-    out = []
-    for h in hosts:
-        tools = h.get("tools") or {}
-        fams = sorted(tools) or sorted(h.get("families") or {})
-        if not fams:
-            continue
-        conf = "confirmed" if "confirmed" in json.dumps(tools) else "probable"
-        label = "AI agent console: " + ", ".join(fams[:3]) + f" ({conf})"
-        base = {"malware": label, "date": iso(h.get("last_seen")), "country": h.get("country") or "", "status": conf,
-                "source": "offensive.agency", "url": "https://www.offensive.agency/", "ai_sig": fams[0]}
-        out.append(dict(base, type="ip", ioc=h["ip"]))
-        for d in (h.get("domains") or [])[:5]:
-            if isinstance(d, str) and "." in d:
-                out.append(dict(base, type="domain", ioc=d.lower()))
-    out.sort(key=lambda x: (x["status"] != "confirmed", x["date"] or ""))
-    return out[:3000]
-
-def _fwkey(x):
-    return re.sub(r"[^a-z0-9]", "", (x or "").lower())
-
-# ---------- CVE ----------
-KEV_ALL = {}
-CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
-
-@source("CISA KEV")
-def cisa_kev():
-    d = get_json("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json")
-    out = []
-    for v in d.get("vulnerabilities", []):
-        out.append({
-            "id": v["cveID"], "vendor": v.get("vendorProject"), "product": v.get("product"),
-            "title": v.get("vulnerabilityName"), "description": v.get("shortDescription"),
-            "date": iso(v.get("dateAdded")), "due": v.get("dueDate"),
-            "ransomware": v.get("knownRansomwareCampaignUse") == "Known",
-            "url": f"https://nvd.nist.gov/vuln/detail/{v['cveID']}",
-        })
-    out.sort(key=lambda x: x["date"] or "", reverse=True)
-    KEV_ALL.update({k["id"]: k for k in out})
-    return out[:200]
-
-VC_TOKEN = os.environ.get("VULNCHECK_API_TOKEN", "").strip()
-GH_TOKEN = os.environ.get("GH_TOKEN", "").strip()
-
-@source("VulnCheck KEV")
-def vulncheck_kev():
-    if not VC_TOKEN:
-        return []
-    d = json.loads(get("https://api.vulncheck.com/v3/index/vulncheck-kev?limit=100&sort=date_added&order=desc",
-                       headers={"Authorization": f"Bearer {VC_TOKEN}", "Accept": "application/json"}))
-    out = []
-    for v in d.get("data") or []:
-        for cve in v.get("cve") or []:
-            out.append({"id": cve, "vendor": v.get("vendorProject"), "product": v.get("product"),
-                        "title": v.get("vulnerabilityName"), "description": v.get("shortDescription"),
-                        "date": iso(v.get("date_added")), "due": (v.get("dueDate") or "")[:10],
-                        "ransomware": v.get("knownRansomwareCampaignUse") == "Known",
-                        "url": f"https://vulncheck.com/kev/{cve}" if False else f"https://nvd.nist.gov/vuln/detail/{cve}",
-                        "kev_sources": ["VulnCheck"]})
-    return out
-
-def gh_headers():
-    h = {"Accept": "application/vnd.github+json"}
-    if GH_TOKEN:
-        h["Authorization"] = f"Bearer {GH_TOKEN}"
-    return h
-
-@source("GitHub Advisories")
-def ghsa():
-    out = []
-    for a in json.loads(get("https://api.github.com/advisories?per_page=100&type=reviewed&sort=published&direction=desc", headers=gh_headers())):
-        pk = ", ".join(sorted({(v.get("package") or {}).get("name", "") for v in a.get("vulnerabilities") or []} - {""}))[:120]
-        out.append({"title": f'{a.get("cve_id") or a.get("ghsa_id")} · {a.get("summary")}' + (f" ({pk})" if pk else ""),
-                    "url": a.get("html_url"), "date": iso(a.get("published_at")), "source": "GitHub Advisories",
-                    "severity": (a.get("severity") or "").upper()})
-    return out
-
-@source("GitHub PoC")
-def github_pocs():
-    since = (NOW - dt.timedelta(days=7)).strftime("%Y-%m-%d")
-    q = urllib.parse.quote(f"CVE- in:name created:>={since}")
-    d = json.loads(get(f"https://api.github.com/search/repositories?q={q}&sort=updated&order=desc&per_page=100", headers=gh_headers()))
-    out = []
-    for r in d.get("items") or []:
-        m = re.search(r"CVE-\d{4}-\d{4,7}", r.get("full_name") or "", re.I)
-        if not m:
-            continue
-        out.append({"cve": m.group(0).upper(), "title": r.get("full_name"), "description": (r.get("description") or "")[:300],
-                    "date": iso(r.get("created_at")), "url": r.get("html_url"), "stars": r.get("stargazers_count", 0),
-                    "source": "GitHub PoC"})
-    return out
-
-@source("Exploit-DB")
-def exploitdb():
-    out = []
-    for it in parse_feed("Exploit-DB", get("https://www.exploit-db.com/rss.xml")):
-        m = re.search(r"CVE-\d{4}-\d{4,7}", it["title"], re.I)
-        it.update({"cve": m.group(0).upper() if m else "", "description": "", "stars": None})
-        out.append(it)
-    return out
-
-@source("NVD")
-def nvd():
-    start = (NOW - dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%S.000")
-    end = NOW.strftime("%Y-%m-%dT%H:%M:%S.000")
-    out, idx = [], 0
-    while True:
-        q = urllib.parse.urlencode({"pubStartDate": start, "pubEndDate": end,
-                                    "resultsPerPage": 2000, "startIndex": idx})
-        d = get_json(f"https://services.nvd.nist.gov/rest/json/cves/2.0?{q}")
-        for item in d.get("vulnerabilities", []):
-            c = item["cve"]
-            desc = next((x["value"] for x in c.get("descriptions", []) if x.get("lang") == "en"), "")
-            score, sev = None, None
-            m = c.get("metrics", {})
-            for k in ("cvssMetricV40", "cvssMetricV31", "cvssMetricV30", "cvssMetricV2"):
-                if m.get(k):
-                    cd = m[k][0]["cvssData"]
-                    score = cd.get("baseScore"); sev = cd.get("baseSeverity") or m[k][0].get("baseSeverity")
-                    break
-            out.append({"id": c["id"], "date": iso(c.get("published")), "score": score,
-                        "severity": (sev or "N/D").upper(), "description": desc[:500],
-                        "url": f"https://nvd.nist.gov/vuln/detail/{c['id']}"})
-        idx += d.get("resultsPerPage", 0)
-        if idx >= d.get("totalResults", 0) or not d.get("resultsPerPage"):
-            break
-        time.sleep(6)  # NVD rate limit without an API key
-    out.sort(key=lambda x: (x["score"] or 0), reverse=True)
-    return out
-
-# ---------- News ----------
-FEEDS = {
-    "BleepingComputer": "https://www.bleepingcomputer.com/feed/",
-    "The Hacker News": "https://feeds.feedburner.com/TheHackersNews",
-    "Krebs on Security": "https://krebsonsecurity.com/feed/",
-    "SecurityWeek": "https://www.securityweek.com/feed/",
-    "SANS ISC": ["https://isc.sans.edu/rssfeed_full.xml", "https://isc.sans.edu/rssfeed.xml"],
-    "Schneier on Security": ["https://www.schneier.com/feed/atom/", "https://www.schneier.com/feed/"],
-    "The Record": "https://therecord.media/feed",
-    "Dark Reading": "https://www.darkreading.com/rss.xml",
-    "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
-}
-
-def regex_feed(name, txt):
-    """Last resort for broken XML: pull title, link and date out of each item or entry."""
-    import html as H
-    out = []
-    for blk in re.findall(r"<(?:item|entry)\b.*?</(?:item|entry)>", txt, re.S):
-        t = re.search(r"<title[^>]*>(.*?)</title>", blk, re.S)
-        l = re.search(r"<link[^>]*href=\"([^\"]+)\"", blk) or re.search(r"<link>(.*?)</link>", blk, re.S)
-        d = re.search(r"<(?:updated|published|pubDate|dc:date)>(.*?)</", blk, re.S)
-        if t:
-            title = H.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1))).strip()
-            out.append({"title": title, "url": H.unescape(l.group(1).strip()) if l else "",
-                        "date": iso(d.group(1).strip()) if d else None, "source": name})
-    if not out:
-        raise ValueError("unreadable feed")
-    return out
-
-def parse_feed(name, raw):
-    raw = raw.lstrip()  # some WordPress sites emit whitespace before <?xml
-    try:
-        root = ET.fromstring(raw)
-    except ET.ParseError:
-        # feeds with unescaped "&" or control characters
-        txt = raw.decode("utf-8", "replace")
-        txt = re.sub(r"&(?!(?:amp|lt|gt|quot|apos|#\d+|#x[0-9a-fA-F]+);)", "&amp;", txt)
-        txt = re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", txt)
-        try:
-            root = ET.fromstring(txt.encode("utf-8"))
-        except ET.ParseError:
-            return regex_feed(name, txt)
-    ns = {"a": "http://www.w3.org/2005/Atom"}
-    items = root.findall(".//item") or root.findall(".//{http://purl.org/rss/1.0/}item")
-    if items and items[0].tag.startswith("{http://purl.org/rss/1.0/}"):
-        R, DC = "{http://purl.org/rss/1.0/}", "{http://purl.org/dc/elements/1.1/}"
-        return [{"title": (it.findtext(R + "title") or "").strip(), "url": (it.findtext(R + "link") or "").strip(),
-                 "date": iso(it.findtext(DC + "date")), "source": name} for it in items]
-    out = []
-    if items:
-        for it in items:
-            out.append({"title": (it.findtext("title") or "").strip(), "url": (it.findtext("link") or "").strip(),
-                        "date": iso(it.findtext("pubDate")), "source": name})
-    else:
-        for it in root.findall(".//a:entry", ns):
-            link = it.find("a:link", ns)
-            out.append({"title": (it.findtext("a:title", namespaces=ns) or "").strip(),
-                        "url": link.get("href") if link is not None else "",
-                        "date": iso(it.findtext("a:updated", namespaces=ns) or it.findtext("a:published", namespaces=ns)),
-                        "source": name})
-    return out
-
-PHISHING = {
-    "CERT-AGID": "https://cert-agid.gov.it/feed/",
-    "Cofense": "https://cofense.com/feed/",
-}
-
-BREACH_NEWS = {
-    "DataBreaches.net": "https://databreaches.net/feed/",
-}
-
-INTEL = {
-    "Shadowserver": ["https://www.shadowserver.org/news-insights/feed/", "https://www.shadowserver.org/topics/shadowserver/feed/",
-                     "https://www.shadowserver.org/news/rss/"],
-    "GreyNoise Labs": "https://www.greynoise.io/blog/rss.xml",
-    "Cisco Talos": "https://blog.talosintelligence.com/rss/",
-    "Unit 42": "https://unit42.paloaltonetworks.com/feed/",
-    "Check Point Research": "https://research.checkpoint.com/feed/",
-    "SentinelLabs": "https://www.sentinelone.com/labs/feed/",
-    "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
-    "Google Threat Intelligence": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
-    "Securelist (Kaspersky)": "https://securelist.com/feed/",
-    "ESET WeLiveSecurity": "https://www.welivesecurity.com/en/rss/feed/",
-    "The DFIR Report": "https://thedfirreport.com/feed/",
-    "Sophos X-Ops": "https://news.sophos.com/en-us/category/threat-research/feed/",
-    "Huntress": ["https://www.huntress.com/blog/rss.xml", "https://www.huntress.com/blog/feed"],
-    "Red Canary": ["https://redcanary.com/feed/", "https://redcanary.com/blog/feed/"],
-    "CrowdStrike": ["https://www.crowdstrike.com/en-us/blog/feed", "https://www.crowdstrike.com/blog/feed/"],
-    "Proofpoint": ["https://www.proofpoint.com/us/threat-insight-blog.xml", "https://www.proofpoint.com/us/rss.xml"],
-    "Kaspersky ICS-CERT": "https://ics-cert.kaspersky.com/feed/",
-    "Rapid7": ["https://www.rapid7.com/blog/rss/", "https://blog.rapid7.com/rss/"],
-    "Volexity": ["https://www.volexity.com/blog/feed/", "https://www.volexity.com/feed/"],
-    "Sekoia": "https://blog.sekoia.io/feed/",
-    "Google Project Zero": ["https://googleprojectzero.blogspot.com/feeds/posts/default", "https://projectzero.google/feed.xml"],
-}
-
-def fetch_feed(name, urls):
-    last = None
-    for u in ([urls] if isinstance(urls, str) else urls):
-        try:
-            return parse_feed(name, get(u, timeout=90))
-        except Exception as e:
-            last = e
-    raise last
-
-def news(feeds=FEEDS):
-    out = []
-    for name, urls in feeds.items():
-        out += source(name)(lambda n=name, u=urls: fetch_feed(n, u))()
-    return out
-
-@source("Hacker News (security)")
-def hn_security():
-    """Security stories on Hacker News with at least 100 points (Algolia API)."""
-    since = int((NOW - dt.timedelta(days=7)).timestamp())
-    q = "https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=50&numericFilters=points%3E100,created_at_i%3E" + str(since)
-    out, seen = [], set()
-    for term in ("security", "vulnerability", "ransomware", "exploit", "breach", "malware", "hacked"):
-        for h in get_json(q + "&query=" + term).get("hits", []):
-            if h["objectID"] in seen:
-                continue
-            seen.add(h["objectID"])
-            out.append({"title": h.get("title") or "", "date": iso(h.get("created_at")), "source": "Hacker News",
-                        "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"})
-    return out
-
-
-# ---------- C2 infrastructure and blocklists ----------
-@source("abuse.ch SSLBL")
-def sslbl():
-    """Malicious SSL certificates (SHA1) used by botnet C2 servers."""
-    out = []
-    for line in get("https://sslbl.abuse.ch/blacklist/sslblacklist.csv").decode().splitlines():
-        if line.startswith("#") or not line.strip():
-            continue
-        p = line.split(",", 2)
-        if len(p) == 3 and iso(p[0]) and iso(p[0]) >= (NOW - dt.timedelta(days=90)).isoformat()[:10]:
-            out.append({"type": "sha1 (TLS cert)", "ioc": p[1], "malware": p[2].replace(" C&C", "").strip(), "date": iso(p[0]),
-                        "country": "", "status": "C2 certificate", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ssl-certificates/sha1/{p[1]}/"})
-    return out[:300]
-
-@source("Spamhaus DROP")
-def spamhaus_drop():
-    out = []
-    for line in get("https://www.spamhaus.org/drop/drop_v4.json").decode().splitlines():
-        try:
-            r = json.loads(line)
-        except ValueError:
-            continue
-        if r.get("cidr"):
-            out.append({"type": "cidr", "ioc": r["cidr"], "malware": "hijacked / criminal netblock", "date": None, "country": "",
-                        "status": "do not route", "source": "Spamhaus DROP", "url": f"https://check.spamhaus.org/results/?query={r['cidr'].split('/')[0]}"})
-    return out
-
-@source("C2IntelFeeds")
-def c2_intel():
-    """Active C2 servers (Cobalt Strike, Sliver, Metasploit…) seen in the last 30 days, from drb-ra/C2IntelFeeds."""
-    out = []
-    raw = get("https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv").decode("utf-8", "replace")
-    for line in raw.splitlines():
-        if line.startswith("#") or "," not in line:
-            continue
-        ip, desc = line.split(",", 1)
-        tool = re.sub(r"^Possible\s+|\s+C2 IP$|\s+IP$", "", desc.strip())
-        out.append({"type": "ip", "ioc": ip.strip(), "malware": tool or "C2", "date": None, "country": "", "status": "C2 server",
-                    "source": "C2IntelFeeds", "url": "https://github.com/drb-ra/C2IntelFeeds"})
-    return out[:1500]
-
-@source("Tor exit nodes")
-def tor_exits():
-    return {l.strip() for l in get("https://check.torproject.org/torbulkexitlist").decode().splitlines() if l.strip()}
-
-# ---------- Vulnerability sightings and open-source advisories ----------
-@source("CIRCL sightings")
-def circl_sightings():
-    items = parse_feed("CIRCL Vulnerability-Lookup", get("https://vulnerability.circl.lu/sightings/feed.rss?per_page=50"))
-    for i in items:
-        m = CVE_RE.search(i["title"] or "")
-        i["cve"] = m.group(0).upper() if m else ""
-        i["description"] = "Sighting reported on Vulnerability-Lookup (exploitation, PoC or mention)"
-    return items
-
-@source("OSV")
-def osv_recent():
-    raw = get("https://osv-vulnerabilities.storage.googleapis.com/modified_id.csv", headers={"Range": "bytes=0-12000"}).decode("utf-8", "replace")
-    out = []
-    for line in raw.splitlines()[:-1][:120]:
-        p = line.split(",")
-        if len(p) == 2 and "/" in p[1]:
-            eco, vid = p[1].rsplit("/", 1)
-            out.append({"title": f"{vid} ({eco})", "url": f"https://osv.dev/vulnerability/{vid}", "date": iso(p[0]),
-                        "source": "OSV (open source)", "category": "Vendor"})
-    return out
-
-# ---------- EPSS ----------
-@source("EPSS")
-def epss_scores():
-    raw = gzip.decompress(get("https://epss.empiricalsecurity.com/epss_scores-current.csv.gz", timeout=120))
-    lines = [l for l in raw.decode().splitlines() if not l.startswith("#")]
-    out = {}
-    for row in csv.DictReader(lines):
-        out[row["cve"]] = (round(float(row["epss"]), 4), round(float(row["percentile"]), 4))
-    return out
-
-# ---------- Advisories (national agencies and vendors) ----------
-AGENCIES = {
-    "CSIRT Italia (ACN)": "https://www.acn.gov.it/portale/feedrss/-/journal/rss/20119/723192",
-    "CISA ICS": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
-    "CISA (US)": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-    "NCSC (UK)": "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml",
-    "CERT-FR (ANSSI)": ["https://www.cert.ssi.gouv.fr/feed/", "https://www.cert.ssi.gouv.fr/alerte/feed/"],
-    "CERT-Bund (BSI)": ["https://wid.cert-bund.de/content/public/securityAdvisory/rss",
-                        "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_WID.xml"],
-    "CERT-EU": ["https://cert.europa.eu/publications/security-advisories-rss", "https://cert.europa.eu/publications/threat-intelligence-rss"],
-    "NCSC (NL)": "https://advisories.ncsc.nl/rss/advisories",
-    "ACSC (Australia)": ["https://www.cyber.gov.au/acsc/view-all-content/advisories/rss", "https://www.cyber.gov.au/acsc/view-all-content/alerts/rss"],
-    "CCCS (Canada)": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
-    "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
-    "FBI IC3 (industry alerts, FLASH/PIN)": ["https://www.ic3.gov/CSA/RSS", "https://www.ic3.gov/rss.xml"],
-    "FBI IC3 (public alerts)": ["https://www.ic3.gov/PSA/RSS", "https://www.ic3.gov/rss/news.xml"],
-    "CERT Polska": ["https://cert.pl/en/rss.xml", "https://cert.pl/rss.xml"],
-    "NCSC-FI (Finland)": ["https://www.kyberturvallisuuskeskus.fi/en/feed/rss", "https://www.kyberturvallisuuskeskus.fi/feed/rss/en"],
-    "NCSC (New Zealand)": ["https://www.ncsc.govt.nz/rss/news", "https://www.ncsc.govt.nz/news/rss", "https://www.ncsc.govt.nz/rss.xml"],
-    "KrCERT/KISA (Korea)": ["https://www.boho.or.kr/kr/rss.do?bbsId=B0000133", "https://knvd.krcert.or.kr/rss/securityNotice.do"],
-    "HKCERT (Hong Kong)": ["https://www.hkcert.org/getrss/security-bulletin", "https://www.hkcert.org/getrss/security-alert"],
-    "Europol": ["https://www.europol.europa.eu/rss/news", "https://www.europol.europa.eu/rss.xml"],
-}
-# Only keep items about cybercrime from broad newsrooms
-TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I)}
-
-ADVISORIES = {
-    "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
-    "ZDI published": "https://www.zerodayinitiative.com/rss/published/",
-    "ZDI upcoming": "https://www.zerodayinitiative.com/rss/upcoming/",
-    "Fortinet PSIRT": "https://filestore.fortinet.com/fortiguard/rss/ir.xml",
-    "Cisco PSIRT": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
-    "Palo Alto Networks": "https://security.paloaltonetworks.com/rss.xml",
-    "Ivanti": "https://www.ivanti.com/blog/topics/security-advisory/rss",
-    "Oracle": ["https://www.oracle.com/ocom/groups/public/@otn/documents/webcontent/rss-otn-sec.xml", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Oracle"],
-    "SonicWall": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SonicWall"],
-    "Citrix": ["https://support.citrix.com/feed/products/all/securitybulletins.rss", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Citrix"],
-    "VMware / Broadcom": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=VMware", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Broadcom"],
-    "Atlassian": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Atlassian"],
-    "SAP": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP_SE", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP"],
-    "Apple": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Apple"],
-    "Adobe": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Adobe"],
-}
-
-def advisories(per_source=100):
-    """Last 30 days, at most 100 per source (MSRC publishes one item per CVE)."""
-    out, seen = [], set()
-    for cat, feeds in (("Agency", AGENCIES), ("Vendor", ADVISORIES)):
-        for name, url in feeds.items():
-            items = sorted(recent(source(name)(lambda n=name, u=url: fetch_feed(n, u))(), 30),
-                           key=lambda x: x.get("date") or "", reverse=True)
-            items = [i for i in items if not (i.get("url") and i["url"] in seen)]
-            if name in TITLE_FILTER:
-                items = [i for i in items if TITLE_FILTER[name].search(i.get("title") or "")]
-            seen |= {i.get("url") for i in items}
-            for i in items[:per_source]:
-                i["category"] = cat
-            out += items[:per_source]
-    return sorted(out, key=lambda x: x.get("date") or "", reverse=True)
-
-# ---------- IoC (abuse.ch) ----------
-ABUSE_KEY = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
-
-@source("Feodo Tracker")
-def feodo():
-    hdr = {"Auth-Key": ABUSE_KEY} if ABUSE_KEY else {}
-    out = []
-    for r in json.loads(get("https://feodotracker.abuse.ch/downloads/ipblocklist.json", headers=hdr)):
-        out.append({"type": "ip:port", "ioc": f"{r.get('ip_address')}:{r.get('port')}", "malware": r.get("malware") or "",
-                    "date": iso(r.get("last_online") or r.get("first_seen")), "country": r.get("country") or "",
-                    "status": r.get("status") or "", "source": "Feodo Tracker",
-                    "url": f"https://feodotracker.abuse.ch/browse/host/{r.get('ip_address')}/"})
-    return out
-
-@source("ThreatFox")
-def threatfox():
-    if not ABUSE_KEY:
-        return []
-    body = json.dumps({"query": "get_iocs", "days": 1}).encode()
-    d = json.loads(get("https://threatfox-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY, "Content-Type": "application/json"}, data=body))
-    out = []
-    for r in (d.get("data") or [])[:500]:
-        out.append({"type": r.get("ioc_type") or "", "ioc": r.get("ioc") or "", "malware": r.get("malware_printable") or "",
-                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("threat_type") or "",
-                    "source": "ThreatFox", "url": f"https://threatfox.abuse.ch/ioc/{r.get('id')}/"})
-    return out
-
-@source("URLhaus")
-def urlhaus():
-    if not ABUSE_KEY:
-        return []
-    d = json.loads(get("https://urlhaus-api.abuse.ch/v1/urls/recent/limit/300/", headers={"Auth-Key": ABUSE_KEY}))
-    out = []
-    for r in d.get("urls") or []:
-        out.append({"type": "url", "ioc": r.get("url") or "", "malware": ", ".join(r.get("tags") or []),
-                    "date": iso(r.get("date_added")), "country": "", "status": r.get("url_status") or "",
-                    "source": "URLhaus", "url": r.get("urlhaus_reference") or ""})
-    return out
-
-@source("MalwareBazaar")
-def malwarebazaar():
-    if not ABUSE_KEY:
-        return []
-    d = json.loads(get("https://mb-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY},
-                       data=urllib.parse.urlencode({"query": "get_recent", "selector": "100"}).encode()))
-    out = []
-    for r in d.get("data") or []:
-        out.append({"type": "sha256", "ioc": r.get("sha256_hash") or "", "malware": r.get("signature") or ", ".join(r.get("tags") or []),
-                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("file_type") or "",
-                    "source": "MalwareBazaar", "url": f"https://bazaar.abuse.ch/sample/{r.get('sha256_hash')}/"})
-    return out
-
-@source("OpenPhish")
-def openphish():
-    now = NOW.isoformat().replace("+00:00", "Z")
-    out = []
-    for u in get("https://openphish.com/feed.txt").decode(errors="ignore").split():
-        if u.startswith("http"):
-            out.append({"type": "url", "ioc": u, "malware": "phishing", "date": now, "country": "", "status": "online",
-                        "source": "OpenPhish", "url": ""})
-    return out[:500]
-
-@source("PhishTank")
-def phishtank():
-    key = os.environ.get("PHISHTANK_APP_KEY", "").strip()
-    if not key:
-        return []  # PhishTank needs an app key
-    url = f"https://data.phishtank.com/data/{key}/online-valid.json"
-    out = []
-    for r in json.loads(get(url, timeout=120))[:500]:
-        out.append({"type": "url", "ioc": r.get("url") or "", "malware": "phishing" + (f' ({r["target"]})' if r.get("target") and r["target"] != "Other" else ""),
-                    "date": iso(r.get("submission_time")), "country": "", "status": "verified",
-                    "source": "PhishTank", "url": r.get("phish_detail_url") or ""})
-    return out
-
-# ---------- Threat intel with an API key (OTX) ----------
-@source("AlienVault OTX")
-def otx():
-    key = os.environ.get("OTX_API_KEY", "").strip()
-    if not key:
-        return []
-    d = json.loads(get("https://otx.alienvault.com/api/v1/pulses/subscribed?limit=50&modified_since=" +
-                       (NOW - dt.timedelta(days=14)).strftime("%Y-%m-%dT%H:%M:%S"), headers={"X-OTX-API-KEY": key}))
-    return [{"title": f'{p.get("name")} ({len(p.get("indicators") or [])} IoC)', "url": f'https://otx.alienvault.com/pulse/{p.get("id")}',
-             "date": iso(p.get("modified") or p.get("created")), "source": "AlienVault OTX"} for p in d.get("results") or []]
-
-# ---------- Certificates (crt.sh) ----------
-def load_lines(path):
-    try:
-        with open(path, encoding="utf-8") as f:
-            return [l.strip() for l in f if l.strip() and not l.lstrip().startswith("#")]
-    except FileNotFoundError:
-        return []
-
-def certificates(domains):
-    out = []
-    cutoff = (NOW - dt.timedelta(days=7)).isoformat().replace("+00:00", "Z")
-    for dom in domains:
-        def run(dom=dom):
-            rows = json.loads(get(f"https://crt.sh/?q={urllib.parse.quote('%.' + dom)}&output=json&exclude=expired", timeout=120) or b"[]")
-            res, seen = [], set()
-            for r in rows:
-                d = iso(r.get("entry_timestamp") or r.get("not_before"))
-                if not d or d < cutoff or r.get("id") in seen:
-                    continue
-                seen.add(r.get("id"))
-                res.append({"domain": dom, "name": (r.get("name_value") or "").replace("\n", ", ")[:300],
-                            "issuer": (r.get("issuer_name") or "").split("O=")[-1].split(",")[0][:80],
-                            "date": d, "url": f"https://crt.sh/?id={r.get('id')}", "title": r.get("common_name") or ""})
-            return res
-        out += source(f"crt.sh {dom}")(run)()
-        time.sleep(2)
-    return sorted(out, key=lambda x: x["date"], reverse=True)[:500]
-
-@source("Breachsense")
-def breachsense():
-    html = get("https://www.breachsense.com/breaches/").decode("utf-8", errors="ignore")
-    out, seen = [], set()
-    for m in re.finditer(r"""href=["'](?:https?://(?:www\.)?breachsense\.com)?(/breaches/([a-z0-9-]+?)-data-breach/?)["']""", html, re.I):
-        url, slug = "https://www.breachsense.com" + m.group(1), m.group(2)
-        if url in seen:
-            continue
-        seen.add(url)
-        chunk = html[m.end():m.end() + 3000]
-        t = re.search(r">\s*([^<>]{2,150}?) Data Breach Report\s*<", chunk)
-        dm = re.search(r"([A-Z][a-z]{2} \d{2}, \d{4})", chunk)
-        actor = re.search(r"Threat Actor\s*(?:<[^>]+>\s*)*([^<>]{2,60})<", chunk)
-        date = None
-        if dm:
-            try:
-                date = dt.datetime.strptime(dm.group(1), "%b %d, %Y").replace(tzinfo=dt.timezone.utc).isoformat().replace("+00:00", "Z")
-            except ValueError:
-                pass
-        name = (t.group(1).strip() if t else slug.replace("-", " ").title())
-        out.append({"title": name + (f" ({actor.group(1).strip()})" if actor else ""), "url": url, "date": date, "source": "Breachsense"})
-    return out
-
-# ---------- Data breach (Have I Been Pwned) ----------
-@source("Have I Been Pwned")
-def hibp():
-    out = []
-    for b in get_json("https://haveibeenpwned.com/api/v3/breaches"):
-        out.append({"name": b.get("Title") or b.get("Name"), "domain": b.get("Domain") or "",
-                    "date": iso(b.get("AddedDate")), "breach_date": b.get("BreachDate") or "",
-                    "count": b.get("PwnCount") or 0, "data": b.get("DataClasses") or [],
-                    "verified": bool(b.get("IsVerified")),
-                    "url": f"https://haveibeenpwned.com/Breach/{b.get('Name')}", "source": "Have I Been Pwned"})
-    out.sort(key=lambda x: x["date"] or "", reverse=True)
-    return out
-
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import connectors
+from connectors.core import (UA, NOW, errors, CVE_RE, get, get_json, iso, source, recent, load_lines)
+from connectors.ransomware import (ransomware_live, ransomfeed, ransomlook, ecrime)
+from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_pocs, exploitdb, nvd, circl_sightings, osv_recent, epss_scores)
+from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
+from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, urlhaus, malwarebazaar, openphish, phishtank)
+from connectors.breaches import (certificates, hibp)
+from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
                "be": "Belgium", "ch": "Switzerland", "at": "Austria", "pt": "Portugal", "pl": "Poland", "se": "Sweden",
@@ -726,7 +48,7 @@ COUNTRY_TEXT_RE = re.compile(r"(?<![\w])(" + "|".join(re.escape(c) for c in COUN
 def _nkey(n):
     return re.sub(r"[^a-z0-9]", "", (n or "").lower().replace("www.", ""))
 
-@source("ransomware.live monthly victims")
+@source("ransomware.live monthly victims", kind="enrichment", url="https://www.ransomware.live")
 def rl_month_index():
     """All victims of this and last month (ransomware.live API v2), indexed by name and domain."""
     idx = {}
@@ -916,7 +238,7 @@ AGENTIC_REPO = "https://github.com/ThreatDefence/agentic-attack-detections"
 AGENTIC_CSV = "https://raw.githubusercontent.com/ThreatDefence/agentic-attack-detections/main/feeds/sentinel-watchlist.csv"
 MATCHABLE = {"ipv4", "ipv6", "domain", "url", "sha256", "md5"}
 
-@source("Agentic attack signatures")
+@source("Agentic attack signatures", kind="ai", url="https://github.com/ThreatDefence/agentic-attack-detections")
 def agentic_signatures():
     import csv, io
     return list(csv.DictReader(io.StringIO(get(AGENTIC_CSV).decode("utf-8", "replace"))))
@@ -1574,9 +896,6 @@ def load_history(path):
         return []
 
 # ---------- Main ----------
-def recent(items, days=DAYS):
-    cutoff = (NOW - dt.timedelta(days=days)).isoformat().replace("+00:00", "Z")
-    return [i for i in items if (i.get("date") or "") >= cutoff]
 
 HISTORY = "data/victims.json"  # history kept in the repo: the APIs only return the latest ~100 victims
 
@@ -1969,70 +1288,7 @@ def write_graph(graph, outdir):
     json.dump({"type": "bundle", "id": "bundle--" + str(uuid.uuid5(NS, "graph" + gen)), "objects": objs},
               open(os.path.join(outdir, "api", "graph.stix.json"), "w"), separators=(",", ":"))
 
-# ---------- AI attack sources: MITRE ATLAS, AI-stack vulns, misuse reports, AIID, GreyNoise ----------
-ATLAS_BASE = "https://raw.githubusercontent.com/mitre-atlas/atlas-data/main/dist/"
-
-@source("OpenAttacks.ai")
-def openattacks():
-    """Curated database of AI-enabled attacks and attacks on AI, each with sources, ATLAS techniques and IoCs."""
-    d = get_json("https://openattacks.ai/api/attacks.json")
-    return [a for a in (d if isinstance(d, list) else d.get("attacks", [])) if isinstance(a, dict) and a.get("id")]
-
-def _refang(x):
-    return (x or "").replace("[.]", ".").replace("hxxp", "http").replace("[:]", ":").strip()
-
-def openattacks_iocs(attacks):
-    out, kinds = [], {"ips": "ip", "domains": "domain", "urls": "url", "hashes": "sha256"}
-    for a in attacks:
-        for k, t in kinds.items():
-            for x in ((a.get("iocs") or {}).get(k) or []):
-                x = _refang(x)
-                if not x:
-                    continue
-                tt = t if t != "sha256" else {32: "md5", 40: "sha1"}.get(len(x), "sha256")
-                out.append({"type": tt, "ioc": x, "malware": "AI-enabled attack: " + (a.get("name") or "")[:80],
-                            "date": iso(a.get("date_reported")), "country": "", "status": "", "source": "OpenAttacks.ai",
-                            "url": ((a.get("sources") or [{}])[0].get("url")) or "https://openattacks.ai", "ai_sig": "OpenAttacks.ai"})
-    return out
-
-def _md_plain(s):
-    s = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", s or "")
-    return re.sub(r"\[\[[^\]]+\]\]", "", s).strip()
-
-@source("MITRE ATLAS")
-def atlas():
-    import posixpath
-    import yaml  # installed by the workflow (pip install pyyaml)
-    path = "ATLAS-latest.yaml"
-    for _ in range(5):  # the "latest" files are git symlinks; raw.githubusercontent serves their target path
-        raw = get(ATLAS_BASE + path, timeout=120)
-        if len(raw) < 300 and raw.strip().endswith(b".yaml"):
-            path = posixpath.normpath(posixpath.join(posixpath.dirname(path), raw.decode().strip()))
-            continue
-        break
-    d = yaml.safe_load(raw)
-    techs = {k: v["name"] for k, v in d["techniques"].items()}
-    ents = {k: v["name"] for k, v in (d.get("entities") or {}).items()}
-    rel = d.get("relationships") or {}
-    cases = []
-    for k, v in d["case-studies"].items():
-        steps = [e for e in (rel.get(k) or {}).get("employs", []) if e.get("target") in techs]
-        tids = list(dict.fromkeys(e["target"] for e in steps))
-        ref = next((r.get("url") for r in (v.get("references") or []) if r.get("url")), None)
-        actor = v.get("actor") or next((ents[e] for e in re.findall(r"/entities/(AML\.E\d+)", v.get("description", "")) if e in ents), "")
-        cases.append({"id": k, "name": v["name"], "type": v.get("type", ""), "actor": actor, "target": v.get("target", ""),
-                      "reporter": v.get("reporter", ""), "date": str(v.get("start-date") or v.get("created-date") or ""),
-                      "added": str(v.get("created-date") or ""), "url": f"https://atlas.mitre.org/studies/{k}", "ref": ref,
-                      "desc": _md_plain(v.get("description"))[:700],
-                      "techniques": [[t, techs[t]] for t in tids]})
-    cases.sort(key=lambda c: (c["added"], c["date"]), reverse=True)
-    coll = d.get("collection") or {}
-    print(f"[ok] ATLAS {coll.get('version')}: {len(techs)} techniques, {len(cases)} case studies", file=sys.stderr)
-    return {"version": coll.get("version"), "modified": str(coll.get("modified-date") or ""), "techniques": len(techs),
-            "tactics": len(d.get("tactics") or {}), "software": [v["name"] for v in (d.get("software") or {}).values()],
-            "cases": cases, "names": techs}
-
-# Keyword -> ATLAS technique (shown as a keyword match, never as a confirmed mapping)
+# ---------- AI threats: ATLAS tagging, AI-stack vulns, misuse reports (processing of connector data) ----------
 ATLAS_KW = [
     (r"prompt[- ]injection", "AML.T0051"), (r"jailbr(e|o)ak", "AML.T0054"),
     (r"deepfake[- ]?(assisted )?phish|vishing|voice[- ]?clon", "AML.T0052.001"),
@@ -2084,42 +1340,6 @@ def ai_stack_vulns(data):
     print(f"[ok] AI-stack vulnerabilities: {len(res)}", file=sys.stderr)
     return res[:200]
 
-@source("Anthropic Threat Intelligence")
-def anthropic_reports():
-    t = get("https://www.anthropic.com/threat-intelligence").decode("utf-8", "replace").replace('\\"', '"')
-    out, seen = [], set()
-    def obj(pos):  # the JSON object that holds this title (field order differs between page blocks)
-        depth, i = 0, pos
-        while i > 0 and pos - i < 6000:
-            i -= 1
-            if t[i] == "}": depth += 1
-            elif t[i] == "{":
-                if depth == 0: break
-                depth -= 1
-        depth, j = 0, pos
-        while j < len(t) and j - pos < 6000:
-            if t[j] == "{": depth += 1
-            elif t[j] == "}":
-                if depth == 0: break
-                depth -= 1
-            j += 1
-        return t[i:j + 1]
-    def near(pat, pos):
-        m2 = re.search(pat, obj(pos))
-        return m2.group(1) if m2 else None
-    for m in re.finditer(r'"title":"([^"]{10,160})"', t):
-        title = m.group(1).strip().replace("\\u0026", "&")
-        if title in seen or not re.search(r"misuse|malicious|threat|espionage|distillation|ATT&CK|cyber|fraud|abuse|influence", title, re.I):
-            continue
-        date = near(r'"(?:publishedOn|date)":"(\d{4}-\d\d-\d\d)', m.start())
-        if not date:
-            continue
-        seen.add(title)
-        href = near(r'"slug":\{"current":"([^"]+)"', m.start())
-        href = "/news/" + href if href else near(r'"href":"(/[^"]+)"', m.start())
-        out.append({"title": title, "date": iso(date), "source": "Anthropic",
-                    "url": "https://www.anthropic.com" + (href or "/threat-intelligence")})
-    return out
 
 MISUSE_RE = re.compile(r"malicious uses?|misuse|disrupting|threat (intelligence|report)|influence operation|scam|adversar|espionage|deceptive", re.I)
 AIID_RE = re.compile(r"scam|fraud|deepfake|phish|malware|hack|ransom|extort|impersonat|voice[- ]?clon|cyber|breach|stolen|"
@@ -2236,6 +1456,12 @@ def main(outpath):
                                                            if re.search(r"malicious|threat|disrupt|influence operation|abuse|scam", i["title"], re.I)], key=lambda x: x.get("date") or "", reverse=True),
         "errors": errors,
     }
+    # drop-in plugin connectors (scripts/connectors/*.py with output="<list>")
+    connectors.load_plugins()
+    for run in connectors.core.PLUGINS:
+        target = connectors.core.REGISTRY[run.connector]["output"]
+        if isinstance(data.get(target), list):
+            data[target] = sorted(data[target] + [r for r in run() if isinstance(r, dict)], key=lambda x: x.get("date") or "", reverse=True)
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
@@ -2307,6 +1533,16 @@ def main(outpath):
     except Exception as e:  # the graph is an extra: never block the dashboard update
         errors.append(f"Knowledge graph: {e}")
         print(f"[error] Knowledge graph: {e}", file=sys.stderr)
+    # enrichment sources that run inside this file, then the status of every connector (Sources page)
+    failed = {e.split(":")[0].strip() for e in errors}
+    rec = connectors.core.record
+    rec("MITRE ATT&CK", "enrichment", "https://attack.mitre.org", "MITRE ATT&CK" not in failed, len(data["mitre"]["profiles"]))
+    rec("Malpedia", "enrichment", "https://malpedia.caad.fkie.fraunhofer.de", "Malpedia" not in failed, len(data["malpedia"]))
+    rec("RansomLook group profiles", "enrichment", "https://www.ransomlook.io", bool(data["rl_groups"]) or not active_groups, len(data["rl_groups"]))
+    try:
+        connectors.core.write_status(os.path.dirname(outpath) or ".", data["generated"])
+    except Exception as e:
+        print(f"[error] Connector status: {e}", file=sys.stderr)
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))

@@ -34,7 +34,7 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **Heatmap** (separate page) | World map of victims with a 1–48 hour slider, group × day and sector × country grids |
 | **Statistics** | Charts by group, country, sector and day |
 
-If a source is unavailable on a given day, the dashboard shows a short notice naming it and displays everything else.
+If a source is unavailable on a given day, the dashboard shows a short notice naming it and displays everything else. Each source is a separate connector in `scripts/connectors/`; the **Sources** page (`sources.html`, data in `api/connectors.json`) shows the status of every connector and its last 7 days. Switch a source off in `connectors.json`, add one as a drop-in plugin (see `scripts/connectors/README.md`).
 
 Red Pill never scrapes leak sites or the dark web directly: it only uses public aggregators and feeds.
 

@@ -1,0 +1,125 @@
+"""Indicators of compromise and blocklists (abuse.ch, C2 trackers, phishing, Spamhaus, Tor)."""
+import json, os, re, sys, time, gzip, io, csv, datetime as dt, urllib.parse
+import xml.etree.ElementTree as ET
+from .core import get, get_json, iso, pick, source, recent, load_lines, errors, NOW, DAYS, CVE_RE
+
+# ---------- C2 infrastructure and blocklists ----------
+@source("abuse.ch SSLBL", kind="iocs", url="https://sslbl.abuse.ch")
+def sslbl():
+    """Malicious SSL certificates (SHA1) used by botnet C2 servers."""
+    out = []
+    for line in get("https://sslbl.abuse.ch/blacklist/sslblacklist.csv").decode().splitlines():
+        if line.startswith("#") or not line.strip():
+            continue
+        p = line.split(",", 2)
+        if len(p) == 3 and iso(p[0]) and iso(p[0]) >= (NOW - dt.timedelta(days=90)).isoformat()[:10]:
+            out.append({"type": "sha1 (TLS cert)", "ioc": p[1], "malware": p[2].replace(" C&C", "").strip(), "date": iso(p[0]),
+                        "country": "", "status": "C2 certificate", "source": "abuse.ch SSLBL", "url": f"https://sslbl.abuse.ch/ssl-certificates/sha1/{p[1]}/"})
+    return out[:300]
+
+@source("Spamhaus DROP", kind="iocs", url="https://www.spamhaus.org/blocklists/do-not-route-or-peer/")
+def spamhaus_drop():
+    out = []
+    for line in get("https://www.spamhaus.org/drop/drop_v4.json").decode().splitlines():
+        try:
+            r = json.loads(line)
+        except ValueError:
+            continue
+        if r.get("cidr"):
+            out.append({"type": "cidr", "ioc": r["cidr"], "malware": "hijacked / criminal netblock", "date": None, "country": "",
+                        "status": "do not route", "source": "Spamhaus DROP", "url": f"https://check.spamhaus.org/results/?query={r['cidr'].split('/')[0]}"})
+    return out
+
+@source("C2IntelFeeds", kind="iocs", url="https://github.com/drb-ra/C2IntelFeeds")
+def c2_intel():
+    """Active C2 servers (Cobalt Strike, Sliver, Metasploit…) seen in the last 30 days, from drb-ra/C2IntelFeeds."""
+    out = []
+    raw = get("https://raw.githubusercontent.com/drb-ra/C2IntelFeeds/master/feeds/IPC2s-30day.csv").decode("utf-8", "replace")
+    for line in raw.splitlines():
+        if line.startswith("#") or "," not in line:
+            continue
+        ip, desc = line.split(",", 1)
+        tool = re.sub(r"^Possible\s+|\s+C2 IP$|\s+IP$", "", desc.strip())
+        out.append({"type": "ip", "ioc": ip.strip(), "malware": tool or "C2", "date": None, "country": "", "status": "C2 server",
+                    "source": "C2IntelFeeds", "url": "https://github.com/drb-ra/C2IntelFeeds"})
+    return out[:1500]
+
+@source("Tor exit nodes", kind="iocs", url="https://check.torproject.org/torbulkexitlist")
+def tor_exits():
+    return {l.strip() for l in get("https://check.torproject.org/torbulkexitlist").decode().splitlines() if l.strip()}
+
+
+# ---------- IoC (abuse.ch) ----------
+ABUSE_KEY = os.environ.get("ABUSECH_AUTH_KEY", "").strip()
+
+@source("Feodo Tracker", kind="iocs", url="https://feodotracker.abuse.ch")
+def feodo():
+    hdr = {"Auth-Key": ABUSE_KEY} if ABUSE_KEY else {}
+    out = []
+    for r in json.loads(get("https://feodotracker.abuse.ch/downloads/ipblocklist.json", headers=hdr)):
+        out.append({"type": "ip:port", "ioc": f"{r.get('ip_address')}:{r.get('port')}", "malware": r.get("malware") or "",
+                    "date": iso(r.get("last_online") or r.get("first_seen")), "country": r.get("country") or "",
+                    "status": r.get("status") or "", "source": "Feodo Tracker",
+                    "url": f"https://feodotracker.abuse.ch/browse/host/{r.get('ip_address')}/"})
+    return out
+
+@source("ThreatFox", kind="iocs", url="https://threatfox.abuse.ch", key_env="ABUSECH_AUTH_KEY")
+def threatfox():
+    if not ABUSE_KEY:
+        return []
+    body = json.dumps({"query": "get_iocs", "days": 1}).encode()
+    d = json.loads(get("https://threatfox-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY, "Content-Type": "application/json"}, data=body))
+    out = []
+    for r in (d.get("data") or [])[:500]:
+        out.append({"type": r.get("ioc_type") or "", "ioc": r.get("ioc") or "", "malware": r.get("malware_printable") or "",
+                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("threat_type") or "",
+                    "source": "ThreatFox", "url": f"https://threatfox.abuse.ch/ioc/{r.get('id')}/"})
+    return out
+
+@source("URLhaus", kind="iocs", url="https://urlhaus.abuse.ch", key_env="ABUSECH_AUTH_KEY")
+def urlhaus():
+    if not ABUSE_KEY:
+        return []
+    d = json.loads(get("https://urlhaus-api.abuse.ch/v1/urls/recent/limit/300/", headers={"Auth-Key": ABUSE_KEY}))
+    out = []
+    for r in d.get("urls") or []:
+        out.append({"type": "url", "ioc": r.get("url") or "", "malware": ", ".join(r.get("tags") or []),
+                    "date": iso(r.get("date_added")), "country": "", "status": r.get("url_status") or "",
+                    "source": "URLhaus", "url": r.get("urlhaus_reference") or ""})
+    return out
+
+@source("MalwareBazaar", kind="iocs", url="https://bazaar.abuse.ch", key_env="ABUSECH_AUTH_KEY")
+def malwarebazaar():
+    if not ABUSE_KEY:
+        return []
+    d = json.loads(get("https://mb-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY},
+                       data=urllib.parse.urlencode({"query": "get_recent", "selector": "100"}).encode()))
+    out = []
+    for r in d.get("data") or []:
+        out.append({"type": "sha256", "ioc": r.get("sha256_hash") or "", "malware": r.get("signature") or ", ".join(r.get("tags") or []),
+                    "date": iso(r.get("first_seen")), "country": "", "status": r.get("file_type") or "",
+                    "source": "MalwareBazaar", "url": f"https://bazaar.abuse.ch/sample/{r.get('sha256_hash')}/"})
+    return out
+
+@source("OpenPhish", kind="phishing", url="https://openphish.com")
+def openphish():
+    now = NOW.isoformat().replace("+00:00", "Z")
+    out = []
+    for u in get("https://openphish.com/feed.txt").decode(errors="ignore").split():
+        if u.startswith("http"):
+            out.append({"type": "url", "ioc": u, "malware": "phishing", "date": now, "country": "", "status": "online",
+                        "source": "OpenPhish", "url": ""})
+    return out[:500]
+
+@source("PhishTank", kind="phishing", url="https://phishtank.org", key_env="PHISHTANK_APP_KEY")
+def phishtank():
+    key = os.environ.get("PHISHTANK_APP_KEY", "").strip()
+    if not key:
+        return []  # PhishTank needs an app key
+    url = f"https://data.phishtank.com/data/{key}/online-valid.json"
+    out = []
+    for r in json.loads(get(url, timeout=120))[:500]:
+        out.append({"type": "url", "ioc": r.get("url") or "", "malware": "phishing" + (f' ({r["target"]})' if r.get("target") and r["target"] != "Other" else ""),
+                    "date": iso(r.get("submission_time")), "country": "", "status": "verified",
+                    "source": "PhishTank", "url": r.get("phish_detail_url") or ""})
+    return out
