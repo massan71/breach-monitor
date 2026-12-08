@@ -30,6 +30,7 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **Insights** | Week-over-week trends by group, country and sector with spike alerts; "patch first" list of CVEs used by ransomware (CISA KEV crossed with active groups and their victims); takedowns, arrests and disruptions; exports |
 | **Knowledge graph** (separate page) | STIX 2.1-style graph: group → *uses* → malware → *exploits* → CVE, group → *targets* → sector / country. Every link lists its sources. Click a node for its relationships |
 | **Entity pages** | One page per group, malware, CVE, sector and country: relationships, 30-day timeline, victims with reliability flag, ATT&CK techniques, CVEs, IoCs and reports (`entity.html?id=intrusion-set--akira`, `?cve=CVE-2024-40766`, `?sector=Healthcare`) |
+| **ATT&CK matrix** (separate page) | MITRE ATT&CK Enterprise techniques of the active groups by tactic, for all groups, one group, a sector or a country, with the mitigations that cover the most, and [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) layers (`matrix.html?group=akira`, `?sector=Healthcare&w=v`) |
 | **Heatmap** (separate page) | World map of victims with a 1–48 hour slider, group × day and sector × country grids |
 | **Statistics** | Charts by group, country, sector and day |
 
@@ -74,6 +75,7 @@ Every update also publishes, next to the dashboard:
 
 - `iocs.csv` and `iocs.stix.json` (STIX 2.1 bundle of indicators)
 - `graph.json` and `api/graph.stix.json`: the knowledge graph (groups, malware, CVEs, sectors, countries and their relationships) as JSON and as a STIX 2.1 bundle
+- `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them)
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
 

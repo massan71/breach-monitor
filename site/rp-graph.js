@@ -30,6 +30,17 @@ const RP = (() => {
     "Group → uses → malware → exploits → CVE; group → targets → sector / country. Relationship types follow STIX 2.1.": "Gruppo → usa → malware → sfrutta → CVE; gruppo → colpisce → settore / paese. I tipi di relazione seguono STIX 2.1.",
     "Entities": "Entità", "group": "gruppo", "Victims of linked groups (30d)": "Vittime dei gruppi collegati (30g)", "Victims of linked groups per day (30 days)": "Vittime dei gruppi collegati al giorno (30 giorni)",
     "Techniques of the linked groups": "Tecniche dei gruppi collegati", "Claims by groups known to exploit this CVE. The claims do not say how each victim was breached.": "Rivendicazioni dei gruppi noti per sfruttare questa CVE. Le rivendicazioni non dicono come è stata violata ogni vittima.", "Updated ": "Aggiornato ", "Graph": "Grafo", "victims": "vittime", "Overview": "Panoramica",
+    "ATT&CK matrix": "Matrice ATT&CK", "Score: number of groups": "Punteggio: numero di gruppi", "Score: victims (30d)": "Punteggio: vittime (30g)",
+    "Show all techniques": "Mostra tutte le tecniche", "Filter techniques (ID or name)…": "Filtra tecniche (ID o nome)…", "less": "meno", "more": "di più",
+    "All active groups": "Tutti i gruppi attivi", "all active groups": "tutti i gruppi attivi", "techniques": "tecniche", "that hit it in the last 30 days": "che lo hanno colpito negli ultimi 30 giorni",
+    "Colour = victims (30d) of the groups that use the technique.": "Colore = vittime (30g) dei gruppi che usano la tecnica.", "Colour = number of groups that use the technique.": "Colore = numero di gruppi che usano la tecnica.",
+    "Open in ATT&CK Navigator": "Apri in ATT&CK Navigator", "Download Navigator layer": "Scarica layer per Navigator", "Group page": "Scheda gruppo", "Sector page": "Scheda settore", "Country page": "Scheda paese",
+    "Click a technique to see which groups use it and how to mitigate it.": "Clicca una tecnica per vedere quali gruppi la usano e come mitigarla.",
+    "Mitigations that cover the most": "Mitigazioni che coprono di più", "Ranked by how much of the selection each mitigation addresses (same score as the matrix colour).": "Ordinate per quanta parte della selezione copre ogni mitigazione (stesso punteggio del colore della matrice).",
+    "Coverage": "Copertura", "of": "di", "groups with victims have an ATT&CK profile": "gruppi con vittime hanno un profilo ATT&CK", "of the victims": "delle vittime", "Without an ATT&CK profile": "Senza profilo ATT&CK",
+    "Techniques come from MITRE ATT&CK (Enterprise) for the ransomware groups and software it documents. Many newer groups have no ATT&CK entry yet: they are listed under Coverage and are not counted.": "Le tecniche vengono da MITRE ATT&CK (Enterprise) per i gruppi ransomware e i software che documenta. Molti gruppi recenti non hanno ancora una voce in ATT&CK: sono elencati sotto Copertura e non vengono contati.",
+    "Used by": "Usata da", "No group in the current selection uses it directly.": "Nessun gruppo della selezione la usa direttamente.", "Sub-techniques used": "Sotto-tecniche usate", "Mitigations": "Mitigazioni",
+    "sub-technique of": "sotto-tecnica di", "Full matrix": "Matrice completa", "colour = victims here": "colore = vittime qui",
   };
   const t = s => (LANG === "it" && IT[s]) || s;
   if (LANG === "it") document.documentElement.lang = "it";

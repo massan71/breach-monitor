@@ -34,12 +34,13 @@
 <div class="wrap">
 <header>
   <div class="brand"><span class="dot"></span><h1><a href="./">Red Pill</a></h1></div>
-  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="graph.html" data-t>Knowledge graph</a> · <a href="heatmap.html" data-t>Heatmap</a> · <a href="about.html" data-t>About &amp; sources</a></span>
+  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="graph.html" data-t>Knowledge graph</a> · <a href="matrix.html" data-t>ATT&amp;CK matrix</a> · <a href="heatmap.html" data-t>Heatmap</a> · <a href="about.html" data-t>About &amp; sources</a></span>
 </header>
 <main id="out"><p class="muted" data-t>Loading…</p></main>
 <footer><span data-t>Each link shows the sources that support it. Targets links count victims in the last 30 days.</span> <span data-t>Masked names are shown exactly as the source publishes them and are never guessed.</span></footer>
 </div>
 <script src="rp-graph.js"></script>
+<script src="rp-attack.js"></script>
 <script>
 const {t,$,esc,safe,fmt,fmtDay,TYPES,REV,flag,entityUrl,srcLinks}=RP;
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
@@ -126,9 +127,9 @@ function render(M,n){
   let ttp="";
   const profs=(n.type==="intrusion-set"?[P]:groups.map(prof)).filter(Boolean);
   if(profs.length){const cnt={},T={};profs.forEach(p=>p.techniques.forEach(x=>{T[x.id]=x;cnt[x.id]=(cnt[x.id]||0)+1}));
-    const order=["reconnaissance","resource-development","initial-access","execution","persistence","privilege-escalation","defense-evasion","credential-access","discovery","lateral-movement","collection","command-and-control","exfiltration","impact"];
+    const order=["reconnaissance","resource-development","initial-access","execution","persistence","privilege-escalation","stealth","defense-impairment","defense-evasion","credential-access","discovery","lateral-movement","collection","command-and-control","exfiltration","impact"];
     const by={};Object.values(T).forEach(x=>x.tactics.forEach(tc=>(by[tc]=by[tc]||[]).push(x.id)));
-    ttp=`<div class="card"><h3>${esc(t(n.type==="intrusion-set"?"Techniques (MITRE ATT&CK)":n.type==="identity"||n.type==="location"?"Techniques most used against it":"Techniques of the linked groups"))}${n.type!=="intrusion-set"?` <span class="muted small">MITRE ATT&amp;CK · ${n.type==="identity"||n.type==="location"?esc(t("by groups that target it"))+" · ":""}${profs.length} ${t(profs.length===1?"group":"groups")}</span>`:""}</h3>
+    ttp=`<div class="card" id="ttp"><h3>${esc(t(n.type==="intrusion-set"?"Techniques (MITRE ATT&CK)":n.type==="identity"||n.type==="location"?"Techniques most used against it":"Techniques of the linked groups"))}${n.type!=="intrusion-set"?` <span class="muted small">MITRE ATT&amp;CK · ${n.type==="identity"||n.type==="location"?esc(t("by groups that target it"))+" · ":""}${profs.length} ${t(profs.length===1?"group":"groups")}</span>`:""}</h3>
      <div class="tactics">${order.filter(o=>by[o]).map(o=>`<div class="tactic"><b>${esc(o.replace(/-/g," "))}</b>${by[o].sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b)).map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name)}">${esc(i)}${profs.length>1&&cnt[i]>1?" ×"+cnt[i]:""}</a>`).join("")}</div>`).join("")}</div></div>`}
   // relationships table with evidence
   const relHtml=Object.entries(rel).map(([k,L])=>`<h4 style="margin:12px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t(k))} · ${L.length}</h4>`+
@@ -165,6 +166,21 @@ function render(M,n){
   if(n.type!=="intrusion-set"&&h.nodes.length>80){const keep=new Set([n.id,...(rel["targeted by"]||rel["used by"]||rel["exploited by"]||[]).slice(0,40).map(x=>x.o.id)]);
     for(const L of Object.values(rel))L.slice(0,40).forEach(x=>keep.add(x.o.id));h.nodes=h.nodes.filter(x=>keep.has(x.id));h.edges=h.edges.filter(e=>keep.has(e.source)&&keep.has(e.target))}
   if(n.type==="intrusion-set"){const keep=new Set(h.nodes.filter(x=>x.id===n.id||(M.adj.get(n.id)||[]).some(a=>a.other===x.id)||x.type==="vulnerability").map(x=>x.id));h.nodes=h.nodes.filter(x=>keep.has(x.id));h.edges=h.edges.filter(e=>keep.has(e.source)&&keep.has(e.target))}
+  // full ATT&CK matrix (falls back to the tactic list above if attack.json is missing)
+  if(profs.length)RA.load().then(A=>{
+    const W={};
+    for(const g of groups){const k=g.key||g.name;if(!A.groups[k])continue;W[k]=n.type==="identity"||n.type==="location"?V.filter(v=>v.group===k).length||1:1}
+    if(!Object.keys(W).length)return;
+    const S=RA.score(A,W), one=n.type==="intrusion-set", scope=n.type==="identity"?"sector":n.type==="location"?"country":null;
+    const full=one?"matrix.html?group="+encodeURIComponent(n.key||n.name):scope?`matrix.html?${scope}=${encodeURIComponent(n.name)}&w=v`:"matrix.html";
+    const mits=RA.mitigations(A,S,6);
+    $("#ttp").innerHTML=`<h3>${esc(t(one?"Techniques (MITRE ATT&CK)":scope?"Techniques most used against it":"Techniques of the linked groups"))} <span class="muted small">${S.size} ${esc(t("techniques"))}${one?"":` · ${Object.keys(W).length} ${esc(t(Object.keys(W).length===1?"group":"groups"))}${scope?" · "+esc(t("colour = victims here")):""}`}</span></h3>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"><a class="btn" href="${full}">${esc(t("Full matrix"))}</a>${one?`<a class="btn" href="${RA.navGroup(n.key||n.name)}" target="_blank" rel="noopener">${esc(t("Open in ATT&CK Navigator"))}</a>`:""}</div>
+      <div class="amx-wrap" id="amx"></div><div id="tdet" class="small" style="margin-top:10px"></div>
+      ${mits.length?`<h4 style="margin:14px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Mitigations that cover the most"))}</h4><div>${mits.map(m=>`<a class="ent" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.id)} ${esc(m.name||"")} <b>${m.techs.length}</b></a>`).join("")}</div>`:""}`;
+    let sel=null;const draw=()=>{RA.render($("#amx"),A,S,{selected:sel,onPick:id=>{sel=id;draw();$("#tdet").innerHTML=`<div class="card" style="background:var(--panel2);margin:0">${RA.detail(A,S,id)}</div>`}})};draw();
+    $("#tdet").onclick=e=>{const a=e.target.closest("[data-pick]");if(a){e.preventDefault();sel=a.dataset.pick;draw();$("#tdet").innerHTML=`<div class="card" style="background:var(--panel2);margin:0">${RA.detail(A,S,sel)}</div>`}};
+  }).catch(()=>{});
   const g=RP.Graph($("#mg"),{onOpen:o=>location.href=entityUrl(o.id),onSelect:o=>{if(o&&o.id!==n.id)$("#mg").title=o.name}});
   g.set(h.nodes,h.edges);g.select(n.id,false);
 }
