@@ -41,6 +41,12 @@ const RP = (() => {
     "Techniques come from MITRE ATT&CK (Enterprise) for the ransomware groups and software it documents. Many newer groups have no ATT&CK entry yet: they are listed under Coverage and are not counted.": "Le tecniche vengono da MITRE ATT&CK (Enterprise) per i gruppi ransomware e i software che documenta. Molti gruppi recenti non hanno ancora una voce in ATT&CK: sono elencati sotto Copertura e non vengono contati.",
     "Used by": "Usata da", "No group in the current selection uses it directly.": "Nessun gruppo della selezione la usa direttamente.", "Sub-techniques used": "Sotto-tecniche usate", "Mitigations": "Mitigazioni",
     "sub-technique of": "sotto-tecnica di", "Full matrix": "Matrice completa", "colour = victims here": "colore = vittime qui",
+    "Sources": "Fonti", "Every source is a separate connector. This page shows how each one did in the last update and over the last 7 days (28 updates). A source that fails never stops the others: the dashboard shows everything else.": "Ogni fonte è un connettore separato. Questa pagina mostra com'è andato ciascuno nell'ultimo aggiornamento e negli ultimi 7 giorni (28 aggiornamenti). Una fonte che non risponde non blocca le altre: il dashboard mostra tutto il resto.",
+    "Filter sources…": "Filtra fonti…", "All statuses": "Tutti gli stati", "OK": "OK", "Error": "Errore", "No API key": "Senza chiave API", "Disabled": "Disattivata",
+    "Source": "Fonte", "Status": "Stato", "Items": "Elementi", "Last success": "Ultimo successo", "Last 7 days": "Ultimi 7 giorni",
+    "Add or switch off a source: see connectors.json and scripts/connectors/README.md in the repository.": "Per aggiungere o disattivare una fonte: vedi connectors.json e scripts/connectors/README.md nel repository.",
+    "Vulnerabilities": "Vulnerabilità", "Exploits & PoCs": "Exploit e PoC", "Agencies & advisories": "Agenzie e advisory", "Phishing": "Phishing", "Data breaches": "Data breach",
+    "Certificates": "Certificati", "Threat intel": "Threat intel", "News": "Notizie", "AI threats": "Minacce AI", "Enrichment (profiles)": "Arricchimento (profili)", "Other": "Altro", "Ransomware": "Ransomware",
   };
   const t = s => (LANG === "it" && IT[s]) || s;
   if (LANG === "it") document.documentElement.lang = "it";

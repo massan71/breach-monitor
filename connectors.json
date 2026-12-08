@@ -1,0 +1,4 @@
+{
+  "_help": "Connectors (data sources) listed by name, as on the Sources page (sources.html). Put a name in 'disabled' to switch it off without touching code. Plugins: see scripts/connectors/README.md.",
+  "disabled": ["Breachsense"]
+}
