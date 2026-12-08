@@ -330,8 +330,8 @@
 {
 "victim": "bestlawyers.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-08T17:15:50.949425Z",
 "domain": "bestlawyers.com",
 "description": "",
@@ -347,13 +347,14 @@
 "users": 17,
 "third_parties": 0,
 "total": 17
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "ceto.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
+"country": "Mexico",
+"sector": "Technology",
 "date": "2026-12-08T17:15:49.934756Z",
 "domain": "ceto.com",
 "description": "",
@@ -369,20 +370,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "chs.ca",
 "group": "braincipher",
 "country": "Canada",
-"sector": "",
-"date": "2026-12-08T17:15:48.886244Z",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T16:50:52.917975Z",
 "domain": "chs.ca",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2hzLmNhQEJyYWluQ2lwaGVy"
 }
 ],
 "country_src": "domain",
@@ -392,7 +398,9 @@
 "users": 1,
 "third_parties": 2,
 "total": 3
-}
+},
+"attack_date": "2026-12-08T16:50:37.813667Z",
+"screenshot": "https://images.ransomware.live/victims/1f736ac41e378f2317232c91c0aeacc5.png"
 },
 {
 "victim": "alvandigroup.com",
