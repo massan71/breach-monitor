@@ -1,11 +1,43 @@
 [
 {
-"victim": "alvandigroup.com",
-"group": "braincipher",
+"victim": "Arcomurray",
+"group": "vortex",
 "country": "",
 "sector": "",
-"date": "2026-12-08T17:15:52.956568Z",
-"domain": "alvandigroup.com",
+"date": "2026-12-08T20:16:15.715216Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "Freudenberg Medical",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-08T20:16:14.762187Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "everymind.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T20:15:43.377617Z",
+"domain": "everymind.ca",
 "description": "",
 "sources": [
 {
@@ -13,6 +45,264 @@
 "url": "https://www.ransomlook.io/group/brain%20cipher"
 }
 ],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "kidsability.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T20:15:42.353615Z",
+"domain": "kidsability.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 2,
+"total": 5
+}
+},
+{
+"victim": "allenandallen.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T20:15:41.377233Z",
+"domain": "allenandallen.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "wcb.ns.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T20:15:40.375747Z",
+"domain": "wcb.ns.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 77,
+"third_parties": 0,
+"total": 77
+}
+},
+{
+"victim": "K... C...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:17:12.054744Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
+"victim": "Y... C...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:17:10.622334Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
+"victim": "grandviewkids.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T19:17:00.896684Z",
+"domain": "grandviewkids.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 21,
+"third_parties": 0,
+"total": 21
+}
+},
+{
+"victim": "cgmh.on.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T19:16:59.626962Z",
+"domain": "cgmh.on.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "24hrcares.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:16:58.555433Z",
+"domain": "24hrcares.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 1,
+"total": 10
+}
+},
+{
+"victim": "builderscapital.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:16:57.551253Z",
+"domain": "builderscapital.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "bdiplaw.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:16:56.054059Z",
+"domain": "bdiplaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "creekmurwealth.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-08T19:16:54.660978Z",
+"domain": "creekmurwealth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "stridestoronto.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-08T18:20:07.220746Z",
+"domain": "stridestoronto.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
 "facts": {},
 "infostealer": {
 "employees": 0,
@@ -22,26 +312,20 @@
 }
 },
 {
-"victim": "dubinlawoffice.com",
-"group": "braincipher",
+"victim": "Nhôm An Lập Phát",
+"group": "aoqinleaks",
 "country": "",
 "sector": "",
-"date": "2026-12-08T17:15:51.942986Z",
-"domain": "dubinlawoffice.com",
+"date": "2026-12-08T18:20:05.017662Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
 ],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
+"facts": {}
 },
 {
 "victim": "bestlawyers.com",
@@ -111,33 +395,105 @@
 }
 },
 {
+"victim": "alvandigroup.com",
+"group": "braincipher",
+"country": "Iran",
+"sector": "Other",
+"date": "2026-12-08T15:51:37.751066Z",
+"domain": "alvandigroup.com",
+"description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a company at \"alvandigroup.com\" to provide an accurate factual description. Rather than risk providing inaccurate details about its operations, industry, or country of origin, I'd recommend verifying directly through the company's official website, business registries, or trusted corporate databases for accurate information.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWx2YW5kaWdyb3VwLmNvbUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+},
+"attack_date": "2026-12-08T15:51:20.953920Z",
+"screenshot": "https://images.ransomware.live/victims/640ca31202050584d42dfa60c15436d3.png"
+},
+{
+"victim": "dubinlawoffice.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-08T15:51:00.777170Z",
+"domain": "dubinlawoffice.com",
+"description": "[AI generated] N/A\n\nI don't have verified, reliable information about a specific company at \"dubinlawoffice.com\" in my training data. Rather than speculate about what appears to be a small law firm's website based on domain name patterns alone, I should not provide fabricated details about its legal practice areas, location, or operations, as this could result in inaccurate threat intelligence rep",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZHViaW5sYXdvZmZpY2UuY29tQEJyYWluQ2lwaGVy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-08T15:50:40.433805Z",
+"screenshot": "https://images.ransomware.live/victims/141192b6c925fbd360e662671453f9bf.png"
+},
+{
 "victim": "FISOTEC",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-08T16:16:09.250295Z",
-"domain": "",
+"country": "Brazil",
+"sector": "Technology",
+"date": "2026-12-08T15:40:54.123748Z",
+"domain": "fisotecsolutions.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RklTT1RFQ0BxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-08T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ba0d6e4505d8a4740ada108705de3a73.png",
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 5,
+"total": 9
+}
 },
 {
 "victim": "1stmile.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-08T16:15:40.543079Z",
+"country": "Singapore",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-08T14:52:25.529442Z",
 "domain": "1stmile.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/MXN0bWlsZS5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -146,20 +502,26 @@
 "users": 3,
 "third_parties": 1,
 "total": 5
-}
+},
+"attack_date": "2026-12-08T14:52:09.956364Z",
+"screenshot": "https://images.ransomware.live/victims/59ec2ca895fd0898d422fb874a525c44.png"
 },
 {
 "victim": "axis.bc.ca",
 "group": "braincipher",
 "country": "Canada",
-"sector": "",
-"date": "2026-12-08T16:15:39.364386Z",
+"sector": "Government & Defense",
+"date": "2026-12-08T14:51:50.188898Z",
 "domain": "axis.bc.ca",
-"description": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a specific company operating at \"axis.bc.ca.\" While the domain suggests a possible connection to British Columbia, Canada (based on the .bc.ca suffix used by organizations in that province), I cannot confirm details about its business operations, industry, or services without risking inaccurate information.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXhpcy5iYy5jYUBCcmFpbkNpcGhlcg=="
 }
 ],
 "country_src": "domain",
@@ -169,20 +531,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-08T14:51:32.941026Z",
+"screenshot": "https://images.ransomware.live/victims/08c0659f047763dcfc98ee90d6fd77da.png"
 },
 {
 "victim": "alanbiller.com",
 "group": "braincipher",
-"country": "",
+"country": "United Kingdom",
 "sector": "",
-"date": "2026-12-08T16:15:38.331167Z",
+"date": "2026-12-08T14:51:12.725395Z",
 "domain": "alanbiller.com",
-"description": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about \"alanbiller.com\" in my knowledge base. Rather than provide speculative or potentially inaccurate details about this domain's ownership, business activities, industry classification, or country of operation, I'm flagging this as unknown. If you have access to threat intelligence platforms, WHOIS records, or can share additional c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWxhbmJpbGxlci5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -191,23 +559,31 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-08T14:50:54.136001Z",
+"screenshot": "https://images.ransomware.live/victims/549660743af387962816457ac8a0b2cc.png"
 },
 {
 "victim": "Energo",
 "group": "aurora",
 "country": "",
-"sector": "",
-"date": "2026-12-08T15:16:59.735277Z",
-"domain": "",
-"description": "",
+"sector": "Energy & Utilities",
+"date": "2026-12-08T13:58:18.055533Z",
+"domain": "energo",
+"description": "[oil] Energo — legally operating historically as Marathon Energy Corporation, HQ at 62-01 34th Ave, Woodside (Queens), NY 11377 — is a privately held, family-owned (Drenis family) full-service energy provider founded in Brooklyn in 1996 (originally as Olympic Flame; internal Windows domain oflame). It delivers heating oil, motor fuels, HVAC/mechanical services, and licensed ESCO natural-gas and el",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RW5lcmdvQGF1cm9yYQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-08T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/31c0fae68e347ba5c1e7a8930df86409.png"
 },
 {
 "victim": "H.J. Langdon & Co Pty Ltd",
