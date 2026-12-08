@@ -1,5 +1,21 @@
 [
 {
+"victim": "Tolmar Pharmaceuticals",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-08T21:16:23.228085Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
 "victim": "Arcomurray",
 "group": "vortex",
 "country": "",
