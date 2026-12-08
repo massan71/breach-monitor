@@ -155,6 +155,7 @@ nav button{padding:9px 10px;font-size:13px}
 footer{font-size:11px}
 }
 .tag.OK{background:#1f9d55;color:#fff}
+.cf{margin-top:4px}.cf .tag{font-size:11px;padding:0 7px;font-variant-numeric:tabular-nums}
 </style>
 </head>
 <body>
@@ -305,7 +306,7 @@ function opts(sel,label,vals,val){sel.innerHTML=`<option value="">${label}</opti
 function setupFilters(p={}){
   const f1=$("#f1"),f2=$("#f2");
   if(tab==="ransomware"){opts(f1,"All countries",uniq(D.ransomware.map(v=>v.country)),p.f1);opts(f2,"All groups",uniq(D.ransomware.map(v=>v.group)),p.f2);$("#f3").hidden=false}
-  else $("#f3").hidden=true;
+  else $("#f3").hidden=["charts","mitre","insights","ai"].includes(tab)||!(D[tab]||[]).some(v=>v.confidence!=null);
   $("#dtl").hidden=tab!=="ransomware";
   if(tab==="ransomware"){}
   else if(tab==="cves"){opts(f1,"All severities",["CRITICAL","HIGH","MEDIUM","LOW","N/D"],p.f1);opts(f2,"Sort by CVSS",["Sort by EPSS"],p.f2)}
@@ -320,7 +321,7 @@ function setupFilters(p={}){
   $("#q").hidden=tab==="charts"||tab==="insights";
 }
 function go(t,p={}){
-  tab=t;since=p.since||null;$("#q").value=p.q||"";
+  tab=t;since=p.since||null;$("#q").value=p.q||"";$("#f3").value=p.f3||"0";
   subTabs();document.querySelectorAll("#groups button").forEach(b=>b.classList.toggle("on",b.dataset.grp===grpOf(t)[0]));
   document.querySelectorAll("#tabs button").forEach(b=>{b.classList.toggle("on",b.dataset.t===t);if(b.dataset.t===t){const n=$("#tabs");n.scrollLeft=b.offsetLeft-n.clientWidth/2+b.offsetWidth/2}});
   history.replaceState(null,"","#"+t);setupFilters(p);render();
@@ -364,9 +365,12 @@ function openCtx(i){const v=D.ransomware[i];if(!v)return;const g=v.group;
 }
 function closeCtx(){$("#drawer").classList.remove("on");$("#dbg").classList.remove("on")}
 function flagOf(c){return c>=75?["OK","Verified"]:c>=50?["MEDIUM","Partially verified"]:["CRITICAL","Low reliability"]}
+function cchip(it){if(it.confidence==null)return"";const c=it.confidence,n=it.sources_n;
+  const tt=L(`Confidence ${c}/100`,`Confidenza ${c}/100`)+(it.admiralty?` · Admiralty ${it.admiralty}`:"")+(n?` · ${n} `+L(n===1?"source":"sources",n===1?"fonte":"fonti"):"")+` · TLP:${(it.tlp||"clear").toUpperCase()}`;
+  return `<div class="cf"><span class="tag ${flagOf(c)[0]}" title="${esc(tt)}">⚑ ${c}${it.admiralty?" · "+esc(it.admiralty):""}</span></div>`}
 function conf(v){if(v.confidence==null)return"";const c=v.confidence,[k,t]=flagOf(c);
   const src=v.verified?(v.verified==="cert"?" · CERT":" · news"):"";
-  return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}% (fuzzy logic): ${esc((v.confidence_why||[]).join("; "))}">⚑ ${t}${src} ${c}%</span></div>`}
+  return `<div style="margin-top:4px"><span class="tag ${k}" title="Reliability ${c}% (fuzzy logic): ${esc((v.confidence_why||[]).join("; "))}${v.admiralty?" · Admiralty "+esc(v.admiralty):""}">⚑ ${t}${src} ${c}%</span>${v.admiralty?` <span class="tag ND" title="Admiralty code: source reliability (A-F) and information credibility (1-6)">${esc(v.admiralty)}</span>`:""}</div>`}
 function facts(v){const f=v.facts||{},i=v.infostealer||{},c=[];
   if(f.revenue)c.push(["Revenue "+f.revenue]);if(f.employees)c.push([f.employees+" employees"]);
   if(v.data_size||f.data)c.push(["Data "+(v.data_size||f.data)]);if(v.ransom)c.push(["Ransom "+v.ransom,"HIGH"]);
@@ -388,41 +392,41 @@ function render(){
   if(tab==="mitre")return mitre();
   if(tab==="insights")return insights();
   const q=$("#q").value.toLowerCase().trim(), a=$("#f1").value, b=$("#f2").value;
-  const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso);
+  const mc=+$("#f3").value;const match=o=>(!q||JSON.stringify(o).toLowerCase().includes(q))&&(!since||(o.date||"")>=since.iso)&&(o.confidence??100)>=mc;
   let rows=[], head="";
   if(tab==="ransomware"){
-    const mc=+$("#f3").value;rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b)&&(v.confidence??100)>=mc);
+    rows=D.ransomware.filter(v=>match(v)&&(!a||v.country===a)&&(!b||v.group===b)&&(v.confidence??100)>=mc);
     head="<th>Date · reliability</th><th>Victim</th><th>Group</th><th class='hide-m'>Country</th><th class='hide-m'>Sector</th><th class='hide-m'>Source</th>";
     rows=rows.map(v=>row(firstUrl(v),`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${conf(v)}</td><td><span class="ttl">${esc(v.victim)}</span>${ext}<button class="ctx" data-ctx="${D.ransomware.indexOf(v)}" title="What's around this breach">context ▸</button>${v.domain?` <span class="muted small">${esc(v.domain)}</span>`:""}${v.description?`<div class="desc rdesc">${esc(v.description)}</div>`:""}${facts(v)}${cvechip((D.group_cves||{})[v.group])}${(D.ai_groups||{})[v.group]?` <span class="tag HIGH" title="Threat intel reports this group using AI">AI use reported</span>`:""}${v.ai_sig?` <span class="tag CRITICAL" title="Victim domain matches a published AI attack framework indicator">AI signature: ${esc(v.ai_sig)}</span>`:""}${v.repost?` <span class="tag MEDIUM" title="Already listed on ${esc(fmt(v.repost.date))}${v.repost.group?" by "+esc(v.repost.group):""}: possibly old data re-posted">possible re-post</span>`:""}</td><td><a class="link" href="#" data-g="${esc(v.group)}">${esc(v.group)}</a>${mapped.has(v.group)?` <a class="tag ND" href="#" data-m="${esc(v.group)}" title="Group profile">profile</a>`:""}</td><td class="hide-m">${esc(v.country)}</td><td class="hide-m">${esc(v.sector)}</td><td class="src hide-m">${srcLinks(v)}</td>`));
   } else if(tab==="cves"){
     rows=D.cves.filter(v=>match(v)&&(!a||v.severity===a));
     if(b)rows=[...rows].sort((x,y)=>(y.epss||0)-(x.epss||0));
     head="<th>CVE</th><th>Severity</th><th>EPSS</th><th class='hide-m'>Published</th><th>Description</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${v.poc?' <span class="tag HIGH" title="Public exploit or PoC">PoC</span>':""}${newTag(v.date)}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap hide-m">${fmt(v.date)}</td><td><div class="desc">${esc(v.description)}</div></td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${v.poc?' <span class="tag HIGH" title="Public exploit or PoC">PoC</span>':""}${newTag(v.date)}${cchip(v)}</td><td class="nowrap"><span class="tag ${v.severity==="N/D"?"ND":esc(v.severity)}">${v.score??"–"} ${esc(v.severity)}</span></td><td class="nowrap">${ep(v)}</td><td class="nowrap hide-m">${fmt(v.date)}</td><td><div class="desc">${esc(v.description)}</div></td>`));
   } else if(tab==="kev"){
     rows=D.kev.filter(v=>match(v)&&(!a||v.vendor===a)&&(!b||(b==="Yes")===v.ransomware));
     head="<th>CVE</th><th class='hide-m'>Added</th><th>EPSS</th><th>Product</th><th class='hide-m'>Description</th><th class='hide-m'>Due</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${v.poc?' <span class="tag HIGH">PoC</span>':""}${newTag(v.date)}<div class="muted small">${esc((v.kev_sources||["CISA"]).join(" + "))}</div></td><td class="nowrap hide-m">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td class="hide-m"><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap hide-m">${esc(v.due)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap"><span class="ttl">${esc(v.id)}</span>${ext}${v.ransomware?' <span class="tag CRITICAL">ransomware</span>':""}${v.poc?' <span class="tag HIGH">PoC</span>':""}${newTag(v.date)}<div class="muted small">${esc((v.kev_sources||["CISA"]).join(" + "))}</div>${cchip(v)}</td><td class="nowrap hide-m">${fmt(v.date)}</td><td class="nowrap">${ep(v)}</td><td><b>${esc(v.vendor)}</b> ${esc(v.product)}</td><td class="hide-m"><b>${esc(v.title)}</b><div class="desc">${esc(v.description)}</div></td><td class="nowrap hide-m">${esc(v.due)}</td>`));
   } else if(tab==="iocs"){
     rows=D.iocs.filter(v=>match(v)&&(!a||v.source===a)&&(!b||v.malware===b));
     head="<th>Seen</th><th>IoC</th><th class='hide-m'>Type</th><th>Malware</th><th class='hide-m'>Status</th><th class='hide-m'>Source</th>";
-    rows=rows.slice(0,1000).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}</td><td class="mono">${esc(v.ioc)}${ext}</td><td class="hide-m">${esc(v.type)}</td><td>${esc(v.malware)}${v.ai_sig?` <span class="tag CRITICAL" title="Matches a published AI attack framework indicator">AI framework</span>`:""}${v.tor?` <span class="tag MEDIUM" title="This IP is currently a Tor exit node">Tor exit</span>`:""}</td><td class="hide-m">${esc(v.status)}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=rows.slice(0,1000).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${cchip(v)}</td><td class="mono">${esc(v.ioc)}${ext}</td><td class="hide-m">${esc(v.type)}</td><td>${esc(v.malware)}${v.ai_sig?` <span class="tag CRITICAL" title="Matches a published AI attack framework indicator">AI framework</span>`:""}${v.tor?` <span class="tag MEDIUM" title="This IP is currently a Tor exit node">Tor exit</span>`:""}</td><td class="hide-m">${esc(v.status)}</td><td class="hide-m">${esc(v.source)}</td>`));
   } else if(tab==="breaches"){
     rows=D.breaches.filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Added</th><th>Breach</th><th>Accounts</th><th class='hide-m'>Breach date</th><th class='hide-m'>Data exposed / source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.name)}</span>${ext}${v.domain?`<div class="muted small">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${v.count!=null?Number(v.count).toLocaleString(LOC):'<span class="muted">–</span>'}</td><td class="nowrap hide-m">${esc(v.breach_date)}</td><td class="hide-m"><div class="desc">${esc((v.data||[]).join(", "))}</div><span class="muted small">${esc(v.source)}</span></td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.name)}</span>${ext}${v.domain?`<div class="muted small">${esc(v.domain)}</div>`:""}</td><td class="nowrap">${v.count!=null?Number(v.count).toLocaleString(LOC):'<span class="muted">–</span>'}</td><td class="nowrap hide-m">${esc(v.breach_date)}</td><td class="hide-m"><div class="desc">${esc((v.data||[]).join(", "))}</div><span class="muted small">${esc(v.source)}</span></td>`));
   } else if(tab==="exploits"){
     rows=D.exploits.filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Date</th><th>CVE</th><th>Exploit / PoC</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td class="nowrap">${v.cve?`<a href="https://nvd.nist.gov/vuln/detail/${esc(v.cve)}" target="_blank" rel="noopener">${esc(v.cve)}</a>`:'<span class="muted">–</span>'}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.stars?` <span class="muted small">★ ${v.stars}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td class="nowrap">${v.cve?`<a href="https://nvd.nist.gov/vuln/detail/${esc(v.cve)}" target="_blank" rel="noopener">${esc(v.cve)}</a>`:'<span class="muted">–</span>'}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.stars?` <span class="muted small">★ ${v.stars}</span>`:""}${v.description?`<div class="desc">${esc(v.description)}</div>`:""}</td><td class="hide-m">${esc(v.source)}</td>`));
   } else if(tab==="certs"){
     rows=D.certs.filter(v=>match(v)&&(!a||v.domain===a));
     head="<th>Logged</th><th>Names</th><th>Issuer</th><th class='hide-m'>Watched domain</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td class="mono">${esc(v.name)}${ext}</td><td>${esc(v.issuer)}</td><td class="hide-m">${esc(v.domain)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td class="mono">${esc(v.name)}${ext}</td><td>${esc(v.issuer)}</td><td class="hide-m">${esc(v.domain)}</td>`));
     if(!D.certs.length){$("#out").innerHTML='<div class="empty">No watched domains yet. Add your domains to <b>domains.txt</b> in the repository (one per line) to monitor new certificates from crt.sh.</div>';return}
   } else if(tab==="ai"){
     head="<th>Date</th><th>Reported AI-related threat</th><th class='hide-m'>Source</th>";
-    rows=D.ai.filter(v=>match(v)&&(!a||v.source===a)).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${(v.frameworks||[]).map(f=>` <span class="tag CRITICAL">${esc(f)}</span>`).join("")}${v.curated?' <span class="tag OK">curated in OpenAttacks</span>':""}${atl(v)}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=D.ai.filter(v=>match(v)&&(!a||v.source===a)).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${(v.frameworks||[]).map(f=>` <span class="tag CRITICAL">${esc(f)}</span>`).join("")}${v.curated?' <span class="tag OK">curated in OpenAttacks</span>':""}${atl(v)}</td><td class="hide-m">${esc(v.source)}</td>`));
     const AG=D.ai_groups||{};const gl=Object.keys(AG);const AX=D.agentic||{frameworks:[],matches:[]};
     const M=AX.matches||[];const FW=(AX.frameworks||[]).filter(f=>!q||(f.name+" "+f.actors.join(" ")).toLowerCase().includes(q));
     const wild=FW.filter(f=>f.reports.length||f.hits),lab=FW.filter(f=>!f.reports.length&&!f.hits);
@@ -465,7 +469,7 @@ function render(){
   } else if(tab==="phishing"){
     rows=D.phishing.filter(v=>match(v)&&(!a||v.source===a));
     head="<th>Date</th><th>Campaign / report</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}</td><td class="hide-m">${esc(v.source)}</td>`));
     const T=D.phish_targets||[];const live=D.iocs.filter(i=>/phish/i.test(i.malware)).length;
     const top=T.length?`<div class="chart" style="margin-bottom:14px">${hbars("Most impersonated brands (PhishTank)",T,"").replace(/^<div class="chart">|<\/div>$/g,"")}</div>`:"";
     $("#out").innerHTML=`${top}<p class="count">${rows.length} campaigns and reports · ${live} live phishing URLs in the <a href="#iocs" onclick="go('iocs',{q:'phishing'});return false">IoCs tab</a></p>`+(rows.length?`<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>');
@@ -473,7 +477,7 @@ function render(){
   } else {
     rows=D[tab].filter(v=>match(v)&&(!a||v.source===a)&&(tab!=="advisories"||!b||(b==="#StopRansomware"?/#?StopRansomware/i.test(v.title||""):(b==="Agencies")===(v.category==="Agency"))));
     head="<th>Date</th><th>Title</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
   const note=tab==="iocs"&&!D.iocs.some(v=>v.source!=="Feodo Tracker")?" · ThreatFox and URLhaus need a free abuse.ch key (see README)":"";
   $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString(LOC)} result${rows.length===1?"":"s"}${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
