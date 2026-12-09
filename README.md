@@ -48,7 +48,7 @@ Every item gets a confidence from 0 to 100 (same green / yellow / red bands as t
 
 ## How it works
 
-A GitHub Action (`.github/workflows/update.yml`) runs every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC). It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
+A GitHub Action (`.github/workflows/update.yml`) runs every 6 hours (from 00:00, 06:00, 12:00 and 18:00 UTC). GitHub often delays or skips scheduled runs, so the workflow wakes up every hour and only updates when the current 6-hour slot has no successful run yet. It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
 
 The ransomware APIs only return the latest ~100 victims, so the script keeps a 30-day history in `data/victims.json`, committed by the Action itself.
 

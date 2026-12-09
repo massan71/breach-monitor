@@ -2,7 +2,11 @@ name: Update every 6 hours
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hours (00, 06, 12, 18 UTC)
+    # Target: one update per 6-hour slot (00, 06, 12, 18 UTC = 01, 07, 13, 19 Rome).
+    # GitHub often delays scheduled runs by hours or drops them, above all at the top
+    # of the hour, so we wake up every hour at an off-peak minute and the "due" job
+    # below only lets the update through if this slot has no successful run yet.
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -10,13 +14,36 @@ on:
 # Least privilege: nothing by default, each job asks only for what it needs.
 permissions: {}
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
-  build:
+  due:
     runs-on: ubuntu-latest
+    permissions:
+      actions: read     # look at earlier runs of this workflow
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          now=$(date -u +%s); slot=$(( now / 21600 * 21600 ))
+          last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].run_started_at // empty' || true)
+          lastts=$( [ -n "$last" ] && date -u -d "$last" +%s || echo 0 )
+          if [ "$lastts" -ge "$slot" ]; then
+            echo "Already updated in this slot ($last), skipping."; echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "No successful update since $(date -u -d @$slot +%FT%TZ), running."; echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+  build:
+    needs: due
+    if: needs.due.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    # Job-level so the hourly check never cancels an update that is running.
+    concurrency:
+      group: pages-build
+      cancel-in-progress: true
     permissions:
       contents: write   # commit data/victims.json
     steps:
@@ -71,6 +98,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages-deploy
+      cancel-in-progress: false
     permissions:
       pages: write      # publish the site
       id-token: write   # required by deploy-pages

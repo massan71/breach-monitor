@@ -28,7 +28,7 @@ code{background:var(--panel2);padding:1px 5px;border-radius:5px}footer{color:var
 
 <h2>How it works</h2>
 <ul>
-<li>A scheduled GitHub Action runs <code>scripts/fetch.py</code> every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC), writes a single <code>data.json</code> and publishes this static site on GitHub Pages. There is no server, account or tracking.</li>
+<li>A scheduled GitHub Action runs <code>scripts/fetch.py</code> every 6 hours (from 00:00, 06:00, 12:00 and 18:00 UTC, usually within the first hour), writes a single <code>data.json</code> and publishes this static site on GitHub Pages. There is no server, account or tracking.</li>
 <li>Ransomware claims from several trackers are merged by victim domain or name, so the same attack is listed once with all its sources. Group names and countries are normalised.</li>
 <li>Victims are enriched with country, revenue, employees and data size when the claim states them, and with infostealer exposure from Hudson Rock.</li>
 <li>Groups are linked to MITRE ATT&amp;CK techniques, Malpedia and RansomLook profiles, and to CVEs named in those profiles or in news about the group. CVEs show whether they are in CISA KEV and their EPSS score.</li>
