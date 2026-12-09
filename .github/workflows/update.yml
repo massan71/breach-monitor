@@ -1,12 +1,12 @@
-name: Update every 6 hours
+name: Update every hour
 
 on:
   schedule:
-    # Target: one update per 6-hour slot (00, 06, 12, 18 UTC = 01, 07, 13, 19 Rome).
-    # GitHub often delays scheduled runs by hours or drops them, above all at the top
-    # of the hour, so we wake up every hour at an off-peak minute and the "due" job
-    # below only lets the update through if this slot has no successful run yet.
-    - cron: "23 * * * *"
+    # Target: one update per hour. GitHub often delays scheduled runs or drops them,
+    # above all at the top of the hour, so we wake up twice an hour at off-peak
+    # minutes and the "due" job below only lets the update through if this hour has
+    # no successful run yet (a dropped run is retried 30 minutes later).
+    - cron: "13,43 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -28,7 +28,7 @@ jobs:
           EVENT: ${{ github.event_name }}
         run: |
           if [ "$EVENT" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          now=$(date -u +%s); slot=$(( now / 21600 * 21600 ))
+          now=$(date -u +%s); slot=$(( now / 3600 * 3600 ))
           last=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/runs?status=success&per_page=1" --jq '.workflow_runs[0].run_started_at // empty' || true)
           lastts=$( [ -n "$last" ] && date -u -d "$last" +%s || echo 0 )
           if [ "$lastts" -ge "$slot" ]; then
@@ -40,10 +40,11 @@ jobs:
     needs: due
     if: needs.due.outputs.run == 'true'
     runs-on: ubuntu-latest
-    # Job-level so the hourly check never cancels an update that is running.
+    # Job-level, and never cancel: an update that is running always finishes;
+    # a newer one waits for it.
     concurrency:
       group: pages-build
-      cancel-in-progress: true
+      cancel-in-progress: false
     permissions:
       contents: write   # commit data/victims.json
     steps:
