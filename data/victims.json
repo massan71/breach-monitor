@@ -1,5 +1,1595 @@
 [
 {
+"victim": "Dronetag",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-09T16:19:58.924141Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "ASL 2 Savonese",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-09T15:16:11.403897Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Steele Memorial Medical Center",
+"group": "insomnia",
+"country": "",
+"sector": "",
+"date": "2026-12-09T15:15:45.664166Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"facts": {}
+},
+{
+"victim": "Primarschule Wilen",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-09T15:15:38.797789Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "Republic County Unified School District 109",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-09T15:15:37.798721Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "Norwalk Community Health Center",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-09T15:15:36.809411Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "Natchitoches Parish Sheriff's Office",
+"group": "booba",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T14:16:33.814650Z",
+"domain": "npsheriff.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Tyler County Emergency Management",
+"group": "booba",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T14:16:32.613788Z",
+"domain": "co.tyler.tx.us",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "New Frontier Treatment Center",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-09T14:16:31.322818Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "Thai Corp International",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-09T13:16:11.767010Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Quattro Group",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-09T13:16:10.738853Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "SUPERMERCATI TOSANO CEREA S.R.L.",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-09T13:16:09.654615Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Taylor Life Center",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-09T13:16:08.319788Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "David Allen & Associates",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-09T13:16:07.246125Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "Group",
+"group": "booba",
+"country": "Germany",
+"sector": "Not Found",
+"date": "2026-12-09T13:15:38.794668Z",
+"domain": "group-apo.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Ecclesiastical Province of Miami",
+"group": "booba",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-09T13:15:37.832010Z",
+"domain": "theadom.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "Eugen-Reintjes-Schule",
+"group": "booba",
+"country": "Germany",
+"sector": "Education",
+"date": "2026-12-09T13:15:36.835996Z",
+"domain": "ers-hameln.de",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "City of Glendale",
+"group": "booba",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T13:15:35.840586Z",
+"domain": "glendalemo.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "RGO Regionale scholengemeenschap Goeree-Overflakkee",
+"group": "booba",
+"country": "Netherlands",
+"sector": "Education",
+"date": "2026-12-09T13:15:34.853897Z",
+"domain": "rgomiddelharnis.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 2,
+"third_parties": 36,
+"total": 39
+}
+},
+{
+"victim": "Village of Algonquin, Illinois",
+"group": "booba",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T13:15:33.882829Z",
+"domain": "algonquin.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "City of Glendale",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T12:22:07.983251Z",
+"domain": "glendalemo.org",
+"description": "Government - General Stolen data:  16GB",
+"attack_date": "2026-12-09T11:52:49.903000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0eSBvZiBHbGVuZGFsZUBCb29iYSBQcm9qZWN0"
+}
+],
+"facts": {
+"data": "16 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "RGO Regionale scholengemeenschap Goeree-Overflakkee",
+"group": "boobaproject",
+"country": "Netherlands",
+"sector": "Education",
+"date": "2026-12-09T12:21:47.102545Z",
+"domain": "rgomiddelharnis.nl",
+"description": "Education Stolen data:  9.60GB",
+"attack_date": "2026-12-09T11:55:42.752000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkdPIFJlZ2lvbmFsZSBzY2hvbGVuZ2VtZWVuc2NoYXAgR29lcmVlLU92ZXJmbGFra2VlQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "9.60 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 2,
+"third_parties": 36,
+"total": 39
+}
+},
+{
+"victim": "Village of Algonquin, Illinois",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T12:21:26.337516Z",
+"domain": "algonquin.org",
+"description": "Government Stolen data:  127 GB.",
+"attack_date": "2026-12-09T12:03:23.949000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmlsbGFnZSBvZiBBbGdvbnF1aW4sIElsbGlub2lzQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "127 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Natchitoches Parish Sheriff's Office",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T12:21:05.682716Z",
+"domain": "npsheriff.org",
+"description": "Law Enforcement Stolen data:  2GB",
+"attack_date": "2026-12-09T12:08:57.183000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmF0Y2hpdG9jaGVzIFBhcmlzaCBTaGVyaWZmJ3MgT2ZmaWNlQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "2 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Tyler County Emergency Management",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-09T12:20:44.764530Z",
+"domain": "co.tyler.tx.us",
+"description": "Government Stolen data:  8Gb",
+"attack_date": "2026-12-09T12:17:25.141000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHlsZXIgQ291bnR5IEVtZXJnZW5jeSBNYW5hZ2VtZW50QEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "8 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Group",
+"group": "boobaproject",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-09T11:51:22.646581Z",
+"domain": "group-apo.com",
+"description": "Drug Stores & Pharmacies Stolen data: 163.620 GiB",
+"attack_date": "2026-12-09T11:34:42.084000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JvdXBAQm9vYmEgUHJvamVjdA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Ecclesiastical Province of Miami",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-09T11:51:01.312050Z",
+"domain": "theadom.org",
+"description": "Religious Organizations industry Stolen data: 175 GB",
+"attack_date": "2026-12-09T11:40:44.416000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RWNjbGVzaWFzdGljYWwgUHJvdmluY2Ugb2YgTWlhbWlAQm9vYmEgUHJvamVjdA=="
+}
+],
+"facts": {
+"data": "175 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "Eugen-Reintjes-Schule",
+"group": "boobaproject",
+"country": "Germany",
+"sector": "Education",
+"date": "2026-12-09T11:50:40.413157Z",
+"domain": "ers-hameln.de",
+"description": "Government - General Stolen data:  9.4 GB",
+"attack_date": "2026-12-09T11:49:12.215000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXVnZW4tUmVpbnRqZXMtU2NodWxlQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "9.4 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Zonin",
+"group": "qilin",
+"country": "Italy",
+"sector": "Other",
+"date": "2026-12-09T11:46:57.596892Z",
+"domain": "zonin.com",
+"description": "",
+"attack_date": "2026-12-09T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/70b0dcc3ea342f6f65f65cdd5284c0a5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Wm9uaW5AcWlsaW4="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "AVI-SPL, Inc.",
+"group": "aurora",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-09T11:31:12.020509Z",
+"domain": "avi-spl",
+"description": "[it] AVI-SPL, Inc. (AVI-SPL Global LLC, d/b/a AVI-SPL) is the world's largest audiovisual and unified-communications systems integrator, founded in 2008 through the merger of Audio Visual Innovations, Inc. (founded 1979) and Signal Perfection, Ltd. and now owned by private-equity firm 26North Partners LP. It is headquartered at 6301 Benjamin Road, Suite 101, Tampa, Florida 33634, employs roughly 4",
+"attack_date": "2026-12-09T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ad7759b63275056028baf20c1463aeb9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVZJLVNQTCwgSW5jLkBhdXJvcmE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {}
+},
+{
+"victim": "ASTRIDE",
+"group": "rhysida",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-09T10:41:28.169122Z",
+"domain": "",
+"description": "ASTRIDE Astride specializes in international tax, offshore, and estate planning services, catering to individuals living abroad, investing, or building wealth across borders.    More",
+"attack_date": "2026-12-09T10:40:36.274190Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a831e0aae25c51d6460c26428e40c2d9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVNUUklERUByaHlzaWRh"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Murray Construction",
+"group": "aurora",
+"country": "",
+"sector": "Manufacturing",
+"date": "2026-12-09T08:58:52.214374Z",
+"domain": "murray construction",
+"description": "[construction] Murray Construction (MBC) — a Birmingham, Alabama commercial general contractor founded in 2006.\nThe  dataset spans the entire business: Sage 300 CRE accounting (general ledger, AP/AR, job cost), Aatrix payroll tax forms 2015–2024 (W-2/W-2c and 1099s with SSNs and wages), direct-deposit bank data, ServisFirst Bank statements for three accounts through June 2026, 12 years of bid-esti",
+"attack_date": "2026-12-09T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9609c7d70409e6beac8384ba3368969f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXVycmF5IENvbnN0cnVjdGlvbkBhdXJvcmE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {}
+},
+{
+"victim": "laralawfirm.com",
+"group": "incransom",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-09T08:39:44.960174Z",
+"domain": "laralawfirm.com",
+"description": "50 GB of case files / passports / IDs / client data",
+"attack_date": "2026-12-08T07:43:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bGFyYWxhd2Zpcm0uY29tQGluY3JhbnNvbQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {
+"data": "50 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "baiapai",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:42.855543Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Frisby Roofing (Frisby Construction LLC)",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:41.892746Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jatl",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:40.963091Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Geetees",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:39.919484Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kde",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:38.921265Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Praveg Caves Jawai",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:37.931701Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Msn",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:36.931545Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Capetown",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:35.885554Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dep",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:34.898014Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dian",
+"group": "bavacai",
+"country": "Colombia",
+"sector": "Not Found",
+"date": "2026-12-09T06:15:33.951202Z",
+"domain": "dian.gov.co",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 459,
+"users": 123565,
+"third_parties": 388,
+"total": 124412
+}
+},
+{
+"victim": "Abv",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:32.925501Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Juntadeandalucia",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:31.956804Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jobmongers",
+"group": "bavacai",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-09T06:15:31.011619Z",
+"domain": "jobmongers.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Lawter",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:30.027729Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Qualisteel",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:29.062606Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Servifruit",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:28.090901Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Health",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:27.059408Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Abourametals",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:25.966522Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baeaqab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:24.964748Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ulaval",
+"group": "bavacai",
+"country": "Canada",
+"sector": "Education",
+"date": "2026-12-09T06:15:24.001937Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "On",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:23.041930Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hirschinjurylaw",
+"group": "bavacai",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-09T06:15:22.014827Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "Ruixiang Jidian",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:21.025400Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "BCH",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:20.027686Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Seznam",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:19.073040Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Aokkef",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:18.131385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Interativa Plasticos (Interplast)",
+"group": "bavacai",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-09T06:15:17.164625Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "Licindia",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:16.200674Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "All Parts Dry Cleaning",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:15.146775Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Courier Guy",
+"group": "bavacai",
+"country": "South Africa",
+"sector": "Transportation",
+"date": "2026-12-09T06:15:13.994575Z",
+"domain": "thecourierguy.co.za",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 24,
+"users": 2845,
+"third_parties": 37,
+"total": 2906
+}
+},
+{
+"victim": "Bija Industrie",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:13.006432Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Twal Family IT Lab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:12.046601Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jgsee",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:11.068926Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hungry Lion",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:10.127476Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Premiumfruits",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:09.197525Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Terminais",
+"group": "bavacai",
+"country": "MZ",
+"sector": "Transportation",
+"date": "2026-12-09T06:15:08.122440Z",
+"domain": "terminais.co.mz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "F5A",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:07.169780Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Moreth",
+"group": "bavacai",
+"country": "Malaysia",
+"sector": "Not Found",
+"date": "2026-12-09T06:15:06.212534Z",
+"domain": "moreth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Kotak",
+"group": "bavacai",
+"country": "India",
+"sector": "Financial Services",
+"date": "2026-12-09T06:15:05.264399Z",
+"domain": "kotak.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 922,
+"users": 106266,
+"third_parties": 469,
+"total": 107657
+}
+},
+{
+"victim": "Yahoo",
+"group": "bavacai",
+"country": "Brazil",
+"sector": "Technology",
+"date": "2026-12-09T06:15:04.321888Z",
+"domain": "yahoo.com.br",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {}
+},
+{
+"victim": "O",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:03.379310Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Islasnatura",
+"group": "bavacai",
+"country": "Spain",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-09T06:15:02.376453Z",
+"domain": "islasnatura.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Tessilopera",
+"group": "bavacai",
+"country": "Italy",
+"sector": "Not Found",
+"date": "2026-12-09T06:15:01.386122Z",
+"domain": "tessilopera.it",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "babaiai",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:15:00.373882Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Millensys",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:14:59.398898Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Learnboost",
+"group": "bavacai",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-09T06:14:58.339646Z",
+"domain": "learnboost.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 519,
+"third_parties": 0,
+"total": 519
+}
+},
+{
+"victim": "baaahae",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-09T06:14:57.312329Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Radiologie et Imagerie médicale de la Capitale",
+"group": "incransom",
+"country": "Canada",
+"sector": "Healthcare",
+"date": "2026-12-09T02:42:05.091418Z",
+"domain": "",
+"description": "Radiologie de la Capitale is a leading radiology clinic in Quebec, formerly known as RIMC, offering a wide range of diagnostic services including ultrasound, mammography, CT scans, and virtual colonoscopy. The clinic is dedicated to providing exceptional radiology services with a focus on patient care from appointment scheduling to report delivery. Their advanced technological services are complem",
+"attack_date": "2026-12-08T22:14:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmFkaW9sb2dpZSBldCBJbWFnZXJpZSBtw6lkaWNhbGUgZGUgbGEgQ2FwaXRhbGVAaW5jcmFuc29t"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "Enjo.ai",
 "group": "azur",
 "country": "",
@@ -968,6 +2558,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ailock"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39946"
 }
 ],
 "facts": {},
@@ -984,7 +2578,7 @@
 "country": "Spain",
 "sector": "Other",
 "date": "2026-12-08T08:58:32.281676Z",
-"domain": "",
+"domain": "benigarcorporacion.com",
 "description": "Benigar is a premium mobility solutions provider that offers innovative and sustainable options, ensuring a unique customer experience. Established in 2023, the company has over 40 years of partnership with BMW, MINI, and BMW Motorrad in Alicante and southern Valencia.",
 "attack_date": "2026-12-08T08:27:43Z",
 "data_size": "",
@@ -999,9 +2593,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39944"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
@@ -1024,6 +2628,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/morpheus"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39945"
 }
 ],
 "facts": {
@@ -1057,6 +2665,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39940"
 }
 ],
 "facts": {},
@@ -1088,6 +2700,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39941"
 }
 ],
 "facts": {},
@@ -1119,6 +2735,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39942"
 }
 ],
 "facts": {},
@@ -1150,6 +2770,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39943"
 }
 ],
 "facts": {
@@ -1178,6 +2802,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RXh4b25Nb2JpbEBXaGl0ZWFybW9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39937"
 }
 ],
 "facts": {},
@@ -1206,6 +2834,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2t5TmV0IEl0YWxpYUBlbXBlcmFkb3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39938"
 }
 ],
 "facts": {},
@@ -1230,6 +2862,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payoutsking"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39934"
 }
 ],
 "facts": {}
@@ -1240,16 +2876,26 @@
 "country": "Malaysia",
 "sector": "Manufacturing",
 "date": "2026-12-08T00:20:28.050723Z",
-"domain": "",
+"domain": "gatsby.com.my",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/deadlock"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39935"
 }
 ],
 "country_src": "ransomware.live",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Meridian Bioscience",
@@ -1272,6 +2918,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39932"
 }
 ],
 "facts": {
@@ -1290,7 +2940,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-07T22:03:52.984448Z",
-"domain": "",
+"domain": "certara.com",
 "description": "Deadline: 2026-12-10T21:31:20Z",
 "attack_date": "2026-12-07T22:03:34.753528Z",
 "data_size": "",
@@ -1305,10 +2955,20 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39936"
 }
 ],
 "facts": {
 "deadline": "2026-12-10"
+},
+"infostealer": {
+"employees": 2,
+"users": 18,
+"third_parties": 7,
+"total": 27
 }
 },
 {
@@ -1523,18 +3183,28 @@
 {
 "victim": "Allianz Life Insurance Company of North America",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T21:01:22.262785Z",
-"domain": "",
-"description": "",
+"domain": "allianzlife.com",
+"description": "Allianz Life Insurance Company of North America is the U.S. life and annuity subsidiary of Germany’s Allianz SE, founded in Minnesota in 1896 and led since 2021 by CEO Jasmine Jirele.It is headquartered in Golden Valley near Minneapolis, employs roughly 2,300–2,850 people, and sells only through financial professionals in 49 states and D.C., with New York served by a separate Allia",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39931"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 535,
+"third_parties": 5,
+"total": 540
+}
 },
 {
 "victim": "CompuGroup Medical",
@@ -1557,6 +3227,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39923"
 }
 ],
 "facts": {
@@ -1590,6 +3264,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39924"
 }
 ],
 "facts": {
@@ -1608,7 +3286,7 @@
 "country": "United States",
 "sector": "Energy & Utilities",
 "date": "2026-12-07T20:55:48.076906Z",
-"domain": "",
+"domain": "climatepros.com",
 "description": "Deadline: 2026-12-10T20:39:04Z",
 "attack_date": "2026-12-07T20:55:30.312620Z",
 "data_size": "",
@@ -1623,27 +3301,47 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39925"
 }
 ],
 "facts": {
 "deadline": "2026-12-10"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 8,
+"total": 8
 }
 },
 {
 "victim": "MULA - 8.3K",
 "group": "alduin",
-"country": "",
+"country": "Thailand",
 "sector": "",
 "date": "2026-12-07T20:15:58.775700Z",
-"domain": "",
-"description": "",
+"domain": "mula-x.com",
+"description": "Date: 7 December 2026\nMULA, a salary simulator for wage portage offered in SaaS and white label format, reportedly had a leaked 1,632 KB JSONL file containing customers data, including id, first name, last name, email, phone number, department, date of creation, customer name.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39918"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 2,
+"total": 5
+}
 },
 {
 "victim": "Venus Beauty Pte Ltd",
@@ -1666,6 +3364,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39928"
 }
 ],
 "facts": {},
@@ -1697,6 +3399,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39929"
 }
 ],
 "facts": {},
@@ -1713,7 +3419,7 @@
 "country": "Switzerland",
 "sector": "Financial Services",
 "date": "2026-12-07T20:11:46.845561Z",
-"domain": "",
+"domain": "maerki-baumann.ch",
 "description": "# Maerki Baumann & Co. AG\r\n\r\n**Maerki Baumann & Co. AG** is an independent, family-owned Swiss private bank founded in 1932 and headquartered in Zurich. Guided by its core philosophy of *\"safety over return,\"* the bank specializes in traditional wealth management alongside modern digital asset services.\r\n\r\n## Key Facts & Figures\r\n\r\n* **Founded:** 1932\r\n* **Headquarters:** Dreikönigstrasse 6, 8002",
 "attack_date": "2026-12-07T00:00:00Z",
 "data_size": "",
@@ -1728,9 +3434,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39930"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "H...n",
@@ -1786,6 +3502,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39919"
 }
 ],
 "facts": {},
@@ -1809,6 +3529,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39920"
 }
 ],
 "facts": {},
@@ -1857,6 +3581,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/a2toLWhhZ2VuLmRlQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39921"
 }
 ],
 "country_src": "domain",
@@ -1886,6 +3614,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z29sZHN0ZWlubGF3ZmlybS5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39922"
 }
 ],
 "facts": {},
@@ -1901,18 +3633,23 @@
 {
 "victim": "[DISCLOSED]Zimmer + Rohde",
 "group": "ransomhouse",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-07T18:20:23.430100Z",
-"domain": "",
+"domain": "zimmer-rohde.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39914"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "baaahae",
@@ -1951,6 +3688,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2VsdmlDaWVAaW5jcmFuc29t"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39915"
 }
 ],
 "facts": {},
@@ -1968,7 +3709,7 @@
 "country": "Netherlands",
 "sector": "Healthcare",
 "date": "2026-12-07T17:44:22.318771Z",
-"domain": "",
+"domain": "cardialysis.nl",
 "description": "www.cardialysis.nl\r\n150 gb",
 "sources": [
 {
@@ -1978,10 +3719,15 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FyZGlhbHlzaXMgQi5WLkBpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39916"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-07T09:00:00Z"
+"attack_date": "2026-12-07T09:00:00Z",
+"infostealer": {}
 },
 {
 "victim": "rixujiw",
@@ -2010,7 +3756,7 @@
 "country": "Italy",
 "sector": "Other",
 "date": "2026-12-07T16:09:45.316635Z",
-"domain": "",
+"domain": "primadonnacollection.com",
 "description": "PRIMADONNA SpA is an Italian fashion brand that creates women's shoes and accessories for style-conscious shoppers. They design trendy footwear and matching bags that help women look and feel great. From casual sneakers to dressy heels, PRIMADONNA offers affordable fashion pieces that work for everyday wear and special occasions. Their collections blend current trends with comfortable designs that",
 "sources": [
 {
@@ -2020,26 +3766,36 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJpbWFkb25uYUBpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39917"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-07T15:29:00Z"
+"attack_date": "2026-12-07T15:29:00Z",
+"infostealer": {}
 },
 {
 "victim": "O’Briens",
 "group": "thegentlemen",
-"country": "",
+"country": "Malaysia",
 "sector": "",
 "date": "2026-12-07T15:48:41.374485Z",
-"domain": "",
-"description": "",
+"domain": "obriens.com.my",
+"description": "O’Briens Irish Sandwich Cafe Malaysia is the Malaysian arm of the Irish sandwich-café chain founded in Dublin in 1988 by Brody Sweeney. CEO Brian Pua opened the first Malaysian café at Great Eastern Mall, Kuala Lumpur, in 2002 and now holds the Asia-Pacific master franchise rights through Shining Continuum Symmetry Sdn Bhd.The network has grown to 37–38 outlets, about one third in h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39910"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "www.paloaltou.edu",
@@ -2057,6 +3813,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGFsb2FsdG91LmVkdUBpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39909"
 }
 ],
 "facts": {},
@@ -2071,18 +3831,23 @@
 {
 "victim": "Long Island Paneling Centers",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T15:36:39.969209Z",
-"domain": "",
-"description": "",
+"domain": "lipanel.com",
+"description": "Long Island Paneling Centers, Inc. (DOS ID 180040) is a family-owned home improvement retailer founded in 1964 in Lindenhurst, New York, now run by CEO Robert Sternberg, with Frank Sternberg as president and Cheryl Davidson-Tito as VP of operations. It operates six showrooms and warehouses across Nassau and Suffolk counties — Lindenhurst, Bohemia, Centereach, Commack, New Hyde Park and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39911"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "MULA",
@@ -2108,15 +3873,19 @@
 {
 "victim": "Company #8www.e****.ae",
 "group": "obsoft",
-"country": "",
+"country": "UAE",
 "sector": "",
 "date": "2026-12-07T15:16:16.054154Z",
 "domain": "",
-"description": "",
+"description": "Status: Pending | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 7, 2026 9:06 AM UTC | Deadline: 2026-12-10T09:00:00.000Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/obsoft"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39913"
 }
 ],
 "facts": {}
@@ -2137,6 +3906,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R2VuZWwgSGF2YWPEsWzEsWsgQS7Fni5AU291bEdyb3Vw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39912"
 }
 ],
 "facts": {},
@@ -2156,11 +3929,15 @@
 "sector": "",
 "date": "2026-12-07T13:16:53.605561Z",
 "domain": "cypress.com.tw",
-"description": "",
+"description": "Cypress Technology Co Ltd is a company that operates in the Telecommunication Equipment industry. It...",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39908"
 }
 ],
 "country_src": "domain",
@@ -2188,6 +3965,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SU1QQUNUIEFyZW5hLCBFeGhpYml0aW9uIGFuZCBDb252ZW50aW9uIENlbnRlckBsYW1hc2h0dQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39905"
 }
 ],
 "facts": {},
@@ -2222,6 +4003,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39906"
 }
 ],
 "facts": {},
@@ -2253,6 +4038,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39907"
 }
 ],
 "facts": {},
@@ -2320,15 +4109,19 @@
 {
 "victim": "Company #8 www.e****.ae",
 "group": "obsoft",
-"country": "",
+"country": "UAE",
 "sector": "",
 "date": "2026-12-07T11:16:11.859983Z",
 "domain": "",
-"description": "",
+"description": "Status: Pending | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 7, 2026 9:06 AM UTC | Deadline: 2026-12-10T09:00:00.000Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/obsoft"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39904"
 }
 ],
 "facts": {}
@@ -2336,15 +4129,19 @@
 {
 "victim": "Interaction Recruitment",
 "group": "thegentlemen",
-"country": "",
+"country": "United Kingdom",
 "sector": "",
 "date": "2026-12-07T10:37:07.955765Z",
-"domain": "",
-"description": "",
+"domain": "interactionrecruitment.co.uk",
+"description": "Interaction Recruitment PLC (company number 02408326) is one of the UK's largest privately owned independent recruitment agencies, founded in 1986 and registered in Huntingdon, Cambridgeshire, with 25–30 offices and 9 specialist divisions covering commercial, industrial, construction, engineering, driving, IT, finance, hospitality, health and social care, and a new edu",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39887"
 }
 ],
 "facts": {}
@@ -2352,15 +4149,19 @@
 {
 "victim": "Modular General Contracting LLC",
 "group": "thegentlemen",
-"country": "",
+"country": "UAE",
 "sector": "",
 "date": "2026-12-07T10:25:16.133083Z",
-"domain": "",
-"description": "",
+"domain": "modular.ae",
+"description": "modularcontracting.com Steel Modular General Contracting LLC (SMGC) is a UAE construction company based in Abu Dhabi with a Dubai branch at Control Tower, Office 1003, Motor City, employing 11–50 people with revenue of about $5.8 million. It specialises in steel structures, light steel framing (LSF/LGS) combined with composite steel, and turnkey green-building solutions produced in its",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39888"
 }
 ],
 "facts": {}
@@ -2368,15 +4169,19 @@
 {
 "victim": "Business Engineering Corporation",
 "group": "thegentlemen",
-"country": "",
+"country": "Japan",
 "sector": "",
 "date": "2026-12-07T10:25:15.149440Z",
-"domain": "",
-"description": "",
+"domain": "b-en-g.co.jp",
+"description": "Business Engineering Corporation, known as B-EN-G, is a Japanese ERP maker, consultancy and systems integrator listed on the Tokyo Stock Exchange Prime Market (code 4828), founded in December 1980 as a Toyo Engineering subsidiary and operating its current business since April 1999. Led since June 2026 by CEO Masakazu Haneda, it employs 748 people and posted record FY2026 results: net",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39889"
 }
 ],
 "facts": {}
@@ -2384,15 +4189,19 @@
 {
 "victim": "Company #8  <br>www.e****.ae",
 "group": "obsoft",
-"country": "",
+"country": "UAE",
 "sector": "",
 "date": "2026-12-07T10:16:18.374262Z",
 "domain": "",
-"description": "",
+"description": "Status: Pending | Size: 1.34TB | Country: United Arab Emirates | Updated: Dec 7, 2026 9:06 AM UTC | Deadline: 2026-12-10T09:00:00.000Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/obsoft"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39891"
 }
 ],
 "facts": {}
@@ -2400,15 +4209,19 @@
 {
 "victim": "J H Honeycutt Sons Inc",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T10:12:30.733464Z",
-"domain": "",
-"description": "",
+"domain": "honeycuttproduce.com",
+"description": "J.H. Honeycutt & Sons, Inc., trading as Honeycutt Produce, is a fourth-generation family-owned fresh fruit and vegetable distributor founded in 1946 in Chadbourn, North Carolina, where it still operates from the original site known as \"Honeycutt Hill.\" Led by Johnny Honeycutt's children Jonathan Honeycutt (COO) and Teresa Honeycutt (CFO), it employs 45–48 people, runs 22 truck",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39892"
 }
 ],
 "facts": {}
@@ -2416,15 +4229,19 @@
 {
 "victim": "Arab Union Glass",
 "group": "thegentlemen",
-"country": "",
+"country": "Egypt",
 "sector": "",
 "date": "2026-12-07T10:12:29.756069Z",
-"domain": "",
-"description": "",
+"domain": "arabunionglass.com",
+"description": "Arab Union Glass ,founded in 1963 by Sobhy El-Genedy as a small Cairo workshop, is Egypt's leading flat glass processor and the country's largest producer of frameless glass, run today by his son Mahmoud El-Genedy as CEO. It recently merged with Decorative Glass, and the combined group employs over 1,500 people working three shifts across 97,000 sqm and four production sites, ma",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39893"
 }
 ],
 "facts": {}
@@ -2432,15 +4249,19 @@
 {
 "victim": "CAA Management",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T10:12:28.660111Z",
-"domain": "",
-"description": "",
+"domain": "caamgmt.com",
+"description": "CAA 1.2TB Management is the administrative organisation of the Terrance family enterprise on the Saint Regis Mohawk Territory of Akwesasne, New York, headquartered at 76 Geronimo Lane in Hogansburg and led by CEO Carey Terrance since 2013, with Bill Black as COO and Dianna Tarbell as former CFO. The family business began in 1992 when Scott Terrance opened a two-pump gas station called",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39894"
 }
 ],
 "facts": {}
@@ -2448,15 +4269,19 @@
 {
 "victim": "Brodersen Schacht",
 "group": "thegentlemen",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-07T10:00:58.352133Z",
-"domain": "",
-"description": "",
+"domain": "brodersen-und-schacht.de",
+"description": "Brodersen & Schacht GmbH (HRB 43549 Hamburg, founded by agreement of 14 November 1989, share capital €60,000) is a German fruit and vegetable importer and wholesaler based at Auf der Brandshofer Schleuse 4 in Hamburg, operating a stand in the Großmarkthalle (Stand 338/360). Led since 2002 by sole managing director Thomas Schacht, a trained food merchant, after Stefan Burme",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39895"
 }
 ],
 "facts": {}
@@ -2464,15 +4289,19 @@
 {
 "victim": "SUNGWOO",
 "group": "thegentlemen",
-"country": "",
+"country": "South Korea",
 "sector": "",
 "date": "2026-12-07T10:00:57.339401Z",
-"domain": "",
-"description": "",
+"domain": "e-sungwoo.co.kr",
+"description": "Sungwoo Co., Ltd. is a South Korean manufacturer of safety-critical components for cylindrical lithium-ion batteries, founded on 1 September 1992 in Gumi and listed on KOSDAQ in October 2024, raising about ₩100 billion. Its flagship product, the Top Cap Assembly, cuts current and vents gas when a cell overheats, preventing thermal runaway, and accounts for 67% of revenue. Its princ",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39896"
 }
 ],
 "facts": {}
@@ -2480,15 +4309,19 @@
 {
 "victim": "Grupo Etilux",
 "group": "thegentlemen",
-"country": "",
+"country": "Brazil",
 "sector": "",
 "date": "2026-12-07T09:48:22.612633Z",
-"domain": "",
-"description": "",
+"domain": "etilux.com.br",
+"description": "grupoetilux.com.br etiluxwork.com.br Grupo Etilux (Etilux Importação e Distribuição de Artigos de Cutelaria Ltda, CNPJ 50.306.471/0001-09) is a Brazilian importer and distributor founded on 8 June 1982 in São Paulo, employing 201–500 people and operating 10–11 establishments with 69 registered trademarks and 6,000–7,000 SKUs. Led by sole managing partner David Dayan since 1988, it se",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39897"
 }
 ],
 "facts": {}
@@ -2500,7 +4333,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-07T09:41:42.180011Z",
 "domain": "corexfinland.fi",
-"description": "",
+"description": "Business Services",
 "attack_date": "2026-12-07T00:00:00Z",
 "data_size": "",
 "ransom": "",
@@ -2514,6 +4347,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39890"
 }
 ],
 "facts": {},
@@ -2527,15 +4364,19 @@
 {
 "victim": "TERMOTECNICA INDUSTRIALE",
 "group": "thegentlemen",
-"country": "",
+"country": "Italy",
 "sector": "",
 "date": "2026-12-07T09:36:53.926036Z",
-"domain": "",
-"description": "",
+"domain": "termotecnica.it",
+"description": "stfboilers.it 1.6TB Termotecnica Industriale S.r.l. (P.IVA 01730020656, founded 1982 by the Carucci family) is an Italian EPC contractor and boiler manufacturer with production and service centres in Magenta (Milan) and Battipaglia (Salerno), and its legal seat moved to Milan in March 2025. It grew through acquisitions, taking over STF's boiler business unit in 2018–2019, Pensotti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39898"
 }
 ],
 "facts": {}
@@ -2543,15 +4384,19 @@
 {
 "victim": "Louisiana Court of Appeal Third Circuit",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T09:36:52.926991Z",
-"domain": "",
-"description": "",
+"domain": "la3circuit.org",
+"description": "The Louisiana Court of Appeal, Third Circuit is one of five intermediate appellate courts in Louisiana, founded in 1879, sitting at 1000 Main Street in Lake Charles and serving 21 parishes across southwest and central Louisiana — the largest of the state's circuits by territory. It has 12 judges elected in partisan elections for 10-year terms, with the longest-serving judge acting a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39899"
 }
 ],
 "facts": {}
@@ -2559,15 +4404,19 @@
 {
 "victim": "Ascend",
 "group": "thegentlemen",
-"country": "",
+"country": "Thailand",
 "sector": "",
 "date": "2026-12-07T09:36:51.938207Z",
-"domain": "",
-"description": "",
+"domain": "ascendinter.com",
+"description": "Ascend Group Co., Ltd. is a Bangkok-based technology holding company spun off from True Corporation in 2014–2015 and owned by Thailand's Charoen Pokphand Group, controlled by the Chearavanont family. It employs about 3,300–3,700 people, reported revenue of THB 15.3 billion, and operates 47 business lines and 5 data centers across 7 Southeast Asian countries. Its four pillars are As",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39900"
 }
 ],
 "facts": {}
@@ -2575,15 +4424,19 @@
 {
 "victim": "Sanchez Sanchez Sociedade de Advogados",
 "group": "thegentlemen",
-"country": "",
+"country": "Brazil",
 "sector": "",
 "date": "2026-12-07T09:36:50.958715Z",
-"domain": "",
-"description": "",
+"domain": "anchezadv.com.br",
+"description": "Sanchez & Sanchez Sociedade de Advogados (CNPJ 02.663.941/0001-30, founded 26 June 1998) is a Brazilian law firm headquartered in Ribeirão Preto, São Paulo, with around 500 employees and more than nine offices across São Paulo, Rio de Janeiro, Belo Horizonte, Brasília, Florianópolis, Campo Grande and other states. It focuses on two core lines: legal advisory (civil and labour liti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39901"
 }
 ],
 "facts": {}
@@ -2591,15 +4444,19 @@
 {
 "victim": "Infinite Investment Systems",
 "group": "thegentlemen",
-"country": "",
+"country": "Canada",
 "sector": "",
 "date": "2026-12-07T09:36:49.981799Z",
-"domain": "",
-"description": "",
+"domain": "inf-systems.com",
+"description": "Infinite Investment Systems is a Toronto-based Canadian wealth technology company founded in 2004 by Ali Zahedi, employing about 70 people and generating roughly $14 million in revenue. Its flagship platform, Harmony, is Canada's leading portfolio management system for discretionary wealth managers, used by 90–100 firms and covering over $150 billion in managed assets, with more th",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39902"
 }
 ],
 "facts": {}
@@ -2607,15 +4464,19 @@
 {
 "victim": "Kearfott Corporation",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-07T09:36:48.950661Z",
-"domain": "",
-"description": "",
+"domain": "kearfott.com",
+"description": "Multiple terabytes of data. Kearfott Corporation (founded 1918, Pine Brook, NJ) is a US aerospace and defense maker of inertial guidance, navigation and motion control systems. Since 1988 it has been a wholly owned subsidiary of Astronautics Corporation of America, which bought the Guidance & Navigation division from Singer for $285 million. It employs about 580 people, earns roughly",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39903"
 }
 ],
 "facts": {}
@@ -2652,15 +4513,19 @@
 {
 "victim": "ZEB",
 "group": "n0n",
-"country": "",
+"country": "Belgium",
 "sector": "",
 "date": "2026-12-07T07:21:16.666319Z",
-"domain": "",
-"description": "",
+"domain": "zeb.be",
+"description": "fashion retail · Belgium and France",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39861"
 }
 ],
 "facts": {}
@@ -2671,12 +4536,16 @@
 "country": "Canada",
 "sector": "Technology",
 "date": "2026-12-07T07:21:14.672926Z",
-"domain": "",
-"description": "",
+"domain": "ttp.ca",
+"description": "IT staffing and consulting · Canada",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39863"
 }
 ],
 "facts": {},
@@ -2688,12 +4557,16 @@
 "country": "United States",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-07T07:21:13.676381Z",
-"domain": "",
-"description": "",
+"domain": "tractorsupply.com",
+"description": "rural lifestyle retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39864"
 }
 ],
 "facts": {},
@@ -2705,12 +4578,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:12.495543Z",
-"domain": "",
-"description": "",
+"domain": "thenorthface.com",
+"description": "outdoor apparel and footwear · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39865"
 }
 ],
 "facts": {},
@@ -2722,12 +4599,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:11.523252Z",
-"domain": "",
-"description": "",
+"domain": "speedwaymotors.com",
+"description": "auto parts retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39866"
 }
 ],
 "facts": {},
@@ -2739,12 +4620,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:10.534759Z",
-"domain": "",
-"description": "",
+"domain": "roadrunnersports.com",
+"description": "running retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39867"
 }
 ],
 "facts": {},
@@ -2756,12 +4641,16 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-07T07:21:09.555774Z",
-"domain": "",
-"description": "",
+"domain": "elitealliance.com",
+"description": "luxury travel exchange and hospitality management · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39868"
 }
 ],
 "facts": {},
@@ -2773,12 +4662,16 @@
 "country": "Australia",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:08.564725Z",
-"domain": "",
-"description": "",
+"domain": "repco.com.au",
+"description": "automotive parts retail · Australia and New Zealand",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39869"
 }
 ],
 "facts": {},
@@ -2790,12 +4683,16 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-07T07:21:07.597499Z",
-"domain": "",
-"description": "",
+"domain": "pts-tools.com",
+"description": "industrial tool and MRO distribution · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39870"
 }
 ],
 "facts": {},
@@ -2807,12 +4704,16 @@
 "country": "United Kingdom",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:06.613742Z",
-"domain": "",
-"description": "",
+"domain": "prodirectsport.com",
+"description": "online sports retail · United Kingdom",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39871"
 }
 ],
 "facts": {},
@@ -2824,12 +4725,16 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-07T07:21:05.550638Z",
-"domain": "",
-"description": "",
+"domain": "orlowlaw.com",
+"description": "personal injury and civil litigation law firm · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39872"
 }
 ],
 "facts": {},
@@ -2841,12 +4746,16 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-07T07:21:04.559185Z",
-"domain": "",
-"description": "",
+"domain": "oracle.com",
+"description": "enterprise software and audience data · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39873"
 }
 ],
 "facts": {},
@@ -2858,12 +4767,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:03.579110Z",
-"domain": "",
-"description": "",
+"domain": "neimanmarcus.com",
+"description": "luxury retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39874"
 }
 ],
 "facts": {},
@@ -2875,12 +4788,16 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-07T07:21:02.588824Z",
-"domain": "",
-"description": "",
+"domain": "thetransformationgroup.io",
+"description": "sales and marketing services · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39875"
 }
 ],
 "facts": {},
@@ -2892,12 +4809,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:01.613332Z",
-"domain": "",
-"description": "",
+"domain": "luckyvitamin.com",
+"description": "vitamins and wellness retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39876"
 }
 ],
 "facts": {},
@@ -2909,12 +4830,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:21:00.635002Z",
-"domain": "",
-"description": "",
+"domain": "livingspaces.com",
+"description": "furniture retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39877"
 }
 ],
 "facts": {},
@@ -2926,12 +4851,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:59.639194Z",
-"domain": "",
-"description": "",
+"domain": "lesliespool.com",
+"description": "pool and spa care retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39878"
 }
 ],
 "facts": {},
@@ -2943,12 +4872,16 @@
 "country": "Netherlands",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:58.610142Z",
-"domain": "",
-"description": "",
+"domain": "leenbakker.nl",
+"description": "home furnishings retail · Netherlands and Belgium",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39879"
 }
 ],
 "facts": {},
@@ -2960,12 +4893,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:57.616802Z",
-"domain": "",
-"description": "",
+"domain": "lagence.com",
+"description": "luxury womenswear retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39880"
 }
 ],
 "facts": {},
@@ -2977,12 +4914,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:56.614417Z",
-"domain": "",
-"description": "",
+"domain": "kohls.com",
+"description": "department store retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39881"
 }
 ],
 "facts": {},
@@ -2994,12 +4935,16 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:55.589601Z",
-"domain": "",
-"description": "",
+"domain": "hottopic.com",
+"description": "alternative fashion retail · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39882"
 }
 ],
 "facts": {},
@@ -3011,12 +4956,16 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-07T07:20:54.573256Z",
-"domain": "",
-"description": "",
+"domain": "globalindustrial.com",
+"description": "industrial and MRO distribution · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39883"
 }
 ],
 "facts": {},
@@ -3028,12 +4977,16 @@
 "country": "United Kingdom",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T07:20:53.593941Z",
-"domain": "",
-"description": "",
+"domain": "farfetch.com",
+"description": "online luxury fashion marketplace · United Kingdom",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39884"
 }
 ],
 "facts": {},
@@ -3045,12 +4998,16 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-07T07:20:52.603428Z",
-"domain": "",
-"description": "",
+"domain": "dave.com",
+"description": "consumer fintech and neobank · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39885"
 }
 ],
 "facts": {},
@@ -3062,12 +5019,16 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-07T07:20:51.594037Z",
-"domain": "",
-"description": "",
+"domain": "championmachinery.com",
+"description": "used CNC machinery sales and appraisals · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39886"
 }
 ],
 "facts": {},
@@ -3079,7 +5040,7 @@
 "country": "Canada",
 "sector": "Professional Services",
 "date": "2026-12-07T06:31:07.994782Z",
-"domain": "",
+"domain": "udorenner.ca",
 "description": "wealth management · Canada | The client records of a wealth management practice: know your client documents, banking detail records, retirement plans, beneficiary registrations and registered statements held under more than one hundred named client folders; Per client portfolio valuation reports, the newest dated February 2026; The practice's customer relationship program tree | [NOT PAID — EXPOSE",
 "sources": [
 {
@@ -3089,6 +5050,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VWRvIFJlbm5lciAmIEFzc29jaWF0ZXNATjBu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39862"
 }
 ],
 "facts": {},
@@ -3101,7 +5066,7 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-07T03:10:00Z",
-"domain": "",
+"domain": "shipmonk.com",
 "description": "ShipMonk is a major third-party logistics (3PL) and e-commerce fulfillment company founded in 2014. It provides warehousing, inventory management, order fulfillment, shipping, and returns processing for businesses worldwide. Its proprietary technology integrates with major e-commerce platforms, including Shopify and Amazon.\n\nThe company serves over 4,400 brands, has shipped more than 694 million u",
 "sources": [
 {
@@ -3111,6 +5076,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2hpcE1vbmtAZW1wZXJhZG9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39860"
 }
 ],
 "facts": {},
@@ -3120,10 +5089,10 @@
 {
 "victim": "Destin Solutions Ltd",
 "group": "spirals",
-"country": "",
+"country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-07T02:59:03.257564Z",
-"domain": "",
+"domain": "destin.co.uk",
 "description": "Data Analytics & Business Intelligence Solutions",
 "sources": [
 {
@@ -3133,6 +5102,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVzdGluIFNvbHV0aW9ucyBMdGRAU3BpcmFscw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39858"
 }
 ],
 "facts": {},
@@ -3154,6 +5127,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGF1ZGVyZGFsZSBDb3VudHlAU291bEdyb3Vw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39859"
 }
 ],
 "facts": {},
@@ -3174,11 +5151,15 @@
 "sector": "Government & Defense",
 "date": "2026-12-07T00:22:12.379890Z",
 "domain": "nycers.org",
-"description": "",
+"description": "is the official website of the New York City Employees' Retirement System (NYCERS).\r\nIt is a public pension fund, established in 1920, that manages retirement savings and benefit payments for more than 430,000 current and former New York City municipal employees (including transit workers, hospital staff, social workers, correctional officers, and others).\r\nWe are in possession of over",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39857"
 }
 ],
 "country_src": "ransomware.live",
@@ -3260,6 +5241,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39853"
 }
 ],
 "facts": {},
@@ -3282,6 +5267,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39854"
 }
 ],
 "facts": {},
@@ -3309,6 +5298,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20cabal"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39933"
 }
 ],
 "facts": {
@@ -3373,7 +5366,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-06T18:17:41.673963Z",
 "domain": "triangleindustries.com",
-"description": "",
+"description": "Building Materials",
 "sources": [
 {
 "name": "RansomLook",
@@ -3382,6 +5375,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VHJpYW5nbGUgSW5kdXN0cmllc0BxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39856"
 }
 ],
 "country_src": "ransomware.live",
@@ -3478,6 +5475,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXJub2xkIFRob21hcyAmIEJlY2tlckAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39837"
 }
 ],
 "country_src": "ransomware.live",
@@ -3507,6 +5508,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmVsb2NpdHkgVHJhZGVAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39838"
 }
 ],
 "country_src": "ransomware.live",
@@ -3536,6 +5541,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWNrcm95ZCBMZWdhbCBMTFBAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39839"
 }
 ],
 "country_src": "ransomware.live",
@@ -3565,6 +5574,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXNodG9ucyBMZWdhbEAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39840"
 }
 ],
 "country_src": "ransomware.live",
@@ -3594,6 +5607,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29ubmVjdGl2ZS5jYUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39841"
 }
 ],
 "country_src": "domain",
@@ -3623,6 +5640,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmVycnkgU21pdGhAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39842"
 }
 ],
 "country_src": "ransomware.live",
@@ -3652,6 +5673,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/NDJici5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39843"
 }
 ],
 "country_src": "ransomware.live",
@@ -4342,6 +6367,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39939"
 }
 ],
 "attack_date": "2026-12-05T04:25:08.639989Z",
@@ -5784,6 +7813,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW9vbmV5IFMuUC5BLiAtIE15TW9vbmV5QGg0eDByIExBYUI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39844"
 }
 ],
 "country_src": "ransomware.live",
