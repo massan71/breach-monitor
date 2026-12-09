@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Red Pill: collector (runs every 6 hours) for ransomware victims, CVEs, advisories, IoCs and security news.
+"""Red Pill: collector (runs every hour) for ransomware victims, CVEs, advisories, IoCs and security news.
 Writes site/data.json for the dashboard. Python standard library only.
 
 Data sources are modular connectors in scripts/connectors/ (one function per source, registered with

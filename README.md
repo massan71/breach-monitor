@@ -2,11 +2,11 @@
 
 > *"You take the red pill… and I show you how deep the rabbit hole goes."*
 
-**Red Pill** is a free, open-source threat monitoring dashboard. Every 6 hours it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits, and what else is happening around it.
+**Red Pill** is a free, open-source threat monitoring dashboard. Every hour it collects public data on ransomware victims, vulnerabilities, exploits, agency bulletins, phishing, indicators of compromise and threat research, and puts each event in context: who the group is, how it operates, which CVEs it exploits, and what else is happening around it.
 
 **Live dashboard:** https://massan71.github.io/breach-monitor/ (English / Italian)
 
-No server, no accounts, no tracking: a GitHub Action rebuilds a static site every 6 hours.
+No server, no accounts, no tracking: a GitHub Action rebuilds a static site every hour.
 
 **On your phone:** open the dashboard in Chrome on Android and choose *Add to Home screen* (or *Install app*). Red Pill installs like an app and shows the last data it loaded when you are offline.
 
@@ -48,11 +48,11 @@ Every item gets a confidence from 0 to 100 (same green / yellow / red bands as t
 
 ## How it works
 
-A GitHub Action (`.github/workflows/update.yml`) runs every 6 hours (00:00, 06:00, 12:00 and 18:00 UTC). It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
+A GitHub Action (`.github/workflows/update.yml`) runs every hour. GitHub often delays or skips scheduled runs, so it is scheduled twice an hour (:13 and :43) and only updates when the current hour has no successful run yet. It executes `scripts/fetch.py` (Python standard library only), which writes `site/data.json`, and publishes the `site/` folder to GitHub Pages.
 
 The ransomware APIs only return the latest ~100 victims, so the script keeps a 30-day history in `data/victims.json`, committed by the Action itself.
 
-**Run your own copy:** fork the repository, then Settings → Pages → Source: **GitHub Actions**. To refresh manually: Actions → "Update every 6 hours" → Run workflow.
+**Run your own copy:** fork the repository, then Settings → Pages → Source: **GitHub Actions**. To refresh manually: Actions → "Update every hour" → Run workflow.
 
 **Run locally:** `python3 scripts/fetch.py site/data.json && python3 -m http.server -d site`
 
