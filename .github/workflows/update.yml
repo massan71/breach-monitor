@@ -45,15 +45,19 @@ jobs:
     concurrency:
       group: pages-build
       cancel-in-progress: false
+    # This job reads data from many outside sources, so it gets no write access at all:
+    # the victim history is saved by the small "save-data" job below.
     permissions:
-      contents: write   # commit data/victims.json
+      contents: read
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
+        with:
+          persist-credentials: false   # no token left on disk while outside data is parsed
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
         with:
           python-version: "3.12"
-      - name: Install YAML parser (MITRE ATLAS)
-        run: pip install pyyaml
+      - name: Install YAML parser (MITRE ATLAS), pinned by hash
+        run: pip install --require-hashes -r scripts/requirements.txt
       - name: Load victim history from the data branch
         run: |
           # main is protected (only the owner can change it), so the bot keeps
@@ -62,7 +66,7 @@ jobs:
       - name: Fetch sources
         run: python scripts/fetch.py site/data.json
         env:
-          GH_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}   # read-only here: only raises GitHub API rate limits
           ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
           ISC_CONTACT: ${{ vars.ISC_CONTACT }}   # optional: contact (email or URL) sent to SANS ISC in the User-Agent, as ISC asks
           VULNCHECK_API_TOKEN: ${{ secrets.VULNCHECK_API_TOKEN }}
@@ -78,25 +82,43 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SHODAN_API_KEY: ${{ secrets.SHODAN_API_KEY }}
-      - name: Save victim history (to the data branch)
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "41898333+github-actions[bot]@users.noreply.github.com"
-          W="$RUNNER_TEMP/databranch"
-          if git fetch --depth=1 origin data; then
-            git worktree add --detach "$W" FETCH_HEAD
-          else
-            git worktree add --detach "$W"
-            (cd "$W" && git checkout -q --orphan data && git rm -rqf .)
-          fi
-          mkdir -p "$W/data" && cp -r data/. "$W/data/"
-          cd "$W"
-          git add data/
-          git diff --cached --quiet || (git commit -qm "Update victim history and alerts [skip ci]" && git push origin HEAD:refs/heads/data)
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - name: Hand the victim history to the save-data job
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02  # v4
+        with:
+          name: victim-history
+          path: data/
+          if-no-files-found: error
+          retention-days: 1
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b  # v5
+      - uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b  # v4
         with:
           path: site
+  save-data:
+    needs: build
+    runs-on: ubuntu-latest
+    concurrency:
+      group: data-branch
+      cancel-in-progress: false
+    permissions:
+      contents: write   # commit data/ to the data branch; no outside data is parsed in this job
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093  # v4
+        with:
+          name: victim-history
+          path: history
+      - name: Save victim history (to the data branch)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q work && cd work
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY"
+          git config "http.https://github.com/.extraheader" "AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          if git fetch -q --depth=1 origin data; then git checkout -q --detach FETCH_HEAD; else git checkout -q --orphan data; fi
+          mkdir -p data && cp -r ../history/. data/
+          git add data/
+          git diff --cached --quiet || (git commit -qm "Update victim history and alerts [skip ci]" && git push -q origin HEAD:refs/heads/data)
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -111,4 +133,4 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e  # v4

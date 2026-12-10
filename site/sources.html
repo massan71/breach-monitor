@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0d0f13">
@@ -35,7 +36,7 @@
 </div>
 <script src="rp-graph.js"></script>
 <script>
-const {t,$,esc,fmt,safe}=RP;
+const {t,$,esc,escU,fmt,safe}=RP;
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
 document.querySelectorAll("#st option").forEach(o=>o.textContent=t(o.textContent));$("#q").placeholder=t($("#q").placeholder);
 const KIND={ransomware:"Ransomware",vulnerabilities:"Vulnerabilities",exploits:"Exploits & PoCs",advisories:"Agencies & advisories",phishing:"Phishing",iocs:"IoCs",breaches:"Data breaches",certificates:"Certificates",intel:"Threat intel",news:"News",ai:"AI threats",enrichment:"Enrichment (profiles)",other:"Other"};
@@ -54,7 +55,7 @@ function draw(){
   const by={};L.forEach(c=>(by[c.kind]=by[c.kind]||[]).push(c));
   $("#out").innerHTML=Object.keys(KIND).filter(k=>by[k]).map(k=>`<div class="card"><h3>${esc(t(KIND[k]))} <span class="muted small">${by[k].length}</span></h3><div class="hscroll"><table class="mini"><colgroup><col style="width:27%"><col style="width:19%"><col style="width:8%"><col style="width:8%"><col style="width:13%"><col style="width:15%"><col style="width:10%"></colgroup>
    <tr><th>${t("Source")}</th><th>${t("Status")}</th><th>${t("Items")}</th><th title="Admiralty A-F · TLP">${t("Reliability (A-F)")}</th><th>${t("Last success")}</th><th>${t("Last 7 days")}</th><th></th></tr>
-   ${by[k].map(c=>`<tr><td>${safe(c.url)?`<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}${c.license?` <span class="muted small">${esc(c.license)}</span>`:""}</td>
+   ${by[k].map(c=>`<tr><td>${safe(c.url)?`<a href="${escU(c.url)}" target="_blank" rel="noopener">${esc(c.name)}</a>`:esc(c.name)}${c.license?` <span class="muted small">${esc(c.license)}</span>`:""}</td>
      <td class="nowrap"><span class="st ${c.status.replace(" ","")}"></span>${esc(t(ST[c.status]||c.status))}${c.status==="no key"&&c.key_env?` <span class="muted small mono">${esc(c.key_env)}</span>`:""}</td>
      <td>${c.count??""}</td><td><b>${esc(c.reliability||"")}</b> <span class="tag ${c.tlp==="clear"?"ND":"HIGH"}">TLP:${esc((c.tlp||"clear").toUpperCase())}</span></td><td class="nowrap small muted">${c.last_ok?esc(fmt(c.last_ok)):"–"}</td>
      <td class="nowrap"><span class="runs">${(c.runs||[]).map(r=>`<i class="${r}"></i>`).join("")}</span> <span class="small muted">${c.uptime!=null&&c.status!=="no key"&&c.status!=="disabled"?c.uptime+"%":""}</span></td>

@@ -55,6 +55,7 @@ const RP = (() => {
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safe = u => /^https?:\/\//i.test(u || "") ? u : "";
+  const escU = u => esc(safe(u) || "#");  // links from feeds: only plain http(s) URLs
   const fmt = d => d ? new Date(d).toLocaleString(LOC, { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
   const fmtDay = d => d ? new Date(d).toLocaleDateString(LOC, { day: "2-digit", month: "short", year: "numeric" }) : "";
   const slug = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
@@ -239,5 +240,5 @@ const RP = (() => {
     return { nodes: M.G.nodes.filter(n => keep.has(n.id)), edges };
   }
 
-  return { LANG, LOC, t, $, esc, safe, fmt, fmtDay, slug, TYPES, REV, flag, flagOf, conf, entityUrl, srcLinks, load, resolve, Graph, hood };
+  return { LANG, LOC, t, $, esc, safe, escU, fmt, fmtDay, slug, TYPES, REV, flag, flagOf, conf, entityUrl, srcLinks, load, resolve, Graph, hood };
 })();

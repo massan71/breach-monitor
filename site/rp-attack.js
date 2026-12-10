@@ -2,7 +2,7 @@
 // Data: attack.json (MITRE ATT&CK Enterprise matrix + techniques of each active group) built by scripts/fetch.py.
 "use strict";
 const RA = (() => {
-  const { t, esc } = RP;
+  const { t, esc, escU } = RP;
   let cache = null;
   const load = () => cache || (cache = fetch("attack.json", { cache: "no-store" }).then(r => { if (!r.ok) throw new Error("attack.json " + r.status); return r.json(); }));
   const parentOf = id => id.split(".")[0];
@@ -41,7 +41,7 @@ const RA = (() => {
       rows.sort((a, b) => b.w - a.w || A.techniques[a.p].name.localeCompare(A.techniques[b.p].name));
       const usedN = rows.filter(r => r.w).length;
       if (!rows.length && !opts.all) return "";  // compact view: only tactics with something in them
-      return `<div class="acol"><div class="ahead" title="${esc(tc.id)}"><a href="${esc(tc.url)}" target="_blank" rel="noopener">${esc(tc.name)}</a><span>${usedN}${opts.all ? "/" + parents.length : ""}</span></div>` +
+      return `<div class="acol"><div class="ahead" title="${esc(tc.id)}"><a href="${escU(tc.url)}" target="_blank" rel="noopener">${esc(tc.name)}</a><span>${usedN}${opts.all ? "/" + parents.length : ""}</span></div>` +
         (rows.map(({ p, ps, usedSubs, w }) => `<div class="acell${w ? " on" : ""}${opts.selected === p ? " sel" : ""}" data-tid="${p}" style="${ps ? heat(ps.w) : ""}" title="${esc(p)} ${esc(A.techniques[p].name)}${ps ? " · " + ps.w : ""}">
           <span class="aid">${p}</span> ${esc(A.techniques[p].name)}${ps && max > 1 ? ` <b>${fmtW(ps.w)}</b>` : ""}
           ${usedSubs.length ? `<div class="asubs">${usedSubs.map(s => `<div class="asub${opts.selected === s ? " sel" : ""}" data-tid="${s}" style="${heat(S.get(s).w)}" title="${esc(s)} ${esc(A.techniques[s].name)} · ${S.get(s).w}"><span class="aid">.${s.split(".")[1]}</span> ${esc(A.techniques[s].name)}${max > 1 ? ` <b>${fmtW(S.get(s).w)}</b>` : ""}</div>`).join("")}</div>` : ""}</div>`).join("") ||
@@ -88,11 +88,11 @@ const RA = (() => {
     const subsUsed = Object.keys(A.techniques).filter(x => x.startsWith(id + ".") && S.has(x));
     return `<div class="small muted">${esc(id)}${p ? ` · ${esc(t("sub-technique of"))} <a href="#" data-pick="${p}">${esc(p)} ${esc(A.techniques[p]?.name || "")}</a>` : ""}</div>
       <h2>${esc(T.name)}</h2>
-      <div class="small">${(T.tactics || []).map(x => esc((A.tactics.find(tc => tc.short === x) || {}).name || x)).join(" · ")} · <a href="${esc(T.url)}" target="_blank" rel="noopener">attack.mitre.org</a></div>
+      <div class="small">${(T.tactics || []).map(x => esc((A.tactics.find(tc => tc.short === x) || {}).name || x)).join(" · ")} · <a href="${escU(T.url)}" target="_blank" rel="noopener">attack.mitre.org</a></div>
       <h4>${esc(t("Used by"))} · ${gs.length}</h4>
-      ${gs.length ? gs.map(({ g, G }) => `<a class="ent" href="${RP.entityUrl("intrusion-set--" + RP.slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(G?.name || g)} <b>${G?.victims ?? ""}</b></a>${(G?.src?.[id] || []).length ? `<span class="small muted"> ${(G.src[id]).map(i => G.refs[i]).filter(Boolean).map(r => `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(", ")}</span>` : ""}`).join("") : `<p class="muted small">${esc(t("No group in the current selection uses it directly."))}</p>`}
+      ${gs.length ? gs.map(({ g, G }) => `<a class="ent" href="${RP.entityUrl("intrusion-set--" + RP.slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(G?.name || g)} <b>${G?.victims ?? ""}</b></a>${(G?.src?.[id] || []).length ? `<span class="small muted"> ${(G.src[id]).map(i => G.refs[i]).filter(Boolean).map(r => `<a href="${escU(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(", ")}</span>` : ""}`).join("") : `<p class="muted small">${esc(t("No group in the current selection uses it directly."))}</p>`}
       ${subsUsed.length ? `<h4>${esc(t("Sub-techniques used"))}</h4>${subsUsed.map(x => `<div><a href="#" data-pick="${x}">${esc(x)}</a> ${esc(A.techniques[x].name)} <span class="muted small">${S.get(x).groups.length}</span></div>`).join("")}` : ""}
-      ${T.m?.length ? `<h4>${esc(t("Mitigations"))}</h4>${T.m.map(m => `<div class="small"><a href="${esc(A.mitigations[m]?.url)}" target="_blank" rel="noopener">${esc(m)}</a> ${esc(A.mitigations[m]?.name || "")}</div>`).join("")}` : ""}`;
+      ${T.m?.length ? `<h4>${esc(t("Mitigations"))}</h4>${T.m.map(m => `<div class="small"><a href="${escU(A.mitigations[m]?.url)}" target="_blank" rel="noopener">${esc(m)}</a> ${esc(A.mitigations[m]?.name || "")}</div>`).join("")}` : ""}`;
   }
 
   return { load, score, render, mitigations, layer, download, navUrl, navGroup, detail, parentOf };

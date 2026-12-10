@@ -4,14 +4,14 @@ Writes site/data.json for the dashboard. Python standard library only.
 
 Data sources are modular connectors in scripts/connectors/ (one function per source, registered with
 @source); this file merges, enriches and correlates what they return, then writes the site data."""
-import json, os, re, sys, time, gzip, io, csv, smtplib, datetime as dt, urllib.request, urllib.parse
+import json, os, re, sys, time, gzip, io, csv, smtplib, ssl, datetime as dt, urllib.request, urllib.parse
 from email.message import EmailMessage
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import connectors
-from connectors.core import (meta_of, UA, NOW, errors, CVE_RE, get, get_json, iso, source, recent, load_lines)
+from connectors.core import (meta_of, UA, NOW, errors, CVE_RE, get, get_json, iso, source, recent, load_lines, clean_links)
 from connectors.ransomware import (ransomware_live, ransomfeed, ransomlook, ecrime)
 from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_pocs, exploitdb, nvd, circl_sightings, osv_recent, epss_scores)
 from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
@@ -1011,7 +1011,7 @@ def send_alerts(matches, path="data/alerted.json"):
                 msg["To"] = mail_to
                 msg.set_content(text)
                 with smtplib.SMTP(smtp_host, int(os.environ.get("SMTP_PORT") or "587"), timeout=60) as s:
-                    s.starttls()
+                    s.starttls(context=ssl.create_default_context())  # verify the server certificate before sending the password
                     if os.environ.get("SMTP_USER"):
                         s.login(os.environ["SMTP_USER"], os.environ.get("SMTP_PASS", ""))
                     s.send_message(msg)
@@ -1348,6 +1348,52 @@ def context_features(data, victims):
     print(f"[ok] Context: {len(stats)} groups, {len(spikes)} spikes, {reposts} re-posts, {len(tk)} takedown items, "
           f"{len(pf)} patch-first CVEs", file=sys.stderr)
 
+# ---------- IoC sanity: never publish private addresses or well-known services as indicators ----------
+# A poisoned or buggy feed could list e.g. a public DNS resolver or a LAN address: anyone who blocks or alerts
+# on Red Pill IoCs (firewalls, SIEM) would then break their own network or drown in false alarms.
+KNOWN_GOOD_IPS = {"1.1.1.1", "1.0.0.1", "8.8.8.8", "8.8.4.4", "9.9.9.9", "149.112.112.112", "208.67.222.222",
+                  "208.67.220.220", "94.140.14.14", "94.140.15.15", "2606:4700:4700::1111", "2001:4860:4860::8888"}
+KNOWN_GOOD_DOMAINS = {"google.com", "microsoft.com", "apple.com", "amazon.com", "cloudflare.com", "github.com",
+                      "githubusercontent.com", "windows.com", "windowsupdate.com", "office.com", "live.com",
+                      "akamai.net", "facebook.com", "youtube.com", "wikipedia.org", "mozilla.org", "dropbox.com"}
+
+def benign_ioc(i):
+    """True for an indicator that must not be published: non-public IP/network, well-known resolver or domain."""
+    import ipaddress
+    t, v = (i.get("type") or "").split(":")[0].lower(), (i.get("ioc") or "").strip().lower()
+    try:
+        if t == "ip":
+            host = v.rsplit(":", 1)[0] if v.count(":") == 1 else v.strip("[]")
+            return host in KNOWN_GOOD_IPS or not ipaddress.ip_address(host).is_global
+        if t == "cidr":
+            n = ipaddress.ip_network(v, strict=False)
+            return not n.is_global or n.prefixlen < (8 if n.version == 4 else 20)
+        if t == "domain":
+            return v.removeprefix("www.") in KNOWN_GOOD_DOMAINS
+        if t == "url":
+            u = urllib.parse.urlsplit(v if "://" in v else "http://" + v)
+            h = (u.hostname or "").removeprefix("www.")
+            try:
+                if not ipaddress.ip_address(h).is_global or h in KNOWN_GOOD_IPS:
+                    return True
+            except ValueError:
+                pass
+            return h in KNOWN_GOOD_DOMAINS and u.path in ("", "/") and not u.query  # bare site, not a file on it
+    except ValueError:
+        return False
+    return False
+
+def drop_benign_iocs(iocs):
+    keep = [i for i in iocs if not benign_ioc(i)]
+    if len(keep) < len(iocs):
+        print(f"[warn] IoCs: dropped {len(iocs) - len(keep)} private or well-known indicators", file=sys.stderr)
+    return keep
+
+def csv_cell(x):
+    """CSV value that a spreadsheet will not run as a formula."""
+    x = "" if x is None else str(x)
+    return "'" + x if x[:1] in ("=", "+", "-", "@", "\t", "\r") else x
+
 # ---------- Exports: CSV, STIX 2.1, RSS, JSON API ----------
 # STIX 2.1 predefined TLP marking (TLP:WHITE in TLP 1.0 = TLP:CLEAR in TLP 2.0): everything published is CLEAR.
 TLP_CLEAR_STIX = {"type": "marking-definition", "spec_version": "2.1", "id": "marking-definition--613f2e26-407d-48c7-9eca-b8e91df99dc9",
@@ -1361,8 +1407,8 @@ def write_exports(data, outdir):
     buf = _io.StringIO(); w = _csv.writer(buf)
     w.writerow(["type", "ioc", "malware", "first_seen", "status", "source", "reference", "confidence", "admiralty", "tlp"])
     for i in data["iocs"]:
-        w.writerow([i.get("type"), i.get("ioc"), i.get("malware"), i.get("date") or "", i.get("status"), i.get("source"), i.get("url"),
-                    i.get("confidence", ""), i.get("admiralty", ""), "TLP:" + i.get("tlp", "clear").upper()])
+        w.writerow([csv_cell(x) for x in (i.get("type"), i.get("ioc"), i.get("malware"), i.get("date") or "", i.get("status"), i.get("source"), i.get("url"),
+                    i.get("confidence", ""), i.get("admiralty", ""), "TLP:" + i.get("tlp", "clear").upper())])
     open(os.path.join(outdir, "iocs.csv"), "w", encoding="utf-8").write(buf.getvalue())
     # IoCs STIX 2.1
     NS = uuid.UUID("2b1d1d27-0c1c-4b3a-9a3e-2f5b6f0e7a11")
@@ -1964,6 +2010,7 @@ def main(outpath):
         if own:
             v["cves"] = own
     data["watch_terms"] = load_watchlist()
+    data["iocs"] = drop_benign_iocs(data["iocs"])
     dedupe_lists(data)
     data["ai_sources"] = ai_sources(data, atlas(), OA, aliases)
     data["watch"] = watch_matches(data["watch_terms"], data)
@@ -1977,6 +2024,7 @@ def main(outpath):
         v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)
     fl = Counter("green" if v["confidence"] >= 75 else "yellow" if v["confidence"] >= 50 else "red" for v in data["ransomware"])
     print(f"[ok] Reliability flags: {dict(fl)}", file=sys.stderr)
+    clean_links(data); clean_links(dedup)  # only http(s) links reach the site, the exports and the alerts
     assess(data)
     send_alerts(data["watch"])
     try:  # ATT&CK matrix data and Navigator layers: an extra, never blocks the update
