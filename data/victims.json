@@ -1,5 +1,53 @@
 [
 {
+"victim": "Municipality of Alsbach-Hahnlein",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-10T20:18:51.787616Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack",
+"group": "leaknet",
+"country": "",
+"sector": "",
+"date": "2026-12-10T20:18:29.242433Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leaknet"
+}
+],
+"facts": {}
+},
+{
+"victim": "tr***h.com",
+"group": "everstake",
+"country": "",
+"sector": "",
+"date": "2026-12-10T20:18:23.438214Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
+}
+],
+"facts": {}
+},
+{
 "victim": "Michaels.com",
 "group": "azur",
 "country": "",
@@ -40,10 +88,10 @@
 {
 "victim": "Stadtbau Amberg",
 "group": "qilin",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Other",
 "date": "2026-12-10T18:16:02.227439Z",
-"domain": "",
+"domain": "www.stadtbau-amberg.de",
 "description": "",
 "sources": [
 {
@@ -51,7 +99,14 @@
 "url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Farah & Farah",
@@ -73,56 +128,57 @@
 "victim": "Kenya Airways",
 "group": "everest",
 "country": "Kenya",
-"sector": "",
-"date": "2026-12-10T17:15:23.515638Z",
-"domain": "",
-"description": "",
+"sector": "Transportation",
+"date": "2026-12-10T16:45:39.919787Z",
+"domain": "kenya-airways.com",
+"description": "[AI generated] Kenya Airways is the national flag carrier airline of Kenya, headquartered in Nairobi. Operating in the aviation and air transportation industry, it provides passenger and cargo flight services across domestic, regional African, and international routes, connecting Africa to Europe, Asia, and the Middle East. The airline is partly state-owned and serves as a major hub carrier throug",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S2VueWEgQWlyd2F5c0BldmVyZXN0"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T15:01:32.593698Z",
+"screenshot": "https://images.ransomware.live/victims/bb0d759d5a302ce6107e3a5295cc6eb8.png",
+"infostealer": {
+"employees": 20,
+"users": 2741,
+"third_parties": 149,
+"total": 2910
+}
 },
 {
 "victim": "Ningbo Boway Alloy Material",
 "group": "eclipse",
-"country": "",
-"sector": "",
-"date": "2026-12-10T17:15:21.789730Z",
-"domain": "",
-"description": "",
+"country": "China",
+"sector": "Manufacturing",
+"date": "2026-12-10T16:22:01.657466Z",
+"domain": "bowayalloy.com",
+"description": "Ningbo Boway Alloy Material Company Limited researches, develops, manufactures, and sells non-ferrous alloy materials in Asia, Europe, North America, and internationally. It offers alloy strips; easy-to-cut alloys, wear-resistant and corrosion resistant alloys, lead-free environment-friendly easy-to-cut alloys, high-speed easy-to-cut alloys, and high-precision wrought alloys; and precision alloy w",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"facts": {}
 },
 {
-"victim": "Bati Group",
-"group": "qilin",
-"country": "Turkey",
-"sector": "Manufacturing",
-"date": "2026-12-10T16:16:42.732575Z",
-"domain": "www.batigroup.com.tr",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmluZ2JvIEJvd2F5IEFsbG95IE1hdGVyaWFsQEVjbGlwc2U="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/765636d071116a68702ad872962a6a8b.png",
 "infostealer": {
 "employees": 0,
-"users": 0,
+"users": 1,
 "third_parties": 0,
-"total": 0
+"total": 1
 }
 },
 {
@@ -188,6 +244,35 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Bati Group",
+"group": "qilin",
+"country": "Turkey",
+"sector": "Manufacturing",
+"date": "2026-12-10T15:50:15.797305Z",
+"domain": "batigroup.com.tr",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmF0aSBHcm91cEBxaWxpbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ddce825cdaa56d4de2d71085547655d1.png"
 },
 {
 "victim": "Patrick O'Connor & Associates, L.P.",
