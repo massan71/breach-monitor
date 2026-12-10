@@ -34,10 +34,10 @@
 {
 "victim": "Municipality of Alsbach-Hahnlein",
 "group": "rhysida",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Government & Defense",
 "date": "2026-12-10T20:18:51.787616Z",
-"domain": "",
+"domain": "alsbach-haehnlein.de",
 "description": "",
 "sources": [
 {
@@ -45,7 +45,14 @@
 "url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "797 GB on a Napkin: A Full Breakdown of the doTERRA Hack",
@@ -82,15 +89,19 @@
 {
 "victim": "Michaels.com",
 "group": "azur",
-"country": "",
-"sector": "",
-"date": "2026-12-10T19:15:54.219500Z",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-10T18:36:15.052251Z",
 "domain": "michaels.com",
-"description": "",
+"description": "Status: waiting | Data size: 1.2TB\nMichaels.com\nOur Twitter : https://x.com/azur1337\n- Customer PII: 70.6k emails, 46k phones, 81k addresses, 37k partial cards, 86k loyalty IDs, 85k user IDs + 4.5k employee records.\n- Payment/billing data: Partial card details + store bank account/routing numbers (no full PAN/CVV).\n- Database: 151 GiB BigQuery (3.29B sales rows), 57 GiB MongoDB, 297 MB Redis.\n- Cl",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/azur%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWljaGFlbHMuY29tQGF6dXI="
 }
 ],
 "facts": {},
@@ -99,23 +110,8 @@
 "users": 13418,
 "third_parties": 27,
 "total": 13454
-}
 },
-{
-"victim": "Ask Telemarketing",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-10T18:16:05.421729Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
+"attack_date": "2026-12-10T18:36:13.733082Z"
 },
 {
 "victim": "Farah & Farah",
@@ -132,6 +128,34 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Ask Telemarketing",
+"group": "rhysida",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-10T17:54:35.808107Z",
+"domain": "asktelemarketing.com",
+"description": "Ask Telemarketing ASK Telemarketing is a US-based company specializing in inbound and outbound call center services, business process outsourcing (BPO), and multichannel support, all delivered with a focus on Southern hospitality.    More",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXNrIFRlbGVtYXJrZXRpbmdAcmh5c2lkYQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T17:53:52.588282Z",
+"screenshot": "https://images.ransomware.live/victims/2c405f4ce7d56e10011ed7f84a245e8c.png",
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 3,
+"total": 8
+}
 },
 {
 "victim": "Stadtbau Amberg",
