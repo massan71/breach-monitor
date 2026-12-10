@@ -1,5 +1,27 @@
 [
 {
+"victim": "Michaels.com",
+"group": "azur",
+"country": "",
+"sector": "",
+"date": "2026-12-10T19:15:54.219500Z",
+"domain": "michaels.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/azur%20group"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 9,
+"users": 13418,
+"third_parties": 27,
+"total": 13454
+}
+},
+{
 "victim": "Ask Telemarketing",
 "group": "rhysida",
 "country": "",
@@ -83,10 +105,10 @@
 {
 "victim": "Bati Group",
 "group": "qilin",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Manufacturing",
 "date": "2026-12-10T16:16:42.732575Z",
-"domain": "",
+"domain": "www.batigroup.com.tr",
 "description": "",
 "sources": [
 {
@@ -94,7 +116,14 @@
 "url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Gnsoft Co., Ltd.",
