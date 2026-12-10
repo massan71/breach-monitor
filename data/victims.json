@@ -1,5 +1,53 @@
 [
 {
+"victim": "Ask Telemarketing",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-10T18:16:05.421729Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Stadtbau Amberg",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-10T18:16:02.227439Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Farah & Farah",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-10T18:15:30.340311Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "Kenya Airways",
 "group": "everest",
 "country": "Kenya",
@@ -44,22 +92,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "Patrick O'Connor & Associates, L.P.",
-"group": "aurora",
-"country": "",
-"sector": "",
-"date": "2026-12-10T16:16:13.514698Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aurora"
 }
 ],
 "facts": {}
@@ -127,6 +159,28 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Patrick O'Connor & Associates, L.P.",
+"group": "aurora",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-10T14:37:12.768853Z",
+"domain": "patrick o'connor & associates",
+"description": "[coaching] Patrick O'Connor & Associates, L.P. (d/b/a O'Connor & Associates, poconnor.com) is one of the largest property tax consulting firms in the United States. Founded in 1974 and headquartered at 2200 North Loop West, Suite 200, Houston, Texas 77018, the firm fields roughly 1,000 team members serving 185,000 clients across 49 states and Canada, handling approximately 295,000 property-tax pro",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGF0cmljayBPJ0Nvbm5vciAmIEFzc29jaWF0ZXMsIEwuUC5AYXVyb3Jh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/22c9a0e1f6025dbe8ea506d8775a5b5e.png"
 },
 {
 "victim": "Crypto Exchange",
