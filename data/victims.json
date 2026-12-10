@@ -1,194 +1,106 @@
 [
 {
-"victim": "networking-baden.ch",
-"group": "ven0m",
-"country": "Switzerland",
+"victim": "Bati Group",
+"group": "qilin",
+"country": "",
 "sector": "",
-"date": "2026-12-10T15:01:46.836136Z",
-"domain": "networking-baden.ch",
+"date": "2026-12-10T16:16:42.732575Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
-"victim": "Baldegg",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Other",
-"date": "2026-12-10T15:01:45.880205Z",
-"domain": "baldegg.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Bio-Senf",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Healthcare",
-"date": "2026-12-10T15:01:44.899838Z",
-"domain": "bio-senf.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "wuk.ch",
-"group": "ven0m",
-"country": "Switzerland",
+"victim": "Patrick O'Connor & Associates, L.P.",
+"group": "aurora",
+"country": "",
 "sector": "",
-"date": "2026-12-10T15:01:43.956121Z",
-"domain": "wuk.ch",
+"date": "2026-12-10T16:16:13.514698Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/aurora"
 }
 ],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
-"victim": "sk-aesthetics.ch",
-"group": "ven0m",
-"country": "Switzerland",
+"victim": "Gnsoft Co., Ltd.",
+"group": "metaencryptor",
+"country": "",
 "sector": "",
-"date": "2026-12-10T15:01:42.950573Z",
-"domain": "sk-aesthetics.ch",
+"date": "2026-12-10T16:01:29.285096Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
-"victim": "Jaybee",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Not Found",
-"date": "2026-12-10T15:01:41.950659Z",
-"domain": "jaybeeconsulting.ch",
+"victim": "SM Information Co., Ltd.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-10T16:01:28.319481Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
-"victim": "Asivbsa",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Not Found",
-"date": "2026-12-10T15:01:40.985175Z",
-"domain": "asivbsa.swiss",
+"victim": "Escambia River Electric Cooperative (EREC)",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-10T16:01:27.339049Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
-"victim": "Sportagon Gmbh",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-10T15:01:39.963415Z",
-"domain": "sportagon.ch",
+"victim": "Re-Steel Supply Company, Inc.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-10T16:01:26.363059Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
+"url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "Global Aviation Training Services (ATS) Limited",
 "group": "aurora",
 "country": "United Kingdom",
-"sector": "",
-"date": "2026-12-10T14:15:41.601764Z",
+"sector": "Transportation",
+"date": "2026-12-10T12:30:45.500527Z",
 "domain": "global-ats.com",
 "description": "Global Aviation Training Services (ATS) Limited (\"Global ATS\", company no. 07596473) — a UK air-traffic-control training organisation founded in 2001, headquartered at Hangar 35, Gloucestershire Airport, Staverton, Cheltenham GL51 6SR, with delivery facilities at Gloucestershire College (GlosCol). The UK's only privately-owned, UK CAA-approved Initial Training Organisation (ITO) and ASIC Premier-a",
 "city": "",
@@ -202,6 +114,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R2xvYmFsIEF2aWF0aW9uIFRyYWluaW5nIFNlcnZpY2VzIChBVFMpIExpbWl0ZWRAYXVyb3Jh"
 }
 ],
 "facts": {},
@@ -210,7 +126,268 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/79664f8f43a68e56846e2547796f79b7.png"
+},
+{
+"victim": "Port of Greater Baton Rouge",
+"group": "akira",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-10T12:29:14.120785Z",
+"domain": "portgbr.com",
+"description": "The Port of Greater Baton Rouge is strategically located at the head of deepwater navigation o\nn the Mississippi River, providing exceptional maritime infrastructure and connectivity for sh\nipping, barge, truck, and rail transport.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details\n,financial reports), personal files and customers data.",
+"attack_date": "2026-12-10T12:29:12.846078Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UG9ydCBvZiBHcmVhdGVyIEJhdG9uIFJvdWdlQGFraXJh"
 }
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "networking-baden.ch",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Professional Services",
+"date": "2026-12-10T11:50:36.749960Z",
+"domain": "networking-baden.ch",
+"description": "Sector: Networking | Status: FULL | Data size: 12 MB\nSITE: Networking Baden AG — business networking club in Baden, Switzerland. Organizes networking events, courses and member meetings for local businesspeople and companies. Full WordPress DB dump + WP salts + extracted email lists. DATA: 1,224 event registrations (names, emails, IPs), 1,412 advent-calendar registrations, ~25 business member acco",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bmV0d29ya2luZy1iYWRlbi5jaEB2ZW4wbQ=="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:50:36.219529Z",
+"data_size": "12 MB"
+},
+{
+"victim": "Baldegg",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Other",
+"date": "2026-12-10T11:50:15.824397Z",
+"domain": "baldegg.ch",
+"description": "Sector: cultural center | Status: FULL | Data size: 41 MB\nSITE: Baldegg Kulturzentrum — cultural center in Baldegg, Switzerland. Runs events, courses and community activities; takes registrations through its website. Full WordPress DB dump + salts + form data. DATA: ~3,637 CF7 form submission emails, event registrations with names, full contact-form archives, admin hashes.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFsZGVnZ0B2ZW4wbQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:50:15.386289Z",
+"data_size": "41 MB"
+},
+{
+"victim": "Bio-Senf",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Healthcare",
+"date": "2026-12-10T11:49:55.571135Z",
+"domain": "bio-senf.ch",
+"description": "Sector: Shop | Status: FULL | Data size: 42 MB\nSITE: Bio-Senf Zofingen — Swiss organic mustard/food producer with an online shop (Zofiger Bio-Senf products). Full WordPress DB dump + salts + customer emails. DATA: 2,010 WooCommerce orders (2016-2026, 10 years of sales), 1,628 old checkout form rows with customer names + street addresses, 102 order addresses, 85 unique customer emails.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmlvLVNlbmZAdmVuMG0="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:49:55.096554Z",
+"data_size": "42 MB"
+},
+{
+"victim": "wuk.ch",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-10T11:49:35.327484Z",
+"domain": "wuk.ch",
+"description": "Sector: IT Agency | Status: FULL | Data size: 500 MB\nAGENCY: wuk.ch / web updates kmu GmbH — Swiss web agency (Stefan + Helene) managing ~90 small-business client websites. 29 CLIENT WEBSITES + the agency's own master database. CONTENTS: - db_backup.sql — wuk.ch's OWN master DB (the agency itself, 187 MB raw) - lpo_db.sql.gz — Lungenpraxis Oberbil (doctor's practice) + creds - 29 client site MySQL",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d3VrLmNoQHZlbjBt"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:49:34.799778Z",
+"data_size": "500 MB"
+},
+{
+"victim": "sk-aesthetics.ch",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Healthcare",
+"date": "2026-12-10T11:49:16.192977Z",
+"domain": "sk-aesthetics.ch",
+"description": "Sector: Aesthetic medicine practic | Status: FULL | Data size: 540 MB\nSITE: SK-Aesthetics — dermatology / skin aesthetics clinic in Switzerland. Patients book consultations via the site. Full WordPress DB dump + salts + form leads + M365 refresh token. DATA: FULL MAILBOX DUMP of info@sk-aesthetics.ch — 3,662 emails with complete bodies + 632 attachments (537 MB, client photos/documents), form lead",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2stYWVzdGhldGljcy5jaEB2ZW4wbQ=="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:49:15.609654Z",
+"data_size": "540 MB"
+},
+{
+"victim": "Jaybee",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-10T11:48:55.842136Z",
+"domain": "jaybeeconsulting.ch",
+"description": "Sector: Crypto Consulting | Status: FULL | Data size: 1.2 GB\nJaybee Consulting is a Swiss company specializing in consulting services for cryptocurrency businesses worldwide. It has been alleged to have ties to one of our largest breaches involving a cryptocurrency exchange. Further details will appear on a separate page dedicated to the exchange in question. The Jaybee Consulting dump a full webs",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SmF5YmVlQHZlbjBt"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:48:55.298819Z",
+"data_size": "1.2 GB"
+},
+{
+"victim": "Asivbsa",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-10T11:48:35.538632Z",
+"domain": "asivbsa.swiss",
+"description": "Sector: Waste management | Status: FULL | Data size: 1.7 GB\nSITE: ASIVBSA — Swiss association for the waste management and environmental sector (KVA/waste industry). Trains and certifies professionals, runs association member services. Full WordPress DB dump + salts + member emails + COMPLETE document library. DATA: 352 B2B member contact emails (waste industry companies) + 1,235 PDF documents (1.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXNpdmJzYUB2ZW4wbQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:48:35.039312Z",
+"data_size": "1.7 GB"
+},
+{
+"victim": "Sportagon Gmbh",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-10T11:48:15.301149Z",
+"domain": "sportagon.ch",
+"description": "Sector: Sports Commerce | Status: FULL | Data size: 55.5 GB\nSportagon is a Swiss distributor of sports equipment, apparel, and exclusive brands, and operates wholesale and retail online shops.\nThis archive contains company records collected from the start of operations, including\ncorrespondence, invoices, website backups, contracts sponsorship agreements operational documentation. Customer Info. E",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3BvcnRhZ29uIEdtYmhAdmVuMG0="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T11:48:14.636415Z",
+"data_size": "55.5 GB"
 },
 {
 "victim": "Pacific Capital",
