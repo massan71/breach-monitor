@@ -1,5 +1,21 @@
 [
 {
+"victim": "Intmed",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-10T11:16:42.446486Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "SG Consultants",
 "group": "vexy",
 "country": "",
@@ -464,54 +480,6 @@
 "facts": {}
 },
 {
-"victim": "Al Taiseer Aluminium",
-"group": "wallstreet",
-"country": "",
-"sector": "",
-"date": "2026-12-10T09:15:47.526804Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
-}
-],
-"facts": {}
-},
-{
-"victim": "World Class Industries",
-"group": "wallstreet",
-"country": "",
-"sector": "",
-"date": "2026-12-10T09:15:46.566579Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
-}
-],
-"facts": {}
-},
-{
-"victim": "Regus",
-"group": "takahashi",
-"country": "",
-"sector": "",
-"date": "2026-12-10T09:15:45.146371Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/takahashi"
-}
-],
-"facts": {}
-},
-{
 "victim": "Measurabl, Inc.",
 "group": "rhysida",
 "country": "",
@@ -606,6 +574,82 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Regus",
+"group": "takahashi",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-10T07:44:06.520526Z",
+"domain": "regus.com",
+"description": "20,015 employees · 8,372 SSNs/SINs · 8,287 DOB · 8,442 salary records · sample public | Publication deadline: 2026-12-25T23:59:59Z",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp"
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T07:43:44.324086Z",
+"screenshot": "https://images.ransomware.live/victims/765f76b6113d63c4f328e0651fe52e9f.png",
+"infostealer": {
+"employees": 111,
+"users": 2235,
+"third_parties": 129,
+"total": 2475
+}
+},
+{
+"victim": "Al Taiseer Aluminium",
+"group": "wallstreet",
+"country": "Saudi Arabia",
+"sector": "Manufacturing",
+"date": "2026-12-10T07:26:52.505039Z",
+"domain": "",
+"description": "TALCO Company continuously applies its environmental, social and corporate governance practices performed as per the content of the internal governance regulation and the rules and standards governing the management of the company. This is done to develop a framework to ensure its compliance within the requirements of corporate governance, the relevant laws and regulations, and adopting the best p",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWwgVGFpc2VlciBBbHVtaW5pdW1AV2FsbHN0cmVldA=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T07:08:00Z"
+},
+{
+"victim": "World Class Industries",
+"group": "wallstreet",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-10T07:26:32.987416Z",
+"domain": "worldclassind.com",
+"description": "ISO 9001:2015\nAt WCI, quality isn’t a checkbox – it’s a core principle woven into everything we do. All WCI locations proudly utilize the ISO 9001:2015 certified quality management system, underscoring our relentless focus on operational excellence and customer satisfaction. This globally recognized standard validates our ability to consistently deliver components, kits and assemblies that meet or",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V29ybGQgQ2xhc3MgSW5kdXN0cmllc0BXYWxsc3RyZWV0"
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T07:11:31Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Management, Engineering & Contracting Kinshasa",
