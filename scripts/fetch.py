@@ -18,6 +18,7 @@ from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, a
 from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, urlhaus, malwarebazaar, openphish, phishtank)
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
+from connectors.isc import isc_data, research_scanner
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
@@ -447,6 +448,30 @@ LIST_SOURCE = {"cves": "NVD", "certs": None}
 
 def victim_tlp(v):
     return max((meta_of(x["name"])[1] for x in v.get("sources") or []) or ["clear"], key=lambda x: TLP_ORDER.get(x, 2))
+
+def isc_context(isc, data, tor):
+    """Puts the IPs that DShield sensors report most next to what Red Pill already knows about them:
+    other IoC sources that list the IP (each one is an independent source for the confidence), Tor exit,
+    known research scanner. ISC warns these lists are unfiltered: they stay context, never IoCs."""
+    if not isc:
+        return {}
+    rel, tlp = meta_of("SANS ISC Top IPs")
+    if tlp != "clear":  # the site is public: only TLP:CLEAR data is published
+        isc["ips"] = []
+    by_ip = {}
+    for i in data.get("iocs", []):
+        v = (i.get("ioc") or "").strip()
+        ip = v.rsplit(":", 1)[0] if v.count(":") == 1 else v
+        if ip:
+            by_ip.setdefault(ip, set()).add(i.get("source") or "")
+    for r in isc.get("ips", []):
+        also = sorted(x for x in by_ip.get(r["ip"], ()) if x)
+        r["also"], r["tor"] = also, r["ip"] in (tor or ())
+        r["scanner"] = research_scanner(r.get("feeds"))
+        n = 1 + len(also)
+        r["confidence"] = max(5, min(98, REL_BASE.get(rel, 50) + 10 * (n - 1) - (25 if r["scanner"] else 0)))
+        r["admiralty"] = rel + ("1" if n >= 3 else "2" if n == 2 else "3")
+    return isc
 
 def assess(data):
     from collections import Counter
@@ -1912,6 +1937,12 @@ def main(outpath):
     for i in data["iocs"]:
         if (i.get("ioc") or "").rsplit(":", 1)[0] in tor:
             i["tor"] = True
+    try:  # SANS ISC / DShield: Internet-wide attack context, an extra that never blocks the update
+        data["isc"] = isc_context(isc_data(), data, tor)
+    except Exception as e:
+        errors.append(f"SANS ISC: {e}")
+        print(f"[error] SANS ISC: {e}", file=sys.stderr)
+        data["isc"] = {}
     data["agentic"] = agentic_analysis(agentic_signatures(), data, aliases)
     from collections import Counter as _C
     live, conf_live = _C(), _C()

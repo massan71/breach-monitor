@@ -13,6 +13,7 @@ update goes on), records its status for the [Sources page](../../site/sources.ht
 | `feeds.py` | RSS/Atom: news, national agencies, vendor advisories, threat research; AlienVault OTX; Hacker News |
 | `iocs.py` | abuse.ch (Feodo, ThreatFox, URLhaus, MalwareBazaar, SSLBL), C2IntelFeeds, Spamhaus DROP, OpenPhish, PhishTank, Tor exits |
 | `breaches.py` | Have I Been Pwned, crt.sh |
+| `isc.py` | SANS Internet Storm Center / DShield: Infocon, top ports, top source IPs, daily summary (CC BY-NC-SA 4.0, cached per day) |
 | `ai.py` | offensive.agency, OpenAttacks.ai, MITRE ATLAS, Anthropic threat reports |
 | `breachsense.py` | example drop-in plugin (disabled by default) |
 
