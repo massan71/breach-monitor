@@ -1,5 +1,38 @@
 [
 {
+"victim": "Kenya Airways",
+"group": "everest",
+"country": "Kenya",
+"sector": "",
+"date": "2026-12-10T17:15:23.515638Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "Ningbo Boway Alloy Material",
+"group": "eclipse",
+"country": "",
+"sector": "",
+"date": "2026-12-10T17:15:21.789730Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {}
+},
+{
 "victim": "Bati Group",
 "group": "qilin",
 "country": "",
@@ -91,6 +124,48 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Crypto Exchange",
+"group": "ven0m",
+"country": "Singapore",
+"sector": "Financial Services",
+"date": "2026-12-10T13:49:45.752868Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2027-01-05 00:00 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-10T13:49:45.209803Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q3J5cHRvIEV4Y2hhbmdlQHZlbjBt"
+}
+],
+"facts": {}
+},
+{
+"victim": "Censored",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-10T13:49:26.301978Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-16 02:45 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-10T13:49:25.484693Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2Vuc29yZWRAdmVuMG0="
 }
 ],
 "facts": {}
