@@ -25,10 +25,10 @@
 {
 "victim": "Baldegg",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Other",
 "date": "2026-12-10T15:01:45.880205Z",
-"domain": "",
+"domain": "baldegg.ch",
 "description": "",
 "sources": [
 {
@@ -36,15 +36,22 @@
 "url": "https://www.ransomlook.io/group/ven0m"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Bio-Senf",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Healthcare",
 "date": "2026-12-10T15:01:44.899838Z",
-"domain": "",
+"domain": "bio-senf.ch",
 "description": "",
 "sources": [
 {
@@ -52,7 +59,14 @@
 "url": "https://www.ransomlook.io/group/ven0m"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "wuk.ch",
@@ -103,10 +117,10 @@
 {
 "victim": "Jaybee",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Not Found",
 "date": "2026-12-10T15:01:41.950659Z",
-"domain": "",
+"domain": "jaybeeconsulting.ch",
 "description": "",
 "sources": [
 {
@@ -114,15 +128,22 @@
 "url": "https://www.ransomlook.io/group/ven0m"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Asivbsa",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Not Found",
 "date": "2026-12-10T15:01:40.985175Z",
-"domain": "",
+"domain": "asivbsa.swiss",
 "description": "",
 "sources": [
 {
@@ -130,15 +151,22 @@
 "url": "https://www.ransomlook.io/group/ven0m"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Sportagon Gmbh",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-10T15:01:39.963415Z",
-"domain": "",
+"domain": "sportagon.ch",
 "description": "",
 "sources": [
 {
@@ -146,7 +174,14 @@
 "url": "https://www.ransomlook.io/group/ven0m"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Global Aviation Training Services (ATS) Limited",
@@ -181,8 +216,8 @@
 "victim": "Pacific Capital",
 "group": "qilin",
 "country": "United States",
-"sector": "",
-"date": "2026-12-10T13:18:56.153444Z",
+"sector": "Financial Services",
+"date": "2026-12-10T11:45:16.777863Z",
 "domain": "pacificcapital.com",
 "description": "Insurance",
 "sources": [
@@ -193,6 +228,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40161"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFjaWZpYyBDYXBpdGFsQHFpbGlu"
 }
 ],
 "facts": {},
@@ -201,14 +240,16 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/e10abfb3bed058414abae7ac2b7c73cd.png"
 },
 {
 "victim": "Mekalerun",
 "group": "qilin",
 "country": "Spain",
 "sector": "",
-"date": "2026-12-10T13:18:55.145978Z",
+"date": "2026-12-10T11:44:32.895356Z",
 "domain": "mekalerun.com",
 "description": "Industrial Machinery & Equipment",
 "sources": [
@@ -219,6 +260,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40162"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVrYWxlcnVuQHFpbGlu"
 }
 ],
 "facts": {},
@@ -227,14 +272,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/848b1249a38f0d93a052d7d19b6dde7e.png"
 },
 {
 "victim": "Intmed",
 "group": "rhysida",
 "country": "Brazil",
-"sector": "",
-"date": "2026-12-10T11:16:42.446486Z",
+"sector": "Healthcare",
+"date": "2026-12-10T11:12:28.058543Z",
 "domain": "intmed.com.br",
 "description": "Intmed\nIntmed is a Brazilian technology and innovation consultancy specializing in software engineering, product design, and business strategy.\n\n\n\nMore",
 "sources": [
@@ -245,6 +292,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40159"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW50bWVkQHJoeXNpZGE="
 }
 ],
 "facts": {},
@@ -253,7 +304,9 @@
 "users": 8,
 "third_parties": 6,
 "total": 14
-}
+},
+"attack_date": "2026-12-10T11:11:54.008255Z",
+"screenshot": "https://images.ransomware.live/victims/eeb4fce69e9580108b4746450f8b0594.png"
 },
 {
 "victim": "SG Consultants",
