@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0d0f13">
@@ -42,12 +43,12 @@
 <script src="rp-graph.js"></script>
 <script src="rp-attack.js"></script>
 <script>
-const {t,$,esc,safe,fmt,fmtDay,TYPES,REV,flag,conf,entityUrl,srcLinks}=RP;
+const {t,$,esc,escU,safe,fmt,fmtDay,TYPES,REV,flag,conf,entityUrl,srcLinks}=RP;
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
 const norm=s=>String(s||"").toLowerCase().replace(/ ransomware| team| group| locker/g,"").replace(/[^a-z0-9]/g,"");
 const rxOf=terms=>{terms=[...new Set(terms.filter(x=>x&&x.length>=4).map(x=>x.toLowerCase()))];return terms.length?new RegExp("(^|[^a-z0-9])("+terms.map(x=>x.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")([^a-z0-9]|$)","i"):null};
 const chip=(o,w)=>`<a class="ent" href="${entityUrl(o.id)}"><i style="color:${TYPES[o.type].color}">${TYPES[o.type].icon}</i>${esc(o.name)}${w!=null&&w!==""?` <b>${w}</b>`:""}</a>`;
-const ext=(u,l)=>safe(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l);
+const ext=(u,l)=>safe(u)?`<a href="${escU(u)}" target="_blank" rel="noopener">${esc(l)}</a>`:esc(l);
 
 RP.load(true).then(M=>{
   $("#gen").textContent=t("Updated ")+fmt(M.G.generated);
@@ -130,7 +131,7 @@ function render(M,n){
     const order=["reconnaissance","resource-development","initial-access","execution","persistence","privilege-escalation","stealth","defense-impairment","defense-evasion","credential-access","discovery","lateral-movement","collection","command-and-control","exfiltration","impact"];
     const by={};Object.values(T).forEach(x=>x.tactics.forEach(tc=>(by[tc]=by[tc]||[]).push(x.id)));
     ttp=`<div class="card" id="ttp"><h3>${esc(t(n.type==="intrusion-set"?"Techniques (ATT&CK)":n.type==="identity"||n.type==="location"?"Techniques most used against it":"Techniques of the linked groups"))}${n.type!=="intrusion-set"?` <span class="muted small">MITRE ATT&amp;CK · ${n.type==="identity"||n.type==="location"?esc(t("by groups that target it"))+" · ":""}${profs.length} ${t(profs.length===1?"group":"groups")}</span>`:""}</h3>
-     <div class="tactics">${order.filter(o=>by[o]).map(o=>`<div class="tactic"><b>${esc(o.replace(/-/g," "))}</b>${by[o].sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b)).map(i=>`<a class="tech" href="${esc(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name+(T[i].sources?.length?" · "+T[i].sources.map(s=>s.name).join(", "):""))}">${esc(i)}${profs.length>1&&cnt[i]>1?" ×"+cnt[i]:""}</a>`).join("")}</div>`).join("")}</div></div>`}
+     <div class="tactics">${order.filter(o=>by[o]).map(o=>`<div class="tactic"><b>${esc(o.replace(/-/g," "))}</b>${by[o].sort((a,b)=>cnt[b]-cnt[a]||a.localeCompare(b)).map(i=>`<a class="tech" href="${escU(T[i].url)}" target="_blank" rel="noopener" title="${esc(T[i].name+(T[i].sources?.length?" · "+T[i].sources.map(s=>s.name).join(", "):""))}">${esc(i)}${profs.length>1&&cnt[i]>1?" ×"+cnt[i]:""}</a>`).join("")}</div>`).join("")}</div></div>`}
   // relationships table with evidence
   const relHtml=Object.entries(rel).map(([k,L])=>`<h4 style="margin:12px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t(k))} · ${L.length}</h4>`+
     (k==="targets"||k==="targeted by"?`<div>${L.slice(0,60).map(({e,o})=>chip(o,e.weight)).join("")}${L.length>60?` <span class="muted small">+${L.length-60}</span>`:""}</div>`:
@@ -178,7 +179,7 @@ function render(M,n){
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px"><a class="btn" href="${full}">${esc(t("Full matrix"))}</a>${one?`<a class="btn" href="${RA.navGroup(n.key||n.name)}" target="_blank" rel="noopener">${esc(t("Open in ATT&CK Navigator"))}</a>`:""}</div>
       ${one&&A.groups[n.key||n.name]?.refs?.length?`<p class="small muted" style="margin:0 0 8px">${esc(t("Techniques from MITRE ATT&CK and from public reports (agency advisories, vendor research) that print the technique ID; click a technique for its sources."))} ${esc(t("Sources"))}: ${A.groups[n.key||n.name].refs.map(r=>ext(r.url,r.name)).join(" · ")}</p>`:""}
       <div class="amx-wrap" id="amx"></div><div id="tdet" class="small" style="margin-top:10px"></div>
-      ${mits.length?`<h4 style="margin:14px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Mitigations that cover the most"))}</h4><div>${mits.map(m=>`<a class="ent" href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.id)} ${esc(m.name||"")} <b>${m.techs.length}</b></a>`).join("")}</div>`:""}`;
+      ${mits.length?`<h4 style="margin:14px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Mitigations that cover the most"))}</h4><div>${mits.map(m=>`<a class="ent" href="${escU(m.url)}" target="_blank" rel="noopener">${esc(m.id)} ${esc(m.name||"")} <b>${m.techs.length}</b></a>`).join("")}</div>`:""}`;
     let sel=null;const draw=()=>{RA.render($("#amx"),A,S,{selected:sel,onPick:id=>{sel=id;draw();$("#tdet").innerHTML=`<div class="card" style="background:var(--panel2);margin:0">${RA.detail(A,S,id)}</div>`}})};draw();
     $("#tdet").onclick=e=>{const a=e.target.closest("[data-pick]");if(a){e.preventDefault();sel=a.dataset.pick;draw();$("#tdet").innerHTML=`<div class="card" style="background:var(--panel2);margin:0">${RA.detail(A,S,sel)}</div>`}};
   }).catch(()=>{});

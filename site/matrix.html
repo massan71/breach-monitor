@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0d0f13">
@@ -48,7 +49,7 @@
 <script src="rp-graph.js"></script>
 <script src="rp-attack.js"></script>
 <script>
-const {t,$,esc,fmt,entityUrl,slug}=RP;
+const {t,$,esc,escU,fmt,entityUrl,slug}=RP;
 document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.textContent));
 document.querySelectorAll("#wmode option").forEach(o=>o.textContent=t(o.textContent));$("#q").placeholder=t($("#q").placeholder);
 let A,G,S=new Map(),sel=null;
@@ -95,12 +96,12 @@ function side(){
 function mit(){
   const L=RA.mitigations(A,S,12), mx=Math.max(1,...L.map(x=>x.w));
   $("#mit").innerHTML=`<h3>${esc(t("Mitigations that cover the most"))} <span class="muted small">MITRE ATT&amp;CK</span></h3>
-   ${L.length?`<table class="mini mit">${L.map(x=>`<tr><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a></td><td>${esc(x.name||"")}<div class="bar" style="width:${(x.w/mx*100).toFixed(0)}%"></div></td><td class="small muted nowrap">${x.techs.length} ${esc(t("techniques"))}</td></tr>`).join("")}</table>
+   ${L.length?`<table class="mini mit">${L.map(x=>`<tr><td><a href="${escU(x.url)}" target="_blank" rel="noopener">${esc(x.id)}</a></td><td>${esc(x.name||"")}<div class="bar" style="width:${(x.w/mx*100).toFixed(0)}%"></div></td><td class="small muted nowrap">${x.techs.length} ${esc(t("techniques"))}</td></tr>`).join("")}</table>
    <p class="muted small">${esc(t("Ranked by how much of the selection each mitigation addresses (same score as the matrix colour)."))}</p>`:`<p class="muted small">${esc(t("Nothing in the current window."))}</p>`}`;
 }
 function cov(k,val,W){
   const vic={};for(const v of G.victims)if(v.group&&(k==="all"||k==="group"||v[k]===val))vic[v.group]=(vic[v.group]||0)+1;
-  if(k==="group"){$("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${esc(A.groups[val]?.name||val)}: ${A.groups[val]?.id?`<a href="${esc(A.groups[val].url)}" target="_blank" rel="noopener">${esc(A.groups[val].id)}</a>`:esc(t("from public reports"))} · ${A.groups[val]?.techniques.length||0} ${esc(t("techniques"))}</p>${A.groups[val]?.refs?.length?`<p class="small">${esc(t("Sources"))}: ${A.groups[val].refs.map(r=>`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(" · ")}</p>`:""}`;return}
+  if(k==="group"){$("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${esc(A.groups[val]?.name||val)}: ${A.groups[val]?.id?`<a href="${escU(A.groups[val].url)}" target="_blank" rel="noopener">${esc(A.groups[val].id)}</a>`:esc(t("from public reports"))} · ${A.groups[val]?.techniques.length||0} ${esc(t("techniques"))}</p>${A.groups[val]?.refs?.length?`<p class="small">${esc(t("Sources"))}: ${A.groups[val].refs.map(r=>`<a href="${escU(r.url)}" target="_blank" rel="noopener">${esc(r.name)}</a>`).join(" · ")}</p>`:""}`;return}
   const all=Object.entries(vic).sort((a,b)=>b[1]-a[1]), tot=all.reduce((s,[,n])=>s+n,0), inA=all.filter(([g])=>A.groups[g]), cv=inA.reduce((s,[,n])=>s+n,0), miss=all.filter(([g])=>!A.groups[g]);
   $("#cov").innerHTML=`<h3>${esc(t("Coverage"))}</h3><p class="small">${inA.length} ${esc(t("of"))} ${all.length} ${esc(t("groups with victims have ATT&CK techniques (MITRE or public reports)"))} · <b>${tot?Math.round(cv/tot*100):0}%</b> ${esc(t("of the victims"))}.</p>
    ${miss.length?`<h4 style="margin:10px 0 6px;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)">${esc(t("Without ATT&CK techniques"))}</h4><div>${miss.slice(0,40).map(([g,n])=>`<a class="ent" href="${entityUrl("intrusion-set--"+slug(g))}"><i style="color:${RP.TYPES["intrusion-set"].color}">◆</i>${esc(g)} <b>${n}</b></a>`).join("")}${miss.length>40?` <span class="muted small">+${miss.length-40}</span>`:""}</div>`:""}`;

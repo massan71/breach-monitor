@@ -9,7 +9,7 @@ A connector with output="<list>" is a drop-in plugin: put the file in scripts/co
 and fetch.py runs it and appends its rows to data["<list>"]. See scripts/connectors/README.md.
 Python standard library only.
 """
-import json, os, re, sys, time, datetime as dt, urllib.request, urllib.parse
+import ipaddress, json, os, re, socket, sys, time, datetime as dt, urllib.error, urllib.request, urllib.parse
 from email.utils import parsedate_to_datetime
 
 UA = "red-pill/1.0 (+https://github.com)"
@@ -18,12 +18,61 @@ DAYS = 7  # window shown on the dashboard
 errors = []
 CVE_RE = re.compile(r"CVE-\d{4}-\d{4,7}", re.I)
 
-def get(url, timeout=60, headers=None, data=None):
+MAX_BYTES = 300_000_000  # no source is anywhere near this; it only stops a runaway download
+
+def _public_host(url):
+    """True when url is http(s) and its host resolves only to public internet addresses."""
+    u = urllib.parse.urlsplit(url)
+    if u.scheme not in ("http", "https") or not u.hostname:
+        return False
+    try:
+        addrs = {a[4][0] for a in socket.getaddrinfo(u.hostname, u.port or (443 if u.scheme == "https" else 80))}
+    except OSError:
+        return False
+    return bool(addrs) and all(ipaddress.ip_address(a.split("%")[0]).is_global for a in addrs)
+
+class _PublicRedirects(urllib.request.HTTPRedirectHandler):
+    """Follow a redirect only to a public http(s) address (pages listed by third parties)."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        if not _public_host(newurl):
+            raise urllib.error.URLError("redirect to a non-public address refused")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+_public_opener = urllib.request.build_opener(_PublicRedirects)
+
+def get(url, timeout=60, headers=None, data=None, max_bytes=MAX_BYTES, public_only=False):
+    """GET (or POST with data) a URL. public_only: for URLs that come from third-party data, refuse
+    anything that is not http(s) to a public address, redirects included."""
     h = {"User-Agent": UA, "Accept": "*/*"}
     h.update(headers or {})
     req = urllib.request.Request(url, headers=h, data=data)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    if public_only and not _public_host(url):
+        raise urllib.error.URLError("non-public address refused")
+    with (_public_opener.open if public_only else urllib.request.urlopen)(req, timeout=timeout) as r:
+        body = r.read(max_bytes + 1)
+    if len(body) > max_bytes:
+        raise ValueError(f"response larger than {max_bytes} bytes")
+    return body
+
+# Links shown on the site and in the exports must be web links: a feed could carry javascript: or data: URLs.
+LINK_KEYS = {"url", "report", "screenshot", "sigma", "yara", "repo", "link", "href", "reference", "website", "homepage"}
+WEB_LINK = re.compile(r"https?://[^\x00-\x1f\"<>`]+\Z", re.I)
+
+def clean_links(obj):
+    """Blank (in place) every link field whose value is not a plain http(s) URL; drop such entries from link lists."""
+    if isinstance(obj, dict):
+        for k, v in obj.items():
+            if isinstance(v, str):
+                if v and (k in LINK_KEYS or k.endswith("_url")) and not WEB_LINK.match(v.strip()):
+                    obj[k] = ""
+            elif k == "press" and isinstance(v, list):
+                obj[k] = [x for x in v if isinstance(x, str) and WEB_LINK.match(x.strip())]
+            else:
+                clean_links(v)
+    elif isinstance(obj, list):
+        for x in obj:
+            clean_links(x)
+    return obj
 
 def get_json(url):
     return json.loads(get(url))

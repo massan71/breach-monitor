@@ -1,0 +1,11 @@
+# Keep the pinned action hashes and Python packages up to date: Dependabot opens a PR, the owner merges.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+  - package-ecosystem: pip
+    directory: /scripts
+    schedule:
+      interval: weekly

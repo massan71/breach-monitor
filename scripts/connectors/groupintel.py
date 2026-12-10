@@ -22,11 +22,12 @@ URL_RE = re.compile(r"https?://[^\s|)<>\]]+")
 def _repo_files(repo):
     """{path: text} of the .md/.csv files of a GitHub repository (default branch zip)."""
     name = repo.rstrip("/").split("/")[-1]
-    raw = get(f"https://codeload.github.com/{repo.split('github.com/')[1]}/zip/refs/heads/main", timeout=90)
+    raw = get(f"https://codeload.github.com/{repo.split('github.com/')[1]}/zip/refs/heads/main", timeout=90, max_bytes=100_000_000)
     out = {}
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
-        for n in z.namelist():
-            if n.endswith((".md", ".csv")):
+        for i in z.infolist():
+            n = i.filename
+            if n.endswith((".md", ".csv")) and i.file_size <= 20_000_000:  # skip oversized (zip bomb) entries
                 out[n.split("/", 1)[1] if "/" in n else n] = z.read(n).decode("utf-8", "replace")
     if not out:
         raise ValueError(f"{name}: empty archive")
@@ -154,7 +155,7 @@ def read_reports(urls, max_new=int(os.environ.get("REDPILL_MAX_REPORTS", "45")))
             cache[u] = {"t": now, "ok": False, "why": "pdf"}
             continue
         try:
-            title, text = _text(get(u, timeout=25, headers={"Accept": "text/html,application/xhtml+xml"})[:6_000_000])
+            title, text = _text(get(u, timeout=25, headers={"Accept": "text/html,application/xhtml+xml"}, max_bytes=6_000_000, public_only=True))
             cache[u] = {"t": now, "ok": True, "title": title, "ttps": sorted(set(TID_RE.findall(text))),
                         "cves": sorted({c.upper() for c in CVE_RE.findall(text)})}
             fetched += 1
