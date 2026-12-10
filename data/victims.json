@@ -1,51 +1,110 @@
 [
 {
+"victim": "Global Aviation Training Services (ATS) Limited",
+"group": "aurora",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-10T14:15:41.601764Z",
+"domain": "global-ats.com",
+"description": "Global Aviation Training Services (ATS) Limited (\"Global ATS\", company no. 07596473) — a UK air-traffic-control training organisation founded in 2001, headquartered at Hangar 35, Gloucestershire Airport, Staverton, Cheltenham GL51 6SR, with delivery facilities at Gloucestershire College (GlosCol). The UK's only privately-owned, UK CAA-approved Initial Training Organisation (ITO) and ASIC Premier-a",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40160"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
 "victim": "Pacific Capital",
 "group": "qilin",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-10T13:18:56.153444Z",
-"domain": "",
-"description": "",
+"domain": "pacificcapital.com",
+"description": "Insurance",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40161"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "Mekalerun",
 "group": "qilin",
-"country": "",
+"country": "Spain",
 "sector": "",
 "date": "2026-12-10T13:18:55.145978Z",
-"domain": "",
-"description": "",
+"domain": "mekalerun.com",
+"description": "Industrial Machinery & Equipment",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40162"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Intmed",
 "group": "rhysida",
-"country": "",
+"country": "Brazil",
 "sector": "",
 "date": "2026-12-10T11:16:42.446486Z",
-"domain": "",
-"description": "",
+"domain": "intmed.com.br",
+"description": "Intmed\nIntmed is a Brazilian technology and innovation consultancy specializing in software engineering, product design, and business strategy.\n\n\n\nMore",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40159"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 6,
+"total": 14
+}
 },
 {
 "victim": "SG Consultants",
@@ -77,8 +136,8 @@
 "victim": "Binh Duong Lottery",
 "group": "orova",
 "country": "Vietnam",
-"sector": "",
-"date": "2026-12-10T10:15:50.066570Z",
+"sector": "Other",
+"date": "2026-12-10T09:58:16.510019Z",
 "domain": "xosobinhduong.com.vn",
 "description": "Công ty TNHH MTV Xổ số kiến thiết Bình Dương là doanh nghiệp 100% vốn nhà nước, hoạt động chính trong lĩnh vực trò chơi xổ số có thưởng. Được thành lập năm 1979 với tên gọi ban đầu là Ban Xổ số kiến thiết tỉnh Sông Bé, trải qua 46 năm hình thành và phát triển với nhiều tên gọi khác nhau, thử thách khác nhau… nhưng với tinh thần đoàn kết, sáng tạo, tất cả vì mục tiêu \"Ích nước – Lợi nhà\", Công ty T",
 "sources": [
@@ -89,6 +148,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40122"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmluaCBEdW9uZyBMb3R0ZXJ5QE9yb3Zh"
 }
 ],
 "facts": {},
@@ -97,143 +160,226 @@
 "users": 2,
 "third_parties": 6,
 "total": 12
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"data_size": "51.65 GB",
+"screenshot": "https://images.ransomware.live/victims/2dbb501aa2d83c903e2fd78642b3f355.png"
 },
 {
 "victim": "Company #380",
 "group": "n0n",
 "country": "Ireland",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:48.120828Z",
+"sector": "",
+"date": "2026-12-10T09:57:44.136865Z",
 "domain": "",
-"description": "",
+"description": "professional services and location analytics · Ireland | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgwQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40123"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:57:28.252741Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #379",
 "group": "n0n",
 "country": "Canada",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:47.107802Z",
+"sector": "",
+"date": "2026-12-10T09:57:09.603350Z",
 "domain": "",
-"description": "",
+"description": "general merchandise and automotive retail · Canada | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc5QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40124"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:56:53.030358Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #378",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:46.044543Z",
+"sector": "",
+"date": "2026-12-10T09:56:34.448512Z",
 "domain": "",
-"description": "",
+"description": "consumer health technology and illness tracking · United States | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc4QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40125"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:56:17.283858Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #377",
 "group": "n0n",
 "country": "Canada",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:45.044716Z",
+"sector": "",
+"date": "2026-12-10T09:55:58.507367Z",
 "domain": "",
-"description": "",
+"description": "ecommerce software · Canada | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc3QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40126"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:55:41.100422Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #376",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:42.810713Z",
+"sector": "",
+"date": "2026-12-10T09:55:22.470344Z",
 "domain": "",
-"description": "",
+"description": "automotive · United States | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc2QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40127"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:55:01.376503Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #375",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:41.576049Z",
+"sector": "",
+"date": "2026-12-10T09:54:42.757774Z",
 "domain": "",
-"description": "",
+"description": "digital media publishing and advertising · United States | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc1QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40128"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:54:26.426798Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #374",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:40.573053Z",
+"sector": "",
+"date": "2026-12-10T09:54:07.653909Z",
 "domain": "",
-"description": "",
+"description": "financial services · United States | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzc0QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40129"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:53:49.660333Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #373",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-10T10:15:39.391458Z",
+"sector": "",
+"date": "2026-12-10T09:53:30.946198Z",
 "domain": "",
-"description": "",
+"description": "advertising technology · United States | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzczQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40130"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-10T09:53:13.939391Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #372",
@@ -251,6 +397,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzcyQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40131"
 }
 ],
 "facts": {},
@@ -263,12 +413,20 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-10T09:15:39.544580Z",
-"domain": "www.cervanteslawyers.com",
-"description": "",
+"domain": "cervanteslawyers.com",
+"description": "Established 35 years ago, the dedicated St. Louis personal injury attorneys at Cervantes & Associates have earned national recognition for maintaining high ethical standards and successfully representing thousands of injured clients in a wide variety of personal injury matters throughout Missouri, including St. Louis and St. Charles Counties, and Illinois.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3QuIExvdWlzIEluanVyeSBBdHRvcm5leXNAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40154"
 }
 ],
 "facts": {},
@@ -278,7 +436,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"data_size": "160.00 GB",
+"screenshot": "https://images.ransomware.live/victims/cf75da8301ed7f118ff36db9c2665990.png"
 },
 {
 "victim": "Mayer, Graff & Wallace, LLP",
@@ -286,12 +447,20 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-10T09:15:38.566016Z",
-"domain": "www.mgwlawwi.com",
-"description": "",
+"domain": "mgwlawwi.com",
+"description": "Insurance is rarely as simple as filing a claim and receiving approval. Insurers have strong incentives to deny claims and will often do so using legally questionable logic.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWF5ZXIsIEdyYWZmICYgV2FsbGFjZSwgTExQQE9yb3Zh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40155"
 }
 ],
 "facts": {},
@@ -301,7 +470,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png"
 },
 {
 "victim": "GrinOn Industries",
@@ -309,12 +480,20 @@
 "country": "United States",
 "sector": "Other",
 "date": "2026-12-10T09:15:37.569350Z",
-"domain": "www.bottomsupbeer.com",
-"description": "",
+"domain": "bottomsupbeer.com",
+"description": "I invented Bottoms Up from the patrons' perspective. I always saw my service being slowed down by the need to pour beer and thought:\nWhat if the beers filled themselves?",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3Jpbk9uIEluZHVzdHJpZXNAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40156"
 }
 ],
 "facts": {},
@@ -324,7 +503,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"data_size": "13.20 GB",
+"screenshot": "https://images.ransomware.live/victims/a418889e7587eedfffffa6a5b44c8e34.png"
 },
 {
 "victim": "Cartiera di Galliera",
@@ -342,6 +524,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FydGllcmEgZGkgR2FsbGllcmFAdGhlZ2VudGxlbWVu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40147"
 }
 ],
 "facts": {},
@@ -369,6 +555,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2lub1BoeXRvTWVkQHRoZWdlbnRsZW1lbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40148"
 }
 ],
 "facts": {},
@@ -396,6 +586,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGFibGUgUm9ja0B0aGVnZW50bGVtZW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40149"
 }
 ],
 "facts": {},
@@ -423,6 +617,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzcxQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40132"
 }
 ],
 "facts": {},
@@ -445,6 +643,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzcwQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40133"
 }
 ],
 "facts": {},
@@ -468,6 +670,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2NobWlkIEhhbmRlbHNAdGhlZ2VudGxlbWVu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40157"
 }
 ],
 "facts": {},
@@ -495,6 +701,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qk9EVU1AdGhlZ2VudGxlbWVu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40158"
 }
 ],
 "facts": {},
@@ -522,6 +732,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY5QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40134"
 }
 ],
 "facts": {},
@@ -545,6 +759,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY4QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40135"
 }
 ],
 "facts": {},
@@ -568,6 +786,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY3QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40136"
 }
 ],
 "facts": {},
@@ -591,6 +813,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY2QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40137"
 }
 ],
 "facts": {},
@@ -614,6 +840,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY1QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40138"
 }
 ],
 "facts": {},
@@ -637,6 +867,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzY0QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40139"
 }
 ],
 "facts": {},
@@ -660,6 +894,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzYzQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40140"
 }
 ],
 "facts": {},
@@ -683,6 +921,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzYyQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40141"
 }
 ],
 "facts": {},
@@ -693,7 +935,7 @@
 {
 "victim": "Company #361",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-10T08:55:17.506613Z",
 "domain": "",
@@ -706,6 +948,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzYxQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40142"
 }
 ],
 "facts": {},
@@ -728,6 +974,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzYwQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40143"
 }
 ],
 "facts": {},
@@ -750,6 +1000,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU5QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40144"
 }
 ],
 "facts": {},
@@ -772,6 +1026,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU4QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40145"
 }
 ],
 "facts": {},
@@ -794,6 +1052,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU3QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40146"
 }
 ],
 "facts": {},
@@ -806,7 +1068,7 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-10T08:47:28.316203Z",
-"domain": "",
+"domain": "measurabl.com",
 "description": "Measurabl, Inc. - Buildings: 178 537 records with full street address, floor area, coordinates (56.9 billion sq ft total).- Spaces: 204 802. Meters: 320 019 (176 022 electric, 61 995 fuel, 60 319 water, 21 683 district).- Client organisations: 6 833. Listed real-estate companies (REIT/REOC): 636 with ticker, CIK, ISIN.- User accounts: 3 316 (197 marked internal staff). Identities: 6 313. Metabase",
 "sources": [
 {
@@ -816,11 +1078,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWVhc3VyYWJsLCBJbmMuQHJoeXNpZGE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40153"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-10T08:47:02.590231Z",
-"screenshot": "https://images.ransomware.live/victims/393832df9432b6d88d19db8053a95bee.png"
+"screenshot": "https://images.ransomware.live/victims/393832df9432b6d88d19db8053a95bee.png",
+"infostealer": {
+"employees": 0,
+"users": 18,
+"third_parties": 0,
+"total": 18
+}
 },
 {
 "victim": "Regus",
@@ -838,6 +1110,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVndXNAdGFrYWhhc2hp"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40152"
 }
 ],
 "facts": {},
@@ -856,7 +1132,7 @@
 "country": "Saudi Arabia",
 "sector": "Manufacturing",
 "date": "2026-12-10T07:26:52.505039Z",
-"domain": "",
+"domain": "altaiseer.com",
 "description": "TALCO Company continuously applies its environmental, social and corporate governance practices performed as per the content of the internal governance regulation and the rules and standards governing the management of the company. This is done to develop a framework to ensure its compliance within the requirements of corporate governance, the relevant laws and regulations, and adopting the best p",
 "sources": [
 {
@@ -866,10 +1142,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWwgVGFpc2VlciBBbHVtaW5pdW1AV2FsbHN0cmVldA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40150"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-10T07:08:00Z"
+"attack_date": "2026-12-10T07:08:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
 },
 {
 "victim": "World Class Industries",
@@ -887,6 +1173,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V29ybGQgQ2xhc3MgSW5kdXN0cmllc0BXYWxsc3RyZWV0"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40151"
 }
 ],
 "facts": {},
@@ -14788,29 +15078,6 @@
 "facts": {}
 },
 {
-"victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
-"group": "bravox",
-"country": "Switzerland",
-"sector": "Education",
-"date": "2026-12-03T16:16:41.676141Z",
-"domain": "csbe.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/bravox"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 5,
-"third_parties": 7,
-"total": 12
-}
-},
-{
 "victim": "HESQUANDOR",
 "group": "soul",
 "country": "United States",
@@ -15259,6 +15526,35 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
+"group": "bravox",
+"country": "Switzerland",
+"sector": "Education",
+"date": "2026-12-03T08:33:19.570815Z",
+"domain": "csbe.ch",
+"description": "ICT Education, Vocational Training and Professional IT Development.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q3NCZSDigJMgSUNUIEF1c2JpbGR1bmdzemVudHJ1bSBCZXJuQGJyYXZveA=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 7,
+"total": 12
+},
+"attack_date": "2026-12-09T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b0271b69924002e3001841009b5ed401.png"
 },
 {
 "victim": "ULTIMATUM NOTICE",
