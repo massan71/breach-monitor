@@ -1,5 +1,37 @@
 [
 {
+"victim": "Law Offices of Brian J Breiter",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-10T21:24:29.020215Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Pentiuk, Couvreur & Kobiljak P.C.",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-10T21:20:48.684341Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
 "victim": "Municipality of Alsbach-Hahnlein",
 "group": "rhysida",
 "country": "",
@@ -86,29 +118,6 @@
 "facts": {}
 },
 {
-"victim": "Stadtbau Amberg",
-"group": "qilin",
-"country": "Germany",
-"sector": "Other",
-"date": "2026-12-10T18:16:02.227439Z",
-"domain": "www.stadtbau-amberg.de",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Farah & Farah",
 "group": "2027dataleaks",
 "country": "",
@@ -123,6 +132,35 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Stadtbau Amberg",
+"group": "qilin",
+"country": "Germany",
+"sector": "Other",
+"date": "2026-12-10T16:52:31.903012Z",
+"domain": "stadtbau-amberg.de",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhZHRiYXUgQW1iZXJnQHFpbGlu"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-10T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/67e3d2625f57b8f73e6dd49097c23303.png"
 },
 {
 "victim": "Kenya Airways",
