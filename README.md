@@ -27,7 +27,7 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **AI threats** | Reported AI-enabled attacks, plus a check, at every update, of collected IoCs and victim domains against published signatures of agentic attack frameworks (ARTEX, CAIRN, PentAGI, HexStrike, CyberStrikeAI and others) from [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections). Also: [MITRE ATLAS](https://atlas.mitre.org) case studies and technique tags, vulnerabilities in AI software (LangChain, Ollama, vLLM, Open WebUI, ComfyUI, n8n, MCP servers…), misuse reports from Anthropic, OpenAI and Google GTIG, cyber incidents from the [AI Incident Database](https://incidentdatabase.ai), GreyNoise research on attacks against AI infrastructure, and curated cases with IoCs from [OpenAttacks.ai](https://openattacks.ai), and exposed offensive AI agent consoles from [offensive.agency](https://www.offensive.agency/) (data by ONYPHE, CC BY 4.0) |
 | **Threat intel** | Cisco Talos, Unit 42, Check Point Research, SentinelLabs, Microsoft, Google Threat Intelligence, Securelist, ESET, The DFIR Report, Sophos X-Ops, Huntress, Red Canary, CrowdStrike, Proofpoint, Kaspersky ICS-CERT, Rapid7, Volexity, Sekoia, Project Zero, Shadowserver, GreyNoise, AlienVault OTX |
 | **News** | BleepingComputer, The Hacker News, Krebs on Security, SecurityWeek, SANS ISC, Schneier on Security, The Record, Dark Reading, Cybersecurity360, Hacker News (security stories with 100+ points) |
-| **Insights** | Week-over-week trends by group, country and sector with spike alerts; "patch first" list of CVEs used by ransomware (CISA KEV crossed with active groups and their victims); takedowns, arrests and disruptions; exports |
+| **Insights** | Week-over-week trends by group, country and sector with spike alerts; "patch first" list of CVEs used by ransomware (CISA KEV crossed with active groups and their victims); takedowns, arrests and disruptions; Internet attack activity from the [SANS Internet Storm Center](https://isc.sans.edu) (Infocon level, most attacked ports week over week, most reported source IPs cross-checked with the IoC sources); exports |
 | **Knowledge graph** (separate page) | STIX 2.1-style graph: group → *uses* → malware → *exploits* → CVE, group → *targets* → sector / country. Every link lists its sources. Click a node for its relationships |
 | **Entity pages** | One page per group, malware, CVE, sector and country: relationships, 30-day timeline, victims with reliability flag, ATT&CK techniques, CVEs, IoCs and reports (`entity.html?id=intrusion-set--akira`, `?cve=CVE-2024-40766`, `?sector=Healthcare`) |
 | **ATT&CK matrix** (separate page) | MITRE ATT&CK Enterprise techniques of the active groups by tactic, for all groups, one group, a sector or a country, with the mitigations that cover the most, and [ATT&CK Navigator](https://mitre-attack.github.io/attack-navigator/) layers (`matrix.html?group=akira`, `?sector=Healthcare&w=v`) |
@@ -109,6 +109,8 @@ See the [FirewallaDock README](https://github.com/massan71/FirewallaDock#red-pil
 
 Without keys these sources are skipped and everything else works.
 
+SANS Internet Storm Center needs no key, but asks API users to put contact details in the User-Agent. To send yours, add a repository **variable** (Settings → Secrets and variables → Actions → Variables) named `ISC_CONTACT` with an email address or URL. Without it a generic Red Pill agent is sent. ISC data is fetched once a day (cached in `data/isc_cache.json`), plus the Infocon level once per run.
+
 ## Certificate monitoring
 
 Put your domains in `domains.txt` (one per line). The Certificates tab shows certificates issued in the last 7 days for those domains and their subdomains, useful to spot phishing look-alikes or exposed services.
@@ -119,6 +121,6 @@ Issues and pull requests are welcome: new public sources, better parsing, transl
 
 ## License and sources
 
-The code is released under the [MIT License](LICENSE). The data belongs to the respective sources, each with its own license and terms (for example Ransomfeed and Have I Been Pwned under CC BY 4.0, Malpedia under CC BY-SA 4.0, the Ransomware Tool and Vulnerability Matrices under CC BY 4.0, MITRE ATT&CK® under its terms of use). The full list, the method and the reliability scoring are on the [About page](https://massan71.github.io/breach-monitor/about.html).
+The code is released under the [MIT License](LICENSE). The data belongs to the respective sources, each with its own license and terms (for example Ransomfeed and Have I Been Pwned under CC BY 4.0, Malpedia under CC BY-SA 4.0, SANS Internet Storm Center data under CC BY-NC-SA 4.0 (non-commercial), the Ransomware Tool and Vulnerability Matrices under CC BY 4.0, MITRE ATT&CK® under its terms of use). The full list, the method and the reliability scoring are on the [About page](https://massan71.github.io/breach-monitor/about.html).
 
 Red Pill is provided as is, without warranty. Verify important findings at the source before acting on them.
