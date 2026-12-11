@@ -1,5 +1,37 @@
 [
 {
+"victim": "Trucordia",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-11T01:15:41.134352Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
+"victim": "NMCV Business",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-11T01:15:40.143872Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "Labcorp Holdings Inc.",
 "group": "inception",
 "country": "",
@@ -130,18 +162,30 @@
 {
 "victim": "LBB Treuhand 🇩🇪",
 "group": "bravox",
-"country": "",
-"sector": "",
-"date": "2026-12-10T23:15:46.853043Z",
-"domain": "",
-"description": "",
+"country": "Germany",
+"sector": "Financial Services",
+"date": "2026-12-10T21:36:27.362610Z",
+"domain": "lbb-treuhand.de",
+"description": "The company provides tax consulting and trust management services.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TEJCIFRyZXVoYW5kQGJyYXZveA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T21:36:09.756044Z",
+"screenshot": "https://images.ransomware.live/victims/7a1b4b1b91c2c39851b0b1ee2f2d1edf.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Law Offices of Brian J Breiter",
@@ -162,10 +206,10 @@
 {
 "victim": "Pentiuk, Couvreur & Kobiljak P.C.",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-10T21:20:48.684341Z",
-"domain": "",
+"domain": "pck-law.com",
 "description": "",
 "sources": [
 {
@@ -173,7 +217,14 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Municipality of Alsbach-Hahnlein",
