@@ -1,5 +1,37 @@
 [
 {
+"victim": "Spokeo",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-11T16:16:06.051543Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Fromuth Tennis",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-11T16:16:03.609908Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "GM Pens Corporate Office",
 "group": "thegentlemen",
 "country": "",
@@ -163,33 +195,51 @@
 "victim": "ABF Custom Manufacturing Ltd.",
 "group": "rhysida",
 "country": "",
-"sector": "",
-"date": "2026-12-11T13:15:53.225258Z",
+"sector": "Manufacturing",
+"date": "2026-12-11T12:53:37.792413Z",
 "domain": "",
-"description": "",
+"description": "ABF Custom Manufacturing Ltd. 37,572 files, 466.28 GBcomplete personal file of 276 employees: date of birth, homeaddress, personal mobile, personal e-mail, pay rate, bonus target,performance rating, disciplinary record, PTO balance, emergencycontact of a relative;six years of accounting: revenue, cost of goods sold, gross profit,bank transactions, receivables, payables, budgets of 42 departments,e",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUJGIEN1c3RvbSBNYW51ZmFjdHVyaW5nIEx0ZC5Acmh5c2lkYQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T12:53:12.032601Z",
+"screenshot": "https://images.ransomware.live/victims/cb361c5c81c135a70331d159e586cd11.png"
 },
 {
 "victim": "The Schiettinger",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-11T13:15:50.161517Z",
-"domain": "",
+"country": "Germany",
+"sector": "Other",
+"date": "2026-12-11T12:52:36.703569Z",
+"domain": "schiettinger.de",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIFNjaGlldHRpbmdlckBxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/1d9d4c12e30b21a7041f6d36f40af83f.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Langset",
@@ -213,7 +263,7 @@
 "country": "PA",
 "sector": "Education",
 "date": "2026-12-11T11:51:17.556466Z",
-"domain": "",
+"domain": "wallenpaupack.org",
 "description": "Management's failure to implement cybersecurity measures at the Wallenpaupack School District led to the encryption of its entire infrastructure. The organization refused to resolve the incident and eliminate the vulnerabilities.\nThe files were not stolen, but the vulnerabilities remained open, which will lead to a second attack.\n\nTarget website: https://www.wallenpaupack.org/ | -",
 "attack_date": "2026-12-11T11:50:34.521804Z",
 "data_size": "",
@@ -226,7 +276,13 @@
 "url": "https://www.ransomware.live/id/V2FsbGVucGF1cGFjayBBcmVhIFNjaG9vbCBEaXN0cmljdEBCYXJyYWN1ZGE="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 21,
+"third_parties": 41,
+"total": 62
+}
 },
 {
 "victim": "Polat Yol Yap",
