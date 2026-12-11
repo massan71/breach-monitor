@@ -47,6 +47,15 @@ details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);t
 .kpi .v{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;letter-spacing:-.02em}
 .kpi .s{font-size:12px;color:var(--muted)}.kpi.hot .v{color:var(--crit)}
 .spark{display:flex;align-items:flex-end;gap:2px;height:26px;margin-top:8px}.spark i{flex:1;background:var(--accent);opacity:.45;border-radius:2px 2px 0 0;min-height:2px}.spark i:last-child{opacity:1}
+/* most used CVEs: ranked top 10 */
+.topc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.topc li{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:flex;gap:12px;min-width:0}
+.topc .rk{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent);min-width:34px;line-height:1.1}
+.topc .bd{min-width:0;flex:1;display:flex;flex-direction:column;gap:4px}
+.topc .hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.topc .hd a.id{font-weight:700;font-size:14.5px}
+.topc .use{font-size:12.5px}.topc .use b{font-size:15px}.topc .what{font-size:13px;margin:0;color:var(--text)}
+.topc .gl{display:flex;flex-wrap:wrap;gap:4px}
+@media (max-width:760px){.topc{grid-template-columns:1fr}.topc li{padding:10px 12px}.topc .rk{font-size:22px;min-width:26px}}
 /* investigate: links to the analysis pages */
 .explore{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .xcard{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:flex;flex-direction:column;gap:6px;color:var(--text);min-width:0}
@@ -174,6 +183,11 @@ footer{font-size:11px}
   <div class="kpis" id="kpis"></div>
 </section>
 <div id="watch" style="margin-top:12px"></div>
+<section id="topcves" aria-labelledby="h-tc" hidden>
+  <div class="sec-h"><h2 id="h-tc">Top 10 most used CVEs</h2></div>
+  <p class="muted small" id="tc-note" style="margin:0 0 10px"></p>
+  <ol class="topc" id="tc"></ol>
+</section>
 <section aria-labelledby="h-x">
   <div class="sec-h"><h2 id="h-x">Investigate</h2></div>
   <div class="explore" id="explore"></div>
@@ -595,6 +609,20 @@ function overview(){
   $("#kpis").innerHTML=K.map(([l,n,sub,,hot,extra],i)=>`<button class="kpi${hot?" hot":""}" data-k="${i}"><span class="l">${esc(l)}</span><span class="v">${Number(n).toLocaleString(LOC)}</span><span class="s">${esc(sub)}</span>${extra}</button>`).join("");
   document.querySelectorAll(".kpi").forEach(el=>el.onclick=e=>{if(e.target.closest("a"))return;K[el.dataset.k][3]()});
 }
+// "Top 10 most used CVEs": ranked by the number of threat groups linked to each CVE, then by recent mentions
+function topCves(){
+  const T=D.top_cves||[];$("#topcves").hidden=!T.length;if(!T.length)return;
+  $("#h-tc").textContent=L("Top 10 most used CVEs","Le 10 CVE più usate");
+  $("#tc-note").textContent=L("Ranked by how many threat groups are reported to exploit each vulnerability (ATT&CK, Malpedia, RansomLook, agency and vendor reports), then by mentions in recent news, intel, advisories, exploits and leak posts. A link to a group does not mean a given victim was breached through that CVE.",
+    "Ordinate per numero di gruppi criminali che risultano sfruttare la vulnerabilità (ATT&CK, Malpedia, RansomLook, report di agenzie e vendor), poi per citazioni recenti in notizie, threat intel, advisory, exploit e post dei leak site. Il legame con un gruppo non significa che una certa vittima sia stata violata tramite quella CVE.");
+  const gl=x=>x.groups.slice(0,8).map(g=>`<a class="tag ND" href="#" data-g="${esc(g)}">${esc(g)}</a>`).join("")+(x.groups.length>8?` <span class="muted small">+${x.groups.length-8}</span>`:"");
+  $("#tc").innerHTML=T.map(x=>`<li><span class="rk">${x.rank}</span><div class="bd">
+    <div class="hd"><a class="id" href="${entUrl("vulnerability",x.cve)}">${esc(x.cve)}</a><a class="small" href="https://nvd.nist.gov/vuln/detail/${encodeURIComponent(x.cve)}" target="_blank" rel="noopener">NVD${ext}</a>${x.kev_ransomware?` <span class="tag CRITICAL">${L("ransomware use","uso ransomware")}</span>`:x.kev?` <span class="tag HIGH">KEV</span>`:""}${x.poc?' <span class="tag HIGH" title="Public exploit or PoC">PoC</span>':""}${x.epss!=null?` <span class="small muted">EPSS</span> ${ep(x)}`:""}</div>
+    ${x.vendor||x.product?`<div class="small"><b>${esc(x.vendor)}</b> ${esc(x.product)}${x.title?` · <span class="muted">${esc(x.title)}</span>`:""}</div>`:""}
+    <p class="what">${x.description?esc(x.description):`<span class="muted">${L("No description in the CVE record yet.","Nessuna descrizione ancora nel record CVE.")}</span>`}</p>
+    <div class="use muted">${x.group_count?`<b>${x.group_count}</b> ${L(x.group_count>1?"groups":"group",x.group_count>1?"gruppi":"gruppo")}`:""}${x.group_count&&x.mentions?" · ":""}${x.mentions?`<b>${x.mentions}</b> ${L(x.mentions>1?"recent mentions":"recent mention",x.mentions>1?"citazioni recenti":"citazione recente")}`:""}${x.victims30?` · ${L(`${x.victims30} victims of these groups in 30 days`,`${x.victims30} vittime di questi gruppi in 30 giorni`)}`:""}${x.sources.length?` · ${L("sources","fonti")}: ${x.sources.slice(0,4).map(s=>s.url?`<a href="${escU(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)).join(", ")}${x.sources.length>4?` +${x.sources.length-4}`:""}`:""}</div>
+    ${x.groups.length?`<div class="gl">${gl(x)}</div>`:""}</div></li>`).join("");
+}
 function explore(){
   const nw=new Date().toISOString().slice(0,10)<=NEW_UNTIL?` <span class="badge-new">${L("New","Nuovo")}</span>`:"";
   const tops=(D.stats?.groups||[]).slice(0,3).map(([g])=>`<a href="${entUrl("intrusion-set",g)}">${esc(g)}</a>`).join("");
@@ -649,7 +677,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=miss.length>6?`<details class="notice"><summary style="cursor:pointer">ⓘ ${L(`${miss.length} sources were not updated in the last run. The rest of the data is current.`,`${miss.length} fonti non aggiornate nell'ultimo aggiornamento. Il resto dei dati è aggiornato.`)}</summary><div style="margin-top:6px">${miss.map(esc).join(", ")}</div></details>`:`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
-  watch();thirdParty();overview();explore();tabsNav();
+  watch();thirdParty();overview();topCves();explore();tabsNav();
   const h=location.hash.slice(1),U=new URLSearchParams(location.search);
   if(U.get("country")||U.get("group")){const p={};if(U.get("country"))p.f1=U.get("country");if(U.get("group"))p.f2=U.get("group");
     const hh=+U.get("h");if(hh>0&&hh<=48)p.since={iso:new Date(new Date(D.generated).getTime()-hh*36e5).toISOString(),label:hh+"h"};
