@@ -1,5 +1,21 @@
 [
 {
+"victim": "Markel",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-11T03:14:53.226503Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
 "victim": "Trucordia",
 "group": "incransom",
 "country": "",
@@ -27,22 +43,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {}
-},
-{
-"victim": "Labcorp Holdings Inc.",
-"group": "inception",
-"country": "",
-"sector": "",
-"date": "2026-12-11T00:15:28.295888Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inception"
 }
 ],
 "facts": {}
@@ -158,6 +158,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Labcorp Holdings Inc.",
+"group": "inception",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-10T23:22:10.259740Z",
+"domain": "",
+"description": "412,352 ServiceNow incident records (2013-2026) plus 298,219 attachments from Labcorp's IT and HR instances — containing HIPPA-protected patient data (names, DOBs, addresses, LPIDs, SSN-verification events, lab results across 31,009 PDFs and recurring HL7 feeds), a complete 228,694-row Workday workforce roster with employee contact/org/location details, 505 tickets with literal SSN-format numbers,",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFiY29ycCBIb2xkaW5ncyBJbmMuQEluY2VwdGlvbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-10T23:21:54.667234Z",
+"data_size": "52 GB",
+"screenshot": "https://images.ransomware.live/victims/46384cb6e23d3c87fde07472fea9b3ae.png"
 },
 {
 "victim": "FreedomTo",
