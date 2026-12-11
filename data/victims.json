@@ -1,5 +1,85 @@
 [
 {
+"victim": "Mader Systemtechnik",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T14:49:28.699337Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Chyuan Toong Logistics",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T14:49:27.700166Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Komart",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T14:37:02.460252Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Liberty Bremerhaven",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T14:37:01.483582Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Job Connection",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T14:12:19.388354Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "Tcc Group",
 "group": "thegentlemen",
 "country": "",
