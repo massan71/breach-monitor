@@ -1,5 +1,85 @@
 [
 {
+"victim": "Tokyo Century",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T21:36:23.335903Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Intel",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T21:36:22.344838Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hamilton",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-11T21:20:30.540370Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
+"victim": "BGC Group, Inc.",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-11T21:20:29.578776Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
+"victim": "Trident Wines",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-11T21:20:28.486915Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
 "victim": "Arup Group Ltd",
 "group": "n0n",
 "country": "",
@@ -48,42 +128,10 @@
 "facts": {}
 },
 {
-"victim": "Importadora Alvarado Vasconez Cia Limitada",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-11T18:16:24.388837Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "PT Perta Life Insurance",
-"group": "interlock",
-"country": "",
-"sector": "",
-"date": "2026-12-11T18:16:03.754587Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/interlock"
-}
-],
-"facts": {}
-},
-{
 "victim": "alltech",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "Ireland",
+"sector": "Technology",
 "date": "2026-12-11T18:16:00.009232Z",
 "domain": "",
 "description": "",
@@ -93,13 +141,14 @@
 "url": "https://www.ransomlook.io/group/iah647"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "finishline",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-11T18:15:58.918591Z",
 "domain": "",
 "description": "",
@@ -109,7 +158,8 @@
 "url": "https://www.ransomlook.io/group/iah647"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "wisintl",
@@ -130,8 +180,8 @@
 {
 "victim": "woodgrain",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-11T18:15:56.751324Z",
 "domain": "",
 "description": "",
@@ -139,6 +189,146 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Importadora Alvarado Vasconez Cia Limitada",
+"group": "qilin",
+"country": "Ecuador",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-11T17:55:31.118178Z",
+"domain": "iav.com.ec",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW1wb3J0YWRvcmEgQWx2YXJhZG8gVmFzY29uZXogQ2lhIExpbWl0YWRhQHFpbGlu"
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 105,
+"third_parties": 0,
+"total": 105
+}
+},
+{
+"victim": "PT Perta Life Insurance",
+"group": "interlock",
+"country": "Indonesia",
+"sector": "Financial Services",
+"date": "2026-12-11T17:51:12.311792Z",
+"domain": "pertalife.com",
+"description": "PT Perta Life Insurance, a national life insurance company in Indonesia formerly known as PT Asuransi Jiwa Tugu Mandiri, had built its reputation on providing comprehensive protection and investment opportunities to individuals and organizations seeking reliable coverage and financial security. Although they had a good reputation before this incident, they decided to cut corners on their security",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UFQgUGVydGEgTGlmZSBJbnN1cmFuY2VAaW50ZXJsb2Nr"
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T17:50:56.864959Z",
+"screenshot": "https://images.ransomware.live/victims/8d6dd3df4a5e8fc8aa3845fa3dacb745.png",
+"infostealer": {
+"employees": 1,
+"users": 37,
+"third_parties": 24,
+"total": 62
+}
+},
+{
+"victim": "alltech",
+"group": "iah6477",
+"country": "Ireland",
+"sector": "Technology",
+"date": "2026-12-11T17:50:31.746137Z",
+"domain": "",
+"description": "Size: 762.6 GiB",
+"attack_date": "2026-12-11T17:50:18.115719Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/46df9ce46eb8b837df648a3698de0c50.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWxsdGVjaEBpYWg2NDc3"
+}
+],
+"facts": {}
+},
+{
+"victim": "finishline",
+"group": "iah6477",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-11T17:49:59.391888Z",
+"domain": "",
+"description": "Size: 568.6 GiB",
+"attack_date": "2026-12-11T17:49:45.655981Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/0d9e69d77d20878d24f7fe84c7f6c22c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmluaXNobGluZUBpYWg2NDc3"
+}
+],
+"facts": {}
+},
+{
+"victim": "wisintl",
+"group": "iah6477",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-11T17:49:26.948293Z",
+"domain": "",
+"description": "Size: 77.8 GiB",
+"attack_date": "2026-12-11T17:49:13.022309Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/668cac4a16ef0851b009c364b6452248.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2lzaW50bEBpYWg2NDc3"
+}
+],
+"facts": {}
+},
+{
+"victim": "woodgrain",
+"group": "iah6477",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-11T17:48:54.308456Z",
+"domain": "",
+"description": "Size: 846.7 GiB",
+"attack_date": "2026-12-11T17:48:39.286064Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ec2859dad8a3d95340326b9f44639d2a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d29vZGdyYWluQGlhaDY0Nzc="
 }
 ],
 "facts": {}
@@ -158,29 +348,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "contractlandstaff",
-"group": "iah647",
-"country": "United Kingdom",
-"sector": "Professional Services",
-"date": "2026-12-11T17:19:24.877961Z",
-"domain": "contractlandstaff.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/iah647"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 2,
-"users": 4,
-"third_parties": 4,
-"total": 10
-}
 },
 {
 "victim": "apacheip",
@@ -211,30 +378,32 @@
 },
 {
 "victim": "contractlandstaff",
-"group": "iah6477",
+"group": "iah647",
 "country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-11T16:49:04.821297Z",
 "domain": "contractlandstaff.com",
 "description": "Size: 490.0 GiB",
-"attack_date": "2026-12-11T16:48:49.384356Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "https://images.ransomware.live/victims/b0ebc022d4d20a8c9851de1b92c9b12c.png",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw=="
 }
 ],
 "facts": {},
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 2,
 "users": 4,
 "third_parties": 4,
 "total": 10
-}
+},
+"attack_date": "2026-12-11T16:48:49.384356Z",
+"screenshot": "https://images.ransomware.live/victims/b0ebc022d4d20a8c9851de1b92c9b12c.png"
 },
 {
 "victim": "GM Pens Corporate Office",
