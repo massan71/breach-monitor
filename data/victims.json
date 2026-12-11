@@ -34,8 +34,8 @@
 {
 "victim": "Trucordia",
 "group": "incransom",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-11T01:15:41.134352Z",
 "domain": "",
 "description": "",
@@ -45,39 +45,51 @@
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "NMCV Business",
 "group": "incransom",
-"country": "",
+"country": "United States",
 "sector": "",
-"date": "2026-12-11T01:15:40.143872Z",
+"date": "2026-12-11T01:11:31.904655Z",
 "domain": "",
-"description": "",
+"description": "NMCV Business (nmcvbusiness.com) is an American consulting firm specializing in medical billing and medical practice management.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Tk1DViBCdXNpbmVzc0BpbmNyYW5zb20="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T23:42:00Z"
 },
 {
 "victim": "McCready Law",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-11T00:15:19.836705Z",
 "domain": "",
-"description": "",
+"description": "Injury clients' hospital files expose names, addresses, birth dates and phone numbers alongside emergency visits, diagnoses, treatment histories and procedures. Itemized bills connect those medical details to providers, account numbers and thousands of dollars in charges. Some medical requests also include unmasked Social Security numbers.\n\nDepositions, clinical notes, settlement demands and medic",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWNDcmVhZHkgTGF3QDIwMjcgRGF0YWxlYWtz"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T00:52:49.932782Z",
+"screenshot": "https://images.ransomware.live/victims/4f1131324cb67b1dccff12ca6e098d9e.png"
 },
 {
 "victim": "Wolfsdorf Rosenthal",
@@ -86,15 +98,21 @@
 "sector": "Professional Services",
 "date": "2026-12-11T00:15:18.861370Z",
 "domain": "",
-"description": "",
+"description": "Two versions of an Akamai U.S. immigration roster each contain 506 data rows. They connect employee IDs and names to H-1B, H-4, L-1/L-2, F-1 OPT/STEM/CPT, TN and adjustment-of-status cases, with status-validity dates, assigned legal staff and case notes.\n\nThose notes include pending or unfiled PERM certifications, I-140 activity, permanent-residence approvals and missing audit or certified-documen",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V29sZnNkb3JmIFJvc2VudGhhbEAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-11T00:52:17.726621Z",
+"screenshot": "https://images.ransomware.live/victims/401201a0b31b1d3610ff7986533915fa.png"
 },
 {
 "victim": "Florida Financial Advisors",
@@ -103,15 +121,21 @@
 "sector": "Financial Services",
 "date": "2026-12-11T00:15:17.859449Z",
 "domain": "",
-"description": "",
+"description": "A credential workbook has 183 populated rows across eight tabs, covering recruiting and sourcing platforms, shared and individual email, LinkedIn, text messaging, conferencing, office Wi-Fi and computer logins. Update entries run into 2026, with authentication-phone and MFA-owner notes included. That is an operational map of the firm's recruiting operation, not just an old password list.\n\nThe clie",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmxvcmlkYSBGaW5hbmNpYWwgQWR2aXNvcnNAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-11T00:51:45.232876Z",
+"screenshot": "https://images.ransomware.live/victims/49a92718828e40acd71eda24aedeb9c5.png"
 },
 {
 "victim": "AP Dermatology",
@@ -120,15 +144,21 @@
 "sector": "Healthcare",
 "date": "2026-12-11T00:15:16.874173Z",
 "domain": "",
-"description": "",
+"description": "One insurance export contains 84,982 records tied to 70,214 distinct patient IDs. Names, birth dates, addresses and phone numbers sit beside insurers, member IDs, policy/group numbers and coverage dates, connecting adults and children to dermatology care and the policies paying for it.\n\nA second collection of 1,550 demographic and appointment exports adds roughly 67,128 data rows, including provid",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVAgRGVybWF0b2xvZ3lAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-11T00:51:12.684205Z",
+"screenshot": "https://images.ransomware.live/victims/b1ca39b3e983c4cdb95c4ee9a61a7037.png"
 },
 {
 "victim": "Ziegler",
@@ -137,31 +167,41 @@
 "sector": "Professional Services",
 "date": "2026-12-11T00:15:15.897363Z",
 "domain": "",
-"description": "",
+"description": "Internal documents expose stored credentials for Salesforce, Dynamics GP, CustomerSource and SFTP, alongside a legacy OpenPGP private keyring and two password-protected PFX containers. Current account validity was not established, but the access material itself is sensitive and operationally specific.\n\nEmployee workbooks contain hundreds to thousands of rows covering identities, birth dates, roles",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WmllZ2xlckAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-11T00:50:51.463497Z"
 },
 {
 "victim": "Sellers Dorsey",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-11T00:15:14.880139Z",
 "domain": "",
-"description": "",
+"description": "Retirement-plan records expose 298 distinct employees with full Social Security numbers, names and birth dates, paired with compensation and contribution details. Six workbook versions repeat the same population;\n\nPayroll and tax documents add 45 distinct password-like strings across 72 user/site pairs, plus a workbook password. A vendor export contains 1,609 rows, including 121 personal-format ta",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2VsbGVycyBEb3JzZXlAMjAyNyBEYXRhbGVha3M="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T00:50:29.721365Z"
 },
 {
 "victim": "Lendistry",
@@ -170,15 +210,20 @@
 "sector": "Financial Services",
 "date": "2026-12-11T00:15:13.877795Z",
 "domain": "",
-"description": "",
+"description": "An application export contains 3,893 records, with 3,606 sets linking names, birth dates, addresses and email or phone contacts. Ownership details, demographics, grant requests, revenue, jobs and application decisions turn those contacts into detailed financial profiles. \n\nSeparate documents expose passport and driver-license pages, private credit reviews covering 40 loans with $78.46 million in l",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGVuZGlzdHJ5QDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-11T00:50:06.179070Z"
 },
 {
 "victim": "Labcorp Holdings Inc.",
