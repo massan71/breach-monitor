@@ -1,5 +1,53 @@
 [
 {
+"victim": "Arup Group Ltd",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-11T19:16:07.064988Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "KKG Legal",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-11T19:15:38.654008Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Tracerfy / FastAppend",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:18:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
 "victim": "Importadora Alvarado Vasconez Cia Limitada",
 "group": "qilin",
 "country": "",
