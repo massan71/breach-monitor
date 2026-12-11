@@ -162,10 +162,10 @@
 {
 "victim": "contractlandstaff",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-11T17:19:24.877961Z",
-"domain": "",
+"domain": "contractlandstaff.com",
 "description": "",
 "sources": [
 {
@@ -173,71 +173,176 @@
 "url": "https://www.ransomlook.io/group/iah647"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 2,
+"users": 4,
+"third_parties": 4,
+"total": 10
+}
+},
+{
+"victim": "apacheip",
+"group": "iah6477",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-11T16:49:37.618598Z",
+"domain": "apacheip.com",
+"description": "Size: 1.1 TiB",
+"attack_date": "2026-12-11T16:49:23.488679Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9cf59e08af9a028748edbe8448bb7ad1.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXBhY2hlaXBAaWFoNjQ3Nw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 8,
+"total": 8
+}
+},
+{
+"victim": "contractlandstaff",
+"group": "iah6477",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-11T16:49:04.821297Z",
+"domain": "contractlandstaff.com",
+"description": "Size: 490.0 GiB",
+"attack_date": "2026-12-11T16:48:49.384356Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b0ebc022d4d20a8c9851de1b92c9b12c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y29udHJhY3RsYW5kc3RhZmZAaWFoNjQ3Nw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 4,
+"third_parties": 4,
+"total": 10
+}
 },
 {
 "victim": "GM Pens Corporate Office",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Philippines",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-11T15:37:04.979654Z",
-"domain": "",
-"description": "",
+"domain": "roritoworld.com",
+"description": "GM Pens, now registered as Rorito International Private Limited, made Reynolds pens in Chennai from 1986 until the licence ended in March 2016, then launched its own Rorito brand with Sachin Tendulkar as ambassador.Indrakumar Mahendran has been managing director since 1995; the promoter board, with Abdul Khader Seyed Ahamed and Mohamed Ali Mohamed Meeran, holds 52 percent of shares",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R00gUGVucyBDb3Jwb3JhdGUgT2ZmaWNlQHRoZWdlbnRsZW1lbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T14:35:52Z",
+"infostealer": {
+"employees": 5,
+"users": 8,
+"third_parties": 1,
+"total": 14
+}
 },
 {
 "victim": "Star Concord Logistics",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Malaysia",
+"sector": "Transportation",
 "date": "2026-12-11T15:24:44.691087Z",
-"domain": "",
-"description": "",
+"domain": "starconcord.com.my",
+"description": "Star Concord Logistics handles ocean and air freight forwarding, consolidation, customs brokerage, warehousing and bonded trucking from three Malaysian offices in Port Klang, Penang and Pasir Gudang.Incorporated in Selangor on 18 March 2015, the company runs as the Malaysian arm of Pacific Star Group, the Taiwanese forwarding group founded in 1977 by Dr. Kuang Lin.Chew Theam Chy",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhciBDb25jb3JkIExvZ2lzdGljc0B0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T14:16:12Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "IT Foods",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Thailand",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-11T15:12:38.361801Z",
-"domain": "",
-"description": "",
+"domain": "itfoods.co.th",
+"description": "I.T. Foods Industries freezes fruit, vegetables, fish and Thai desserts at its plant in Samut Sakhon, Thailand, and exports them to more than 15 countries across four continents.Registered in April 1992 after a merger with Inter Tropic Foods, the company employs 250 people and can freeze 3,000 tonnes a year with 600 tonnes of cold storage.Certificates include ISO 22000:2018 from Inte",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVQgRm9vZHNAdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T14:07:05Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Databit Tecnologia",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Technology",
 "date": "2026-12-11T15:12:37.296283Z",
-"domain": "",
-"description": "",
+"domain": "databit.com.br",
+"description": "Databit Tecnologia e Sistemas sells the DataClassic ERP from Belo Horizonte, Brazil, along with field-service apps, CRM, fiscal documents, cloud virtual machines and managed IT services.Founded in 1986 as a computer repair shop, the company now serves more than 500 clients, with 4,000 devices in use across Brazil, Mexico, the United States and Finland.Roger Martins and Andreia Forma",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGF0YWJpdCBUZWNub2xvZ2lhQHRoZWdlbnRsZW1lbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T14:12:15Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 14,
+"total": 14
+}
 },
 {
 "victim": "Spokeo",
@@ -270,66 +375,110 @@
 {
 "victim": "Mader Systemtechnik",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Manufacturing",
 "date": "2026-12-11T14:49:28.699337Z",
-"domain": "",
-"description": "",
+"domain": "mader-systembau.de",
+"description": "Mader Systemtechnik is the sole proprietorship of Reiner Mader in Freudenstadt, Germany, started in 1994 in Baiersbronn as RM Datentechnik. Its workshop repairs PCs, servers, notebooks and printers, it builds networks, and it sells Terra hardware, JTL and Lexware software and Lupus alarm systems. Since 2014 it has been an authorised Wortmann service partner, and in June 2020 it",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFkZXIgU3lzdGVtdGVjaG5pa0B0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T13:45:13Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Chyuan Toong Logistics",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Taiwan",
+"sector": "Transportation",
 "date": "2026-12-11T14:49:27.700166Z",
-"domain": "",
-"description": "",
+"domain": "ctc-express.com.tw",
+"description": "Chyuan Toong Logistics, trading as CTC Express, is a courier and freight operator registered in Taipei in 1998 with 70 million Taiwan dollars of capital, grown from a firm founded in 1978. Wang Shu-chu holds 64 percent of the shares and owns Chyuan Toong Transportation outright; Lin Bo-shen became chairman in August 2026, replacing Wang Chin-chun. It fields about 300 staff and 1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2h5dWFuIFRvb25nIExvZ2lzdGljc0B0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T13:48:56Z",
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 0,
+"total": 8
+}
 },
 {
 "victim": "Komart",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-11T14:37:02.460252Z",
-"domain": "",
-"description": "",
+"domain": "komart.com.tr",
+"description": "Komart Veri İletişim Hizmetleri is an IT infrastructure integrator founded in May 1996 and based in Beykoz, Istanbul, with about 15 employees. Hakan Karamanlıoğlu has managed it since 1996, with Cemal Korkmaz as sales manager since 2008 and Süleyman Öztürk as technical manager since 2001. Work is turnkey and brand independent: copper and fiber cabling, data center fit-out from raised",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S29tYXJ0QHRoZWdlbnRsZW1lbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T13:26:39Z",
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "The Liberty Bremerhaven",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Transportation",
 "date": "2026-12-11T14:37:01.483582Z",
-"domain": "",
-"description": "",
+"domain": "liberty-bremerhaven.com",
+"description": "THE LIBERTY Hotel Bremerhaven is a 98 room four star superior themed hotel on the historic emigration quay, opened in February 2018. Liberty Hotel GmbH runs it within the Hamburg based Raphael Hotels group, with Walter Brandner as managing director, Christian von Rumohr as hotel director since 2021 and about 55 staff. It joined the BW Signature Collection by Best Western in",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIExpYmVydHkgQnJlbWVyaGF2ZW5AdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T13:28:10Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Fromuth Tennis",
@@ -362,18 +511,29 @@
 {
 "victim": "Job Connection",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-11T14:12:19.388354Z",
-"domain": "",
-"description": "",
+"domain": "jobconnection.org",
+"description": "Job Connection, Inc. is a Billings, Montana nonprofit that places adults with developmental disabilities into local jobs and supports them in independent living, with 48 employees, down from 96 in 2013, and revenue of 1.87 million dollars. Diane Reidelbach has been executive director since 2013 and Jackie Koski is finance manager, under an unpaid six member board led by president",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Sm9iIENvbm5lY3Rpb25AdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T13:10:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Builders Corp., Inc.",
@@ -399,18 +559,29 @@
 {
 "victim": "Tcc Group",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Thailand",
+"sector": "Other",
 "date": "2026-12-11T13:49:18.989705Z",
-"domain": "",
-"description": "",
+"domain": "tcc.co.th",
+"description": "CC Group (Thai Charoen Corporation Group; HQ TCC Building, 290 Surawong Road, Bang Rak, Bangkok) is the conglomerate built by Charoen Sirivadhanabhakdi and his late wife Khunying Wanna from a liquor company founded in 1960 — now 100+ companies in five lines (beverages, industrial/trading, insurance/finance, agro, property), about 60,000 staff and roughly USD 54bn in revenue. Its listed c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGNjIEdyb3VwQHRoZWdlbnRsZW1lbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T12:47:59Z",
+"infostealer": {
+"employees": 20,
+"users": 7,
+"third_parties": 6,
+"total": 33
+}
 },
 {
 "victim": "ABF Custom Manufacturing Ltd.",
@@ -465,18 +636,29 @@
 {
 "victim": "Langset",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Norway",
+"sector": "Technology",
 "date": "2026-12-11T12:00:29.543985Z",
-"domain": "",
-"description": "",
+"domain": "langset.no",
+"description": "Revenue $104.2 Million Langset Group AS (Molde, Norway) is a Norwegian industrial holding founded by Odd Arne Langset in 1987, owned via OA Langset (54.3%), A Langset (30.3%) and Søskenbarnene Langset (15.4%), chaired by Anders Langset. After a crisis it shrank from ~20 companies and 1,200 staff to six businesses and ~180 employees between Bergen and Hammerfest: Langset Mek (NOK 88M), H",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFuZ3NldEB0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:49:36Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Wallenpaupack Area School District",
@@ -508,114 +690,191 @@
 {
 "victim": "Polat Yol Yap",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Transportation",
 "date": "2026-12-11T11:48:22.408849Z",
-"domain": "",
-"description": "",
+"domain": "polatyol.com",
+"description": "Revenue $586.4 Million Polat Yol Yapı (Polatyol; Istanbul; 1975, capital TL 45.2M) is a family-run Turkish infrastructure contractor — board chaired by İbrahim Polat — with ~USD 2–2.5bn of roads, railways, dams and water works done in 9+ countries. ENR: international revenue fell from USD 343.6M (2024) to USD 181.1M (2025), total USD 197.7M, new contracts just USD 13.4M — ZoomInfo's U",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UG9sYXQgWW9sIFlhcEB0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:36:49Z",
+"infostealer": {
+"employees": 8,
+"users": 0,
+"third_parties": 3,
+"total": 11
+}
 },
 {
 "victim": "Dorak Holding",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Other",
 "date": "2026-12-11T11:48:21.379951Z",
-"domain": "",
-"description": "",
+"domain": "dorakholding.com.tr",
+"description": "Revenue $318.8 Million Dorak Holding (Istanbul) is a Turkish tourism conglomerate founded in 1971 as Dorak Tours and taken over in 1998 by chairman Ahmet Serdar Körükçü with Ahmet Kaplan Tan and Mustafa Pilav; it runs 60–65 companies and 2,500–4,000 staff. The model is a vertically integrated Cappadocia machine: inbound tours, 12–13 hotels (Crowne Plaza, DoubleTree, Hagia Sofia",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RG9yYWsgSG9sZGluZ0B0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:41:40Z",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 13,
+"total": 14
+}
 },
 {
 "victim": "ITS InfoCom",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Technology",
 "date": "2026-12-11T11:36:29.843295Z",
-"domain": "",
-"description": "",
+"domain": "itsinfocom.com",
+"description": "ITS InfoCom (Costa Rica; 1997) is a Latin American IT services group, ~950–1,250 staff in Costa Rica, Colombia, Guatemala, Honduras and El Salvador, doing Cisco-centric networks, managed security, 24/7 NOC, BPO and its own KAIROS platform. 17 years a Cisco Gold partner, Preferred Partner in all five portfolios since Feb 2026, two Partner of the Year awards in Oct 2026. Ownership is",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVRTIEluZm9Db21AdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:28:16Z",
+"infostealer": {
+"employees": 10,
+"users": 43,
+"third_parties": 60,
+"total": 113
+}
 },
 {
 "victim": "Eagle Creek Renewable Energy",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Energy & Utilities",
 "date": "2026-12-11T11:24:31.826015Z",
-"domain": "",
-"description": "",
+"domain": "eaglecreekre.com",
+"description": "Revenue $262.9 Million Eagle Creek Renewable Energy (Bethesda, MD; 2010) runs 85 small hydro plants, ~690 MW in 18 states, plus Lightstar's 1+ GW solar pipeline. Apollo funds bought it from Ontario Power Generation on 9 Jan 2026 for USD 1.48bn incl. debt; OPG paid USD 1.66bn (USD 298M in 2018 + USD 1.12bn for Cube Hydro in 2019) and took a CAD 477M loss, criticised by Ontario's Au",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RWFnbGUgQ3JlZWsgUmVuZXdhYmxlIEVuZXJneUB0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:17:11Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Attention Plus Care",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Healthcare",
 "date": "2026-12-11T11:24:30.815462Z",
-"domain": "",
-"description": "",
+"domain": "attentionplus.com",
+"description": "Attention Plus Care (Attention-Plus Private Nursing, Inc.; Honolulu, 1983) is a private-duty home health agency licensed only on Oahu (HHA-40) and Joint Commission accredited since 1993; it is not Medicare-certified, so it lives on private pay, LTC insurance, Medicaid waiver and VA. Carol Samples, RN is president-CEO, Wesley Chang chief admin officer and authorised official on al",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXR0ZW50aW9uIFBsdXMgQ2FyZUB0aGVnZW50bGVtZW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:19:51Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Right to Care NPC",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "South Africa",
+"sector": "Healthcare",
 "date": "2026-12-11T11:12:52.228838Z",
-"domain": "",
-"description": "",
+"domain": "righttocare.org",
+"description": "Right to Care NPC (Centurion, founded 2001 by Prof Ian Sanne) is a South African non-profit implementing state HIV/TB programmes — peak budget R1.5–1.7bn, ~2,300 staff, 1.1M+ patients on ART, 17M+ HIV tests, 1.6M+ circumcisions, clean Deloitte audits. ~80% of income came from USAID/PEPFAR and the Global Fund: in Feb 2025 the US cancelled its USD 172.8M APACE award, five programmes",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmlnaHQgdG8gQ2FyZSBOUENAdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T10:11:31Z",
+"infostealer": {
+"employees": 5,
+"users": 7,
+"third_parties": 15,
+"total": 27
+}
 },
 {
 "victim": "AFC Industries",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-11T11:01:03.753088Z",
-"domain": "",
-"description": "",
+"domain": "afcind.com",
+"description": "A.F.C. Industries, Inc. (College Point, Queens, 13-16 133rd Place; ~95,000 sq ft plant, 1994) makes ergonomic workstations and medical carts; 41 employees per NYC filings, so revenue is ~$15–25M, not ZoomInfo's $61M — its industry, CFO, investors and deals were copied from an unrelated $700M Ohio fastener distributor, and the record also merges in AFC Industries PA (Berwick), which clai",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUZDIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T09:39:08Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "villiers.ai",
@@ -1052,18 +1311,29 @@
 {
 "victim": "Law Offices of Brian J Breiter",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-10T21:24:29.020215Z",
-"domain": "",
-"description": "",
+"domain": "brianbreiter.com",
+"description": "Law Offices of Brian J. Breiter, LLP — plaintiff-only personal injury and wrongful death trial firm, founded 1995, HQ in Los Angeles with Miami and Fort Lauderdale offices; ~16 attorneys, revenue under $5M.Handles catastrophic injury and wrongful death (TBI, spinal cord, rideshare, premises liability, drownings, auto/truck) in California and Florida, on contingency.Trial-first, no",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGF3IE9mZmljZXMgb2YgQnJpYW4gSiBCcmVpdGVyQHRoZWdlbnRsZW1lbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T20:06:13Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Pentiuk, Couvreur & Kobiljak P.C.",
