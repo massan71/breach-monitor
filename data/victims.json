@@ -1,5 +1,21 @@
 [
 {
+"victim": "Fnatic",
+"group": "thecabal",
+"country": "",
+"sector": "",
+"date": "2026-12-11T06:15:35.509026Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"facts": {}
+},
+{
 "victim": "FreedomTo - 1K",
 "group": "alduin",
 "country": "",
@@ -18,18 +34,53 @@
 {
 "victim": "Markel",
 "group": "everest",
-"country": "",
-"sector": "",
-"date": "2026-12-11T03:14:53.226503Z",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-11T02:03:56.252410Z",
 "domain": "",
-"description": "",
+"description": "[AI generated] Markel Group is an American insurance, reinsurance, and financial holding company headquartered in Richmond, Virginia, United States. It operates primarily in the specialty insurance industry, providing property, casualty, and liability coverage for niche and hard-to-place risks. Markel also owns diverse non-insurance businesses through Markel Ventures. The company operates globally",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFya2VsQGV2ZXJlc3Q="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T01:01:41.735158Z",
+"screenshot": "https://images.ransomware.live/victims/c2f880d3988ae8a132f52be911aff310.png"
+},
+{
+"victim": "Emaar Properties PJSC",
+"group": "obsoft",
+"country": "UAE",
+"sector": "Other",
+"date": "2026-12-11T01:52:39.035168Z",
+"domain": "emaar.ae",
+"description": "Status: Exposed\nThis seems to be, for now, merely our own independent claim, but soon we will begin releasing detailed figures on the scale of the damage, starting with unambiguous sample data, an...\nDeadline: 2026-12-12T09:00:00.000Z",
+"attack_date": "2026-12-10T09:00:00Z",
+"data_size": "1.34TB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cb9a609a5a623d28a02be43f8414aaa8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RW1hYXIgUHJvcGVydGllcyBQSlNDQE9CU09GVA=="
+}
+],
+"facts": {
+"deadline": "2026-12-12"
+},
+"infostealer": {
+"employees": 60,
+"users": 661,
+"third_parties": 246,
+"total": 967
+}
 },
 {
 "victim": "Trucordia",
