@@ -1,5 +1,117 @@
 [
 {
+"victim": "Langset",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T12:00:29.543985Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Polat Yol Yap",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:48:22.408849Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dorak Holding",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:48:21.379951Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "ITS InfoCom",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:36:29.843295Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Eagle Creek Renewable Energy",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:24:31.826015Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Attention Plus Care",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:24:30.815462Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Right to Care NPC",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T11:12:52.228838Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "AFC Industries",
 "group": "thegentlemen",
 "country": "",
@@ -719,66 +831,106 @@
 {
 "victim": "Gnsoft Co., Ltd.",
 "group": "metaencryptor",
-"country": "",
+"country": "South Korea",
 "sector": "",
 "date": "2026-12-10T16:01:29.285096Z",
-"domain": "",
-"description": "",
+"domain": "gn-soft.co.kr",
+"description": "KR · USD 500K · 2026-12-03",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40165"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "SM Information Co., Ltd.",
 "group": "metaencryptor",
-"country": "",
+"country": "South Korea",
 "sector": "",
 "date": "2026-12-10T16:01:28.319481Z",
-"domain": "",
-"description": "",
+"domain": "sminformation.co.kr",
+"description": "KR · USD 500K · 2026-12-03",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40166"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Escambia River Electric Cooperative (EREC)",
 "group": "metaencryptor",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-10T16:01:27.339049Z",
-"domain": "",
-"description": "",
+"domain": "erec.com",
+"description": "US · TBD · 0 · 2026-12-05",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40167"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Re-Steel Supply Company, Inc.",
 "group": "metaencryptor",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-10T16:01:26.363059Z",
-"domain": "",
-"description": "",
+"domain": "resteel.com",
+"description": "US · 21.9 GB (317,190 files) · 0 · 2026-12-09",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40168"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Bati Group",
@@ -959,6 +1111,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bmV0d29ya2luZy1iYWRlbi5jaEB2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40169"
 }
 ],
 "country_src": "domain",
@@ -988,6 +1144,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmFsZGVnZ0B2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40170"
 }
 ],
 "facts": {},
@@ -1017,6 +1177,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmlvLVNlbmZAdmVuMG0="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40171"
 }
 ],
 "facts": {},
@@ -1046,6 +1210,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/d3VrLmNoQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40172"
 }
 ],
 "country_src": "domain",
@@ -1075,6 +1243,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2stYWVzdGhldGljcy5jaEB2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40173"
 }
 ],
 "country_src": "domain",
@@ -1104,6 +1276,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SmF5YmVlQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40174"
 }
 ],
 "facts": {},
@@ -1133,6 +1309,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXNpdmJzYUB2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40175"
 }
 ],
 "facts": {},
@@ -1162,6 +1342,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3BvcnRhZ29uIEdtYmhAdmVuMG0="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40176"
 }
 ],
 "facts": {},
@@ -7854,7 +8038,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:53:34.220015Z",
-"domain": "",
+"domain": "cabrini.com.au",
 "description": "Cabrini’s hospital records expose 89,312 encounter rows from FY18 and 89,257 from FY19, carrying 49,148 and 49,718 UR values. That is a deep view into patient care across a major health group.\n\nThe same material includes 3,087 deceased-list entries with dates of birth and 3,049 emergency-contact names, as well as clinical-review claims, patient-credit files and reimbursement records. A device regi",
 "attack_date": "2026-12-07T21:53:19.178754Z",
 "data_size": "",
@@ -7869,9 +8053,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40181"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 14,
+"users": 14,
+"third_parties": 7,
+"total": 35
+}
 },
 {
 "victim": "Mind Australia",
@@ -7879,7 +8073,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T21:53:00.591171Z",
-"domain": "",
+"domain": "mindaustralia.org.au",
 "description": "Mind Australia’s records put vulnerable clients, their families and the organisation’s workforce in the same frame. A client workbook holds 9,522 distinct Contact IDs and 11,535 journey rows, while a Mindlink dataset contains 127,821 billing and service entries, 1,685 NDIS IDs and 42,075 claim references.\n\nThe clinical files describe at least 11 separately identifiable clients, many of them minors",
 "attack_date": "2026-12-07T21:52:45.710399Z",
 "data_size": "",
@@ -7894,9 +8088,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40182"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 5,
+"total": 5
+}
 },
 {
 "victim": "Regis Healthcare",
@@ -7919,6 +8123,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40183"
 }
 ],
 "facts": {},
@@ -8455,7 +8663,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-07T19:20:09.347145Z",
-"domain": "",
+"domain": "forhealth.com.au",
 "description": "ForHealth’s network is sitting on a patient-history trove that covers 936,094 service rows and 111,664 centre/patient-ID pairs across ten centre labels. That is a huge map of who received care, where and when.\n\nThe same exposure includes 982 dementia-screening records across 14 clinics, complete with scores and status, plus 40 named referrals carrying dates of birth. Veteran-care files, immunisati",
 "attack_date": "2026-12-07T19:20:04.967526Z",
 "data_size": "",
@@ -8470,9 +8678,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40180"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "kkh-hagen.de",
@@ -8982,6 +9200,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40179"
 }
 ],
 "facts": {},
@@ -10439,7 +10661,7 @@
 "country": "Australia",
 "sector": "Healthcare",
 "date": "2026-12-06T18:20:08.998518Z",
-"domain": "",
+"domain": "estiahealth.com.au",
 "description": "revenue: $633M\n\nwe are in possession of ~15k sensitive files\n\nmore info soon\n\nStatus: Published",
 "attack_date": "2026-12-06T18:20:05.403106Z",
 "data_size": "",
@@ -10454,10 +10676,20 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40178"
 }
 ],
 "facts": {
 "revenue": "$633M"
+},
+"infostealer": {
+"employees": 1,
+"users": 75,
+"third_parties": 15,
+"total": 91
 }
 },
 {
