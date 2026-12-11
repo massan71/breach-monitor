@@ -1,5 +1,69 @@
 [
 {
+"victim": "GM Pens Corporate Office",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T15:37:04.979654Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Star Concord Logistics",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T15:24:44.691087Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT Foods",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T15:12:38.361801Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Databit Tecnologia",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T15:12:37.296283Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "Mader Systemtechnik",
 "group": "thegentlemen",
 "country": "",
@@ -139,6 +203,27 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Wallenpaupack Area School District",
+"group": "barracuda",
+"country": "PA",
+"sector": "Education",
+"date": "2026-12-11T11:51:17.556466Z",
+"domain": "",
+"description": "Management's failure to implement cybersecurity measures at the Wallenpaupack School District led to the encryption of its entire infrastructure. The organization refused to resolve the incident and eliminate the vulnerabilities.\nThe files were not stolen, but the vulnerabilities remained open, which will lead to a second attack.\n\nTarget website: https://www.wallenpaupack.org/ | -",
+"attack_date": "2026-12-11T11:50:34.521804Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/0189c8e1c75d6904bc4236ef6d4c57a4.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2FsbGVucGF1cGFjayBBcmVhIFNjaG9vbCBEaXN0cmljdEBCYXJyYWN1ZGE="
 }
 ],
 "facts": {}
