@@ -1,5 +1,53 @@
 [
 {
+"victim": "Tcc Group",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-11T13:49:18.989705Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "ABF Custom Manufacturing Ltd.",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-11T13:15:53.225258Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Schiettinger",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-11T13:15:50.161517Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Langset",
 "group": "thegentlemen",
 "country": "",
@@ -4782,7 +4830,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-09T16:50:37.041426Z",
-"domain": "",
+"domain": "psychplus.com",
 "description": "A patient-balance export covers 79,796 distinct patient IDs. Names sit beside home addresses, phone numbers, birth dates, patient and insurer balances, statement dates and last-visit dates. For a psychiatric provider, that is a ready-made map of who sought mental-health care and when.\n\nThe financial exposure is just as personal. Payment ledgers contain 15,826 entries involving 6,582 patients, incl",
 "attack_date": "2026-12-09T16:50:33.017157Z",
 "data_size": "",
@@ -4797,9 +4845,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40188"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 8,
+"total": 10
+}
 },
 {
 "victim": "Golden Steps ABA",
@@ -8158,6 +8216,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40184"
 }
 ],
 "facts": {},
@@ -8189,6 +8251,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40185"
 }
 ],
 "facts": {},
@@ -8220,6 +8286,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40186"
 }
 ],
 "facts": {},
@@ -8233,7 +8303,7 @@
 {
 "victim": "Everlight Radiology",
 "group": "2027dataleaks",
-"country": "",
+"country": "United Kingdom",
 "sector": "Healthcare",
 "date": "2026-12-07T21:50:10.766840Z",
 "domain": "everlightradiology.com",
@@ -8251,6 +8321,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40187"
 }
 ],
 "facts": {},
