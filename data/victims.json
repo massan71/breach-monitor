@@ -160,6 +160,27 @@
 "facts": {}
 },
 {
+"victim": "FreedomTo",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-10T22:20:12.581863Z",
+"domain": "",
+"description": "FreedomTo, a travel agency specializing in LGBTQ+ tourism, particularly aimed at gay travelers, reportedly had a leaked 130 KB JSONL file containing customers data, including first name, last name, email, phone number, and country. | Records: 1K | Status: Released",
+"attack_date": "2026-12-10T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnJlZWRvbVRvQEFsZHVpbg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "LBB Treuhand 🇩🇪",
 "group": "bravox",
 "country": "Germany",
