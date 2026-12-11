@@ -26,13 +26,17 @@
 "group": "thecabal",
 "country": "United Kingdom",
 "sector": "Technology",
-"date": "2026-12-11T06:15:35.509026Z",
+"date": "2026-12-11T04:57:55.244341Z",
 "domain": "fnatic.com",
-"description": "",
+"description": "Status: Not paid | Data size: 149.5 MB",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20cabal"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rm5hdGljQFRoZUNhYmFs"
 }
 ],
 "facts": {},
@@ -42,7 +46,9 @@
 "users": 1220,
 "third_parties": 3,
 "total": 1223
-}
+},
+"attack_date": "2026-12-11T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/fbab2c2cfbe13e7ca8ab2b4028be1a2b.png"
 },
 {
 "victim": "FreedomTo - 1K",
@@ -759,7 +765,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-10T15:50:15.797305Z",
 "domain": "batigroup.com.tr",
-"description": "",
+"description": "Freight & Logistics Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -768,6 +774,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmF0aSBHcm91cEBxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40163"
 }
 ],
 "facts": {},
