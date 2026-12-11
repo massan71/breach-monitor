@@ -1,5 +1,21 @@
 [
 {
+"victim": "LBB Treuhand 🇩🇪",
+"group": "bravox",
+"country": "",
+"sector": "",
+"date": "2026-12-10T23:15:46.853043Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+}
+],
+"facts": {}
+},
+{
 "victim": "Law Offices of Brian J Breiter",
 "group": "thegentlemen",
 "country": "",
@@ -75,16 +91,23 @@
 "group": "everstake",
 "country": "",
 "sector": "",
-"date": "2026-12-10T20:18:23.438214Z",
+"date": "2026-12-10T19:57:39.708519Z",
 "domain": "",
-"description": "",
+"description": "Financial Software",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everstake"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dHIqKioqKmguY29tQGV2ZXJzdGFrZQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T19:57:18.575646Z",
+"data_size": "71 GB",
+"screenshot": "https://images.ransomware.live/victims/5d523afee758f634a4e3fa89f4bd6244.png"
 },
 {
 "victim": "Michaels.com",
@@ -116,18 +139,29 @@
 {
 "victim": "Farah & Farah",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-10T18:15:30.340311Z",
-"domain": "",
-"description": "",
+"domain": "farahandfarah.com",
+"description": "When we tried to contact them privately they said they are \"not interested\" in resolving this.\n\nChildren’s medical records, family details and private litigation histories are exposed alongside Farah & Farah’s client and claims data.\n\nProvider records include a 16-year-old’s treatment history, identity and family information, intensive-care documentation and clinical records covering brain death a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmFyYWggJiBGYXJhaEAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-10T19:20:06.149101Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Ask Telemarketing",
