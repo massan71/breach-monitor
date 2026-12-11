@@ -1,5 +1,133 @@
 [
 {
+"victim": "Labcorp Holdings Inc.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:28.295888Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+],
+"facts": {}
+},
+{
+"victim": "McCready Law",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:19.836705Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Wolfsdorf Rosenthal",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:18.861370Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Florida Financial Advisors",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:17.859449Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "AP Dermatology",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:16.874173Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ziegler",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:15.897363Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sellers Dorsey",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:14.880139Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Lendistry",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-11T00:15:13.877795Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "LBB Treuhand 🇩🇪",
 "group": "bravox",
 "country": "",
