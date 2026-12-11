@@ -1,5 +1,21 @@
 [
 {
+"victim": "FreedomTo - 1K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-11T04:14:55.428406Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Markel",
 "group": "everest",
 "country": "",
@@ -66,8 +82,8 @@
 {
 "victim": "Wolfsdorf Rosenthal",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Professional Services",
 "date": "2026-12-11T00:15:18.861370Z",
 "domain": "",
 "description": "",
@@ -77,13 +93,14 @@
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Florida Financial Advisors",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-11T00:15:17.859449Z",
 "domain": "",
 "description": "",
@@ -93,13 +110,14 @@
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "AP Dermatology",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-11T00:15:16.874173Z",
 "domain": "",
 "description": "",
@@ -109,13 +127,14 @@
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Ziegler",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Professional Services",
 "date": "2026-12-11T00:15:15.897363Z",
 "domain": "",
 "description": "",
@@ -125,7 +144,8 @@
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Sellers Dorsey",
@@ -146,8 +166,8 @@
 {
 "victim": "Lendistry",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-11T00:15:13.877795Z",
 "domain": "",
 "description": "",
@@ -157,7 +177,8 @@
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Labcorp Holdings Inc.",
