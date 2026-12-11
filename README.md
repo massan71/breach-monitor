@@ -12,6 +12,8 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 
 ## What it shows
 
+**Top 10 most used CVEs** (dashboard, under *Today at a glance*): the vulnerabilities that the most threat groups are reported to exploit (MITRE ATT&CK, Malpedia, RansomLook, agency and vendor reports), then the most mentioned in recent news, intel, advisories, exploits and leak posts, each with a short description from CISA KEV or the CVE record ([cve.org](https://www.cve.org)).
+
 | Tab | Content |
 |---|---|
 | **Ransomware** | New victims from [ransomware.live](https://www.ransomware.live), [Ransomfeed](https://ransomfeed.it) (CC BY 4.0) and [RansomLook](https://www.ransomlook.io), merged into one row per victim, with a reliability score and a "context" panel |
@@ -82,7 +84,7 @@ Every update also publishes, next to the dashboard:
 - `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them); each technique carries its sources (MITRE ATT&CK or the reports that print it)
 - `misp/`: MISP feed (`manifest.json`, one event per day for IoCs, ransomware claims and KEV additions, `hashes.csv`), with TLP and Admiralty tags. Add it in MISP as a *MISP Feed* from the network
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
-- `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`)
+- `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`, `top-cves`)
 
 ## Firewalla integration (FirewallaDock)
 

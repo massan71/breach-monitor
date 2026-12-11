@@ -1330,6 +1330,12 @@ def context_features(data, victims):
                    "watch": bool(WATCH_RE and WATCH_RE.search(f'{k.get("vendor")} {k.get("product")}'))})
     pf.sort(key=lambda x: (-x["victims30"], not x["watch"], -(x["epss"] or 0), x["added"] or ""), reverse=False)
     data["patch_first"] = pf[:150]
+    try:  # "most used CVEs" ranking: an extra, never blocks the update
+        data["top_cves"] = top_cves(data, stats, epss)
+    except Exception as ex:
+        errors.append(f"Top CVEs: {ex}")
+        print(f"[error] Top CVEs: {ex}", file=sys.stderr)
+        data["top_cves"] = []
     # exposure (aggregate counts) when a Shodan key is configured
     key = os.environ.get("SHODAN_API_KEY", "").strip()
     if key:
@@ -1347,6 +1353,66 @@ def context_features(data, victims):
     data["third_party"] = [m for m in data.get("watch", []) if m["kind"] == "Ransomware"]
     print(f"[ok] Context: {len(stats)} groups, {len(spikes)} spikes, {reposts} re-posts, {len(tk)} takedown items, "
           f"{len(pf)} patch-first CVEs", file=sys.stderr)
+
+# ---------- Most used CVEs: the vulnerabilities that the most threat groups and reports point to ----------
+def cve_summary(cid):
+    """One-line description from the CVE record (cve.org), for CVEs that are not in KEV."""
+    try:
+        r = get_json(f"https://cveawg.mitre.org/api/cve/{urllib.parse.quote(cid)}")
+        for d in (r.get("containers", {}).get("cna", {}).get("descriptions") or []):
+            if (d.get("lang") or "").lower().startswith("en") and d.get("value"):
+                return d["value"]
+    except Exception as e:
+        print(f"[warn] cve.org {cid}: {e}", file=sys.stderr)
+    return ""
+
+def _short(t, n=260):
+    t = re.sub(r"\s+", " ", t or "").strip()
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+def top_cves(data, stats, epss, n=10, lookup=cve_summary):
+    """Rank CVEs by how many distinct threat groups are linked to them (MITRE, Malpedia, RansomLook, agency and vendor
+    reports), then by how many recent news/intel/advisory/exploit items and victim posts mention them.
+    A link says a group is reported to exploit the CVE, never that a given victim was breached through it."""
+    from collections import defaultdict
+    groups, srcs = defaultdict(set), defaultdict(dict)
+    for g, lst in (data.get("group_cves") or {}).items():
+        for c in lst:
+            groups[c["cve"]].add(g)
+            for s in c.get("sources", []):
+                if s["name"] != "Ransomware Vulnerability Matrix":
+                    srcs[c["cve"]].setdefault(s["name"], s.get("url") or "")
+    mentions, poc = defaultdict(set), set()
+    for kind in ("news", "intel", "advisories", "exploits", "phishing", "ransomware"):
+        for it in data.get(kind, []):
+            txt = " ".join(str(it.get(f) or "") for f in ("title", "description", "cve", "id"))
+            for c in {x.upper() for x in CVE_RE.findall(txt)}:
+                # many PoC repositories for one CVE count once per exploit source, not once per repository
+                mentions[c].add(f"exploits:{it.get('source')}" if kind == "exploits" else
+                                it.get("url") or f"{kind}:{it.get('title') or it.get('victim')}")
+                if kind == "exploits":
+                    poc.add(c)
+    known = {x.get("id"): x for k in ("cves", "advisories") for x in data.get(k, []) if x.get("id")}
+    rows = []
+    for c in set(groups) | {c for c, m in mentions.items() if len(m) >= 2}:
+        k = KEV_ALL.get(c) or {}
+        e = epss.get(c) or (None, None)
+        gl = sorted(groups.get(c, ()))
+        rows.append({"cve": c, "groups": gl, "group_count": len(gl), "mentions": len(mentions.get(c, ())),
+                     "sources": [{"name": a, "url": b} for a, b in sorted(srcs.get(c, {}).items())],
+                     "victims30": sum(stats[g]["d30"] for g in gl if g in stats),
+                     "kev": bool(k), "kev_ransomware": bool(k.get("ransomware")),
+                     "vendor": k.get("vendor") or "", "product": k.get("product") or "", "title": k.get("title") or "",
+                     "description": k.get("description") or (known.get(c) or {}).get("description") or "",
+                     "poc": c in poc, "epss": e[0], "epss_pct": e[1]})
+    rows.sort(key=lambda x: (-x["group_count"], -x["mentions"], -len(x["sources"]), not x["kev_ransomware"], -(x["epss"] or 0), x["cve"]))
+    top = rows[:n]
+    for i, x in enumerate(top, 1):
+        x["rank"] = i
+        if not x["description"] and lookup:
+            x["description"] = lookup(x["cve"])
+        x["description"] = _short(x["description"])
+    return top
 
 # ---------- IoC sanity: never publish private addresses or well-known services as indicators ----------
 # A poisoned or buggy feed could list e.g. a public DNS resolver or a LAN address: anyone who blocks or alerts
@@ -1472,7 +1538,7 @@ def write_exports(data, outdir):
     # JSON API
     api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
-           "groups": data["group_stats"], "takedowns": data["takedowns"]}
+           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", [])}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
