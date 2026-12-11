@@ -1,5 +1,37 @@
 [
 {
+"victim": "Hubbard Supply",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-11T22:21:32.327329Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Project Courage & Chemical Abuse Services Agency",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-11T22:21:06.929656Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
 "victim": "Tokyo Century",
 "group": "thegentlemen",
 "country": "",
@@ -82,8 +114,8 @@
 {
 "victim": "Arup Group Ltd",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-11T19:16:07.064988Z",
 "domain": "",
 "description": "",
@@ -93,23 +125,30 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "KKG Legal",
 "group": "anubis",
 "country": "",
-"sector": "",
-"date": "2026-12-11T19:15:38.654008Z",
+"sector": "Professional Services",
+"date": "2026-12-11T18:41:50.844131Z",
 "domain": "",
-"description": "",
+"description": "A law firm's confidential files exposed.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S0tHIExlZ2FsQGFudWJpcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T18:41:04.821807Z",
+"screenshot": "https://images.ransomware.live/victims/2c6d8c13ca3b8ec5e404dd4815412dbd.png"
 },
 {
 "victim": "Tracerfy / FastAppend",
