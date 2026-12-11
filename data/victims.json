@@ -1,5 +1,101 @@
 [
 {
+"victim": "Importadora Alvarado Vasconez Cia Limitada",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:16:24.388837Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "PT Perta Life Insurance",
+"group": "interlock",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:16:03.754587Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+],
+"facts": {}
+},
+{
+"victim": "alltech",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:16:00.009232Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
+"victim": "finishline",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:15:58.918591Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
+"victim": "wisintl",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:15:57.832788Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
+"victim": "woodgrain",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T18:15:56.751324Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
 "victim": "apacheip",
 "group": "iah647",
 "country": "",
@@ -27,38 +123,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/iah647"
-}
-],
-"facts": {}
-},
-{
-"victim": "Spokeo",
-"group": "whitearmor",
-"country": "",
-"sector": "",
-"date": "2026-12-11T16:16:06.051543Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-}
-],
-"facts": {}
-},
-{
-"victim": "Fromuth Tennis",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-11T16:16:03.609908Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
 "facts": {}
@@ -128,6 +192,34 @@
 "facts": {}
 },
 {
+"victim": "Spokeo",
+"group": "whitearmor",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-11T14:57:51.748080Z",
+"domain": "spokeo.com",
+"description": "Spokeo is a U.S.-based people search engine that aggregates public records and online data into personal profiles, offering background checks and contact information to consumers and businesses.\n\nWe hold 22.3 million Spokeo user records (emails, hashed passwords, names, signup and login dates), plus a Spokeo credit card data archive, along with the original compressed downloads of both datasets.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3Bva2VvQFdoaXRlYXJtb3I="
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T14:23:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"infostealer": {
+"employees": 4,
+"users": 15995,
+"third_parties": 3,
+"total": 16002
+}
+},
+{
 "victim": "Mader Systemtechnik",
 "group": "thegentlemen",
 "country": "",
@@ -190,6 +282,34 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Fromuth Tennis",
+"group": "rhysida",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-11T14:26:15.203763Z",
+"domain": "fromuthtennis.com",
+"description": "Fromuth Tennis Fromuth Racquet Sports is a wholesale distributor specializing in racquet sports equipment, apparel, and footwear, serving pro shops, country clubs, independent retailers, schools, and teams across the United States.    More",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnJvbXV0aCBUZW5uaXNAcmh5c2lkYQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T14:25:37.564106Z",
+"screenshot": "https://images.ransomware.live/victims/c2a1b0a4e6a21c32451fb727cd70c736.png",
+"infostealer": {
+"employees": 0,
+"users": 38,
+"third_parties": 0,
+"total": 38
+}
 },
 {
 "victim": "Job Connection",
