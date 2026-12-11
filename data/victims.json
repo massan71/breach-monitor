@@ -1,16 +1,36 @@
 [
 {
-"victim": "villiers.ai",
-"group": "kotik",
+"victim": "AFC Industries",
+"group": "thegentlemen",
 "country": "",
 "sector": "",
-"date": "2026-12-11T08:15:21.945529Z",
-"domain": "villiers.ai",
+"date": "2026-12-11T11:01:03.753088Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "villiers.ai",
+"group": "kotik",
+"country": "United Kingdom",
+"sector": "Technology",
+"date": "2026-12-11T06:52:14.753507Z",
+"domain": "villiers.ai",
+"description": "Status: Active | Publication date: 2026-12-11",
+"sources": [
+{
+"name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dmlsbGllcnMuYWlAS290aWs="
 }
 ],
 "facts": {},
@@ -19,7 +39,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-11T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/613b8ac6441ad688acf808923f7853bb.png"
 },
 {
 "victim": "Fnatic",
@@ -807,6 +829,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGF0cmljayBPJ0Nvbm5vciAmIEFzc29jaWF0ZXMsIEwuUC5AYXVyb3Jh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40164"
 }
 ],
 "facts": {},
