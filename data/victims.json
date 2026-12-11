@@ -1,5 +1,37 @@
 [
 {
+"victim": "apacheip",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T17:19:25.952917Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
+"victim": "contractlandstaff",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-11T17:19:24.877961Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
 "victim": "Spokeo",
 "group": "whitearmor",
 "country": "",
@@ -171,6 +203,27 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Builders Corp., Inc.",
+"group": "barracuda",
+"country": "",
+"sector": "Manufacturing",
+"date": "2026-12-11T13:50:41.844210Z",
+"domain": "",
+"description": "Failure to comply with cybersecurity measures led to a massive data breach at Builders Corp., Inc.\nDuring the audit, 1.67 terabytes of data were downloaded, including employee data, business strategies, drawings and production information, financial documents and more.\nAvailable for purchase.\n\nTarget website: https://builderscorp.com | Status: selling | $250,000",
+"attack_date": "2026-12-11T13:50:27.015608Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnVpbGRlcnMgQ29ycC4sIEluYy5AQmFycmFjdWRh"
 }
 ],
 "facts": {}
