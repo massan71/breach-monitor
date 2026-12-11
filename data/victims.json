@@ -1,11 +1,33 @@
 [
 {
-"victim": "Fnatic",
-"group": "thecabal",
+"victim": "villiers.ai",
+"group": "kotik",
 "country": "",
 "sector": "",
+"date": "2026-12-11T08:15:21.945529Z",
+"domain": "villiers.ai",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Fnatic",
+"group": "thecabal",
+"country": "United Kingdom",
+"sector": "Technology",
 "date": "2026-12-11T06:15:35.509026Z",
-"domain": "",
+"domain": "fnatic.com",
 "description": "",
 "sources": [
 {
@@ -13,7 +35,14 @@
 "url": "https://www.ransomlook.io/group/the%20cabal"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 1220,
+"third_parties": 3,
+"total": 1223
+}
 },
 {
 "victim": "FreedomTo - 1K",
@@ -37,7 +66,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-11T02:03:56.252410Z",
-"domain": "",
+"domain": "markel.com",
 "description": "[AI generated] Markel Group is an American insurance, reinsurance, and financial holding company headquartered in Richmond, Virginia, United States. It operates primarily in the specialty insurance industry, providing property, casualty, and liability coverage for niche and hard-to-place risks. Markel also owns diverse non-insurance businesses through Markel Ventures. The company operates globally",
 "sources": [
 {
@@ -51,7 +80,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-11T01:01:41.735158Z",
-"screenshot": "https://images.ransomware.live/victims/c2f880d3988ae8a132f52be911aff310.png"
+"screenshot": "https://images.ransomware.live/victims/c2f880d3988ae8a132f52be911aff310.png",
+"infostealer": {
+"employees": 0,
+"users": 131,
+"third_parties": 2,
+"total": 133
+}
 },
 {
 "victim": "Emaar Properties PJSC",
@@ -105,7 +140,7 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-11T01:11:31.904655Z",
-"domain": "",
+"domain": "nmcvbusiness.com",
 "description": "NMCV Business (nmcvbusiness.com) is an American consulting firm specializing in medical billing and medical practice management.",
 "sources": [
 {
@@ -118,15 +153,21 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-10T23:42:00Z"
+"attack_date": "2026-12-10T23:42:00Z",
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 6,
+"total": 7
+}
 },
 {
 "victim": "McCready Law",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-11T00:15:19.836705Z",
-"domain": "",
+"domain": "mccreadylaw.com",
 "description": "Injury clients' hospital files expose names, addresses, birth dates and phone numbers alongside emergency visits, diagnoses, treatment histories and procedures. Itemized bills connect those medical details to providers, account numbers and thousands of dollars in charges. Some medical requests also include unmasked Social Security numbers.\n\nDepositions, clinical notes, settlement demands and medic",
 "sources": [
 {
@@ -140,7 +181,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-11T00:52:49.932782Z",
-"screenshot": "https://images.ransomware.live/victims/4f1131324cb67b1dccff12ca6e098d9e.png"
+"screenshot": "https://images.ransomware.live/victims/4f1131324cb67b1dccff12ca6e098d9e.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Wolfsdorf Rosenthal",
@@ -171,7 +218,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-11T00:15:17.859449Z",
-"domain": "",
+"domain": "floridafa.com",
 "description": "A credential workbook has 183 populated rows across eight tabs, covering recruiting and sourcing platforms, shared and individual email, LinkedIn, text messaging, conferencing, office Wi-Fi and computer logins. Update entries run into 2026, with authentication-phone and MFA-owner notes included. That is an operational map of the firm's recruiting operation, not just an old password list.\n\nThe clie",
 "sources": [
 {
@@ -186,7 +233,13 @@
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-11T00:51:45.232876Z",
-"screenshot": "https://images.ransomware.live/victims/49a92718828e40acd71eda24aedeb9c5.png"
+"screenshot": "https://images.ransomware.live/victims/49a92718828e40acd71eda24aedeb9c5.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "AP Dermatology",
@@ -194,7 +247,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-11T00:15:16.874173Z",
-"domain": "",
+"domain": "apdermatology.com",
 "description": "One insurance export contains 84,982 records tied to 70,214 distinct patient IDs. Names, birth dates, addresses and phone numbers sit beside insurers, member IDs, policy/group numbers and coverage dates, connecting adults and children to dermatology care and the policies paying for it.\n\nA second collection of 1,550 demographic and appointment exports adds roughly 67,128 data rows, including provid",
 "sources": [
 {
@@ -209,7 +262,13 @@
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-11T00:51:12.684205Z",
-"screenshot": "https://images.ransomware.live/victims/b1ca39b3e983c4cdb95c4ee9a61a7037.png"
+"screenshot": "https://images.ransomware.live/victims/b1ca39b3e983c4cdb95c4ee9a61a7037.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Ziegler",
@@ -239,7 +298,7 @@
 "country": "",
 "sector": "Professional Services",
 "date": "2026-12-11T00:15:14.880139Z",
-"domain": "",
+"domain": "sellersdorsey.com",
 "description": "Retirement-plan records expose 298 distinct employees with full Social Security numbers, names and birth dates, paired with compensation and contribution details. Six workbook versions repeat the same population;\n\nPayroll and tax documents add 45 distinct password-like strings across 72 user/site pairs, plus a workbook password. A vendor export contains 1,609 rows, including 121 personal-format ta",
 "sources": [
 {
@@ -252,7 +311,13 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-11T00:50:29.721365Z"
+"attack_date": "2026-12-11T00:50:29.721365Z",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "Lendistry",
@@ -260,7 +325,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-11T00:15:13.877795Z",
-"domain": "",
+"domain": "lendistry.com",
 "description": "An application export contains 3,893 records, with 3,606 sets linking names, birth dates, addresses and email or phone contacts. Ownership details, demographics, grant requests, revenue, jobs and application decisions turn those contacts into detailed financial profiles. \n\nSeparate documents expose passport and driver-license pages, private credit reviews covering 40 loans with $78.46 million in l",
 "sources": [
 {
@@ -274,7 +339,13 @@
 ],
 "facts": {},
 "country_src": "ransomware.live",
-"attack_date": "2026-12-11T00:50:06.179070Z"
+"attack_date": "2026-12-11T00:50:06.179070Z",
+"infostealer": {
+"employees": 0,
+"users": 29,
+"third_parties": 26,
+"total": 55
+}
 },
 {
 "victim": "Labcorp Holdings Inc.",
