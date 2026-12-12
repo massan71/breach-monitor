@@ -1,5 +1,37 @@
 [
 {
+"victim": "Fallon County Federal Credit Union",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-12T10:14:32.511292Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+],
+"facts": {}
+},
+{
+"victim": "Bob Rogers Travel, Inc",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-12T10:14:31.479429Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+}
+],
+"facts": {}
+},
+{
 "victim": "First Stop Health",
 "group": "redwire",
 "country": "",
@@ -277,35 +309,12 @@
 }
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "Industries of the Blind",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-12T01:37:17.221196Z",
-"domain": "",
+"domain": "industriesoftheblind.com",
 "description": "",
 "sources": [
 {
@@ -313,15 +322,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Madrone Environmental Services",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Professional Services",
 "date": "2026-12-12T01:36:17.016454Z",
-"domain": "",
+"domain": "madrone.ca",
 "description": "",
 "sources": [
 {
@@ -329,15 +345,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "City of Moraine",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Government & Defense",
 "date": "2026-12-12T01:35:18.385941Z",
-"domain": "",
+"domain": "ci.moraine.oh.us",
 "description": "",
 "sources": [
 {
@@ -345,15 +368,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Supply Chain Services International",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-12T01:34:36.272783Z",
-"domain": "",
+"domain": "scsinternational.com",
 "description": "",
 "sources": [
 {
@@ -361,15 +391,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Circuit Tech Inc",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Technology",
 "date": "2026-12-12T01:32:27.824527Z",
-"domain": "",
+"domain": "circuittech.com",
 "description": "",
 "sources": [
 {
@@ -377,15 +414,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "American Global Logistics",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Transportation",
 "date": "2026-12-12T01:31:38.449500Z",
-"domain": "",
+"domain": "americangloballogistics.com",
 "description": "",
 "sources": [
 {
@@ -393,15 +437,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Santa Clara Pueblo",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Government & Defense",
 "date": "2026-12-12T01:30:18.017402Z",
-"domain": "",
+"domain": "www.santaclarapueblo.org",
 "description": "",
 "sources": [
 {
@@ -409,15 +460,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "CONSPEC Controls",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-12T01:28:18.899058Z",
-"domain": "",
+"domain": "www.conspec-controls.com",
 "description": "",
 "sources": [
 {
@@ -425,15 +483,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "CommunityHealth",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-12T01:27:37.433677Z",
-"domain": "",
+"domain": "www.communityhealth.org",
 "description": "",
 "sources": [
 {
@@ -441,15 +506,22 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Brazosport",
 "group": "shard",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Education",
 "date": "2026-12-12T01:26:49.790929Z",
-"domain": "",
+"domain": "www.brazosport.edu",
 "description": "",
 "sources": [
 {
@@ -457,7 +529,14 @@
 "url": "https://www.ransomlook.io/group/shard"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "cegedim.com",
@@ -12193,8 +12272,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12203,7 +12282,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
