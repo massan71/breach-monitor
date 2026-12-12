@@ -32,23 +32,6 @@
 "facts": {}
 },
 {
-"victim": "Fallon County Federal Credit Union",
-"group": "akira",
-"country": "United States",
-"sector": "Financial Services",
-"date": "2026-12-12T10:14:32.511292Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
 "victim": "Hunton Andrews Kurth",
 "group": "leakeddata",
 "country": "United States",
@@ -64,6 +47,28 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "Fallon County Federal Credit Union",
+"group": "akira",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-12T08:59:08.387377Z",
+"domain": "",
+"description": "The O'Fallon Historical Museum is dedicated to preserving and showcasing the history, culture, \nand community stories of Baker, Montana, and Fallon County. \n\nWe are going to upload company data soon. You will find financial data (audit, payment details)\n, personal files and customers data.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmFsbG9uIENvdW50eSBGZWRlcmFsIENyZWRpdCBVbmlvbkBha2lyYQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-12T00:00:00Z"
 },
 {
 "victim": "Bob Rogers Travel, Inc",
@@ -398,6 +403,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
