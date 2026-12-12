@@ -1,5 +1,76 @@
 [
 {
+"victim": "First Stop Health",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-12T09:15:12.540004Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"facts": {}
+},
+{
+"victim": "Wellnite",
+"group": "redwire",
+"country": "",
+"sector": "",
+"date": "2026-12-12T09:15:11.533272Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"facts": {}
+},
+{
+"victim": "aafaq.ae",
+"group": "lockbit5",
+"country": "UAE",
+"sector": "",
+"date": "2026-12-12T09:15:05.494522Z",
+"domain": "aafaq.ae",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 67,
+"third_parties": 10,
+"total": 82
+}
+},
+{
+"victim": "Hunton Andrews Kurth",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-12T09:14:48.670325Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
 "victim": "Green Circle Growers",
 "group": "majinahanashi",
 "country": "",
@@ -50,10 +121,10 @@
 {
 "victim": "WaterFund",
 "group": "blackx",
-"country": "",
-"sector": "",
+"country": "Kenya",
+"sector": "Energy & Utilities",
 "date": "2026-12-12T07:14:31.882892Z",
-"domain": "",
+"domain": "waterfund.go.ke",
 "description": "",
 "sources": [
 {
@@ -61,35 +132,20 @@
 "url": "https://www.ransomlook.io/group/black%20x"
 }
 ],
-"facts": {}
-},
-{
-"victim": "redbridgedta.com",
-"group": "scarlett",
-"country": "",
-"sector": "",
-"date": "2026-12-12T06:15:02.177990Z",
-"domain": "redbridgedta.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/scarlettgroup"
-}
-],
 "facts": {},
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
-"users": 0,
-"third_parties": 5,
-"total": 5
+"users": 15,
+"third_parties": 6,
+"total": 21
 }
 },
 {
 "victim": "coloradodefenders.us",
 "group": "scarlett",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Government & Defense",
 "date": "2026-12-12T06:15:01.154588Z",
 "domain": "coloradodefenders.us",
 "description": "",
@@ -105,7 +161,36 @@
 "users": 4,
 "third_parties": 0,
 "total": 4
+},
+"country_src": "ransomware.live"
+},
+{
+"victim": "redbridgedta.com",
+"group": "scarlett",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-12T05:28:34.960094Z",
+"domain": "redbridgedta.com",
+"description": "Redbridge Debt & Treasury Advisory is a global financial consulting firm specializing in debt financing, treasury management, and payment optimization for businesses.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw"
 }
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 5,
+"total": 5
+},
+"attack_date": "2026-12-11T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ff0e2c200648772037e4ac2adeac2221.png"
 },
 {
 "victim": "Tennsco",
@@ -189,6 +274,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
