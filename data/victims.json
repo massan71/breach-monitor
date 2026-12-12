@@ -178,15 +178,19 @@
 {
 "victim": "cegedim.com",
 "group": "scarlett",
-"country": "",
-"sector": "",
-"date": "2026-12-12T01:16:14.094760Z",
+"country": "France",
+"sector": "Healthcare",
+"date": "2026-12-12T00:34:44.958335Z",
 "domain": "cegedim.com",
-"description": "",
+"description": "Cegedim is a French multinational technology company providing healthcare software, data management, insurance processing and digital business solutions.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA=="
 }
 ],
 "facts": {},
@@ -195,7 +199,9 @@
 "users": 685,
 "third_parties": 128,
 "total": 933
-}
+},
+"attack_date": "2026-12-11T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/c626a591e4fc30f9f02494bbbd0f08b1.png"
 },
 {
 "victim": "www.amiservice.tech",
@@ -9206,29 +9212,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -11926,8 +11909,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -11936,7 +11919,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
