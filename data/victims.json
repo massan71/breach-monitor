@@ -1,5 +1,49 @@
 [
 {
+"victim": "redbridgedta.com",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-12T06:15:02.177990Z",
+"domain": "redbridgedta.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 5,
+"total": 5
+}
+},
+{
+"victim": "coloradodefenders.us",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-12T06:15:01.154588Z",
+"domain": "coloradodefenders.us",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 0,
+"total": 4
+}
+},
+{
 "victim": "Tennsco",
 "group": "wallstreet",
 "country": "",
@@ -52,29 +96,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
 },
 {
 "victim": "Industries of the Blind",
@@ -11970,8 +11991,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -11980,7 +12001,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
