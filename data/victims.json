@@ -1,5 +1,43 @@
 [
 {
+"victim": "Tennsco",
+"group": "wallstreet",
+"country": "",
+"sector": "",
+"date": "2026-12-12T05:15:07.663690Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+],
+"facts": {}
+},
+{
+"victim": "busykid.com",
+"group": "kotik",
+"country": "",
+"sector": "",
+"date": "2026-12-12T05:14:42.601789Z",
+"domain": "busykid.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kotik"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 68,
+"third_parties": 0,
+"total": 68
+}
+},
+{
 "victim": "Pizza Hut, LLC",
 "group": "inception",
 "country": "",
@@ -14,6 +52,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
+}
 },
 {
 "victim": "Industries of the Blind",
