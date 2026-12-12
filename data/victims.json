@@ -66,10 +66,10 @@
 {
 "victim": "Hamilton",
 "group": "darkproject",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-11T21:20:30.540370Z",
-"domain": "",
+"domain": "hamiltoncompany.com",
 "description": "",
 "sources": [
 {
@@ -77,39 +77,70 @@
 "url": "https://www.ransomlook.io/group/dark%20project"
 }
 ],
-"facts": {}
-},
-{
-"victim": "BGC Group, Inc.",
-"group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-11T21:20:29.578776Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 1,
+"users": 27,
+"third_parties": 1,
+"total": 29
 }
-],
-"facts": {}
 },
 {
 "victim": "Trident Wines",
 "group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-11T21:20:28.486915Z",
-"domain": "",
-"description": "",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-11T20:22:24.751274Z",
+"domain": "tridentwines.com",
+"description": "About Trident Wines Trident Wines, located at Warrens, Saint Michael, Barbados, offers a wide selection of wines, spirits, and other beverages. The company targets customers in Barbados and providing delivery. As a result of the attack on The Trident Wines, more than 297 GB of confidential data was stolen. This data includes more than 38,000 files containing financial documentation (licenses, tax",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T20:05:29.343838Z",
+"screenshot": "https://images.ransomware.live/victims/650c5d532abfc112cda968dc0acc61a5.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "BGC Group, Inc.",
+"group": "darkproject",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-11T20:21:42.364764Z",
+"domain": "bgcg.com",
+"description": "About BGC Group BGC Group, Inc. operates as a financial brokerage and technology company in the United States and internationally. The company offers various brokerage products, such as fixed income, such as government bonds, corporate bonds, and other debt instruments, as well as related interest rate derivatives and credit derivatives; equities, energy and commodities, shipping, insurance, and f",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QkdDIEdyb3VwLCBJbmMuQERhcmsgUHJvamVjdA=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T20:11:14.776739Z",
+"screenshot": "https://images.ransomware.live/victims/78b0c29720376c8a187db500b521e180.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "Arup Group Ltd",
