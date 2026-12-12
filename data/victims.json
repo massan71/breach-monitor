@@ -1,5 +1,86 @@
 [
 {
+"victim": "Luminous FZCO",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T18:15:18.624844Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Dazzle International",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T18:15:17.608349Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "Pure Grown Diamonds",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T18:15:16.255412Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "Biztech Care Callcenters Service",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T18:15:15.207849Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "State of Alberta (Canada)",
+"group": "azur",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-12T18:14:45.731451Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/azur%20group"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
 "victim": "The Bradley  Law Firm",
 "group": "orova",
 "country": "",
@@ -523,29 +604,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -12575,8 +12633,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12585,7 +12643,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
