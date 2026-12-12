@@ -110,31 +110,46 @@
 {
 "victim": "Tennsco",
 "group": "wallstreet",
-"country": "",
-"sector": "",
-"date": "2026-12-12T05:15:07.663690Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-12T04:28:32.130574Z",
+"domain": "tennsco.com",
+"description": "For over 60 years, Tennsco has been a trusted leader in steel storage. As a family‑owned company, we proudly manufacture and ship durable, American‑made products at our eight facilities in Dickson, TN. Guided by our philosophy, Storage Made Easy, we deliver quality products built to last—backed by exceptional service. Proudly made in the USA. Proudly made in Dickson, TN.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGVubnNjb0BXYWxsc3RyZWV0"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T03:34:59Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "busykid.com",
 "group": "kotik",
-"country": "",
-"sector": "",
-"date": "2026-12-12T05:14:42.601789Z",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T04:22:05.098155Z",
 "domain": "busykid.com",
-"description": "",
+"description": "Status: Active | Publication date: 2026-12-12",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kotik"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YnVzeWtpZC5jb21AS290aWs="
 }
 ],
 "facts": {},
@@ -143,7 +158,9 @@
 "users": 68,
 "third_parties": 0,
 "total": 68
-}
+},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/eda468663c8ea2c8ed40b05509567206.png"
 },
 {
 "victim": "Pizza Hut, LLC",
@@ -9371,29 +9388,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -12091,8 +12085,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12101,7 +12095,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
