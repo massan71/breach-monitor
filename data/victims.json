@@ -1,5 +1,37 @@
 [
 {
+"victim": "The Recreational Group",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-12T20:16:34.047262Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Process Technology Solutions",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T20:16:32.117841Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
 "victim": "Druckerei Bloch AG 🇨🇭",
 "group": "bravox",
 "country": "",
@@ -11,54 +43,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
-}
-],
-"facts": {}
-},
-{
-"victim": "Luminous FZCO",
-"group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T18:15:18.624844Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/orova"
-}
-],
-"facts": {}
-},
-{
-"victim": "The Dazzle International",
-"group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T18:15:17.608349Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/orova"
-}
-],
-"facts": {}
-},
-{
-"victim": "Pure Grown Diamonds",
-"group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T18:15:16.255412Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/orova"
 }
 ],
 "facts": {}
@@ -99,50 +83,171 @@
 {
 "victim": "XPRESSIONS Of Me Jewellery Trading LLC",
 "group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T17:15:33.110025Z",
-"domain": "",
-"description": "",
+"country": "UAE",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T16:56:13.356275Z",
+"domain": "xpressionsofmejewel.ae",
+"description": "Premium lab-grown and naturally mined diamonds, certified and graded to the highest international standards. Each stone represents exceptional value and quality. Gold Bullion Delivered in good delivery bars with corporate governance standards.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WFBSRVNTSU9OUyBPZiBNZSBKZXdlbGxlcnkgVHJhZGluZyBMTENAT3JvdmE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Grown Gems Private Limited",
 "group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T17:15:32.028863Z",
-"domain": "",
-"description": "",
+"country": "India",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T16:55:29.221331Z",
+"domain": "tofler.in",
+"description": "Grown Gems Private Limited, is an unlisted private company incorporated on 05 October, 2021. It is classified as a private limited company and is located in Surat, Gujarat. It's authorized share capital is INR 25.00 lac and the total paid-up capital is INR 11.00 lac.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3Jvd24gR2VtcyBQcml2YXRlIExpbWl0ZWRAT3JvdmE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png",
+"infostealer": {
+"employees": 0,
+"users": 855,
+"third_parties": 0,
+"total": 855
+}
 },
 {
 "victim": "Pure Cultured Diamonds LLP",
 "group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T17:15:30.975401Z",
-"domain": "",
-"description": "",
+"country": "India",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T16:54:44.665012Z",
+"domain": "purecultureddiamond.com",
+"description": "Exporter of a wide range of products which include Single Cut Black Diamond, Single Cut Diamonds Lb Diamond, Single Cut Diamond and Single Cut White Diamonds.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHVyZSBDdWx0dXJlZCBEaWFtb25kcyBMTFBAT3JvdmE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Luminous FZCO",
+"group": "orova",
+"country": "UAE",
+"sector": "Other",
+"date": "2026-12-12T16:53:59.370130Z",
+"domain": "luminousfzco.ae",
+"description": "Luminous FZCO is a privately held diamond trading company based in Dubai, United Arab Emirates. Established in 2019.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THVtaW5vdXMgRlpDT0BPcm92YQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "The Dazzle International",
+"group": "orova",
+"country": "India",
+"sector": "Other",
+"date": "2026-12-12T16:53:12.558923Z",
+"domain": "indiamart.com",
+"description": "We started our company in the year 1994 in the field of Manufacturer, Exporter & Mail Order Supplier of Gem Stone & Beads. We have very good and reputed clients of India and Foreign, Who are regularly dealing with us & placing their repeated orders and find pleasure in doing business with us.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIERhenpsZSBJbnRlcm5hdGlvbmFsQE9yb3Zh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3dc4b030cf291d9159d7da1e6fe8b6d1.png",
+"infostealer": {
+"employees": 277,
+"users": 15634,
+"third_parties": 244,
+"total": 16155
+}
+},
+{
+"victim": "Pure Grown Diamonds",
+"group": "orova",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T16:52:24.525685Z",
+"domain": "puregrowndiamonds.com",
+"description": "Love 2 Love by PGD offers a diverse selection of loose diamonds and jewelry, including lab-grown diamonds, fancy colored diamonds, and custom bridal options, all at competitive prices. The company emphasizes a compassionate and ecologically mindful approach to jewelry, aiming to honor individual essence and inspire self-expression.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHVyZSBHcm93biBEaWFtb25kc0BPcm92YQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "11.00 GB",
+"screenshot": "https://images.ransomware.live/victims/b532cfcc5daf1e2d4f92a576f5333def.png",
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "The Bradley  Law Firm",
@@ -10038,29 +10143,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -12758,8 +12840,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12768,7 +12850,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
