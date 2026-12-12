@@ -1,5 +1,69 @@
 [
 {
+"victim": "The Bradley  Law Firm",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T17:15:34.195084Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "XPRESSIONS Of Me Jewellery Trading LLC",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T17:15:33.110025Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "Grown Gems Private Limited",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T17:15:32.028863Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
+"victim": "Pure Cultured Diamonds LLP",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-12T17:15:30.975401Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
 "victim": "Dentaurum",
 "group": "qilin",
 "country": "",
@@ -459,6 +523,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
