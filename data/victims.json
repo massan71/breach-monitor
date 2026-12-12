@@ -1,5 +1,37 @@
 [
 {
+"victim": "460 Realty",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-12T22:21:25.942824Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Charlie Crane Paris - 8.9GB",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-12T22:15:18.923014Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
 "victim": "The Recreational Group",
 "group": "qilin",
 "country": "",
@@ -36,13 +68,17 @@
 "group": "bravox",
 "country": "Switzerland",
 "sector": "Manufacturing",
-"date": "2026-12-12T19:15:54.093764Z",
-"domain": "www.blo.ch",
-"description": "",
+"date": "2026-12-12T17:58:23.432200Z",
+"domain": "blo.ch",
+"description": "Printing, Publishing and Professional Print Production Services.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RHJ1Y2tlcmVpIEJsb2NoIEFHQGJyYXZveA=="
 }
 ],
 "facts": {},
@@ -52,20 +88,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T17:58:08.704495Z",
+"screenshot": "https://images.ransomware.live/victims/a35da6d498b3c74865438dbd8a761021.png"
 },
 {
 "victim": "Biztech Care Callcenters Service",
 "group": "orova",
 "country": "UAE",
 "sector": "Professional Services",
-"date": "2026-12-12T18:15:15.207849Z",
-"domain": "www.biztechserv.com",
-"description": "",
+"date": "2026-12-12T17:53:21.213753Z",
+"domain": "biztechserv.com",
+"description": "We provide all the tools, guidance, and support our clients need to succeed in their respective markets. Take a look around and explore the various services we offer, the clients that We have partnered with, and samples of our work.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qml6dGVjaCBDYXJlIENhbGxjZW50ZXJzIFNlcnZpY2VAT3JvdmE="
 }
 ],
 "facts": {},
@@ -75,7 +117,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "212.40 GB",
+"screenshot": "https://images.ransomware.live/victims/066add4ad13c72741b6a32e36d3a917b.png"
 },
 {
 "victim": "State of Alberta (Canada)",
@@ -836,29 +881,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -12888,8 +12910,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12898,7 +12920,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
