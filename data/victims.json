@@ -1,5 +1,21 @@
 [
 {
+"victim": "OCR",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-12T11:15:04.851719Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "Fallon County Federal Credit Union",
 "group": "akira",
 "country": "",
@@ -34,10 +50,10 @@
 {
 "victim": "First Stop Health",
 "group": "redwire",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-12T09:15:12.540004Z",
-"domain": "",
+"domain": "firststophealth.com",
 "description": "",
 "sources": [
 {
@@ -45,15 +61,22 @@
 "url": "https://www.ransomlook.io/group/redwire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 22,
+"third_parties": 0,
+"total": 22
+}
 },
 {
 "victim": "Wellnite",
 "group": "redwire",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-12T09:15:11.533272Z",
-"domain": "",
+"domain": "wellnite.com",
 "description": "",
 "sources": [
 {
@@ -61,7 +84,14 @@
 "url": "https://www.ransomlook.io/group/redwire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 16,
+"total": 16
+}
 },
 {
 "victim": "aafaq.ae",
@@ -89,8 +119,8 @@
 {
 "victim": "Hunton Andrews Kurth",
 "group": "leakeddata",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-12T09:14:48.670325Z",
 "domain": "",
 "description": "",
@@ -100,7 +130,8 @@
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Green Circle Growers",
@@ -315,11 +346,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-12T01:37:17.221196Z",
 "domain": "industriesoftheblind.com",
-"description": "",
+"description": "Industries of the Blind, Inc. provides manufacturing, assembly, and distribution services primarily for clients seeking high-quality products while promoting employment opportunities for individuals who are blind or visually impaired. Their offerings include contract manufacturing, packaging solutions, and a variety of products such as pens, clipboards, and cleaning supplies. The company is dedica",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW5kdXN0cmllcyBvZiB0aGUgQmxpbmRAU2hhcmQ="
 }
 ],
 "facts": {},
@@ -329,7 +364,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T07:00:12.064066Z",
+"data_size": "400 GB",
+"screenshot": "https://images.ransomware.live/victims/bcf6488612cda0c9d930d2fc2e87067f.png"
 },
 {
 "victim": "Madrone Environmental Services",
@@ -338,11 +376,15 @@
 "sector": "Professional Services",
 "date": "2026-12-12T01:36:17.016454Z",
 "domain": "madrone.ca",
-"description": "",
+"description": "Madrone Environmental Services Ltd. is a multidisciplinary environmental consulting firm that specializes in providing expert guidance in land and resource management. Their services include agricultural consulting, ecological assessments, GIS and hydrology solutions, and archaeological services. The firm caters to a diverse clientele, including agriculture, forestry, mining, government, and Indig",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFkcm9uZSBFbnZpcm9ubWVudGFsIFNlcnZpY2VzQFNoYXJk"
 }
 ],
 "facts": {},
@@ -352,7 +394,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:59:33.735611Z",
+"data_size": "119 GB",
+"screenshot": "https://images.ransomware.live/victims/181988f673b527b48340ad19d736b57c.png"
 },
 {
 "victim": "City of Moraine",
@@ -361,11 +406,15 @@
 "sector": "Government & Defense",
 "date": "2026-12-12T01:35:18.385941Z",
 "domain": "ci.moraine.oh.us",
-"description": "",
+"description": "Moraine is a suburb of Dayton",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0eSBvZiBNb3JhaW5lQFNoYXJk"
 }
 ],
 "facts": {},
@@ -375,7 +424,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:58:56.839294Z",
+"data_size": "254 GB",
+"screenshot": "https://images.ransomware.live/victims/43ab28ebb18fdc1b595d27e2495854e6.png"
 },
 {
 "victim": "Supply Chain Services International",
@@ -384,11 +436,15 @@
 "sector": "Professional Services",
 "date": "2026-12-12T01:34:36.272783Z",
 "domain": "scsinternational.com",
-"description": "",
+"description": "TRIGO-SCSI provides Logistics, Quality, Containment, and Engineering services throughout the supply chain for the world's most successful OEMs and Suppliers",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3VwcGx5IENoYWluIFNlcnZpY2VzIEludGVybmF0aW9uYWxAU2hhcmQ="
 }
 ],
 "facts": {},
@@ -398,7 +454,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:58:19.210533Z",
+"data_size": "651 GB",
+"screenshot": "https://images.ransomware.live/victims/484c971d27f76e11b94755430e1687bc.png"
 },
 {
 "victim": "Circuit Tech Inc",
@@ -407,11 +466,15 @@
 "sector": "Technology",
 "date": "2026-12-12T01:32:27.824527Z",
 "domain": "circuittech.com",
-"description": "",
+"description": "Circuit-Tech Inc. is a privately owned Canadian precision printed circuit board (PCB) manufacturer. Established in 1982, Circuit-Tech Inc. is located in Canada's High-Tech Capital, Markham, Ontario. We use only the most current fabrication technology and best industry practices to serve our customers with the highest quality products and customer service possible. We actively work with our custome",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2lyY3VpdCBUZWNoIEluY0BTaGFyZA=="
 }
 ],
 "facts": {},
@@ -421,7 +484,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:57:34.521195Z",
+"data_size": "440 GB",
+"screenshot": "https://images.ransomware.live/victims/77a7d986ffa65a2928903049f491a947.png"
 },
 {
 "victim": "American Global Logistics",
@@ -430,11 +496,15 @@
 "sector": "Transportation",
 "date": "2026-12-12T01:31:38.449500Z",
 "domain": "americangloballogistics.com",
-"description": "",
+"description": "Founded in 2007 and acquired by TWL in 2020, American Global Logistics is a specialized supply chain software and services company that provides end-to-end multi-modal transportation solutions, customs brokerage, compliance consultation, carrier allocation management, warehousing, distribution, and advanced purchase order management to select customers. Its proprietary cloud-based technology provi",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QW1lcmljYW4gR2xvYmFsIExvZ2lzdGljc0BTaGFyZA=="
 }
 ],
 "facts": {},
@@ -444,7 +514,10 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-12T06:56:44.916355Z",
+"data_size": "1.6 TB",
+"screenshot": "https://images.ransomware.live/victims/29077f82df1c0b33845ed42ee1b5c7f6.png"
 },
 {
 "victim": "Santa Clara Pueblo",
@@ -452,12 +525,16 @@
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-12T01:30:18.017402Z",
-"domain": "www.santaclarapueblo.org",
-"description": "",
+"domain": "santaclarapueblo.org",
+"description": "Santa Clara Pueblo is dedicated to enhancing the well-being and development of its community through a variety of programs and services. Their initiatives span education, health, environmental affairs, and public safety, aimed at supporting the needs of their people. The tribal government oversees various departments including housing, social services, and law enforcement, ensuring comprehensive s",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2FudGEgQ2xhcmEgUHVlYmxvQFNoYXJk"
 }
 ],
 "facts": {},
@@ -467,7 +544,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:56:00.886331Z",
+"data_size": "900 GB",
+"screenshot": "https://images.ransomware.live/victims/ada3078a7a29550d0028a4a93536c1d3.png"
 },
 {
 "victim": "CONSPEC Controls",
@@ -475,12 +555,16 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-12T01:28:18.899058Z",
-"domain": "www.conspec-controls.com",
-"description": "",
+"domain": "conspec-controls.com",
+"description": "CONSPEC Controls is internationally recognized gas detection system company and is a leader in the design, development and manufacturing of gas detection instruments and control systems. Since 1968 Conspec has offered a complete array of products, ranging from fully integrated installations to stand-alone independent devices. The company's user-friendly devices are engineered to coexist and interf",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q09OU1BFQyBDb250cm9sc0BTaGFyZA=="
 }
 ],
 "facts": {},
@@ -490,7 +574,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:55:19.302486Z",
+"data_size": "53 GB",
+"screenshot": "https://images.ransomware.live/victims/d0ecccf7515f58ba35374d93486f14f4.png"
 },
 {
 "victim": "CommunityHealth",
@@ -498,12 +585,16 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-12T01:27:37.433677Z",
-"domain": "www.communityhealth.org",
-"description": "",
+"domain": "communityhealth.org",
+"description": "CommunityHealth is the nation's largest volunteer-based free health center, providing high-quality medical care to underserved populations in Chicago.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tbXVuaXR5SGVhbHRoQFNoYXJk"
 }
 ],
 "facts": {},
@@ -513,7 +604,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-12T06:54:43.222004Z",
+"data_size": "125 GB",
+"screenshot": "https://images.ransomware.live/victims/55c3d3479cb1f917dd9eb4c91edca935.png"
 },
 {
 "victim": "Brazosport",
@@ -521,7 +615,7 @@
 "country": "United States",
 "sector": "Education",
 "date": "2026-12-12T01:26:49.790929Z",
-"domain": "www.brazosport.edu",
+"domain": "brazosport.edu",
 "description": "",
 "sources": [
 {
@@ -9572,6 +9666,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
