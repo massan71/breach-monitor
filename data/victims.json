@@ -1,5 +1,21 @@
 [
 {
+"victim": "Pizza Hut, LLC",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-12T03:14:41.579725Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+],
+"facts": {}
+},
+{
 "victim": "Industries of the Blind",
 "group": "shard",
 "country": "",
@@ -179,6 +195,34 @@
 "users": 685,
 "third_parties": 128,
 "total": 933
+}
+},
+{
+"victim": "www.amiservice.tech",
+"group": "eclipse",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-11T23:21:52.021915Z",
+"domain": "amiservice.tech",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a company operating at \"www.amiservice.tech.\" This domain name does not correspond to a known, well-documented organization in my training data, and I'm unable to browse the internet to verify its current status, ownership, or legitimacy. Providing fabricated details about its industry, services, or operations would risk spreadi",
+"attack_date": "2026-12-11T00:00:00Z",
+"data_size": "63.1 GiB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3c620b9967dfac6d8bbd2c56dbe94ae1.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d3d3LmFtaXNlcnZpY2UudGVjaEBFY2xpcHNl"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -9159,6 +9203,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
