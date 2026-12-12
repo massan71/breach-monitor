@@ -1,11 +1,27 @@
 [
 {
+"victim": "COPAG",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-12T15:13:35.553717Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "Donor Alliance",
 "group": "rhysida",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-12T10:50:32.800858Z",
-"domain": "",
+"domain": "donoralliance.org",
 "description": "Donor Alliance Donor Alliance, Inc. is the organ and tissue procurement organization for Colorado and most of Wyoming. It coordinates donation in hospitals across both states, runs its own recovery teams and tissue bank, and supports donor families after donation. The organization employs 274 people.We hold a copy of its file servers � Human Resources, Payroll, Accounting and Aftercare, up to Octo",
 "sources": [
 {
@@ -19,7 +35,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-12T10:49:56.029204Z",
-"screenshot": "https://images.ransomware.live/victims/af193c028b00b5ade85681ac7528c01f.png"
+"screenshot": "https://images.ransomware.live/victims/af193c028b00b5ade85681ac7528c01f.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "OCR",
@@ -88,7 +110,7 @@
 "country": "United States",
 "sector": "Hospitality",
 "date": "2026-12-12T08:58:48.577737Z",
-"domain": "",
+"domain": "bobrogerstravel.com",
 "description": "Bob Rogers Travel is a family-owned performance group travel provider, established in 1981 by a\nn educator, focusing on creating customized travel experiences for students.\n\nWe are ready to upload more than 40 GB data. There are lots of essential corporate documents su\nch as: financial data (audit, payment details, invoices), detailed employees and customers info\nrmation (passports, driver's licen",
 "sources": [
 {
@@ -101,7 +123,13 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-12T00:00:00Z"
+"attack_date": "2026-12-12T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 61,
+"third_parties": 0,
+"total": 61
+}
 },
 {
 "victim": "aafaq.ae",
@@ -9744,6 +9772,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
