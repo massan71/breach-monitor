@@ -1,5 +1,21 @@
 [
 {
+"victim": "Druckerei Bloch AG 🇨🇭",
+"group": "bravox",
+"country": "",
+"sector": "",
+"date": "2026-12-12T19:15:54.093764Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+}
+],
+"facts": {}
+},
+{
 "victim": "Luminous FZCO",
 "group": "orova",
 "country": "",
@@ -81,22 +97,6 @@
 "facts": {}
 },
 {
-"victim": "The Bradley  Law Firm",
-"group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T17:15:34.195084Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/orova"
-}
-],
-"facts": {}
-},
-{
 "victim": "XPRESSIONS Of Me Jewellery Trading LLC",
 "group": "orova",
 "country": "",
@@ -145,20 +145,60 @@
 "facts": {}
 },
 {
+"victim": "The Bradley  Law Firm",
+"group": "orova",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-12T15:52:58.627768Z",
+"domain": "bradlaw.net",
+"description": "Since 1991, Lance Bradley has been committed to helping the people of Southeast Texas with their legal needs.  With offices in Mid-Jefferson County (Port Neches, Texas) and at Crystal Beach, we proudly serve clients in Jefferson and surrounding counties, as well as throughout Texas.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIEJyYWRsZXkgTGF3IEZpcm1AT3JvdmE="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "161.20 GB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Dentaurum",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-12T16:16:22.205805Z",
-"domain": "",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-12T15:14:42.370183Z",
+"domain": "dentaurum.de",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVudGF1cnVtQHFpbGlu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/09c3324aed99783c2316bcc614fd0fb5.png",
+"infostealer": {
+"employees": 0,
+"users": 49,
+"third_parties": 0,
+"total": 49
+}
 },
 {
 "victim": "COPAG",
@@ -175,6 +215,68 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "James W. Fowler",
+"group": "interlock",
+"country": "United States",
+"sector": "",
+"date": "2026-12-12T15:11:50.934979Z",
+"domain": "jwfowler.com",
+"description": "JW Fowler, a major civil engineering contractor renowned for its \"build with integrity\" philosophy for three generations, long maintained that excellence and integrity were non-negotiable. But behind the scenes, they neglected cybersecuritytender documents, municipal project data, and the personal information of employees and subcontractors were poorly stored. The breach exposed confidential detai",
+"attack_date": "2026-12-12T15:11:38.637597Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8843ca6a15b44beacd4678c62afda57b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SmFtZXMgVy4gRm93bGVyQGludGVybG9jaw=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Directions Group",
+"group": "interlock",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-12T15:11:18.514796Z",
+"domain": "directionsgroup.com",
+"description": "Directions Group, a marketing research and strategic analysis firm formed by Directions Research, SEEK Company, and Aimpoint Research, had earned a solid reputation as a trusted advisor handling sensitive customer information and consumer data. However, they neglected cybersecurity, treating access control as a formality and handling documents carelessly. The result: confidential research, client",
+"attack_date": "2026-12-12T15:11:06.152971Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e450593da43d4bedb986e5225cc17463.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGlyZWN0aW9ucyBHcm91cEBpbnRlcmxvY2s="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Donor Alliance",
@@ -9933,6 +10035,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
