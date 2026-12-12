@@ -1,35 +1,252 @@
 [
 {
-"victim": "Hubbard Supply",
-"group": "play",
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
+}
+},
+{
+"victim": "Industries of the Blind",
+"group": "shard",
 "country": "",
 "sector": "",
-"date": "2026-12-11T22:21:32.327329Z",
+"date": "2026-12-12T01:37:17.221196Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
+"url": "https://www.ransomlook.io/group/shard"
 }
 ],
 "facts": {}
 },
 {
-"victim": "Project Courage & Chemical Abuse Services Agency",
-"group": "darkproject",
+"victim": "Madrone Environmental Services",
+"group": "shard",
 "country": "",
 "sector": "",
-"date": "2026-12-11T22:21:06.929656Z",
+"date": "2026-12-12T01:36:17.016454Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
+"url": "https://www.ransomlook.io/group/shard"
 }
 ],
 "facts": {}
+},
+{
+"victim": "City of Moraine",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:35:18.385941Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "Supply Chain Services International",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:34:36.272783Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "Circuit Tech Inc",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:32:27.824527Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "American Global Logistics",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:31:38.449500Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "Santa Clara Pueblo",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:30:18.017402Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "CONSPEC Controls",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:28:18.899058Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "CommunityHealth",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:27:37.433677Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brazosport",
+"group": "shard",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:26:49.790929Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"facts": {}
+},
+{
+"victim": "cegedim.com",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:16:14.094760Z",
+"domain": "cegedim.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 120,
+"users": 685,
+"third_parties": 128,
+"total": 933
+}
+},
+{
+"victim": "Mono Wind Casino 🇺🇸",
+"group": "bravox",
+"country": "",
+"sector": "",
+"date": "2026-12-12T01:15:43.447159Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bravox"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hubbard Supply",
+"group": "play",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-11T21:55:29.966965Z",
+"domain": "hubbardsupply.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SHViYmFyZCBTdXBwbHlAcGxheQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T21:55:12.382506Z",
+"screenshot": "https://images.ransomware.live/victims/0c4b350fd44ef45e680860df6fb2a20d.png",
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 1,
+"total": 6
+}
 },
 {
 "victim": "Tokyo Century",
@@ -64,10 +281,38 @@
 "facts": {}
 },
 {
+"victim": "Project Courage & Chemical Abuse Services Agency",
+"group": "darkproject",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-11T21:21:14.317794Z",
+"domain": "projectcourageworks.com",
+"description": "Project Courage About Project Courage Project Courages goal is to effect change in their clients and in the substance abuse treatment field. Not all adolescents benefit from the standard procedures and treatment methods for substance abuse recovery, and this can deter clients from continuing treatment. We believe that mental health professionals should constantly evaluate themselves and the tradit",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-11T21:02:25.589713Z",
+"screenshot": "https://images.ransomware.live/victims/dae0c4bb9559063d630bf44ecb5c9558.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Hamilton",
 "group": "darkproject",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-11T21:20:30.540370Z",
 "domain": "hamiltoncompany.com",
 "description": "",
