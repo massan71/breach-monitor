@@ -1,5 +1,69 @@
 [
 {
+"victim": "Green Circle Growers",
+"group": "majinahanashi",
+"country": "",
+"sector": "",
+"date": "2026-12-12T07:15:00.137258Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/majinahanashi"
+}
+],
+"facts": {}
+},
+{
+"victim": "Cormeilles-en-Parisis",
+"group": "majinahanashi",
+"country": "",
+"sector": "",
+"date": "2026-12-12T07:14:59.187492Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/majinahanashi"
+}
+],
+"facts": {}
+},
+{
+"victim": "RW Dienstleistungs Group",
+"group": "majinahanashi",
+"country": "",
+"sector": "",
+"date": "2026-12-12T07:14:58.234999Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/majinahanashi"
+}
+],
+"facts": {}
+},
+{
+"victim": "WaterFund",
+"group": "blackx",
+"country": "",
+"sector": "",
+"date": "2026-12-12T07:14:31.882892Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20x"
+}
+],
+"facts": {}
+},
+{
 "victim": "redbridgedta.com",
 "group": "scarlett",
 "country": "",
@@ -84,18 +148,31 @@
 {
 "victim": "Pizza Hut, LLC",
 "group": "inception",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Hospitality",
 "date": "2026-12-12T03:14:41.579725Z",
-"domain": "",
-"description": "",
+"domain": "pizzahut.com",
+"description": "8 years of payroll records with bank account and routing numbers, signed offer letters and compensation packages, fully executed Byte/Yum Connect MSA + 5 SOWs, signed international equipment exemption contracts, a franchisee contact database with 200+ names and emails, store-to-POS network mapping, and 300k-row production menu-platform exports.\nStatus: leaked\nDeadline: Expired",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T03:22:06.163859Z",
+"data_size": "79 GB",
+"screenshot": "https://images.ransomware.live/victims/c948ac9b22ba8501912b140e6e9417d6.png",
+"infostealer": {
+"employees": 1,
+"users": 64234,
+"third_parties": 35,
+"total": 64270
+}
 },
 {
 "victim": "Industries of the Blind",
@@ -9291,6 +9368,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
