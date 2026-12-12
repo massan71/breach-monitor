@@ -2,34 +2,46 @@
 {
 "victim": "Donor Alliance",
 "group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-12T12:15:03.547280Z",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-12T10:50:32.800858Z",
 "domain": "",
-"description": "",
+"description": "Donor Alliance Donor Alliance, Inc. is the organ and tissue procurement organization for Colorado and most of Wyoming. It coordinates donation in hospitals across both states, runs its own recovery teams and tissue bank, and supports donor families after donation. The organization employs 274 people.We hold a copy of its file servers � Human Resources, Payroll, Accounting and Aftercare, up to Octo",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RG9ub3IgQWxsaWFuY2VAcmh5c2lkYQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T10:49:56.029204Z",
+"screenshot": "https://images.ransomware.live/victims/af193c028b00b5ade85681ac7528c01f.png"
 },
 {
 "victim": "OCR",
 "group": "rhysida",
 "country": "",
-"sector": "",
-"date": "2026-12-12T11:15:04.851719Z",
+"sector": "Technology",
+"date": "2026-12-12T10:49:36.464159Z",
 "domain": "",
-"description": "",
+"description": "OCR OCR develops and integrates business applications, ensuring all technical infrastructure, systems, and communications. 360� vision and action. Beyond software, OCR provides integrated solutions and turnkey services covering various areas related to management.    More",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T10:48:57.812977Z",
+"screenshot": "https://images.ransomware.live/victims/0438afe21ef719cf99a2aaf719165fd8.png"
 },
 {
 "victim": "Hunton Andrews Kurth",
@@ -403,29 +415,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -12455,8 +12444,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12465,7 +12454,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
