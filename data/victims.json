@@ -1,5 +1,21 @@
 [
 {
+"victim": "Donor Alliance",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-12T12:15:03.547280Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "OCR",
 "group": "rhysida",
 "country": "",
@@ -18,8 +34,8 @@
 {
 "victim": "Fallon County Federal Credit Union",
 "group": "akira",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-12T10:14:32.511292Z",
 "domain": "",
 "description": "",
@@ -29,92 +45,8 @@
 "url": "https://www.ransomlook.io/group/akira"
 }
 ],
-"facts": {}
-},
-{
-"victim": "Bob Rogers Travel, Inc",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-12T10:14:31.479429Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "First Stop Health",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-12T09:15:12.540004Z",
-"domain": "firststophealth.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
 "facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 22,
-"third_parties": 0,
-"total": 22
-}
-},
-{
-"victim": "Wellnite",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-12T09:15:11.533272Z",
-"domain": "wellnite.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 16,
-"total": 16
-}
-},
-{
-"victim": "aafaq.ae",
-"group": "lockbit5",
-"country": "UAE",
-"sector": "",
-"date": "2026-12-12T09:15:05.494522Z",
-"domain": "aafaq.ae",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 5,
-"users": 67,
-"third_parties": 10,
-"total": 82
-}
+"country_src": "ransomware.live"
 },
 {
 "victim": "Hunton Andrews Kurth",
@@ -132,6 +64,135 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "Bob Rogers Travel, Inc",
+"group": "akira",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-12T08:58:48.577737Z",
+"domain": "",
+"description": "Bob Rogers Travel is a family-owned performance group travel provider, established in 1981 by a\nn educator, focusing on creating customized travel experiences for students.\n\nWe are ready to upload more than 40 GB data. There are lots of essential corporate documents su\nch as: financial data (audit, payment details, invoices), detailed employees and customers info\nrmation (passports, driver's licen",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qm9iIFJvZ2VycyBUcmF2ZWwsIEluY0Bha2lyYQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z"
+},
+{
+"victim": "aafaq.ae",
+"group": "lockbit5",
+"country": "UAE",
+"sector": "Other",
+"date": "2026-12-12T08:15:22.540307Z",
+"domain": "aafaq.ae",
+"description": "Backed by an eminent and respected group of shareholders, aafaq Islamic Finance was established in 2...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWFmYXEuYWVAbG9ja2JpdDU="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 67,
+"third_parties": 10,
+"total": 82
+},
+"attack_date": "2026-12-12T08:07:00Z",
+"screenshot": "https://images.ransomware.live/victims/47f513c6a35014f7f6025d8497c8220b.png"
+},
+{
+"victim": "Hunton Andrews Kurth",
+"group": "silentransom",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-12T08:00:22.740010Z",
+"domain": "",
+"description": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …",
+"attack_date": "2026-12-12T08:00:21.662085Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SHVudG9uIEFuZHJld3MgS3VydGhAU2lsZW50UmFuc29tR3JvdXA="
+}
+],
+"facts": {}
+},
+{
+"victim": "First Stop Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-12T07:59:58.656235Z",
+"domain": "firststophealth.com",
+"description": "Status: Published | Leak date: 2026-12-12\nFirst Stop Health is a US virtual care company providing telehealth, virtual primary care, and mental health services (firststophealth.com).\nToday, we are leaking the following data:\n62,379 telehealth appointment records with patient names, email addresses, visit dates and times, attending physicians, and visit details",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rmlyc3QgU3RvcCBIZWFsdGhAUmVkd2lyZQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 22,
+"third_parties": 0,
+"total": 22
+},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ac2c45e74ae2e7134edff2e816ae0dd4.png"
+},
+{
+"victim": "Wellnite",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-12T07:59:21.933116Z",
+"domain": "wellnite.com",
+"description": "Status: Published | Leak date: 2026-12-12\nWellnite is a US mental healthcare provider offering online treatment (wellnite.com)\nToday, we are leaking the following data (37 GB compressed):\n142,184 files from their production image storage: patient photos and selfies, driver's licenses, health insurance cards, and therapy documentation\n8,643 patient intake forms with names, emails, dates of birth, i",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2VsbG5pdGVAUmVkd2lyZQ=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 16,
+"total": 16
+},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/78f35f582dcc982b670651e5c0e04909.png"
 },
 {
 "victim": "Green Circle Growers",
@@ -9669,29 +9730,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -12389,8 +12427,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12399,7 +12437,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
