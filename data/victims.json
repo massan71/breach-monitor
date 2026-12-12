@@ -153,18 +153,25 @@
 {
 "victim": "Tracerfy / FastAppend",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-11T18:18:00Z",
 "domain": "",
-"description": "",
+"description": "We are in possession of a large body of personal and operational data tied to traced individuals, property owners, and skip-tracing activity at Tracerfy / FastAppend.\n\nThe collection spans over 1,000,000 records of sensitive personal, contact, and operational details covering customers, traced property owners, company owners, and internal employees.\n\nThe personal data covers full names of individu",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJhY2VyZnkgLyBGYXN0QXBwZW5kQGVtcGVyYWRvcg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T18:18:00Z",
+"data_size": "107.3 MB",
+"screenshot": "https://images.ransomware.live/victims/fb268712b6847b5094ad42f5410d085c.png"
 },
 {
 "victim": "alltech",
