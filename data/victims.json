@@ -1,28 +1,5 @@
 [
 {
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "Industries of the Blind",
 "group": "shard",
 "country": "",
@@ -207,18 +184,30 @@
 {
 "victim": "Mono Wind Casino 🇺🇸",
 "group": "bravox",
-"country": "",
-"sector": "",
-"date": "2026-12-12T01:15:43.447159Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-11T22:41:59.523322Z",
+"domain": "monowind.com",
+"description": "Casino Gaming, Entertainment, Hospitality and Retail Services.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9ubyBXaW5kIENhc2lub0BicmF2b3g="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-11T22:41:43.949719Z",
+"screenshot": "https://images.ransomware.live/victims/ac5f8da91ed0621d68b28ab6a6d348d1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hubbard Supply",
@@ -11870,41 +11859,39 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
 "domain": "nestle.com",
 "description": "Status: Not paid | Data size: 351.8 MB",
-"attack_date": "2026-12-07T00:00:00Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmVzdGxlIC0gUGFydGlhbEBUaGVDYWJhbA=="
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39933"
 }
 ],
+"country_src": "ransomware.live",
 "facts": {
 "data": "351.8 MB"
 },
 "infostealer": {
 "employees": 1594,
-"users": 5724,
-"third_parties": 1505,
-"total": 8823
-}
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
+},
+"attack_date": "2026-12-07T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png"
 },
 {
 "victim": "Nestle",
