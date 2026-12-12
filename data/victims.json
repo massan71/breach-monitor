@@ -34,10 +34,10 @@
 {
 "victim": "Druckerei Bloch AG 🇨🇭",
 "group": "bravox",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Manufacturing",
 "date": "2026-12-12T19:15:54.093764Z",
-"domain": "",
+"domain": "www.blo.ch",
 "description": "",
 "sources": [
 {
@@ -45,15 +45,22 @@
 "url": "https://www.ransomlook.io/group/bravox"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Biztech Care Callcenters Service",
 "group": "orova",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Professional Services",
 "date": "2026-12-12T18:15:15.207849Z",
-"domain": "",
+"domain": "www.biztechserv.com",
 "description": "",
 "sources": [
 {
@@ -61,24 +68,42 @@
 "url": "https://www.ransomlook.io/group/orova"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "State of Alberta (Canada)",
 "group": "azur",
 "country": "Canada",
-"sector": "",
-"date": "2026-12-12T18:14:45.731451Z",
-"domain": "",
-"description": "",
+"sector": "Government & Defense",
+"date": "2026-12-12T17:01:28.299244Z",
+"domain": "alberta.ca",
+"description": "Status: waiting | Data size: 523GB\nState of Alberta\nOur Twitter : https://x.com/azur1337\n- Wildfire data (FIRE_PROD): fires, incidents, operations, weather\n- HR & Finance (PII): employees, earnings, invoices\n- Azure Storage: 26 accounts, 415 GB\n- Aviation: aircraft, contracts, vendors\n- Databases: Oracle + SQL Server\n- Source: GitHub backup + scripts\n- Total: 523 GB\nThe Government of Alberta (albe",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/azur%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T17:01:27.247099Z",
+"infostealer": {
+"employees": 1352,
+"users": 14669,
+"third_parties": 5,
+"total": 16026
+}
 },
 {
 "victim": "XPRESSIONS Of Me Jewellery Trading LLC",
@@ -811,6 +836,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
