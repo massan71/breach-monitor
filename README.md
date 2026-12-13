@@ -12,7 +12,9 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 
 ## What it shows
 
-**Top 10 most used CVEs** (dashboard, under *Today at a glance*): the vulnerabilities that the most threat groups are reported to exploit (MITRE ATT&CK, Malpedia, RansomLook, agency and vendor reports), then the most mentioned in recent news, intel, advisories, exploits and leak posts, each with a short description from CISA KEV or the CVE record ([cve.org](https://www.cve.org)).
+**Trending now** (dashboard, under *Today at a glance*): the 5 vulnerabilities most reported as exploited in the last 30 days (for example *NemesIIS*, CVE-2026-142748 in ASP.NET/IIS), ranked by independent sources (CISA/VulnCheck KEV, vendor research, agencies, news). For each one: the nickname the reports give it, what attackers install with it (cryptominers, infostealers, DDoS botnets, web shells, ransomware, EDR killers...), ATT&CK techniques, defanged indicators printed in the reports, detection rules and public PoCs, each with its sources. Also at `api/trending.json`.
+
+**Top 5 most used CVEs** (dashboard, under *Trending now*): the vulnerabilities that the most threat groups are reported to exploit (MITRE ATT&CK, Malpedia, RansomLook, agency and vendor reports), then the most mentioned in recent news, intel, advisories, exploits and leak posts, each with a short description from CISA KEV or the CVE record ([cve.org](https://www.cve.org)).
 
 | Tab | Content |
 |---|---|

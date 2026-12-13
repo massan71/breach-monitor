@@ -19,6 +19,7 @@ from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, t
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
+from connectors.campaigns import (read_campaign_pages, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
@@ -746,11 +747,15 @@ REPORT_HOSTS = {"cisa.gov": "CISA", "ic3.gov": "FBI IC3", "fbi.gov": "FBI", "ncs
                 "zscaler.com": "Zscaler ThreatLabz", "elastic.co": "Elastic Security Labs", "darktrace.com": "Darktrace",
                 "redcanary.com": "Red Canary", "cybereason.com": "Cybereason", "trellix.com": "Trellix", "morphisec.com": "Morphisec",
                 "s-rminform.com": "S-RM", "forescout.com": "Forescout", "stairwell.com": "Stairwell", "picussecurity.com": "Picus",
-                "redpiranha.net": "Red Piranha", "ransom-isac.com": "Ransom-ISAC", "ctrlaltintel.com": "ctrlaltintel"}
+                "redpiranha.net": "Red Piranha", "ransom-isac.com": "Ransom-ISAC", "ctrlaltintel.com": "ctrlaltintel",
+                "acronis.com": "Acronis TRU", "wiz.io": "Wiz", "watchtowr.com": "watchTowr Labs", "greynoise.io": "GreyNoise",
+                "shadowserver.org": "Shadowserver", "censys.com": "Censys", "vulncheck.com": "VulnCheck", "horizon3.ai": "Horizon3.ai",
+                "msrc.microsoft.com": "Microsoft MSRC", "isc.sans.edu": "SANS ISC"}
 RESEARCH_B = {"The DFIR Report", "Trend Micro", "Sophos", "Cisco Talos", "Unit 42", "Check Point Research", "SentinelOne", "Microsoft Threat Intelligence",
               "Google Threat Intelligence", "Mandiant", "Kaspersky Securelist", "ESET", "Huntress", "CrowdStrike", "Secureworks", "Bitdefender",
               "Symantec", "Arctic Wolf", "Rapid7", "eSentire", "Team Cymru", "KELA", "Group-IB", "FortiGuard Labs", "Proofpoint",
-              "Zscaler ThreatLabz", "Elastic Security Labs", "Darktrace", "Red Canary", "Cybereason", "Trellix", "Morphisec", "Forescout"}
+              "Zscaler ThreatLabz", "Elastic Security Labs", "Darktrace", "Red Canary", "Cybereason", "Trellix", "Morphisec", "Forescout",
+              "Acronis TRU", "Wiz", "watchTowr Labs", "GreyNoise", "Shadowserver", "Censys", "VulnCheck", "Horizon3.ai", "Microsoft MSRC", "SANS ISC"}
 
 def _mn(n):
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\s+ransomware\s*$", "", (n or "").lower().strip()))
@@ -1336,6 +1341,12 @@ def context_features(data, victims):
         errors.append(f"Top CVEs: {ex}")
         print(f"[error] Top CVEs: {ex}", file=sys.stderr)
         data["top_cves"] = []
+    try:  # "Trending now": an extra, never blocks the update
+        data["trending"] = campaigns(data, stats)
+    except Exception as ex:
+        errors.append(f"Trending now: {ex}")
+        print(f"[error] Trending now: {ex}", file=sys.stderr)
+        data["trending"] = []
     # exposure (aggregate counts) when a Shodan key is configured
     key = os.environ.get("SHODAN_API_KEY", "").strip()
     if key:
@@ -1370,7 +1381,7 @@ def _short(t, n=260):
     t = re.sub(r"\s+", " ", t or "").strip()
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0].rstrip(",;:") + "…"
 
-def top_cves(data, stats, epss, n=10, lookup=cve_summary):
+def top_cves(data, stats, epss, n=5, lookup=cve_summary):
     """Rank CVEs by how many distinct threat groups are linked to them (MITRE, Malpedia, RansomLook, agency and vendor
     reports), then by how many recent news/intel/advisory/exploit items and victim posts mention them.
     A link says a group is reported to exploit the CVE, never that a given victim was breached through it."""
@@ -1390,7 +1401,7 @@ def top_cves(data, stats, epss, n=10, lookup=cve_summary):
                 # many PoC repositories for one CVE count once per exploit source, not once per repository
                 mentions[c].add(f"exploits:{it.get('source')}" if kind == "exploits" else
                                 it.get("url") or f"{kind}:{it.get('title') or it.get('victim')}")
-                if kind == "exploits":
+                if kind == "exploits" and not it.get("detection"):
                     poc.add(c)
     known = {x.get("id"): x for k in ("cves", "advisories") for x in data.get(k, []) if x.get("id")}
     rows = []
@@ -1412,6 +1423,133 @@ def top_cves(data, stats, epss, n=10, lookup=cve_summary):
         if not x["description"] and lookup:
             x["description"] = lookup(x["cve"])
         x["description"] = _short(x["description"])
+    return top
+
+# ---------- Trending now: vulnerabilities being exploited at scale (e.g. "NemesIIS", CVE-2026-142748) ----------
+EXPLOIT_WORDS = re.compile(r"exploit|attack|in the wild|zero-?day|0-?day|campaign|hack|compromis|breach|abuse|target|weaponi[sz]|mass|botnet|patch now|actively", re.I)
+
+def campaigns(data, stats=None, n=5, days=30, read=None):
+    """The n vulnerabilities most reported as exploited right now, with what attackers do with them.
+    Candidates: CVEs added to a KEV catalog in the last `days` days, and CVEs that at least two independent sites
+    report as exploited. Context comes only from what the linked pages print (see connectors/campaigns.py).
+    Rank: independent sources, then KEV with known ransomware use, public exploit, EPSS, most recent."""
+    from collections import defaultdict
+    read = read or read_campaign_pages
+    cutoff = (NOW - dt.timedelta(days=days)).isoformat()
+    items = [dict(it, _kind=k) for k in ("news", "intel", "advisories") for it in data.get(k, [])
+             if (it.get("date") or "") >= cutoff and (it.get("url") or "").startswith("http")]
+    kev = {k["id"]: k for k in data.get("kev", [])}
+    # 1. nicknames written in headlines ("NemesIIS: ...", "... iis2bleed (CVE-2026-145705)")
+    nick = defaultdict(set)
+    for it in items:
+        for nm, c in title_nicknames(it.get("title") or "", True):
+            if c:
+                nick[c].add(nm)
+    # 2. articles per CVE: headline names the CVE or one of its nicknames
+    def arts_for(c):
+        pats = [re.compile(r"(?<![\w-])" + re.escape(x) + r"(?![\w-])", re.I) for x in [c] + sorted(nick.get(c, ()))]
+        return [it for it in items if any(p.search(it.get("title") or "") for p in pats)]
+    cand = set(kev)
+    for it in items:
+        if EXPLOIT_WORDS.search(it.get("title") or ""):
+            cand |= {x.upper() for x in CVE_RE.findall(it.get("title") or "")}
+    arts = {c: arts_for(c) for c in cand}
+    hosts = lambda lst: {_host(a["url"]) for a in lst}
+    cand = [c for c in cand if (c in kev and arts[c]) or len(hosts([a for a in arts[c] if EXPLOIT_WORDS.search(a.get("title") or "")])) >= 2]
+    # 3. read the linked pages (research and agencies first; cached, capped per run)
+    def prio(a):
+        return (report_source(a["url"], a.get("source"))[1], a["_kind"] != "intel", -(len(a.get("title") or "")))
+    pre = sorted(cand, key=lambda c: (-len(hosts(arts[c])), c))[: n * 4]
+    urls = list(dict.fromkeys(a["url"] for c in pre for a in sorted(arts[c], key=prio)[:5]))
+    try:
+        pages = read(urls) or {}
+    except Exception as e:
+        errors.append(f"Exploitation campaign reports: {e}")
+        pages = {}
+    # nicknames printed in the pages: bound to a CVE, or "dubbed X" on a page about this CVE only
+    for c in pre:
+        for a in arts[c]:
+            pg = pages.get(a["url"]) or {}
+            for nc in pg.get("nicks", []):
+                nm, _, bound = nc.partition("|")
+                if bound == c or (not bound and len(pg.get("cves", [])) == 1 and pg["cves"][0] == c):
+                    nick[c].add(nm)
+    for c in pre:
+        if nick.get(c):  # a nickname found in a page brings in the headlines that use only the nickname
+            arts[c] = arts_for(c)
+    cat = (data.get("mitre") or {}).get("catalog") or {}
+    techs = cat.get("techniques") or {}
+    by_cve = defaultdict(set)
+    for g, lst in (data.get("group_cves") or {}).items():
+        for x in lst:
+            by_cve[x["cve"]].add(g)
+    epss = EPSS_CACHE
+    rows = []
+    for c in pre:
+        k = kev.get(c) or KEV_ALL.get(c) or {}
+        if not k.get("description"):
+            other = next((x for x in data.get("cves", []) + data.get("advisories", []) if x.get("id") == c and x.get("description")), None)
+            if other:
+                k = dict(k, description=other["description"])
+        srcs, kinds, ttps, iocs = {}, defaultdict(dict), defaultdict(dict), {}
+        if k:
+            srcs["cisa.gov"] = {"name": "CISA KEV" if "CISA" in (k.get("kev_sources") or ["CISA"]) else "VulnCheck KEV",
+                                "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=" + urllib.parse.quote(c),
+                                "rel": "A", "title": k.get("title") or "", "date": k.get("date")}
+            if k.get("ransomware"):
+                kinds["Ransomware"]["cisa.gov"] = "CISA KEV"
+        for a in sorted(arts[c], key=lambda a: a.get("date") or ""):
+            u = a["url"]; h = _host(u)
+            name, rel = report_source(u, a.get("source"))
+            pg = pages.get(u) or {}
+            if h not in srcs or rel < srcs[h]["rel"]:
+                srcs[h] = {"name": name, "url": u, "rel": rel, "title": a.get("title") or pg.get("title") or "", "date": a.get("date")}
+            # what the page says attackers do: only from pages about this CVE (roundups list many unrelated things)
+            focused = pg and (c in (pg.get("cves") or []) or any(x.lower() in (a.get("title") or "").lower() for x in nick.get(c, ()))) and len(pg.get("cves") or []) <= 6
+            for kd in set(title_activities(a.get("title") or "")) | (set(pg.get("kinds") or []) if focused else set()):
+                kinds[kd].setdefault(h, name)
+            if focused:
+                valid = [t for t in pg.get("ttps", []) if t in techs] if techs else list(pg.get("ttps", []))
+                if len(valid) >= 2:
+                    for t in valid:
+                        ttps[t].setdefault(h, name)
+                for t, v in pg.get("iocs", [])[:60]:
+                    if not benign_ioc({"type": t, "ioc": v}) and h not in v and v not in iocs:
+                        iocs[v] = {"type": t, "ioc": v, "source": name, "url": u}
+        pats = [c.lower()] + [x.lower() for x in nick.get(c, ())]
+        for i in data.get("iocs", []):  # feed IoCs tagged with the CVE or the nickname (e.g. ThreatFox tags)
+            tag = f'{i.get("malware") or ""} {i.get("tags") or ""}'.lower()
+            if any(p in tag for p in pats) and i.get("ioc") and i["ioc"] not in iocs:
+                iocs[i["ioc"]] = {"type": (i.get("type") or "").split(":")[0], "ioc": i["ioc"], "source": i.get("source"), "url": i.get("url")}
+        ex = [e for e in data.get("exploits", []) if (e.get("cve") or "").upper() == c]
+        poc = [e for e in ex if not e.get("detection")]
+        det = [{"name": e.get("title") or e.get("url"), "url": e.get("url"), "source": e.get("source")} for e in ex if e.get("detection")]
+        q = urllib.parse.quote
+        det.append({"name": "SigmaHQ rules", "url": "https://github.com/search?type=code&q=" + q(f"repo:SigmaHQ/sigma {c}"), "source": "search"})
+        det.append({"name": "GitHub: detection rules", "url": "https://github.com/search?type=repositories&q=" + q(f"{c} detection"), "source": "search"})
+        conf, adm = grade(list(srcs.values()))
+        e = epss.get(c) or (None, None)
+        gl = sorted(by_cve.get(c, ()))
+        dates = [s["date"] for s in srcs.values() if s.get("date")]
+        rows.append({"cve": c, "nicknames": sorted(nick.get(c, ()), key=str.lower), "vendor": k.get("vendor") or "", "product": k.get("product") or "",
+                     "title": k.get("title") or "", "description": _short(k.get("description") or "", 300),
+                     "kev": bool(k), "kev_added": k.get("date"), "kev_ransomware": bool(k.get("ransomware")),
+                     "poc": bool(poc), "poc_links": [{"name": p.get("title"), "url": p.get("url")} for p in poc[:3]],
+                     "epss": e[0], "epss_pct": e[1], "first_seen": min(dates) if dates else None,
+                     "activity": sorted(({"kind": kd, "sources": sorted(set(v.values()))} for kd, v in kinds.items()),
+                                        key=lambda x: (-len(x["sources"]), list(ACTIVITY).index(x["kind"]) if x["kind"] in ACTIVITY else 99)),
+                     "techniques": sorted(({"id": t, "name": (techs.get(t) or {}).get("name", ""), "url": (techs.get(t) or {}).get("url") or f"https://attack.mitre.org/techniques/{t.replace('.', '/')}/",
+                                            "sources": len(v)} for t, v in ttps.items()), key=lambda x: x["id"])[:40],
+                     "iocs": list(iocs.values())[:40], "ioc_count": len(iocs), "groups": gl,
+                     "victims30": sum((stats or {}).get(g, {}).get("d30", 0) for g in gl),
+                     "detections": det[:6], "sources": sorted(srcs.values(), key=lambda s: (s["rel"], s.get("date") or ""))[:12],
+                     "source_count": len(srcs), "confidence": conf, "admiralty": adm})
+    rows.sort(key=lambda x: (-x["source_count"], not x["kev_ransomware"], not x["poc"], -(x["epss"] or 0), -(int((x["kev_added"] or x["first_seen"] or "0")[:10].replace("-", "") or 0))))
+    top = rows[:n]
+    for i, x in enumerate(top, 1):
+        x["rank"] = i
+    print(f"[ok] Trending now: {len(cand)} exploited CVEs with coverage, top {len(top)}: " +
+          ", ".join(f'{x["cve"]}{"/" + x["nicknames"][0] if x["nicknames"] else ""} ({x["source_count"]})' for x in top), file=sys.stderr)
     return top
 
 # ---------- IoC sanity: never publish private addresses or well-known services as indicators ----------
@@ -1538,7 +1676,7 @@ def write_exports(data, outdir):
     # JSON API
     api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
-           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", [])}
+           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", [])}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
@@ -1986,7 +2124,7 @@ def main(outpath):
             kev[k["id"]] = k
     kev = sorted(recent(list(kev.values()), 30), key=lambda x: x["date"] or "", reverse=True)
     exploits = sorted(recent(github_pocs() + exploitdb() + circl_sightings(), 14), key=lambda x: x["date"] or "", reverse=True)
-    poc = {e["cve"] for e in exploits if e.get("cve")}
+    poc = {e["cve"] for e in exploits if e.get("cve") and not e.get("detection")}
     for c in cves + kev:
         if c["id"] in poc:
             c["poc"] = True

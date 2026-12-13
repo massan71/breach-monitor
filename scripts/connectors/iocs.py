@@ -73,7 +73,8 @@ def threatfox():
     for r in (d.get("data") or [])[:500]:
         out.append({"type": r.get("ioc_type") or "", "ioc": r.get("ioc") or "", "malware": r.get("malware_printable") or "",
                     "date": iso(r.get("first_seen")), "country": "", "status": r.get("threat_type") or "",
-                    "source": "ThreatFox", "url": f"https://threatfox.abuse.ch/ioc/{r.get('id')}/"})
+                    "source": "ThreatFox", "url": f"https://threatfox.abuse.ch/ioc/{r.get('id')}/",
+                    "tags": ", ".join(t for t in (r.get("tags") or []) if isinstance(t, str))[:200]})
     return out
 
 @source("URLhaus", kind="iocs", url="https://urlhaus.abuse.ch", key_env="ABUSECH_AUTH_KEY")

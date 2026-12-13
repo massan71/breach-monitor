@@ -55,6 +55,11 @@ details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);t
 .topc .hd{display:flex;flex-wrap:wrap;align-items:center;gap:6px}.topc .hd a.id{font-weight:700;font-size:14.5px}
 .topc .use{font-size:12.5px}.topc .use b{font-size:15px}.topc .what{font-size:13px;margin:0;color:var(--text)}
 .topc .gl{display:flex;flex-wrap:wrap;gap:4px}
+.trend li{flex-direction:column;gap:6px}.trend .hd .nick{font-size:17px;font-weight:700;color:var(--accent)}
+.trend .row{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:12.5px}.trend .row>b{min-width:92px;font-weight:600;color:var(--muted)}
+.trend .chip2{display:inline-flex;gap:4px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:1px 8px;font-size:12px}
+.trend .chip2 i{font-style:normal;color:var(--muted);font-size:11px}
+.trend details{font-size:12.5px}.trend details summary{cursor:pointer;color:var(--muted)}.trend code{font-size:11.5px;word-break:break-all}
 @media (max-width:760px){.topc{grid-template-columns:1fr}.topc li{padding:10px 12px}.topc .rk{font-size:22px;min-width:26px}}
 /* investigate: links to the analysis pages */
 .explore{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
@@ -183,8 +188,13 @@ footer{font-size:11px}
   <div class="kpis" id="kpis"></div>
 </section>
 <div id="watch" style="margin-top:12px"></div>
+<section id="trending" aria-labelledby="h-tr" hidden>
+  <div class="sec-h"><h2 id="h-tr">Trending now</h2></div>
+  <p class="muted small" id="tr-note" style="margin:0 0 10px"></p>
+  <ol class="topc trend" id="tr"></ol>
+</section>
 <section id="topcves" aria-labelledby="h-tc" hidden>
-  <div class="sec-h"><h2 id="h-tc">Top 10 most used CVEs</h2></div>
+  <div class="sec-h"><h2 id="h-tc">Top 5 most used CVEs</h2></div>
   <p class="muted small" id="tc-note" style="margin:0 0 10px"></p>
   <ol class="topc" id="tc"></ol>
 </section>
@@ -609,10 +619,10 @@ function overview(){
   $("#kpis").innerHTML=K.map(([l,n,sub,,hot,extra],i)=>`<button class="kpi${hot?" hot":""}" data-k="${i}"><span class="l">${esc(l)}</span><span class="v">${Number(n).toLocaleString(LOC)}</span><span class="s">${esc(sub)}</span>${extra}</button>`).join("");
   document.querySelectorAll(".kpi").forEach(el=>el.onclick=e=>{if(e.target.closest("a"))return;K[el.dataset.k][3]()});
 }
-// "Top 10 most used CVEs": ranked by the number of threat groups linked to each CVE, then by recent mentions
+// "Top 5 most used CVEs": ranked by the number of threat groups linked to each CVE, then by recent mentions
 function topCves(){
   const T=D.top_cves||[];$("#topcves").hidden=!T.length;if(!T.length)return;
-  $("#h-tc").textContent=L("Top 10 most used CVEs","Le 10 CVE più usate");
+  $("#h-tc").textContent=L("Top 5 most used CVEs","Le 5 CVE più usate");
   $("#tc-note").textContent=L("Ranked by how many threat groups are reported to exploit each vulnerability (ATT&CK, Malpedia, RansomLook, agency and vendor reports), then by mentions in recent news, intel, advisories, exploits and leak posts. A link to a group does not mean a given victim was breached through that CVE.",
     "Ordinate per numero di gruppi criminali che risultano sfruttare la vulnerabilità (ATT&CK, Malpedia, RansomLook, report di agenzie e vendor), poi per citazioni recenti in notizie, threat intel, advisory, exploit e post dei leak site. Il legame con un gruppo non significa che una certa vittima sia stata violata tramite quella CVE.");
   const gl=x=>x.groups.slice(0,8).map(g=>`<a class="tag ND" href="#" data-g="${esc(g)}">${esc(g)}</a>`).join("")+(x.groups.length>8?` <span class="muted small">+${x.groups.length-8}</span>`:"");
@@ -622,6 +632,30 @@ function topCves(){
     <p class="what">${x.description?esc(x.description):`<span class="muted">${L("No description in the CVE record yet.","Nessuna descrizione ancora nel record CVE.")}</span>`}</p>
     <div class="use muted">${x.group_count?`<b>${x.group_count}</b> ${L(x.group_count>1?"groups":"group",x.group_count>1?"gruppi":"gruppo")}`:""}${x.group_count&&x.mentions?" · ":""}${x.mentions?`<b>${x.mentions}</b> ${L(x.mentions>1?"recent mentions":"recent mention",x.mentions>1?"citazioni recenti":"citazione recente")}`:""}${x.victims30?` · ${L(`${x.victims30} victims of these groups in 30 days`,`${x.victims30} vittime di questi gruppi in 30 giorni`)}`:""}${x.sources.length?` · ${L("sources","fonti")}: ${x.sources.slice(0,4).map(s=>s.url?`<a href="${escU(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`:esc(s.name)).join(", ")}${x.sources.length>4?` +${x.sources.length-4}`:""}`:""}</div>
     ${x.groups.length?`<div class="gl">${gl(x)}</div>`:""}</div></li>`).join("");
+}
+// "Trending now": vulnerabilities exploited at scale right now (e.g. NemesIIS), with what attackers do with them
+function trending(){
+  const T=D.trending||[];$("#trending").hidden=!T.length;if(!T.length)return;
+  $("#h-tr").textContent=L("Trending now","Trend del momento");
+  $("#tr-note").textContent=L("The vulnerabilities most reported as exploited in the last 30 days, ranked by independent sources (CISA/VulnCheck KEV, vendor research, agencies, news). What attackers install, techniques and indicators come only from what those pages print; reliability grows with the number of independent sources.",
+    "Le vulnerabilità più segnalate come sfruttate negli ultimi 30 giorni, ordinate per fonti indipendenti (KEV di CISA/VulnCheck, ricerche dei vendor, agenzie, notizie). Cosa installano gli attaccanti, tecniche e indicatori vengono solo da ciò che quelle pagine riportano; l'attendibilità cresce con il numero di fonti indipendenti.");
+  const AK={"Ransomware":"Ransomware","Cryptomining":"Cryptomining","Infostealer":"Infostealer","DDoS botnet":L("DDoS botnet","Botnet DDoS"),"Web shell":"Web shell","Backdoor / RAT":"Backdoor / RAT",
+    "Post-exploitation framework":L("Post-exploitation framework","Framework di post-exploitation"),"Credential theft":L("Credential theft","Furto di credenziali"),"Security tool killer":L("Security tool killer (EDR killer)","Disattivazione difese (EDR killer)"),
+    "Wiper":"Wiper","Data theft / extortion":L("Data theft / extortion","Furto dati / estorsione"),"Initial access broker":L("Initial access broker","Broker di accessi iniziali"),"Espionage (state-linked)":L("Espionage (state-linked)","Spionaggio (statale)"),"Mass scanning":L("Mass scanning","Scansioni di massa")};
+  const a=(u,t)=>u?`<a href="${escU(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+  const fl=x=>{if(x.confidence==null)return"";const[k,t]=flagOf(x.confidence);return `<span class="tag ${k}" title="${esc(L(`${x.source_count} independent sources`,`${x.source_count} fonti indipendenti`))}${x.admiralty?" · Admiralty "+esc(x.admiralty):""}">⚑ ${esc(L(t,{"Verified":"Verificata","Partially verified":"Parzialmente verificata","Low reliability":"Poco attendibile"}[t]))} ${x.confidence}%</span>`};
+  const d=s=>s?new Date(s).toLocaleDateString(LOC,{day:"numeric",month:"short"}):"";
+  $("#tr").innerHTML=T.map(x=>`<li><div class="hd"><span class="rk" style="font-size:22px">${x.rank}</span>${x.nicknames.length?`<span class="nick">${esc(x.nicknames.join(" / "))}</span>`:""}<a class="id" href="${entUrl("vulnerability",x.cve)}">${esc(x.cve)}</a><a class="small" href="https://nvd.nist.gov/vuln/detail/${encodeURIComponent(x.cve)}" target="_blank" rel="noopener">NVD${ext}</a>
+      ${x.kev_ransomware?`<span class="tag CRITICAL">${L("ransomware use","uso ransomware")}</span>`:x.kev?'<span class="tag HIGH">KEV</span>':""}${x.poc?` <span class="tag HIGH" title="${esc(L("Public exploit or PoC","Exploit o PoC pubblico"))}">PoC</span>`:""}${x.epss!=null?` <span class="small muted">EPSS</span> ${ep(x)}`:""} ${fl(x)}</div>
+    ${x.vendor||x.product?`<div class="small"><b>${esc(x.vendor)}</b> ${esc(x.product)}${x.kev_added?` · <span class="muted">${L("in KEV since","in KEV dal")} ${d(x.kev_added)}</span>`:""}</div>`:""}
+    ${x.description?`<p class="what">${esc(x.description)}</p>`:""}
+    ${x.activity.length?`<div class="row"><b>${L("What attackers do","Cosa fanno")}</b>${x.activity.map(k=>`<span class="chip2" title="${esc(k.sources.join(", "))}">${esc(AK[k.kind]||k.kind)} <i>${k.sources.length}</i></span>`).join("")}</div>`:""}
+    ${x.groups.length?`<div class="row"><b>${L("Groups","Gruppi")}</b>${x.groups.slice(0,8).map(g=>`<a class="tag ND" href="${entUrl("intrusion-set",g)}">${esc(g)}</a>`).join("")}</div>`:""}
+    ${x.techniques.length?`<div class="row"><b>ATT&amp;CK</b>${x.techniques.slice(0,14).map(t=>`<a class="tag ND" href="${escU(t.url)}" target="_blank" rel="noopener" title="${esc(t.name)}">${esc(t.id)}</a>`).join("")}${x.techniques.length>14?` <span class="muted">+${x.techniques.length-14}</span>`:""}</div>`:""}
+    <div class="row"><b>${L("Detections","Detection")}</b>${x.detections.map(r=>a(r.url,r.name.replace(/^[^/]+\//,""))).join(" · ")}${x.poc_links.length?` · <span class="muted">PoC:</span> ${x.poc_links.map(p=>a(p.url,(p.name||"").replace(/^[^/]+\//,""))).join(", ")}`:""}</div>
+    ${x.iocs.length?`<details><summary>${L(`${x.ioc_count} indicators (IoCs) from the reports`,`${x.ioc_count} indicatori (IoC) dai report`)}</summary><div>${x.iocs.map(i=>`<div><span class="muted">${esc(i.type)}</span> <code>${esc(i.ioc)}</code> <span class="muted small">· ${a(i.url,i.source)}</span></div>`).join("")}</div></details>`:""}
+    <details><summary>${L(`${x.source_count} independent sources`,`${x.source_count} fonti indipendenti`)}${x.first_seen?` · ${L("first report","primo report")} ${d(x.first_seen)}`:""}</summary>${x.sources.map(s=>`<div>${a(s.url,s.name)} <span class="tag ND" title="${esc(L("Source reliability (A-F)","Affidabilità della fonte (A-F)"))}">${esc(s.rel)}</span> <span class="muted">${esc(s.title||"")}${s.date?" · "+d(s.date):""}</span></div>`).join("")}</details>
+  </li>`).join("");
 }
 function explore(){
   const nw=new Date().toISOString().slice(0,10)<=NEW_UNTIL?` <span class="badge-new">${L("New","Nuovo")}</span>`:"";
@@ -677,7 +711,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=miss.length>6?`<details class="notice"><summary style="cursor:pointer">ⓘ ${L(`${miss.length} sources were not updated in the last run. The rest of the data is current.`,`${miss.length} fonti non aggiornate nell'ultimo aggiornamento. Il resto dei dati è aggiornato.`)}</summary><div style="margin-top:6px">${miss.map(esc).join(", ")}</div></details>`:`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
-  watch();thirdParty();overview();topCves();explore();tabsNav();
+  watch();thirdParty();overview();trending();topCves();explore();tabsNav();
   const h=location.hash.slice(1),U=new URLSearchParams(location.search);
   if(U.get("country")||U.get("group")){const p={};if(U.get("country"))p.f1=U.get("country");if(U.get("group"))p.f2=U.get("group");
     const hh=+U.get("h");if(hh>0&&hh<=48)p.since={iso:new Date(new Date(D.generated).getTime()-hh*36e5).toISOString(),label:hh+"h"};
