@@ -60,14 +60,20 @@
 "sector": "",
 "date": "2026-12-12T22:21:25.942824Z",
 "domain": "",
-"description": "",
+"description": "The hidden risks of real estate.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T22:31:59.552167Z",
+"screenshot": "https://images.ransomware.live/victims/c2f7f15030d8c732ecf20eb3a8dcc6a2.png"
 },
 {
 "victim": "Charlie Crane Paris - 8.9GB",
@@ -1005,29 +1011,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -13057,8 +13040,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13067,7 +13050,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
