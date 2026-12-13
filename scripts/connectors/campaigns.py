@@ -42,7 +42,7 @@ NICK_RES = [
     re.compile(r"\b(" + NICK_WORD + r")\s*\(\s*CVE-\d{4}-\d{4,7}\s*\)"),
 ]
 # words that a "nickname" pattern can catch but that are not names of a flaw
-NOT_NICK = {w.lower() for w in """the a an this that it vulnerability vulnerabilities flaw flaws bug bugs exploit exploits critical high
+NOT_NICK = {w.lower() for w in """the a an root admin user system kernel driver service web cloud this that it vulnerability vulnerabilities flaw flaws bug bugs exploit exploits critical high
     zero-day zeroday attack attacks patch update issue issues remote code execution rce cve microsoft windows linux apple google
     cisco fortinet ivanti citrix vmware oracle sap adobe atlassian juniper palo alto sonicwall f5 netscaler fortios fortigate
     exchange sharepoint iis apache nginx wordpress php java chrome firefox edge android ios macos server servers bypass injection
@@ -52,8 +52,13 @@ NOT_NICK = {w.lower() for w in """the a an this that it vulnerability vulnerabil
 TITLE_NICK = re.compile(r"^\s*[\"“‘]?([A-Za-z][A-Za-z0-9]*(?:-[A-Za-z0-9]+)?)[\"”’]?\s*[:–—-]\s")
 CVE1 = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
 
+COINED = re.compile(r"[a-z][A-Z]|[A-Za-z]\d|\d[A-Za-z]")
+# advisory and bulletin IDs (AL26-030, ICSA-26-345-01, MS26-001, CB26-08...) are not nicknames
+ADVISORY_ID = re.compile(r"^[A-Za-z]{1,6}-?\d{2,4}(?:-\d{1,4})+$|^[A-Za-z]{2,6}\d{2,}$")
+
 def _ok_nick(n):
-    return 4 <= len(n) <= 30 and n.lower() not in NOT_NICK and not n.isdigit() and not CVE1.fullmatch(n)
+    return (4 <= len(n) <= 30 and n.lower() not in NOT_NICK and not n.isdigit() and not CVE1.fullmatch(n)
+            and not ADVISORY_ID.match(n))
 
 def nicknames(text, title=False):
     """[(nickname, CVE or None)] that a text gives to a vulnerability. A nickname written right before a CVE ID
@@ -64,7 +69,9 @@ def nicknames(text, title=False):
     t = text or ""
     for m in NICK_RES[0].finditer(t):
         n = m.group(1).strip("-_")
-        if _ok_nick(n):
+        # "known as"/"called" also precede plain words ("known as root"): there, only a coined name counts
+        weak = re.match(r"(?:known as|called)", m.group(0), re.I)
+        if _ok_nick(n) and (not weak or COINED.search(n)):
             out.append((n, None))
     for rx in NICK_RES[1:]:
         for m in rx.finditer(t):
@@ -75,7 +82,7 @@ def nicknames(text, title=False):
     if title:
         m = TITLE_NICK.match(t)
         cs = {c.upper() for c in CVE1.findall(t)}
-        if m and len(cs) == 1 and _ok_nick(m.group(1)) and re.search(r"[a-z][A-Z]|[A-Za-z]\d|\d[A-Za-z]", m.group(1)):
+        if m and len(cs) == 1 and _ok_nick(m.group(1)) and COINED.search(m.group(1)):
             out.append((m.group(1), cs.pop()))
     return out
 
