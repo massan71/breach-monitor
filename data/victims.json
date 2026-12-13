@@ -1,5 +1,49 @@
 [
 {
+"victim": "sasol.com",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-13T09:14:27.312079Z",
+"domain": "sasol.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 147,
+"users": 134,
+"third_parties": 180,
+"total": 461
+}
+},
+{
+"victim": "yanfeng.com",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-13T09:14:26.244751Z",
+"domain": "yanfeng.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 65,
+"third_parties": 45,
+"total": 111
+}
+},
+{
 "victim": "Waste Cost Solutions",
 "group": "pear",
 "country": "",
@@ -1188,6 +1232,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
