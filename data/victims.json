@@ -1,31 +1,25 @@
 [
 {
-"victim": "sasol.com",
-"group": "scarlett",
+"victim": "Hampden-Sydney College",
+"group": "qilin",
 "country": "",
 "sector": "",
-"date": "2026-12-13T09:14:27.312079Z",
-"domain": "sasol.com",
+"date": "2026-12-13T11:14:23.076474Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/scarlettgroup"
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"facts": {},
-"infostealer": {
-"employees": 147,
-"users": 134,
-"third_parties": 180,
-"total": 461
-}
+"facts": {}
 },
 {
 "victim": "yanfeng.com",
 "group": "scarlett",
-"country": "",
-"sector": "",
+"country": "China",
+"sector": "Manufacturing",
 "date": "2026-12-13T09:14:26.244751Z",
 "domain": "yanfeng.com",
 "description": "",
@@ -41,15 +35,16 @@
 "users": 65,
 "third_parties": 45,
 "total": 111
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Waste Cost Solutions",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Other",
 "date": "2026-12-13T08:15:06.436528Z",
-"domain": "",
+"domain": "wastecostsolutions.com",
 "description": "",
 "sources": [
 {
@@ -57,15 +52,22 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Southern Medical Corporation, Inc.",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-13T08:15:05.482691Z",
-"domain": "",
+"domain": "southernmedical.com",
 "description": "",
 "sources": [
 {
@@ -73,15 +75,22 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Physician Billing Solutions, LLC",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-13T08:15:04.504671Z",
-"domain": "",
+"domain": "pbsheartbeat.com",
 "description": "",
 "sources": [
 {
@@ -89,15 +98,22 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Mississippi Department of Transportation",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Transportation",
 "date": "2026-12-13T08:15:03.499135Z",
-"domain": "",
+"domain": "mdot.ms.gov",
 "description": "",
 "sources": [
 {
@@ -105,7 +121,42 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "sasol.com",
+"group": "scarlett",
+"country": "South Africa",
+"sector": "Energy & Utilities",
+"date": "2026-12-13T07:26:56.216202Z",
+"domain": "sasol.com",
+"description": "Sasol is a multinational energy and chemical company based in South Africa that produces fuels, chemicals, and industrial materials.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2Fzb2wuY29tQFNjYXJsZXR0Z3JvdXA="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 147,
+"users": 134,
+"third_parties": 180,
+"total": 461
+},
+"attack_date": "2026-12-13T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3deb1a54cefc5fd7f931caa18ce9043f.png"
 },
 {
 "victim": "Pôle Éco-conception - 5.6K",
@@ -10565,29 +10616,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -13285,8 +13313,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13295,7 +13323,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
