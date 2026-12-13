@@ -1,16 +1,36 @@
 [
 {
-"victim": "prophac.lu",
-"group": "m3rx",
-"country": "Luxembourg",
+"victim": "Philippine grocery business",
+"group": "soul",
+"country": "",
 "sector": "",
-"date": "2026-12-13T12:14:49.194717Z",
-"domain": "prophac.lu",
+"date": "2026-12-13T15:15:01.189202Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+}
+],
+"facts": {}
+},
+{
+"victim": "prophac.lu",
+"group": "m3rx",
+"country": "Luxembourg",
+"sector": "Professional Services",
+"date": "2026-12-13T11:12:03.588219Z",
+"domain": "prophac.lu",
+"description": "+352 482 482-400  , Prophac, Zirnheld & Cie S.à r.l. is a Luxembourg wholesaler of pharmaceuticals, IVD diagnostics and veterinary products, founded in 1946 to import specialty medicines from Germany and Switzerland and still the Grand Duchy partner of Boehringer Mannheim's diagnostics line, which it has represented since 1948. Operating from 5 Rangwee in Howald with four divisions — diagnostics,",
+"sources": [
+{
+"name": "RansomLook",
 "url": "https://www.ransomlook.io/group/m3rx"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cHJvcGhhYy5sdUBtM3J4"
 }
 ],
 "country_src": "domain",
@@ -20,7 +40,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T11:11:21.742474Z",
+"screenshot": "https://images.ransomware.live/victims/b1b623aa4067968ea5c6918d95f85518.png"
 },
 {
 "victim": "Hampden-Sydney College",
@@ -1345,6 +1367,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
