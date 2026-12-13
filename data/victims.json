@@ -25,18 +25,30 @@
 {
 "victim": "Hampden-Sydney College",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-13T11:14:23.076474Z",
-"domain": "",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-13T10:13:54.442337Z",
+"domain": "hsc.edu",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFtcGRlbi1TeWRuZXkgQ29sbGVnZUBxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/d13c29789fc671e779b76f816165d907.png",
+"infostealer": {
+"employees": 2,
+"users": 21,
+"third_parties": 14,
+"total": 37
+}
 },
 {
 "victim": "Sun City Hilton Head Community Association",
@@ -10663,6 +10675,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
