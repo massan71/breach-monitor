@@ -1,5 +1,76 @@
 [
 {
+"victim": "Mybat.ch",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-13T16:15:25.129485Z",
+"domain": "mybat.ch",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Kestuboua",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-13T16:15:24.076763Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "JMCO",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-13T16:15:22.982349Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dynamatic Technologies Limited",
+"group": "orova",
+"country": "",
+"sector": "",
+"date": "2026-12-13T16:15:17.989957Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+}
+],
+"facts": {}
+},
+{
 "victim": "Philippine grocery business",
 "group": "soul",
 "country": "",
@@ -1367,29 +1438,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -13420,8 +13468,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13430,7 +13478,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
