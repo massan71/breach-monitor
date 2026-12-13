@@ -1,16 +1,36 @@
 [
 {
-"victim": "marchofdimes.org",
-"group": "scarlett",
+"victim": "Pôle Éco-conception - 5.6K",
+"group": "alduin",
 "country": "",
 "sector": "",
-"date": "2026-12-13T01:15:37.839468Z",
-"domain": "marchofdimes.org",
+"date": "2026-12-13T04:13:58.584726Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
+"victim": "marchofdimes.org",
+"group": "scarlett",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-13T00:03:12.477848Z",
+"domain": "marchofdimes.org",
+"description": "March of Dimes is a nonprofit organization dedicated to improving the health of mothers and babies through research, education, advocacy, and family support.",
+"sources": [
+{
+"name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWFyY2hvZmRpbWVzLm9yZ0BTY2FybGV0dGdyb3Vw"
 }
 ],
 "facts": {},
@@ -19,7 +39,9 @@
 "users": 59,
 "third_parties": 0,
 "total": 59
-}
+},
+"attack_date": "2026-12-12T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3a73c2e5c206e45f1845c922623c9ce3.png"
 },
 {
 "victim": "Pôle Éco-conception",
@@ -10376,29 +10398,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -13096,8 +13095,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13106,7 +13105,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
