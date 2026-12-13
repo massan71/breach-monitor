@@ -1,5 +1,21 @@
 [
 {
+"victim": "MECA Therapies",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-13T21:15:55.934825Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "Better Properties Eastside",
 "group": "n0n",
 "country": "",
@@ -16,52 +32,115 @@
 "facts": {}
 },
 {
+"victim": "Hadef & Partners",
+"group": "syntax",
+"country": "UAE",
+"sector": "Professional Services",
+"date": "2026-12-13T17:32:48.574957Z",
+"domain": "hadefpartners.com",
+"description": "A full-service UAE commercial law firm with over 120 lawyers across Abu Dhabi and Dubai. (70k+ records)",
+"attack_date": "2026-12-13T17:32:34.725111Z",
+"data_size": "30GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/5dee158594c3b4ceda9857df5998ee29.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFkZWYgJiBQYXJ0bmVyc0BTeW50YXg="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
 "victim": "Maschek Automobile GmbH",
 "group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-13T18:15:15.679245Z",
-"domain": "",
-"description": "",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-13T17:10:39.149956Z",
+"domain": "maschek-automobile.de",
+"description": "Germany",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFzY2hlayBBdXRvbW9iaWxlIEdtYkhAcGxheQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T17:10:22.900597Z",
+"screenshot": "https://images.ransomware.live/victims/3f1bdaa8ae3ecdd7315323b28b68d132.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Western Scale",
 "group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-13T18:15:14.573001Z",
-"domain": "",
-"description": "",
+"country": "Canada",
+"sector": "Manufacturing",
+"date": "2026-12-13T17:10:04.305105Z",
+"domain": "westernscale.ca",
+"description": "Canada",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2VzdGVybiBTY2FsZUBwbGF5"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T17:09:48.276156Z",
+"screenshot": "https://images.ransomware.live/victims/5c975763c09f3f4889a823a1041e3c01.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "E doppler",
 "group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-13T18:15:13.509068Z",
-"domain": "",
-"description": "",
+"country": "Germany",
+"sector": "Technology",
+"date": "2026-12-13T17:09:29.415713Z",
+"domain": "dopplerschirme.com",
+"description": "Germany",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RSBkb3BwbGVyQHBsYXk="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T17:09:12.061284Z",
+"screenshot": "https://images.ransomware.live/victims/46197fb4830742be0a6b47180ad6fc08.png",
+"infostealer": {
+"employees": 0,
+"users": 7,
+"third_parties": 0,
+"total": 7
+}
 },
 {
 "victim": "Dynamatic Technologies Limited",
@@ -11135,6 +11214,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
