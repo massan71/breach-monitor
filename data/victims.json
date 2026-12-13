@@ -1,5 +1,27 @@
 [
 {
+"victim": "marchofdimes.org",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-13T01:15:37.839468Z",
+"domain": "marchofdimes.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 59,
+"third_parties": 0,
+"total": 59
+}
+},
+{
 "victim": "Arthrex",
 "group": "inception",
 "country": "",
@@ -27,22 +49,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
-}
-],
-"facts": {}
-},
-{
-"victim": "Valmet Oyj",
-"group": "falcon",
-"country": "",
-"sector": "",
-"date": "2026-12-12T23:14:45.764916Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/falcon"
 }
 ],
 "facts": {}
@@ -78,6 +84,28 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Valmet Oyj",
+"group": "falcon",
+"country": "Finland",
+"sector": "Manufacturing",
+"date": "2026-12-12T21:22:07.479619Z",
+"domain": "",
+"description": "Industrial Technology - You have exactly three days to meet our demands and comply with the terms outlined. The countdown has begun, and we expect action before the deadline expires.You have been warned",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmFsbWV0IE95akBGYWxjb24="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T21:21:50.111926Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
 },
 {
 "victim": "Charlie Crane Paris",
@@ -977,6 +1005,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
