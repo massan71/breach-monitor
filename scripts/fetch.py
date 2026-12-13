@@ -19,7 +19,7 @@ from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, t
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
-from connectors.campaigns import (read_campaign_pages, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
+from connectors.campaigns import (read_campaign_pages, _ok_nick, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
@@ -1441,10 +1441,12 @@ def campaigns(data, stats=None, n=5, days=30, read=None):
     kev = {k["id"]: k for k in data.get("kev", [])}
     # 1. nicknames written in headlines ("NemesIIS: ...", "... iis2bleed (CVE-2026-145705)")
     nick = defaultdict(set)
+    nick_hosts = defaultdict(set)  # (cve, nickname) -> sites that use it: the most used name is shown first
     for it in items:
         for nm, c in title_nicknames(it.get("title") or "", True):
             if c:
                 nick[c].add(nm)
+                nick_hosts[(c, nm.lower())].add(_host(it.get("url") or ""))
     # 2. articles per CVE: headline names the CVE or one of its nicknames
     def arts_for(c):
         pats = [re.compile(r"(?<![\w-])" + re.escape(x) + r"(?![\w-])", re.I) for x in [c] + sorted(nick.get(c, ()))]
@@ -1472,8 +1474,11 @@ def campaigns(data, stats=None, n=5, days=30, read=None):
             pg = pages.get(a["url"]) or {}
             for nc in pg.get("nicks", []):
                 nm, _, bound = nc.partition("|")
+                if not _ok_nick(nm):  # pages cached by an older version of the rules
+                    continue
                 if bound == c or (not bound and len(pg.get("cves", [])) == 1 and pg["cves"][0] == c):
                     nick[c].add(nm)
+                    nick_hosts[(c, nm.lower())].add(_host(a["url"]))
     for c in pre:
         if nick.get(c):  # a nickname found in a page brings in the headlines that use only the nickname
             arts[c] = arts_for(c)
@@ -1531,7 +1536,12 @@ def campaigns(data, stats=None, n=5, days=30, read=None):
         e = epss.get(c) or (None, None)
         gl = sorted(by_cve.get(c, ()))
         dates = [s["date"] for s in srcs.values() if s.get("date")]
-        rows.append({"cve": c, "nicknames": sorted(nick.get(c, ()), key=str.lower), "vendor": k.get("vendor") or "", "product": k.get("product") or "",
+        for x in list(nick.get(c, ())):  # headlines also use the name in lower case: keep one spelling
+            if any(y != x and y.lower() == x.lower() and y < x for y in nick[c]):
+                nick[c].discard(x)
+        for x in nick.get(c, ()):
+            nick_hosts[(c, x.lower())] |= {_host(a["url"]) for a in arts[c] if x.lower() in (a.get("title") or "").lower()}
+        rows.append({"cve": c, "nicknames": sorted(nick.get(c, ()), key=lambda x: (-len(nick_hosts[(c, x.lower())]), x.lower())), "vendor": k.get("vendor") or "", "product": k.get("product") or "",
                      "title": k.get("title") or "", "description": _short(k.get("description") or "", 300),
                      "kev": bool(k), "kev_added": k.get("date"), "kev_ransomware": bool(k.get("ransomware")),
                      "poc": bool(poc), "poc_links": [{"name": p.get("title"), "url": p.get("url")} for p in poc[:3]],
