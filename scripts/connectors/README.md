@@ -14,6 +14,7 @@ update goes on), records its status for the [Sources page](../../site/sources.ht
 | `iocs.py` | abuse.ch (Feodo, ThreatFox, URLhaus, MalwareBazaar, SSLBL), C2IntelFeeds, Spamhaus DROP, OpenPhish, PhishTank, Tor exits |
 | `breaches.py` | Have I Been Pwned, crt.sh |
 | `isc.py` | SANS Internet Storm Center / DShield: Infocon, top ports, top source IPs, daily summary (CC BY-NC-SA 4.0, cached per day) |
+| `campaigns.py` | pages about vulnerabilities exploited at scale ("Trending now"): nickname, payload types, ATT&CK IDs, defanged IoCs (cached per page) |
 | `ai.py` | offensive.agency, OpenAttacks.ai, MITRE ATLAS, Anthropic threat reports |
 | `breachsense.py` | example drop-in plugin (disabled by default) |
 

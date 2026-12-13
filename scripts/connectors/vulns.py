@@ -69,10 +69,15 @@ def github_pocs():
         m = re.search(r"CVE-\d{4}-\d{4,7}", r.get("full_name") or "", re.I)
         if not m:
             continue
-        out.append({"cve": m.group(0).upper(), "title": r.get("full_name"), "description": (r.get("description") or "")[:300],
+        desc = (r.get("description") or "")[:300]
+        # detection content (Sigma/KQL/SPL/YARA rules, hunting queries) is not an exploit
+        det = bool(DETECTION_RE.search(f'{r.get("full_name")} {desc} {" ".join(r.get("topics") or [])}'))
+        out.append({"cve": m.group(0).upper(), "title": r.get("full_name"), "description": desc,
                     "date": iso(r.get("created_at")), "url": r.get("html_url"), "stars": r.get("stargazers_count", 0),
-                    "source": "GitHub PoC"})
+                    "source": "GitHub PoC", "detection": det})
     return out
+
+DETECTION_RE = re.compile(r"detect|sigma|\\bkql\\b|splunk|\\bspl\\b|sentinel|yara|suricata|snort|hunt(?:ing)?\\b|\\brules?\\b|\\bioc", re.I)
 
 @source("Exploit-DB", kind="exploits", url="https://www.exploit-db.com", reliability="B")
 def exploitdb():
