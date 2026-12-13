@@ -18,18 +18,23 @@
 {
 "victim": "Better Properties Eastside",
 "group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-13T20:14:42.545967Z",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-13T18:23:14.455592Z",
 "domain": "",
-"description": "",
+"description": "real estate · United States | [NOT PAID — LEAKED: deadline 2026-12-02 09:59 UTC]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmV0dGVyIFByb3BlcnRpZXMgRWFzdHNpZGVATjBu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T18:23:11.439018Z"
 },
 {
 "victim": "Hadef & Partners",
@@ -11217,29 +11222,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -13937,8 +13919,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13947,7 +13929,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
