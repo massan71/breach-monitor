@@ -1,5 +1,69 @@
 [
 {
+"victim": "Waste Cost Solutions",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-13T08:15:06.436528Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "Southern Medical Corporation, Inc.",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-13T08:15:05.482691Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "Physician Billing Solutions, LLC",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-13T08:15:04.504671Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mississippi Department of Transportation",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-13T08:15:03.499135Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
 "victim": "Pôle Éco-conception - 5.6K",
 "group": "alduin",
 "country": "",
@@ -71,7 +135,7 @@
 "country": "France",
 "sector": "Manufacturing",
 "date": "2026-12-12T23:50:11.616622Z",
-"domain": "",
+"domain": "eco-conception.fr",
 "description": "Pôle Éco-conception is the platform of the national center for eco-design in France, reportedly had a leaked 1,200 KB JSONL file containing users data, including first name, last name, email, organization, address, Twitter, Linkedin, function, activity, and owner ID. | Records: 5.6K | Status: Pending release",
 "attack_date": "2026-12-12T00:00:00Z",
 "data_size": "",
@@ -84,7 +148,13 @@
 "url": "https://www.ransomware.live/id/UMO0bGUgw4ljby1jb25jZXB0aW9uQEFsZHVpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 21,
+"third_parties": 0,
+"total": 21
+}
 },
 {
 "victim": "Arthrex",
@@ -92,7 +162,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-12T23:22:26.849353Z",
-"domain": "",
+"domain": "arthrex.com",
 "description": "5,601 dashed SSN/SSN-format value occurrences (4,600 distinct strings), production patient-linked rows in Redspot and 288,803 LATAM/VIP/copilot rows, 16,642 distinct SAP customer bank account numbers plus 1,367 VIM bank account numbers (only eight overlap), 12,591 Redspot API tokens, 34,674 bcrypt and 10,972 MD5-form password values, 2,307 mobile PINs, 90 private-key-marker files (76 distinct full",
 "sources": [
 {
@@ -106,7 +176,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-12T23:22:25.844469Z",
-"data_size": "731 GB"
+"data_size": "731 GB",
+"infostealer": {
+"employees": 12,
+"users": 142,
+"third_parties": 13,
+"total": 167
+}
 },
 {
 "victim": "Carvana Co.",
@@ -114,7 +190,7 @@
 "country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-12T23:22:07.024565Z",
-"domain": "",
+"domain": "carvana.com",
 "description": "Carvana's 1.8 TB corpus (~529,684,478 records) includes 162,376 unique unmasked organizational EINs, 669,481 unique customer/dealer emails, 186,553 unique marketing-recipient addresses with engagement behavior, 41,413,365 address rows (including 98,742 unique representatives), 41,060,001 phone rows, 2,029,086 unified customer-identity rows (excluding the 1,944,615-row UAT duplicate), 33,471,540 Zo",
 "sources": [
 {
@@ -128,15 +204,21 @@
 ],
 "facts": {},
 "attack_date": "2026-12-12T23:22:05.665975Z",
-"data_size": "1.8 TB"
+"data_size": "1.8 TB",
+"infostealer": {
+"employees": 15,
+"users": 22376,
+"third_parties": 120,
+"total": 22511
+}
 },
 {
 "victim": "460 Realty",
 "group": "anubis",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-12T22:21:25.942824Z",
-"domain": "",
+"domain": "460realty.com",
 "description": "The hidden risks of real estate.",
 "sources": [
 {
@@ -150,7 +232,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-12T22:31:59.552167Z",
-"screenshot": "https://images.ransomware.live/victims/c2f7f15030d8c732ecf20eb3a8dcc6a2.png"
+"screenshot": "https://images.ransomware.live/victims/c2f7f15030d8c732ecf20eb3a8dcc6a2.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Charlie Crane Paris - 8.9GB",
@@ -174,7 +262,7 @@
 "country": "Finland",
 "sector": "Manufacturing",
 "date": "2026-12-12T21:22:07.479619Z",
-"domain": "",
+"domain": "valmet.com",
 "description": "Industrial Technology - You have exactly three days to meet our demands and comply with the terms outlined. The countdown has begun, and we expect action before the deadline expires.You have been warned",
 "sources": [
 {
@@ -188,7 +276,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-12T21:21:50.111926Z",
-"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+"infostealer": {
+"employees": 58,
+"users": 120,
+"third_parties": 57,
+"total": 235
+}
 },
 {
 "victim": "Charlie Crane Paris",
@@ -196,7 +290,7 @@
 "country": "France",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-12T20:50:09.500335Z",
-"domain": "",
+"domain": "charliecraneparis.com",
 "description": "Charlie Crane is a French brand specializing in the creation and sale of designer furniture and accessories for babies and children, reportedly had a leaked WordPress source code with 1,948,041 KB SQL file containing customers data, including first name, last name, email, phone number, payment method, order key, and much more. | Records: 8.9GB | Status: Released",
 "attack_date": "2026-12-12T00:00:00Z",
 "data_size": "",
@@ -211,6 +305,12 @@
 ],
 "facts": {
 "data": "8.9 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -2713,7 +2813,8 @@
 "users": 131,
 "third_parties": 2,
 "total": 133
-}
+},
+"data_size": "784.16 GB"
 },
 {
 "victim": "Emaar Properties PJSC",
@@ -10420,29 +10521,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -13140,8 +13218,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13150,7 +13228,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
