@@ -22,36 +22,69 @@
 }
 },
 {
-"victim": "Arthrex",
-"group": "inception",
-"country": "",
-"sector": "",
-"date": "2026-12-13T00:14:25.299904Z",
+"victim": "Pôle Éco-conception",
+"group": "alduin",
+"country": "France",
+"sector": "Manufacturing",
+"date": "2026-12-12T23:50:11.616622Z",
 "domain": "",
-"description": "",
+"description": "Pôle Éco-conception is the platform of the national center for eco-design in France, reportedly had a leaked 1,200 KB JSONL file containing users data, including first name, last name, email, organization, address, Twitter, Linkedin, function, activity, and owner ID. | Records: 5.6K | Status: Pending release",
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
 "sources": [
 {
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inception"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UMO0bGUgw4ljby1jb25jZXB0aW9uQEFsZHVpbg=="
 }
 ],
 "facts": {}
 },
 {
-"victim": "Carvana Co.",
+"victim": "Arthrex",
 "group": "inception",
-"country": "",
-"sector": "",
-"date": "2026-12-13T00:14:24.228653Z",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-12T23:22:26.849353Z",
 "domain": "",
-"description": "",
+"description": "5,601 dashed SSN/SSN-format value occurrences (4,600 distinct strings), production patient-linked rows in Redspot and 288,803 LATAM/VIP/copilot rows, 16,642 distinct SAP customer bank account numbers plus 1,367 VIM bank account numbers (only eight overlap), 12,591 Redspot API tokens, 34,674 bcrypt and 10,972 MD5-form password values, 2,307 mobile PINs, 90 private-key-marker files (76 distinct full",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXJ0aHJleEBJbmNlcHRpb24="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T23:22:25.844469Z",
+"data_size": "731 GB"
+},
+{
+"victim": "Carvana Co.",
+"group": "inception",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T23:22:07.024565Z",
+"domain": "",
+"description": "Carvana's 1.8 TB corpus (~529,684,478 records) includes 162,376 unique unmasked organizational EINs, 669,481 unique customer/dealer emails, 186,553 unique marketing-recipient addresses with engagement behavior, 41,413,365 address rows (including 98,742 unique representatives), 41,060,001 phone rows, 2,029,086 unified customer-identity rows (excluding the 1,944,615-row UAT duplicate), 33,471,540 Zo",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FydmFuYSBDby5ASW5jZXB0aW9u"
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T23:22:05.665975Z",
+"data_size": "1.8 TB"
 },
 {
 "victim": "460 Realty",
@@ -10340,6 +10373,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
