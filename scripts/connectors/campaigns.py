@@ -7,13 +7,13 @@ infostealer, DDoS botnet, web shell, ransomware...) and defanged indicators (has
 1.2.3[.]4 or evil[.]com, which is how reports mark indicators). Nothing is guessed.
 
 Pages come from the news, research and advisory feeds Red Pill already reads. Cache: data/campaign_cache.json on
-the data branch, one fetch per page every FRESH_DAYS days, at most REDPILL_MAX_CAMPAIGN_PAGES new pages per run."""
+the data branch, one fetch per page per day, at most REDPILL_MAX_CAMPAIGN_PAGES new pages per run."""
 import html, json, os, re, sys, time, datetime as dt
 from .core import source, get, NOW, CVE_RE
 
 TID_RE = re.compile(r"(?<![\w.])T1\d{3}(?:\.\d{3})?(?![\w])")
 CACHE = "data/campaign_cache.json"
-FRESH_DAYS, RETRY_DAYS, KEEP_DAYS = 10, 2, 60
+FRESH_DAYS, RETRY_DAYS, KEEP_DAYS = 1, 1, 60  # re-read daily: exploitation reports get updated (new payloads, IoCs)
 
 # What attackers do with the access. Patterns are matched on article titles and on page text.
 ACTIVITY = {
