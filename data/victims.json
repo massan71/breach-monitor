@@ -1,5 +1,37 @@
 [
 {
+"victim": "Arthrex",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-13T00:14:25.299904Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+],
+"facts": {}
+},
+{
+"victim": "Carvana Co.",
+"group": "inception",
+"country": "",
+"sector": "",
+"date": "2026-12-13T00:14:24.228653Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inception"
+}
+],
+"facts": {}
+},
+{
 "victim": "Valmet Oyj",
 "group": "falcon",
 "country": "",
@@ -46,6 +78,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Charlie Crane Paris",
+"group": "alduin",
+"country": "France",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-12T20:50:09.500335Z",
+"domain": "",
+"description": "Charlie Crane is a French brand specializing in the creation and sale of designer furniture and accessories for babies and children, reportedly had a leaked WordPress source code with 1,948,041 KB SQL file containing customers data, including first name, last name, email, phone number, payment method, order key, and much more. | Records: 8.9GB | Status: Released",
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hhcmxpZSBDcmFuZSBQYXJpc0BBbGR1aW4="
+}
+],
+"facts": {
+"data": "8.9 GB"
+}
 },
 {
 "victim": "Process Technology Solutions",
@@ -10254,29 +10309,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -12974,8 +13006,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -12984,7 +13016,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
