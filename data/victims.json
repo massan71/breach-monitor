@@ -39,6 +39,33 @@
 "facts": {}
 },
 {
+"victim": "Sun City Hilton Head Community Association",
+"group": "shard",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-13T09:26:39.185121Z",
+"domain": "suncityhiltonhead.org",
+"description": "Sun City Hilton Head is a premier 55+ active adult community located in Bluffton, South Carolina. Spanning over 5,700 acres, it features more than 10,000 homes and 17,500 residents.",
+"attack_date": "2026-12-13T09:26:15.464989Z",
+"data_size": "1.6 TB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/14ee6ac7da3b9155b7c07068e2f0c20c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3VuIENpdHkgSGlsdG9uIEhlYWQgQ29tbXVuaXR5IEFzc29jaWF0aW9uQFNoYXJk"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+}
+},
+{
 "victim": "yanfeng.com",
 "group": "scarlett",
 "country": "China",
@@ -1306,29 +1333,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -13359,8 +13363,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13369,7 +13373,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
