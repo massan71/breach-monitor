@@ -64,45 +64,6 @@
 "facts": {}
 },
 {
-"victim": "Mybat.ch",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "",
-"date": "2026-12-13T16:15:25.129485Z",
-"domain": "mybat.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Kestuboua",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-13T16:15:24.076763Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
 "victim": "JMCO",
 "group": "ven0m",
 "country": "",
@@ -121,10 +82,10 @@
 {
 "victim": "Dynamatic Technologies Limited",
 "group": "orova",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Manufacturing",
 "date": "2026-12-13T16:15:17.989957Z",
-"domain": "",
+"domain": "www.dynamatics.com",
 "description": "",
 "sources": [
 {
@@ -132,7 +93,71 @@
 "url": "https://www.ransomlook.io/group/orova"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Mybat.ch",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Technology",
+"date": "2026-12-13T15:14:12.456729Z",
+"domain": "mybat.ch",
+"description": "Sector: Construction ERP | Status: FULL | Data size: 147 MB\nMyBat / MBA Construction SA / ASV Construction SA Construction project management platform — Martigny, Switzerland\nMyBat is the construction ERP of a Martigny family group — three companies running on one platform: MBA Construction SA (general construction), MyBat / MyBat Immobilier (real estate development) and ASV Construction SA. The p",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXliYXQuY2hAdmVuMG0="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-13T15:14:12.025882Z",
+"data_size": "147 MB"
+},
+{
+"victim": "Kestuboua",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-13T15:13:52.108807Z",
+"domain": "app.kestuboua.ch",
+"description": "Sector: POS App | Status: FULL | Data size: 95 MB\nKestuboua — app.kestuboua.ch Bar and ski-restaurant ordering platform — digital waiter, cashless payments\nKestuboua is a Swiss SaaS for mountain bars and ski restaurants: waiters take food and drink orders on a mobile app, customers pay by TWINT and card terminals, owners get dashboards and reports. The platform was built by their Swiss IT provider",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S2VzdHVib3VhQHZlbjBt"
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T15:13:51.435419Z",
+"data_size": "95 MB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Philippine grocery business",
@@ -1740,6 +1765,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
