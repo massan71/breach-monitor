@@ -1,5 +1,53 @@
 [
 {
+"victim": "Maschek Automobile GmbH",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-13T18:15:15.679245Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Western Scale",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-13T18:15:14.573001Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "E doppler",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-13T18:15:13.509068Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
 "victim": "BTEE SA",
 "group": "ven0m",
 "country": "",
@@ -89,18 +137,24 @@
 {
 "victim": "Philippine grocery business",
 "group": "soul",
-"country": "",
-"sector": "",
-"date": "2026-12-13T15:15:01.189202Z",
+"country": "Philippines",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-13T14:27:24.825800Z",
 "domain": "",
-"description": "",
+"description": "A large company that produces food products. Sector: A large company that produces food products. Deadline: 2026-12-15 14:05 UTC.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/soul"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGhpbGlwcGluZSBncm9jZXJ5IGJ1c2luZXNzQFNvdWxHcm91cA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T14:26:58.822158Z",
+"screenshot": "https://images.ransomware.live/victims/45100c1c4c0a9b507a974440fdccdeb5.png"
 },
 {
 "victim": "prophac.lu",
@@ -11019,29 +11073,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -13739,8 +13770,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13749,7 +13780,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
