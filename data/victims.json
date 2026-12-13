@@ -1,5 +1,21 @@
 [
 {
+"victim": "Valmet Oyj",
+"group": "falcon",
+"country": "",
+"sector": "",
+"date": "2026-12-12T23:14:45.764916Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+}
+],
+"facts": {}
+},
+{
 "victim": "460 Realty",
 "group": "anubis",
 "country": "",
@@ -32,36 +48,61 @@
 "facts": {}
 },
 {
+"victim": "Process Technology Solutions",
+"group": "orova",
+"country": "Mexico",
+"sector": "Manufacturing",
+"date": "2026-12-12T19:52:47.397349Z",
+"domain": "ptsglobal.com.mx",
+"description": "Aspiramos a ser líderes en tecnologías de proceso, al desarrollar soluciones flexibles, ágiles, innovadoras y sustentables a la medida de  cada uno de nuestros clientes, nacionales e internacionales, ejecutadas por un equipo competente de profesionales.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJvY2VzcyBUZWNobm9sb2d5IFNvbHV0aW9uc0BPcm92YQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"data_size": "32.20 GB",
+"screenshot": "https://images.ransomware.live/victims/3c9bbbf6354098ea52a45966bfd6bb21.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "The Recreational Group",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-12T20:16:34.047262Z",
-"domain": "",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-12T19:38:53.610638Z",
+"domain": "recreationalgroup.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
 },
 {
-"victim": "Process Technology Solutions",
-"group": "orova",
-"country": "",
-"sector": "",
-"date": "2026-12-12T20:16:32.117841Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/orova"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIFJlY3JlYXRpb25hbCBHcm91cEBxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-12T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/49f5025c60ec38cced7feb4123681630.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Druckerei Bloch AG 🇨🇭",
@@ -10210,6 +10251,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
