@@ -1,5 +1,21 @@
 [
 {
+"victim": "Better Properties Eastside",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-13T20:14:42.545967Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
 "victim": "Maschek Automobile GmbH",
 "group": "play",
 "country": "",
@@ -48,44 +64,12 @@
 "facts": {}
 },
 {
-"victim": "BTEE SA",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-13T17:15:19.370993Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
-"victim": "JMCO",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-13T16:15:22.982349Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
 "victim": "Dynamatic Technologies Limited",
 "group": "orova",
 "country": "India",
 "sector": "Manufacturing",
 "date": "2026-12-13T16:15:17.989957Z",
-"domain": "www.dynamatics.com",
+"domain": "dynamatics.com",
 "description": "",
 "sources": [
 {
@@ -95,6 +79,62 @@
 ],
 "facts": {},
 "country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "JMCO",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-13T16:14:48.822972Z",
+"domain": "jm-contactless.ch",
+"description": "Sector: Payment Proccessor | Status: FULL | Data size: 223 MB\nJM Contactless — jmco.ch Swiss cashless wristband platform — festivals, events, ski stations\nJM Contactless is the Swiss company behind the wristband cashless payment platform used by hundreds of festivals, sports events and venues — the bracelets, the mobile apps, the payment terminals, the whole stack. This is the company whose compro",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Sk1DT0B2ZW4wbQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T16:14:48.383140Z",
+"data_size": "223 MB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "BTEE SA",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Energy & Utilities",
+"date": "2026-12-13T16:14:29.080331Z",
+"domain": "app.bteesa.com",
+"description": "Sector: Airport Managment | Status: FULL | Data size: 50 MB\nBTEE SA Swiss expertise in environmental services, safety and airport operations\nFounded in 1990, BTEE SA supports clients with practical consulting and training in environmental management, safety and airport operations. With offices in Geneva and Sembrancher, Switzerland, and Anvaing, Belgium, the company combines local knowledge with i",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QlRFRSBTQUB2ZW4wbQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T16:14:28.471480Z",
+"data_size": "50 MB",
 "infostealer": {
 "employees": 0,
 "users": 0,
@@ -1765,29 +1805,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
 }
 },
 {
@@ -13818,8 +13835,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -13828,7 +13845,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
