@@ -1,5 +1,28 @@
 [
 {
+"victim": "prophac.lu",
+"group": "m3rx",
+"country": "Luxembourg",
+"sector": "",
+"date": "2026-12-13T12:14:49.194717Z",
+"domain": "prophac.lu",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Hampden-Sydney College",
 "group": "qilin",
 "country": "",
@@ -1283,6 +1306,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
