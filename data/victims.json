@@ -1,21 +1,5 @@
 [
 {
-"victim": "Everest Leak: 11 Companies, 5.6+ TB",
-"group": "everest",
-"country": "",
-"sector": "",
-"date": "2026-12-13T05:14:26.768555Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everest"
-}
-],
-"facts": {}
-},
-{
 "victim": "Pôle Éco-conception - 5.6K",
 "group": "alduin",
 "country": "",
@@ -30,6 +14,28 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Everest Leak: 11 Companies, 5.6+ TB",
+"group": "everest",
+"country": "",
+"sector": "Other",
+"date": "2026-12-13T03:41:53.307535Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nThis appears to be a reference to a data leak event (attributed to the \"Everest\" ransomware/extortion group, which claims to have leaked data from 11 companies totaling over 5.6 TB) rather than the name of an actual operating company. I don't have verifiable details identifying a single company by this title, its industry, business activities, or country of operation. If you ca",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXZlcmVzdCBMZWFrOiAxMSBDb21wYW5pZXMsIDUuNisgVEJAZXZlcmVzdA=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T02:31:57.507861Z",
+"screenshot": "https://images.ransomware.live/victims/3f0212b72420ea34959aded1af6f817d.png"
 },
 {
 "victim": "marchofdimes.org",
@@ -10411,6 +10417,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
