@@ -1,5 +1,53 @@
 [
 {
+"victim": "World Freight Company",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-14T22:15:14.270911Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "apollo",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-14T22:14:52.038549Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
+"victim": "TWPD Law",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T22:14:43.785049Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "Hanssak Co., Ltd.",
 "group": "metaencryptor",
 "country": "",
@@ -96,49 +144,84 @@
 "facts": {}
 },
 {
+"victim": "Nelson Mullins Riley & Scarborough",
+"group": "syntax",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-14T18:35:32.728135Z",
+"domain": "",
+"description": "A full-service U.S. commercial law firm with more than 1,000 legal professionals. (30k+ records)",
+"attack_date": "2026-12-14T18:35:17.138907Z",
+"data_size": "5GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/701acd004a9a42a950abdf5475ffcd54.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmVsc29uIE11bGxpbnMgUmlsZXkgJiBTY2FyYm9yb3VnaEBTeW50YXg="
+}
+],
+"facts": {}
+},
+{
 "victim": "Resnick & Louis",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
-"date": "2026-12-14T19:14:12.640596Z",
+"sector": "Professional Services",
+"date": "2026-12-14T18:21:46.142870Z",
 "domain": "",
-"description": "",
+"description": "Workers’ compensation and clinical records expose full Social Security numbers, diagnoses, radiology findings, surgery, disability histories, medical billing and income-withholding details. A multi-service credential notebook includes court portals and a complete corporate card record.\n\nLitigation files add bodily-injury demands, adjuster strategy, settlement trackers, subcontractor contracts and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVzbmljayAmIExvdWlzQDIwMjcgRGF0YWxlYWtz"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T18:21:42.129695Z"
 },
 {
 "victim": "Derrick Law Firm",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
-"date": "2026-12-14T19:14:11.611997Z",
+"sector": "Professional Services",
+"date": "2026-12-14T18:21:23.409858Z",
 "domain": "",
-"description": "",
+"description": "Clinical exhibits contain identifiable patient encounters with diagnoses, prescribed medication, insurance details and treatment plans. Other case files include child and pregnancy care, catastrophic injuries, medical-expense summaries and a 61-slide clinical timeline. These are real people’s medical histories attached to litigation, not generic legal templates.\n\nFocus-group material exposes parti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVycmljayBMYXcgRmlybUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T18:21:18.478969Z"
 },
 {
 "victim": "greatgray.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-14T19:14:10.612057Z",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-14T18:20:59.703254Z",
 "domain": "greatgray.com",
-"description": "",
+"description": "A current onboarding workbook alone contains 957,649 populated rows, including 138,048 distinct plan IDs, sponsor tax IDs, addresses and advisor or sponsor contacts. Investor holdings, transactions, NAV balances and dealer records show how plan relationships connect to real money movement and beneficiary instructions.\n\nFund ledgers, trial balances, fee calculations and tax-reclaim records add the",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z3JlYXRncmF5LmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -147,20 +230,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-14T18:20:55.653934Z"
 },
 {
 "victim": "cgw.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
 "sector": "",
-"date": "2026-12-14T19:14:09.611152Z",
+"date": "2026-12-14T18:20:35.812571Z",
 "domain": "cgw.com.au",
-"description": "",
+"description": "Populated breach registers record named clients, staff, causes, responses and notification decisions across several years, including estate, family-law, invoice and trust-handling incidents. Other files connect a named injury claimant to accident dates, employer records and pay or illness information.\n\nTax-advice invoices, estate tax statements, refinance contacts and panel contracts expose client",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2d3LmNvbS5hdUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "country_src": "domain",
@@ -170,20 +258,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-14T18:20:32.051107Z"
 },
 {
 "victim": "synlab.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-14T19:14:08.594543Z",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-14T18:20:11.996272Z",
 "domain": "synlab.com",
-"description": "",
+"description": "A workforce account export contains 3,690 account records across dozens of countries, linking people’s names, job functions, locations, account status and password-change histories. It includes 250 admin-labelled accounts. Access lists, VIP support directories and privileged-account exceptions add more detail about who operates the diagnostics group’s systems.\n\nThe November 2025 internal pentest i",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -192,7 +285,8 @@
 "users": 543,
 "third_parties": 44,
 "total": 1880
-}
+},
+"attack_date": "2026-12-14T18:20:06.096190Z"
 },
 {
 "victim": "Grupo - JRC",
@@ -213,15 +307,19 @@
 {
 "victim": "zacco.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Japan",
+"sector": "Professional Services",
 "date": "2026-12-14T18:14:19.892528Z",
 "domain": "zacco.com",
-"description": "",
+"description": "The intellectual-property files include 750 client-number rows covering 12,810 active trademark cases, plus a historical ledger with 29,369 account rows and more than 21,000 distinct name strings. Client contacts, renewal instructions, billing histories and responsibility assignments connect those portfolios to real organisations and people.\n\nOperational manuals expose shared renewal, registry, ad",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/emFjY28uY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -230,23 +328,30 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-14T18:23:19.188759Z",
+"screenshot": "https://images.ransomware.live/victims/59345734a4fbc4b1e8bd820b21b493b8.png"
 },
 {
 "victim": "Lexipol",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-14T18:14:18.911176Z",
 "domain": "",
-"description": "",
+"description": "A current and former customer list contains 69,379 populated rows, putting agency relationships and contact data at the centre of the exposure. The files also include a 446-row active staff roster, contractor contact directories, agency member rosters with administrator flags, and 2025 training and policy-acknowledgment records naming employees, managers and completion status.\n\nCommercial material",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGV4aXBvbEAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T18:22:52.815380Z"
 },
 {
 "victim": "Lumsden & McCormick",
@@ -255,27 +360,36 @@
 "sector": "",
 "date": "2026-12-14T18:14:17.930212Z",
 "domain": "",
-"description": "",
+"description": "Client payroll records expose employee Social Security numbers; names, gross and net pay and tax withholding. Completed business tax returns, pension and 403(b) audits, healthcare-client financial statements and payroll-testing workpapers add detailed financial and employment context.\n\nScheduling files connect staff to hundreds of client assignments, while 49 numbered pension-plan rows and additio",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THVtc2RlbiAmIE1jQ29ybWlja0AyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T18:22:30.050607Z"
 },
 {
 "victim": "rimonlaw.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Israel",
+"sector": "Professional Services",
 "date": "2026-12-14T18:14:16.914661Z",
 "domain": "rimonlaw.com",
-"description": "",
+"description": "Employee W-2 files expose full Social Security numbers, home addresses, wages and withholding. An investigation dossier requests a full SSN, birth date, contact details and family information; a separate workplace investigation includes eight interviewees and sensitive medical, substance-use and financial narratives.\n\nEmployee spreadsheets add home addresses, salaries, work schedules and benefits",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cmltb25sYXcuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -284,7 +398,92 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-14T18:22:05.848154Z"
+},
+{
+"victim": "Events and Festivals",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Hospitality",
+"date": "2026-12-14T17:50:44.762531Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-19 16:08 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-14T17:50:44.162095Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXZlbnRzIGFuZCBGZXN0aXZhbHNAdmVuMG0="
 }
+],
+"facts": {}
+},
+{
+"victim": "Airports Full leak",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Transportation",
+"date": "2026-12-14T17:50:25.525814Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-19 16:07 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-14T17:50:24.946932Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWlycG9ydHMgRnVsbCBsZWFrQHZlbjBt"
+}
+],
+"facts": {}
+},
+{
+"victim": "Musical Band",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Other",
+"date": "2026-12-14T17:50:06.327160Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-19 16:05 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-14T17:50:05.819991Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXVzaWNhbCBCYW5kQHZlbjBt"
+}
+],
+"facts": {}
+},
+{
+"victim": "City",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-14T17:49:47.163510Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-19 16:04 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-14T17:49:46.599569Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0eUB2ZW4wbQ=="
+}
+],
+"facts": {}
 },
 {
 "victim": "meg*********tel.ru",
@@ -304,6 +503,27 @@
 "facts": {}
 },
 {
+"victim": "Tunnel Operator",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Transportation",
+"date": "2026-12-14T17:49:27.844216Z",
+"domain": "",
+"description": "Status: LOCKED (victim name not revealed yet) | Reveals: 2026-12-19 16:03 UTC\nMore details about this listing will be provided shortly.",
+"attack_date": "2026-12-14T17:49:27.187924Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHVubmVsIE9wZXJhdG9yQHZlbjBt"
+}
+],
+"facts": {}
+},
+{
 "victim": "f***.ru",
 "group": "gargona",
 "country": "",
@@ -318,6 +538,56 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Troll Systems",
+"group": "osiris",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-14T16:49:51.327611Z",
+"domain": "",
+"description": "Status: Countdown (publication 2026-12-18T15:46:19+00:00) | Country: United States | Revenue: $13,700,000 | Employees: 51-200",
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "1.18TB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8bc4fb1d2e203b3bc324f0fbaee00e15.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJvbGwgU3lzdGVtc0Bvc2lyaXM="
+}
+],
+"facts": {
+"revenue": "$13,700,000",
+"employees": "51",
+"deadline": "2026-12-18"
+}
+},
+{
+"victim": "macefield ventures",
+"group": "osiris",
+"country": "RW",
+"sector": "Other",
+"date": "2026-12-14T16:49:16.252709Z",
+"domain": "",
+"description": "Status: Countdown (publication 2026-12-21T16:13:20+00:00) | Country: Rwanda | Revenue: $500,000,000 | Employees: 201-500",
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "33.9GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWFjZWZpZWxkIHZlbnR1cmVzQG9zaXJpcw=="
+}
+],
+"facts": {
+"revenue": "$500,000,000",
+"employees": "201",
+"deadline": "2026-12-21"
+}
 },
 {
 "victim": "FNZ Bank SE",
@@ -12704,29 +12974,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1595,
-"users": 5730,
-"third_parties": 1509,
-"total": 8834
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -15424,8 +15671,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -15434,7 +15681,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
@@ -15451,9 +15698,9 @@
 },
 "infostealer": {
 "employees": 1595,
-"users": 5728,
+"users": 5730,
 "third_parties": 1509,
-"total": 8832
+"total": 8834
 },
 "attack_date": "2026-12-07T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png"
