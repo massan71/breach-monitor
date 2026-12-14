@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<title>The Red Pill Daily · News</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<style>
+:root{--paper:#f4efe4;--paper2:#ebe4d4;--ink:#1a1712;--ink2:#4a443a;--muted:#7a7263;--rule:#1a1712;--hair:#cfc5b0;--red:#b3261e;--link:#1a1712;--chip:#e3dac6;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+  --head:"Didot","Bodoni 72","Bodoni MT","Iowan Old Style",Georgia,"Times New Roman",serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+@media (prefers-color-scheme:dark){:root{--paper:#16140f;--paper2:#1f1c16;--ink:#ece6d8;--ink2:#c9c1b0;--muted:#968d7c;--rule:#ece6d8;--hair:#3a352b;--red:#ff6b5e;--link:#ece6d8;--chip:#2a261e}}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.5 var(--serif);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--link);text-decoration:none}
+a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sheet{max-width:1320px;margin:0 auto;padding:0 28px 40px}
+/* utility bar (same pages as the dashboard) */
+.util{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;padding:10px 0;font:13px/1.4 var(--sans);color:var(--muted);border-bottom:1px solid var(--hair)}
+.util nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}.util nav::-webkit-scrollbar{display:none}
+.util nav a{color:var(--muted);padding:4px 8px;border-radius:6px;white-space:nowrap}.util nav a:hover{background:var(--paper2);color:var(--ink);text-decoration:none}
+.util nav a.on{color:var(--ink);font-weight:600;background:var(--paper2)}
+.util .brand{display:flex;align-items:center;gap:8px;color:var(--ink);font-weight:650}.util .dot{width:9px;height:9px;border-radius:50%;background:#e5484d;box-shadow:0 0 0 3px rgba(229,72,77,.2)}
+.util select{background:var(--paper2);color:var(--ink);border:1px solid var(--hair);border-radius:6px;font:12px var(--sans);padding:1px 4px}
+/* masthead */
+.mast{text-align:center;padding:18px 0 0}
+.mast .line{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font:600 11.5px/1.3 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+.mast .line span:last-child{text-align:right}
+.mast h1{font:700 clamp(40px,7.2vw,92px)/1 var(--head);letter-spacing:-.01em;margin:10px 0 6px;font-variant:normal}
+.mast h1 a{color:inherit;text-decoration:none}
+.mast .tag{font-style:italic;color:var(--ink2);font-size:15px;margin:0 0 10px}
+.dbl{border:0;border-top:3px solid var(--rule);border-bottom:1px solid var(--rule);height:6px;margin:0}
+.thin{border:0;border-top:1px solid var(--rule);margin:0}
+.ears{display:grid;grid-template-columns:1fr 1fr;gap:0;margin:0;border-bottom:1px solid var(--rule)}
+.ear{padding:8px 4px;font:13px/1.45 var(--sans);color:var(--ink2);display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline}
+.ear+.ear{border-left:1px solid var(--hair);justify-content:flex-end;text-align:right}
+.ear b{color:var(--ink);font-weight:700;font-variant-numeric:tabular-nums}
+.ear .k{font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:10.5px;color:var(--muted)}
+.ic{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:0}
+/* section bar */
+.secbar{display:flex;align-items:center;gap:4px 2px;flex-wrap:wrap;padding:6px 0;border-bottom:3px double var(--rule);font:600 12.5px/1.3 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+.secbar a{padding:5px 9px;color:var(--ink2);white-space:nowrap;border-radius:4px}
+.secbar a.on{color:var(--paper);background:var(--ink)}.secbar a:hover{text-decoration:none;background:var(--paper2)}.secbar a.on:hover{background:var(--ink)}
+.secbar a sup{font-size:9.5px;color:var(--muted);margin-left:2px;letter-spacing:0}.secbar a.on sup{color:var(--paper2)}
+.secbar input{margin-left:auto;min-width:200px;flex:0 1 260px;background:transparent;border:0;border-bottom:1px solid var(--hair);color:var(--ink);font:14px var(--serif);font-style:italic;padding:4px 2px;outline:none}
+.secbar input:focus{border-bottom-color:var(--ink)}
+/* stories */
+.kicker{font:700 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--red);margin:0 0 6px}
+.kicker .sec{color:var(--muted)}
+h2.hl,h3.hl,h4.hl{font-family:var(--head);font-weight:700;margin:0 0 8px;letter-spacing:-.005em;text-wrap:balance}
+h2.hl{font-size:clamp(30px,3.6vw,46px);line-height:1.06}
+h3.hl{font-size:23px;line-height:1.15}
+h4.hl{font-size:18px;line-height:1.22}
+.dek{margin:0 0 10px;color:var(--ink2)}
+.lead .dek{font-size:19.5px;line-height:1.5}
+.dek.sm{font-size:15.5px;line-height:1.45}
+.by{font:12.5px/1.45 var(--sans);color:var(--muted);margin:0 0 6px}
+.by b{color:var(--ink2);font-weight:650}
+.by .multi{color:var(--ink);font-weight:650}
+details.also{font:13px/1.45 var(--sans);color:var(--ink2);margin:4px 0 6px}
+details.also summary{cursor:pointer;color:var(--ink2);list-style:none}details.also summary::-webkit-details-marker{display:none}
+details.also summary:before{content:"▸ ";color:var(--muted)}details.also[open] summary:before{content:"▾ "}
+details.also ul{margin:6px 0 0;padding:0 0 0 14px;border-left:2px solid var(--hair)}details.also li{list-style:none;margin:0 0 4px}
+details.also li span{color:var(--muted)}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 0;font:600 11.5px/1.2 var(--sans)}
+.chip{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:3px;background:var(--chip);color:var(--ink);white-space:nowrap}
+.chip:hover{text-decoration:none;filter:brightness(.96)}
+.chip.kev{background:var(--red);color:#fff}.chip.trend{background:var(--ink);color:var(--paper)}.chip.watch{outline:1px dashed var(--red);background:transparent;color:var(--red)}
+.chip small{font-weight:500;opacity:.8}
+.story{padding:14px 0;border-top:1px solid var(--hair)}
+.story:first-child{border-top:0;padding-top:0}
+.front{display:grid;grid-template-columns:minmax(0,2.15fr) minmax(0,1fr);gap:0;padding:18px 0 6px}
+.front .main{padding-right:24px;border-right:1px solid var(--rule)}
+.front .rail{padding-left:24px}
+.lead{padding-bottom:16px;border-bottom:1px solid var(--rule)}
+.lead .hl a{color:inherit}
+.seconds{display:grid;grid-template-columns:1fr 1fr;gap:0}
+.seconds .story{padding:14px 18px 8px 0;border-top:0}
+.seconds .story:nth-child(2n){padding:14px 0 8px 18px;border-left:1px solid var(--hair)}
+.seconds .story:nth-child(n+3){border-top:1px solid var(--hair)}
+.rail h5,.block h5{font:700 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;padding:0 0 6px;border-bottom:2px solid var(--rule);display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.rail h5 a,.block h5 a{font-weight:600;letter-spacing:.04em;text-transform:none;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief li{padding:7px 0;border-top:1px dotted var(--hair);font-size:15px;line-height:1.35}
+.brief li:first-child{border-top:0}
+.brief .s{display:block;font:11.5px/1.3 var(--sans);color:var(--muted);margin-top:2px}
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 0;padding:18px 0 0;border-top:3px double var(--rule)}
+.block{padding:0 20px}
+.blocks .block:nth-child(3n+1){padding-left:0}.blocks .block:nth-child(3n){padding-right:0}
+.blocks .block:not(:nth-child(3n+1)){border-left:1px solid var(--hair)}
+.secview{column-count:3;column-gap:36px;column-rule:1px solid var(--hair);padding-top:18px}
+.secview .story{break-inside:avoid;padding:0 0 14px;margin:0 0 14px;border-top:0;border-bottom:1px solid var(--hair)}
+.wire{padding:20px 0 0;margin-top:22px;border-top:3px double var(--rule)}
+.wire h5{font:700 12px/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+.wire ol{column-count:3;column-gap:36px;column-rule:1px solid var(--hair);margin:0;padding:0;list-style:none}
+.wire li{break-inside:avoid;padding:0 0 9px;font-size:14.5px;line-height:1.35}
+.wire li time{font:600 11px var(--sans);color:var(--muted);margin-right:6px;font-variant-numeric:tabular-nums}
+.wire li .s{font:11.5px var(--sans);color:var(--muted)}
+.empty{padding:40px 0;text-align:center;font-style:italic;color:var(--muted)}
+footer{margin-top:28px;padding:14px 0 0;border-top:1px solid var(--rule);font:12.5px/1.55 var(--sans);color:var(--muted)}
+footer a{color:var(--ink2);text-decoration:underline;text-decoration-color:var(--hair)}
+mark{background:rgba(179,38,30,.18);color:inherit;padding:0 1px}
+@media (max-width:1050px){.blocks{grid-template-columns:1fr 1fr}.blocks .block{padding:0 16px!important;border-left:0!important}.blocks .block:nth-child(2n){border-left:1px solid var(--hair)!important}.blocks .block:nth-child(2n+1){padding-left:0!important}
+  .secview,.wire ol{column-count:2}}
+@media (max-width:820px){.sheet{padding:0 16px 30px}.front{grid-template-columns:1fr}.front .main{padding-right:0;border-right:0}.front .rail{padding:16px 0 0;margin-top:16px;border-top:3px double var(--rule)}
+  .seconds{grid-template-columns:1fr}.seconds .story,.seconds .story:nth-child(2n){padding:14px 0 6px;border-left:0;border-top:1px solid var(--hair)}
+  .blocks{grid-template-columns:1fr}.blocks .block{padding:0!important;border-left:0!important}
+  .secview,.wire ol{column-count:1}.secbar{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.secbar::-webkit-scrollbar{display:none}.secbar input{min-width:150px;flex:0 0 150px}.ears{grid-template-columns:1fr}.ear+.ear{border-left:0;border-top:1px solid var(--hair);justify-content:flex-start;text-align:left}
+  .mast .line{font-size:10px}.mast .line span:nth-child(2){display:none}body{font-size:16.5px}}
+@media print{.util,.secbar input{display:none}body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="sheet">
+<div class="util">
+  <a class="brand" href="./"><span class="dot"></span>Red Pill</a>
+  <nav aria-label="Pages"><a href="./">Dashboard</a><a class="on" href="news.html">📰 News</a><a href="graph.html">🕸 Graph</a><a href="matrix.html">▦ ATT&amp;CK matrix</a><a href="heatmap.html">🗺 Heatmap</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav>
+  <select id="lang" aria-label="Language"><option value="en">English</option><option value="it">Italiano</option></select>
+</div>
+<header class="mast">
+  <div class="line"><span id="vol"></span><span id="tagline2"></span><span id="upd"></span></div>
+  <h1><a href="news.html">The Red Pill Daily</a></h1>
+  <p class="tag" id="tagline"></p>
+  <hr class="dbl">
+</header>
+<div class="ears" id="ears"></div>
+<nav class="secbar" id="secbar" aria-label="Sections"></nav>
+<main id="page"><p class="empty" id="loading">Loading…</p></main>
+<footer id="foot"></footer>
+</div>
+<script>
+"use strict";
+const LANG=localStorage.getItem("rp_lang")||((navigator.language||"").toLowerCase().startsWith("it")?"it":"en");
+const LOC=LANG==="it"?"it-IT":"en-GB";
+if(LANG==="it")document.documentElement.lang="it";
+const IT={"Loading…":"Caricamento…","Front page":"Prima pagina","In brief":"In breve","The wire":"Tutte le notizie","Search the news…":"Cerca nelle notizie…",
+ "Updated":"Aggiornato","articles":"articoli","outlets":"testate","stories":"storie","Vol. 1":"Anno I","No.":"N.",
+ "Security news from {o} outlets, grouped by story and checked against what Red Pill knows":"Notizie di sicurezza da {o} testate, raggruppate per storia e confrontate con i dati di Red Pill",
+ "Every hour · Free · No ads":"Ogni ora · Gratis · Senza pubblicità",
+ "Threat weather":"Meteo delle minacce","Internet (SANS Infocon)":"Internet (SANS Infocon)","Next 24 h":"Prossime 24 h","claims expected":"rivendicazioni attese","reliability":"attendibilità",
+ "By the numbers":"I numeri","ransomware claims (24 h)":"rivendicazioni ransomware (24 h)","groups active (7 d)":"gruppi attivi (7 g)","new KEV (7 d)":"nuove KEV (7 g)","Most exploited now":"Più sfruttata ora",
+ "also covered by":"ripresa anche da","More in":"Altro in","more":"altre","Exploited in the wild":"Sfruttata attivamente","Trending now":"Trend del momento",
+ "On your watchlist":"Nella tua watchlist","victims in 30 days":"vittime in 30 giorni","Discussed on Hacker News":"Discussa su Hacker News","points":"punti",
+ "No story matches.":"Nessuna storia corrisponde.","Nothing in this section this week.":"Niente in questa sezione questa settimana.",
+ "Error loading the news: ":"Errore nel caricamento delle notizie: ","ago":"fa","just now":"adesso","yesterday":"ieri","Agency":"Agenzia","Research":"Ricerca",
+ "Headlines and summaries are the publishers' own words; every story links to the original article. Red Pill only groups them: articles that tell the same story (same CVE, nickname or rare names in the headline, close in time) show as one story with “also covered by”. Ranking = independent outlets covering it, freshness, and whether it touches something Red Pill tracks (CISA KEV, ransomware groups with victims, the flaws trending now, your watchlist). Last {d} days.":
+ "Titoli e sommari sono quelli degli editori; ogni storia rimanda all'articolo originale. Red Pill si limita a raggrupparli: gli articoli che raccontano la stessa storia (stessa CVE, soprannome o nomi rari nel titolo, vicini nel tempo) compaiono come un'unica storia con “ripresa anche da”. Ordine = testate indipendenti che la riportano, freschezza e legame con ciò che Red Pill segue (CISA KEV, gruppi ransomware con vittime, falle del momento, la tua watchlist). Ultimi {d} giorni.",
+ "Method and sources":"Metodo e fonti","Dashboard":"Dashboard","All sources":"Tutte le fonti","Edition of":"Edizione del"};
+const t=s=>(LANG==="it"&&IT[s])||s;
+const outl=n=>`${n} ${LANG==="it"?(n===1?"testata":"testate"):(n===1?"outlet":"outlets")}`;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe=u=>/^https?:\/\//i.test(u||"")?u:"";
+const escU=u=>esc(safe(u)||"#");
+const ext=(u,txt,cls)=>`<a ${cls?`class="${cls}" `:""}href="${escU(u)}" target="_blank" rel="noopener noreferrer">${txt}</a>`;
+const rel=d=>{if(!d)return"";const m=(Date.now()-new Date(d))/6e4;if(m<2)return t("just now");if(m<60)return LANG==="it"?`${Math.round(m)} min fa`:`${Math.round(m)} min ago`;
+  const h=m/60;if(h<24)return LANG==="it"?`${Math.round(h)} h fa`:`${Math.round(h)} h ago`;if(h<48)return t("yesterday");
+  return new Date(d).toLocaleDateString(LOC,{weekday:"short",day:"numeric",month:"short"})};
+const hm=d=>new Date(d).toLocaleTimeString(LOC,{hour:"2-digit",minute:"2-digit"});
+document.querySelectorAll(".util nav a").forEach(a=>{const k={"Dashboard":"Dashboard","📰 News":LANG==="it"?"📰 Notizie":"📰 News","🕸 Graph":LANG==="it"?"🕸 Grafo":"🕸 Graph","▦ ATT&CK matrix":LANG==="it"?"▦ Matrice ATT&CK":"▦ ATT&CK matrix","🗺 Heatmap":LANG==="it"?"🗺 Mappa di calore":"🗺 Heatmap","Sources":LANG==="it"?"Fonti":"Sources","About":LANG==="it"?"Info":"About"}[a.textContent];if(k)a.textContent=k});
+$("#lang").value=LANG;$("#lang").onchange=e=>{localStorage.setItem("rp_lang",e.target.value);location.reload()};
+$("#loading").textContent=t("Loading…");
+
+let E=null,BY={},SEC={};
+const secName=k=>{const s=SEC[k];return s?(LANG==="it"?s.title_it:s.title):k};
+fetch("news.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  E=d;d.stories.forEach(s=>BY[s.id]=s);d.sections.forEach(s=>SEC[s.key]=s);
+  chrome();route();addEventListener("hashchange",route);
+}).catch(e=>{$("#page").innerHTML=`<p class="empty">${esc(t("Error loading the news: "))}${esc(e.message)}</p>`});
+
+function chrome(){
+  const ed=new Date(E.generated);
+  const start=new Date("2026-12-05T00:00:00Z");
+  $("#vol").textContent=`${t("Vol. 1")} · ${t("No.")} ${Math.max(1,Math.floor((ed-start)/864e5)+1)}`;
+  $("#tagline2").textContent=ed.toLocaleDateString(LOC,{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  $("#upd").textContent=`${t("Updated")} ${hm(E.generated)} · ${E.articles} ${t("articles")}`;
+  $("#tagline").textContent=t("Security news from {o} outlets, grouped by story and checked against what Red Pill knows").replace("{o}",E.outlets);
+  const N=E.numbers||{};const ic={green:"#3fb57f",yellow:"#e9c23f",orange:"#f2933c",red:"#e5484d"};
+  const left=[`<span class="k">${esc(t("Threat weather"))}</span>`];
+  if(N.infocon)left.push(`<span><span class="ic" style="background:${ic[N.infocon]||"#999"}"></span>${esc(t("Internet (SANS Infocon)"))}: <b>${esc(N.infocon)}</b></span>`);
+  if(N.forecast)left.push(`<span>${esc(t("Next 24 h"))}: <b>${N.forecast.lo}–${N.forecast.hi}</b> ${esc(t("claims expected"))}${N.forecast.reliability!=null?` <span title="${esc(t("reliability"))}">(${esc(t("reliability"))} ${N.forecast.reliability}%)</span>`:""}</span>`);
+  const right=[`<span class="k">${esc(t("By the numbers"))}</span>`,
+    `<span><b>${N.victims24??"–"}</b> ${esc(t("ransomware claims (24 h)"))}</span>`,`<span><b>${N.groups7??"–"}</b> ${esc(t("groups active (7 d)"))}</span>`,`<span><b>${N.kev7??"–"}</b> ${esc(t("new KEV (7 d)"))}</span>`];
+  if(N.trending)right.push(`<span>${esc(t("Most exploited now"))}: <a href="./#trending"><b>${esc(N.trending.nickname||N.trending.cve)}</b></a></span>`);
+  $("#ears").innerHTML=`<div class="ear">${left.join("")}</div><div class="ear">${right.join("")}</div>`;
+  $("#foot").innerHTML=`${esc(t("Headlines and summaries are the publishers' own words; every story links to the original article. Red Pill only groups them: articles that tell the same story (same CVE, nickname or rare names in the headline, close in time) show as one story with “also covered by”. Ranking = independent outlets covering it, freshness, and whether it touches something Red Pill tracks (CISA KEV, ransomware groups with victims, the flaws trending now, your watchlist). Last {d} days.").replace("{d}",E.days))}
+   · <a href="about.html">${esc(t("Method and sources"))}</a> · <a href="sources.html">${esc(t("All sources"))}</a> · <a href="news.json">JSON</a>`;
+}
+function bar(cur){
+  const items=[["",t("Front page")],...E.sections.filter(s=>s.count).map(s=>[s.key,secName(s.key),s.count])];
+  $("#secbar").innerHTML=items.map(([k,l,c])=>`<a href="#${k?"s="+k:""}" class="${cur===k?"on":""}">${esc(l)}${c?`<sup>${c}</sup>`:""}</a>`).join("")+
+    `<input type="search" id="q" placeholder="${esc(t("Search the news…"))}" autocomplete="off" value="${esc(Q)}">`;
+  const q=$("#q");q.oninput=()=>{Q=q.value;clearTimeout(q._t);q._t=setTimeout(()=>{if(Q.trim())search();else route()},150)};
+}
+let Q="";
+function route(){
+  const h=new URLSearchParams(location.hash.slice(1));const sec=h.get("s")||"";
+  if(Q.trim()){search();return}
+  bar(sec);
+  if(sec&&SEC[sec])section(sec);else front();
+  window.scrollTo({top:0});
+}
+/* ---------- story pieces ---------- */
+function kicker(s,showSec){
+  const k=[];
+  if(s.trending)k.push(esc(t("Trending now")));
+  else if(s.tags.some(x=>x.kev))k.push(esc(t("Exploited in the wild")));
+  if(s.watch&&s.watch.length)k.push(esc(t("On your watchlist")));
+  if(showSec)k.push(`<span class="sec">${esc(secName(s.section))}</span>`);
+  return k.length?`<p class="kicker">${k.join(" · ")}</p>`:"";
+}
+function hilite(txt){const e=esc(txt);if(!Q.trim())return e;const w=Q.trim().replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return e.replace(new RegExp(`(${esc(w)})`,"ig"),"<mark>$1</mark>")}
+function byline(s){
+  const n=s.source_count;
+  const pts=s.source==="Hacker News"&&s.points?` · ▲ ${s.points}`:"";
+  return `<p class="by"><b>${esc(s.source)}</b> · <time datetime="${esc(s.updated)}" title="${esc(new Date(s.date).toLocaleString(LOC))}">${esc(rel(s.date))}</time>${pts}${n>1?` · <span class="multi">${esc(outl(n))}</span>`:""}</p>`;
+}
+function also(s){
+  if(!s.also.length)return"";
+  const names=[...new Set(s.also.map(a=>a.source))].filter(x=>x!==s.source);
+  const sum=names.length?`${esc(t("also covered by"))} ${esc(names.slice(0,4).join(", "))}${names.length>4?` +${names.length-4}`:""}`:`+${s.also.length} ${esc(t("more"))}`;
+  return `<details class="also"><summary>${sum}</summary><ul>${s.also.map(a=>`<li>${ext(a.url,hilite(a.title))} <span>· ${esc(a.source)} · ${esc(rel(a.date))}</span></li>`).join("")}</ul></details>`;
+}
+function tags(s){
+  const out=[];
+  if(s.trending)out.push(`<a class="chip trend" href="./#trending">🔥 ${esc(s.trending.nickname||s.trending.cve)}${s.trending.rank?` <small>#${s.trending.rank}</small>`:""}</a>`);
+  for(const x of s.tags){
+    if(x.type==="cve"){const u=x.page||`https://nvd.nist.gov/vuln/detail/${encodeURIComponent(x.name)}`;
+      const lbl=`${esc(x.name)}${x.kev?` <small>KEV${x.ransomware?" · ransomware":""}</small>`:""}`;
+      out.push(x.page?`<a class="chip${x.kev?" kev":""}" href="${esc(u)}">${lbl}</a>`:ext(u,lbl,"chip"+(x.kev?" kev":"")));}
+    else if(x.type==="group")out.push(`<a class="chip" href="${esc(x.page)}" title="${esc(t("victims in 30 days"))}">◆ ${esc(x.name)} <small>${x.victims30}</small></a>`);
+  }
+  for(const w of s.watch||[])out.push(`<span class="chip watch">👁 ${esc(w)}</span>`);
+  return out.length?`<div class="tags">${out.join("")}</div>`:"";
+}
+function story(s,size,opt={}){
+  const H=size==="lead"?"h2":size==="big"?"h3":"h4";
+  const dek=s.summary&&(size!=="small"||opt.dek)?`<p class="dek${size==="lead"?"":" sm"}">${hilite(s.summary)}</p>`:"";
+  return `<article class="story${size==="lead"?" lead":""}">${kicker(s,opt.sec)}<${H} class="hl">${ext(s.url,hilite(s.title))}</${H}>${dek}${byline(s)}${also(s)}${tags(s)}</article>`;
+}
+/* ---------- pages ---------- */
+function front(){
+  const F=E.front.map(i=>BY[i]).filter(Boolean);
+  if(!F.length){$("#page").innerHTML=`<p class="empty">${esc(t("No story matches."))}</p>`;return}
+  const used=new Set(F.map(s=>s.id));
+  const [lead,...rest]=F;
+  const seconds=rest.slice(0,4),rail=rest.slice(4);
+  // the rail closes with "In brief": next stories by rank that are not used anywhere else
+  const brief=E.stories.filter(s=>!used.has(s.id)).slice(0,Math.max(3,7-rail.length));brief.forEach(s=>used.add(s.id));
+  const blocks=E.sections.filter(s=>s.count).map(sec=>{
+    const L=E.stories.filter(s=>s.section===sec.key&&!used.has(s.id)).slice(0,4);L.forEach(s=>used.add(s.id));return [sec,L]}).filter(([,L])=>L.length);
+  const wire=E.stories.filter(s=>!used.has(s.id)).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,60);
+  $("#page").innerHTML=`<section class="front">
+    <div class="main">${story(lead,"lead",{sec:true})}<div class="seconds">${seconds.map(s=>story(s,"big",{sec:true})).join("")}</div></div>
+    <aside class="rail">${rail.map(s=>story(s,"small",{dek:true,sec:true})).join("")}
+      ${brief.length?`<h5 style="margin-top:16px">${esc(t("In brief"))}</h5><ul class="brief">${brief.map(s=>`<li>${ext(s.url,esc(s.title))}<span class="s">${esc(s.source)} · ${esc(rel(s.date))}${s.source_count>1?` · ${esc(outl(s.source_count))}`:""}</span></li>`).join("")}</ul>`:""}
+    </aside></section>
+    <section class="blocks">${blocks.map(([sec,L])=>`<div class="block"><h5>${esc(secName(sec.key))} <a href="#s=${esc(sec.key)}">${esc(t("More in"))} ›</a></h5>${L.map((s,i)=>story(s,i?"small":"big")).join("")}</div>`).join("")}</section>
+    ${wire.length?`<section class="wire"><h5>${esc(t("The wire"))}</h5><ol>${wire.map(w=>`<li><time>${esc(hm(w.date))}</time>${ext(w.url,esc(w.title))} <span class="s">· ${esc(w.source)}${new Date(w.date).toDateString()!==new Date().toDateString()?` · ${esc(rel(w.date))}`:""}</span></li>`).join("")}</ol></section>`:""}`;
+}
+function section(key){
+  const L=E.stories.filter(s=>s.section===key);
+  $("#page").innerHTML=L.length?`<section class="secview">${L.map((s,i)=>story(s,i<3?"big":"small",{dek:true})).join("")}</section>`:`<p class="empty">${esc(t("Nothing in this section this week."))}</p>`;
+}
+function search(){
+  bar(null);const q=$("#q");q.focus();q.setSelectionRange(q.value.length,q.value.length);
+  const w=Q.trim().toLowerCase();
+  const L=E.stories.filter(s=>[s.title,s.summary,s.source,...s.also.map(a=>a.title+" "+a.source),...s.tags.map(x=>x.name),s.trending?.nickname||""].join(" ").toLowerCase().includes(w));
+  $("#page").innerHTML=L.length?`<section class="secview">${L.map(s=>story(s,"small",{dek:true,sec:true})).join("")}</section>`:`<p class="empty">${esc(t("No story matches."))}</p>`;
+}
+</script>
+</body>
+</html>

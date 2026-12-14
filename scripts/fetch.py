@@ -2084,6 +2084,20 @@ def build_graph(data, victims30):
     print(f"[ok] Graph: {len(nodes)} nodes, {len(edges)} edges, {len(vic)} victims", file=sys.stderr)
     return out
 
+def write_newspaper(data, blurbs, outdir):
+    """site/news.json for the newspaper page: the collected news grouped into stories and sections."""
+    import newspaper
+    from connectors.feeds import AGENCIES
+    try:
+        ids = [n["id"] for n in json.load(open(os.path.join(outdir, "graph.json"), encoding="utf-8")).get("nodes", [])]
+    except Exception:
+        ids = []
+    ed = newspaper.build(data, blurbs, graph_ids=ids, agencies=list(AGENCIES) + ["CERT-AGID"], now=NOW)
+    json.dump(ed, open(os.path.join(outdir, "news.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    multi = sum(1 for s in ed["stories"] if s["source_count"] > 1)
+    print(f"[ok] Newspaper: {ed['articles']} articles from {ed['outlets']} outlets -> {len(ed['stories'])} stories "
+          f"({multi} covered by 2+ outlets), {sum(1 for x in blurbs.values() if x)} summaries", file=sys.stderr)
+
 def write_graph(graph, outdir):
     """graph.json for the site, plus api/graph.stix.json: the same graph as a STIX 2.1 bundle."""
     import uuid
@@ -2320,6 +2334,15 @@ def main(outpath):
         target = connectors.core.REGISTRY[run.connector]["output"]
         if isinstance(data.get(target), list):
             data[target] = sorted(data[target] + [r for r in run() if isinstance(r, dict)], key=lambda x: x.get("date") or "", reverse=True)
+    # feed summaries feed only the newspaper page (news.json): keep them out of data.json and the API
+    blurbs = {}
+    for v in data.values():
+        if isinstance(v, list):
+            for it in v:
+                if isinstance(it, dict) and "blurb" in it:
+                    b = it.pop("blurb")
+                    if b and it.get("url"):
+                        blurbs.setdefault(it["url"], b)
     from collections import Counter
     data["phish_targets"] = Counter(re.sub(r"^phishing \((.*)\)$", r"\1", i["malware"]) for i in data["iocs"]
                                     if i["source"] == "PhishTank" and i["malware"] != "phishing").most_common(15)
@@ -2435,6 +2458,11 @@ def main(outpath):
         connectors.core.write_status(os.path.dirname(outpath) or ".", data["generated"])
     except Exception as e:
         print(f"[error] Connector status: {e}", file=sys.stderr)
+    try:  # Red Pill Daily (news.html): an extra, never blocks the update
+        write_newspaper(data, blurbs, os.path.dirname(outpath) or ".")
+    except Exception as e:
+        errors.append(f"Newspaper: {e}")
+        print(f"[error] Newspaper: {e}", file=sys.stderr)
     data["errors"] = sorted({e.split(":")[0].strip() for e in errors})  # names only; details stay in the log
     with open(outpath, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
