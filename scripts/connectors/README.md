@@ -10,10 +10,11 @@ update goes on), records its status for the [Sources page](../../site/sources.ht
 | `core.py` | HTTP helpers (`get`, `get_json`, `iso`, `pick`, `recent`) and the registry |
 | `ransomware.py` | ransomware.live, Ransomfeed, RansomLook, eCrime.ch |
 | `vulns.py` | CISA KEV, VulnCheck KEV, NVD, EPSS, GitHub Advisories, OSV, Exploit-DB, GitHub PoCs, CIRCL sightings |
-| `feeds.py` | RSS/Atom: news, national agencies, vendor advisories, threat research; AlienVault OTX; Hacker News |
+| `feeds.py` | RSS/Atom: news, national agencies, vendor advisories (incl. Siemens, Schneider Electric, Android, Chrome, Mozilla), threat research; AlienVault OTX; Hacker News |
 | `iocs.py` | abuse.ch (Feodo, ThreatFox, URLhaus, MalwareBazaar, SSLBL), C2IntelFeeds, Spamhaus DROP, OpenPhish, PhishTank, Tor exits |
 | `breaches.py` | Have I Been Pwned, crt.sh |
 | `isc.py` | SANS Internet Storm Center / DShield: Infocon, top ports, top source IPs, daily summary (CC BY-NC-SA 4.0, cached per day) |
+| `patchday.py` | Microsoft Patch Tuesday from the MSRC CVRF API (exploited / disclosed / more-likely flags, out-of-band fixes, KBs; cached per release) and the patch-day calendar of other vendors |
 | `campaigns.py` | pages about vulnerabilities exploited at scale ("Trending now"): nickname, payload types, ATT&CK IDs, defanged IoCs (cached per page) |
 | `ai.py` | offensive.agency, OpenAttacks.ai, MITRE ATLAS, Anthropic threat reports |
 | `breachsense.py` | example drop-in plugin (disabled by default) |

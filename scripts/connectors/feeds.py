@@ -83,7 +83,13 @@ INTEL = {
     "Check Point Research": "https://research.checkpoint.com/feed/",
     "SentinelLabs": "https://www.sentinelone.com/labs/feed/",
     "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
-    "Google Threat Intelligence": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+    "Google Threat Intelligence (Mandiant)": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+    "Recorded Future (Insikt Group)": ["https://www.recordedfuture.com/feed", "https://www.recordedfuture.com/feed/blog"],
+    "Trend Micro Research": "https://www.trendmicro.com/en_us/research.rss.xml",
+    "Zscaler ThreatLabz": "https://www.zscaler.com/blogs/feeds/security-research",
+    "Elastic Security Labs": ["https://www.elastic.co/security-labs/rss/feed.xml", "https://www.elastic.co/security-labs/rss/categories/reports.xml"],
+    "FortiGuard Labs": ["https://feeds.fortinet.com/fortinet/blog/threat-research", "https://feeds.fortinet.com/fortinet/blog/threat-research&x=1"],
+    "watchTowr Labs": "https://labs.watchtowr.com/rss/",
     "Securelist (Kaspersky)": "https://securelist.com/feed/",
     "ESET WeLiveSecurity": "https://www.welivesecurity.com/en/rss/feed/",
     "The DFIR Report": "https://thedfirreport.com/feed/",
@@ -162,7 +168,9 @@ AGENCIES = {
     "Europol": ["https://www.europol.europa.eu/rss/news", "https://www.europol.europa.eu/rss.xml"],
 }
 # Only keep items about cybercrime from broad newsrooms
-TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I)}
+TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I),
+                "Android (Google)": re.compile(r"\bandroid\b|\bpixel\b", re.I),
+                "Google Chrome": re.compile(r"stable channel update for desktop|security fix|extended stable", re.I)}
 
 ADVISORIES = {
     "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
@@ -180,6 +188,19 @@ ADVISORIES = {
     "SAP": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP_SE", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP"],
     "Apple": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Apple"],
     "Adobe": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Adobe"],
+    # vendors with a fixed monthly patch day (Patch Tuesday section): ICS vendors, Android, browsers
+    "Siemens ProductCERT": ["https://cert-portal.siemens.com/productcert/rss/advisories.atom", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Siemens"],
+    "Schneider Electric": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Schneider%20Electric"],
+    "Android (Google)": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=100&vendor=Google"],
+    "Google Chrome": ["https://chromereleases.googleblog.com/feeds/posts/default"],
+    "Mozilla": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Mozilla"],
+    # edge and IT-management products that are often mass-exploited
+    "Juniper Networks": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Juniper%20Networks"],
+    "F5": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=F5"],
+    "Progress (MOVEit, WhatsUp Gold)": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Progress%20Software%20Corporation"],
+    "SolarWinds": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SolarWinds"],
+    "Zyxel": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Zyxel"],
+    "Veeam": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Veeam"],
 }
 
 def advisories(per_source=100):

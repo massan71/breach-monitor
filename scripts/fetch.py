@@ -19,6 +19,7 @@ from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, t
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
+from connectors.patchday import (msrc_release, MSRC_META, PATCH_DAYS, schedule_dates)
 from connectors.campaigns import (read_campaign_pages, _ok_nick, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
@@ -750,12 +751,12 @@ REPORT_HOSTS = {"cisa.gov": "CISA", "ic3.gov": "FBI IC3", "fbi.gov": "FBI", "ncs
                 "redpiranha.net": "Red Piranha", "ransom-isac.com": "Ransom-ISAC", "ctrlaltintel.com": "ctrlaltintel",
                 "acronis.com": "Acronis TRU", "wiz.io": "Wiz", "watchtowr.com": "watchTowr Labs", "greynoise.io": "GreyNoise",
                 "shadowserver.org": "Shadowserver", "censys.com": "Censys", "vulncheck.com": "VulnCheck", "horizon3.ai": "Horizon3.ai",
-                "msrc.microsoft.com": "Microsoft MSRC", "isc.sans.edu": "SANS ISC"}
+                "msrc.microsoft.com": "Microsoft MSRC", "isc.sans.edu": "SANS ISC", "recordedfuture.com": "Recorded Future"}
 RESEARCH_B = {"The DFIR Report", "Trend Micro", "Sophos", "Cisco Talos", "Unit 42", "Check Point Research", "SentinelOne", "Microsoft Threat Intelligence",
               "Google Threat Intelligence", "Mandiant", "Kaspersky Securelist", "ESET", "Huntress", "CrowdStrike", "Secureworks", "Bitdefender",
               "Symantec", "Arctic Wolf", "Rapid7", "eSentire", "Team Cymru", "KELA", "Group-IB", "FortiGuard Labs", "Proofpoint",
               "Zscaler ThreatLabz", "Elastic Security Labs", "Darktrace", "Red Canary", "Cybereason", "Trellix", "Morphisec", "Forescout",
-              "Acronis TRU", "Wiz", "watchTowr Labs", "GreyNoise", "Shadowserver", "Censys", "VulnCheck", "Horizon3.ai", "Microsoft MSRC", "SANS ISC"}
+              "Acronis TRU", "Wiz", "watchTowr Labs", "GreyNoise", "Shadowserver", "Censys", "VulnCheck", "Horizon3.ai", "Microsoft MSRC", "SANS ISC", "Recorded Future"}
 
 def _mn(n):
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\s+ransomware\s*$", "", (n or "").lower().strip()))
@@ -1394,6 +1395,9 @@ def forecast_24h(data, victims, known=()):
         add(x["cve"], x.get("vendor"), x.get("product"), "patch-first", True)
     for x in data.get("cves", []):
         add(x["id"], x.get("vendor"), x.get("product"), "new", False)
+    for x in data.get("_msrc", []):  # Microsoft's own flags: exploited, disclosed, exploitation more likely
+        if x["exploited"] or x["disclosed"] or x["likelihood"] in ("Detected", "More Likely"):
+            add(x["cve"], "Microsoft", x.get("family"), "patch-tuesday", x["cve"] in KEV_ALL)
     log = load_history(FORECAST_LOG)
     vols = {k: data.get(k, []) for k in ("iocs", "phishing", "advisories", "exploits", "intel", "news")}
     out, log = F.build(base, NOW, kev_all=KEV_ALL, epss=EPSS_CACHE, cve_pool=pool, volumes=vols, log=log, source=src, known=known)
@@ -1404,6 +1408,109 @@ def forecast_24h(data, victims, known=()):
     print(f"[ok] Forecast: {r['mean']} victims next 24h (80% {r['lo80']}-{r['hi80']}), reliability {r['reliability']}%, "
           f"{len(out['groups'])} groups, track record {r['track'].get('n', 0)} scored", file=sys.stderr)
     return out
+
+# ---------- Patch Tuesday: Microsoft's monthly release (MSRC CVRF API) crossed with KEV, EPSS, PoCs and the forecast ----------
+MSRC_ROWS = []  # every Microsoft CVE of the latest release, for api/patch-tuesday.json
+TIER_ORDER = {"Patch now": 0, "This week": 1, "Normal cycle": 2}
+
+def pt_priority(r, kev, epss, poc, trending, fc, groups):
+    """Tier, score and reasons of one Microsoft CVE. Each reason is a fact from a named source, never a guess."""
+    k = kev.get(r["cve"]) or {}
+    e = epss.get(r["cve"]) or (None, None)
+    why = []
+    if r["exploited"]:
+        why.append("exploited")
+    if k:
+        why.append("kev_ransomware" if k.get("ransomware") else "kev")
+    if r["cve"] in trending:
+        why.append("trending")
+    if groups.get(r["cve"]):
+        why.append("groups")
+    if r["disclosed"]:
+        why.append("disclosed")
+    if r["cve"] in poc:
+        why.append("poc")
+    if r["likelihood"] == "More Likely":
+        why.append("more_likely")
+    if r["network"] and r["no_auth"] and r["no_ui"] and r["impact"] == "Remote Code Execution":
+        why.append("network_rce")
+    if e[1] is not None and e[1] >= 0.9:
+        why.append("epss")
+    if r["cve"] in fc:
+        why.append("forecast")
+    if r["oob"]:
+        why.append("oob")
+    score = (100 * bool(r["exploited"] or k) + 30 * ("trending" in why) + 25 * bool(groups.get(r["cve"])) + 20 * bool(k.get("ransomware"))
+             + 40 * r["disclosed"] + 25 * ("poc" in why) + 30 * ("more_likely" in why) + 20 * ("network_rce" in why)
+             + 10 * (r["severity"] == "Critical") + 50 * (e[0] or 0) + 15 * ("forecast" in why) + 10 * r["oob"] + (r["cvss"] or 0))
+    if r["exploited"] or k or "trending" in why:
+        tier = "Patch now"
+    elif r["disclosed"] or "poc" in why or "epss" in why or "network_rce" in why or r["oob"] or \
+            ("more_likely" in why and (r["cvss"] or 0) >= 7) or (r["severity"] == "Critical" and r["network"]):
+        tier = "This week"
+    else:
+        tier = "Normal cycle"
+    return tier, round(score, 1), why, e
+
+def patch_tuesday(data, rows, meta, now=None, n_priority=15, per_group=8):
+    """Summary of the latest Microsoft release: counts, out-of-band fixes, patch priority, view by product, and the
+    patch-day calendar of other vendors (counts from the advisory feeds Red Pill already reads)."""
+    from collections import Counter, defaultdict
+    now = now or NOW
+    poc = {e["cve"] for e in data.get("exploits", []) if e.get("cve") and not e.get("detection")}
+    trending = {x["cve"] for x in data.get("trending", [])}
+    fc = {x["cve"] for x in ((data.get("forecast") or {}).get("epss24") or [])}
+    groups = defaultdict(set)
+    for g, lst in (data.get("group_cves") or {}).items():
+        for c in lst:
+            groups[c["cve"]].add(g)
+    out = []
+    for r in rows:
+        tier, score, why, e = pt_priority(r, KEV_ALL, EPSS_CACHE, poc, trending, fc, groups)
+        out.append(dict(r, tier=tier, score=score, why=why, epss=e[0], epss_pct=e[1], kev=r["cve"] in KEV_ALL,
+                        poc=r["cve"] in poc, groups=sorted(groups.get(r["cve"], ()))[:8]))
+    out.sort(key=lambda x: (TIER_ORDER[x["tier"]], -x["score"], x["cve"]))
+    MSRC_ROWS[:] = out
+    slim = lambda x: {k: x[k] for k in ("cve", "title", "family", "group", "severity", "impact", "cvss", "exploited", "disclosed", "likelihood",
+                                        "kbs", "published", "oob", "exploited_flagged", "tier", "why", "epss", "epss_pct", "kev", "poc", "groups", "url")}
+    rel = (meta.get("release") or "")[:10]
+    counts = {"total": len(out), "critical": sum(x["severity"] == "Critical" for x in out), "exploited": sum(x["exploited"] for x in out),
+              "disclosed": sum(x["disclosed"] for x in out), "more_likely": sum(x["likelihood"] == "More Likely" for x in out),
+              "kev": sum(x["kev"] for x in out), "poc": sum(x["poc"] for x in out), "oob": sum(x["oob"] for x in out),
+              "patch_now": sum(x["tier"] == "Patch now" for x in out), "this_week": sum(x["tier"] == "This week" for x in out)}
+    impact = Counter(x["impact"] for x in out if x["impact"]).most_common()
+    oob = sorted([x for x in out if x["oob"] or x["exploited_flagged"]], key=lambda x: x["exploited_flagged"] or x["published"] or "", reverse=True)
+    prods = defaultdict(list)
+    for x in out:
+        prods[x["group"]].append(x)
+    products = [{"group": g, "total": len(L), "critical": sum(x["severity"] == "Critical" for x in L), "exploited": sum(x["exploited"] or x["kev"] for x in L),
+                 "more_likely": sum(x["likelihood"] == "More Likely" for x in L), "rce": sum(x["impact"] == "Remote Code Execution" for x in L),
+                 "patch_now": sum(x["tier"] == "Patch now" for x in L),
+                 "families": [f for f, _ in Counter(x["family"] for x in L).most_common(6)], "top": [slim(x) for x in L[:per_group]]}
+                for g, L in prods.items()]
+    products.sort(key=lambda p: (-p["exploited"], -p["patch_now"], -p["critical"], -p["total"]))
+    today = now.date()
+    cal = []
+    for v in PATCH_DAYS:
+        last, nxt = schedule_dates(v["rule"], today)
+        if v["vendor"] == "Microsoft":
+            items, cnt = [], len(out)
+            last = dt.date.fromisoformat(rel) if rel else last
+        else:
+            since = (last - dt.timedelta(days=1)).isoformat() if last else "9999"
+            items = sorted([a for a in data.get("advisories", []) if a.get("source") in v["feeds"] and (a.get("date") or "") >= since],
+                           key=lambda a: a.get("date") or "", reverse=True)
+            cnt = len(items)
+        cal.append({"vendor": v["vendor"], "label": v["label"], "url": v["url"], "last": last.isoformat() if last else None,
+                    "next": nxt.isoformat() if nxt else None, "count": cnt,
+                    "items": [{"title": a.get("title"), "url": a.get("url"), "date": a.get("date")} for a in items[:4]]})
+    cal.sort(key=lambda c: (c["vendor"] != "Microsoft", c["next"] or "9999"))
+    nxt = schedule_dates("second-tuesday", today)[1]
+    print(f"[ok] Patch Tuesday: {meta.get('id')} {counts['total']} CVEs, {counts['exploited']} exploited, {counts['oob']} out-of-band, "
+          f"{counts['patch_now']} patch now", file=sys.stderr)
+    return {"release": meta, "counts": counts, "impact": impact, "next_patch_tuesday": nxt.isoformat() if nxt else None,
+            "out_of_band": [slim(x) for x in oob[:10]], "priority": [slim(x) for x in out[:n_priority]],
+            "products": products, "calendar": cal}
 
 # ---------- Most used CVEs: the vulnerabilities that the most threat groups and reports point to ----------
 def cve_summary(cid):
@@ -1726,7 +1833,8 @@ def write_exports(data, outdir):
     # JSON API
     api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
-           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", []), "forecast": data.get("forecast") or {}}
+           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", []), "forecast": data.get("forecast") or {},
+           "patch-tuesday": dict(data.get("patch_tuesday") or {}, cves=MSRC_ROWS) if data.get("patch_tuesday") else {}}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
@@ -2270,6 +2378,7 @@ def main(outpath):
     data["watch"] = watch_matches(data["watch_terms"], data)
     global WATCH_RE
     WATCH_RE = re.compile("|".join(r"(?<![\w])" + re.escape(t) + r"(?![\w])" for t in data["watch_terms"]), re.I) if data["watch_terms"] else None
+    data["_msrc"] = msrc_release()
     context_features(data, dedup)
     confirm_victims(data)
     profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
@@ -2279,6 +2388,13 @@ def main(outpath):
         errors.append(f"Forecast: {e}")
         print(f"[error] Forecast: {e}", file=sys.stderr)
         data["forecast"] = None
+    try:  # Patch Tuesday: an extra, never blocks the update
+        data["patch_tuesday"] = patch_tuesday(data, data["_msrc"], dict(MSRC_META)) if data["_msrc"] else None
+    except Exception as e:
+        errors.append(f"Patch Tuesday: {e}")
+        print(f"[error] Patch Tuesday: {e}", file=sys.stderr)
+        data["patch_tuesday"] = None
+    del data["_msrc"]
     gcount = Counter(v.get("group") for v in dedup)
     for v in data["ransomware"]:
         v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)

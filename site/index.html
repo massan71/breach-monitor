@@ -60,6 +60,14 @@ details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);t
 .up{color:var(--crit)}.down{color:var(--low)}
 details.fcm{margin-top:10px;font-size:12.5px}details.fcm summary{cursor:pointer;color:var(--muted)}details.fcm table{margin-top:8px;font-size:12px}details.fcm td,details.fcm th{padding:4px 8px}
 @media (max-width:900px){.fc{grid-template-columns:1fr}.fcg{grid-template-columns:1fr 1fr}}@media (max-width:600px){.fcg{grid-template-columns:1fr}.fc .big{font-size:28px}}
+.pt-oob{background:color-mix(in srgb,var(--crit) 14%,var(--panel));border:1px solid var(--crit);border-radius:var(--radius);padding:10px 14px;margin:0 0 10px;font-size:13px}
+.pt-oob b.h{color:var(--crit);display:block;margin-bottom:4px;font-size:14px}.pt-oob div{margin:3px 0}
+.pt-k{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}.pt-k span{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:12px;color:var(--muted)}.pt-k b{display:block;font-size:20px;color:var(--text);font-variant-numeric:tabular-nums}.pt-k .hot b{color:var(--crit)}
+.pt-pr td{font-size:13px}.pt-pr .why{display:flex;flex-wrap:wrap;gap:3px;margin-top:3px}
+.pt-pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:10px}.pt-pg details{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px;min-width:0}
+.pt-pg summary{cursor:pointer;list-style:none}.pt-pg summary::-webkit-details-marker{display:none}.pt-pg h3{margin:0 0 4px;font-size:14px}.pt-pg .n{font-size:12px;color:var(--muted)}.pt-pg .row{font-size:12.5px;margin-top:6px;border-top:1px solid var(--line);padding-top:6px}
+.pt-cal td{font-size:12.5px}
+#patchtue h3.sub{font-size:14px;margin:16px 0 8px}
 .topc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .topc li{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:flex;gap:12px;min-width:0}
 .topc .rk{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent);min-width:34px;line-height:1.1}
@@ -211,6 +219,11 @@ footer{font-size:11px}
   <div class="sec-h"><h2 id="h-tr">Trending now</h2></div>
   <p class="muted small" id="tr-note" style="margin:0 0 10px"></p>
   <ol class="topc trend" id="tr"></ol>
+</section>
+<section id="patchtue" aria-labelledby="h-pt" hidden>
+  <div class="sec-h"><h2 id="h-pt">Patch Tuesday</h2></div>
+  <p class="muted small" id="pt-note" style="margin:0 0 10px"></p>
+  <div id="pt"></div>
 </section>
 <section id="topcves" aria-labelledby="h-tc" hidden>
   <div class="sec-h"><h2 id="h-tc">Top 5 most used CVEs</h2></div>
@@ -722,6 +735,41 @@ function trending(){
     <details><summary>${L(`${x.source_count} independent sources`,`${x.source_count} fonti indipendenti`)}${x.first_seen?` · ${L("first report","primo report")} ${d(x.first_seen)}`:""}</summary>${x.sources.map(s=>`<div>${a(s.url,s.name)} <span class="tag ND" title="${esc(L("Source reliability (A-F)","Affidabilità della fonte (A-F)"))}">${esc(s.rel)}</span> <span class="muted">${esc(s.title||"")}${s.date?" · "+d(s.date):""}</span></div>`).join("")}</details>
   </li>`).join("");
 }
+// "Patch Tuesday": Microsoft's monthly release from the MSRC API, prioritised with KEV, EPSS, PoCs, Trending now and the forecast
+function patchTuesday(){
+  const P=D.patch_tuesday;$("#patchtue").hidden=!(P&&P.counts&&P.counts.total);if(!P||!P.counts||!P.counts.total)return;
+  const R=P.release,C=P.counts,d=s=>s?new Date(s.length<=10?s+"T12:00:00Z":s).toLocaleDateString(LOC,{day:"numeric",month:"short"}):"–";
+  const a=(u,t)=>u?`<a href="${escU(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+  $("#h-pt").textContent=L(`Patch Tuesday · ${R.title||R.id}`,`Patch Tuesday · ${R.title||R.id}`);
+  $("#pt-note").innerHTML=L(`Microsoft's own data (MSRC API): every CVE with Microsoft's flags (exploited, publicly disclosed, exploitation more likely), crossed with CISA/VulnCheck KEV, EPSS, public PoCs, groups linked to the CVE, Trending now and the 24-hour forecast. Released ${d(R.release)}, last updated ${d(R.current)}. Next Patch Tuesday: <b>${d(P.next_patch_tuesday)}</b>. `,
+    `Dati ufficiali Microsoft (API MSRC): ogni CVE con i flag di Microsoft (sfruttata, divulgata pubblicamente, sfruttamento più probabile), incrociati con KEV di CISA/VulnCheck, EPSS, PoC pubblici, gruppi legati alla CVE, Trend del momento e la previsione a 24 ore. Rilascio del ${d(R.release)}, ultimo aggiornamento ${d(R.current)}. Prossimo Patch Tuesday: <b>${d(P.next_patch_tuesday)}</b>. `)+a(R.url,L("Release notes","Note di rilascio"))+` · <a href="api/patch-tuesday.json">JSON</a>`;
+  const SV={Critical:"CRITICAL",Important:"HIGH",Moderate:"MEDIUM",Low:"LOW"};
+  const SVI={Critical:"Critica",Important:"Importante",Moderate:"Moderata",Low:"Bassa"};
+  const TI={"Patch now":["CRITICAL",L("Patch now","Subito")],"This week":["HIGH",L("This week","Questa settimana")],"Normal cycle":["ND",L("Normal cycle","Ciclo normale")]};
+  const WHY={exploited:[L("exploited (Microsoft)","sfruttata (Microsoft)"),"CRITICAL"],kev:["KEV","CRITICAL"],kev_ransomware:[L("KEV · ransomware","KEV · ransomware"),"CRITICAL"],trending:[L("trending now","trend del momento"),"CRITICAL"],
+    groups:[L("used by groups","usata da gruppi"),"HIGH"],disclosed:[L("publicly disclosed","divulgata"),"HIGH"],poc:["PoC","HIGH"],more_likely:[L("exploitation more likely","sfruttamento più probabile"),"MEDIUM"],
+    network_rce:[L("network RCE, no login or click","RCE da rete senza login né clic"),"MEDIUM"],epss:[L("EPSS top 10%","EPSS top 10%"),"MEDIUM"],forecast:[L("in the 24h forecast","nella previsione 24h"),"MEDIUM"],oob:[L("out-of-band","fuori ciclo"),"CRITICAL"]};
+  const IMP={"Remote Code Execution":"Esecuzione di codice remoto","Elevation of Privilege":"Elevazione di privilegi","Information Disclosure":"Divulgazione di informazioni","Denial of Service":"Denial of service","Security Feature Bypass":"Aggiramento funzioni di sicurezza","Spoofing":"Spoofing","Tampering":"Manomissione"};
+  const imp=x=>esc(L(x,IMP[x]||x));
+  const why=x=>x.why.map(w=>WHY[w]?`<span class="tag ${WHY[w][1]}">${esc(WHY[w][0])}</span>`:"").join("");
+  const kb=x=>x.kbs&&x.kbs.length?x.kbs.slice(0,2).map(k=>`<a href="https://support.microsoft.com/help/${encodeURIComponent(k)}" target="_blank" rel="noopener">KB${esc(k)}</a>`).join(" "):"";
+  const cve=x=>`<a href="${entUrl("vulnerability",x.cve)}"><b>${esc(x.cve)}</b></a> <a class="small" href="${escU(x.url)}" target="_blank" rel="noopener">MSRC${ext}</a>`;
+  const O=P.out_of_band||[];
+  const oob=O.length?`<div class="pt-oob"><b class="h">⚠ ${L("Out-of-band and late changes since Patch Tuesday","Patch fuori ciclo e cambi dopo il Patch Tuesday")}</b>${O.map(x=>`<div>${cve(x)} · ${esc(x.title)} ${x.oob?`<span class="tag CRITICAL">${L(`emergency fix ${d(x.published)}`,`patch d'emergenza ${d(x.published)}`)}</span>`:""}${x.exploited_flagged?` <span class="tag CRITICAL">${L(`exploited since ${d(x.exploited_flagged)}`,`sfruttata dal ${d(x.exploited_flagged)}`)}</span>`:""} ${kb(x)}</div>`).join("")}</div>`:"";
+  const k=(n,l,hot,t)=>`<span class="${hot&&n?"hot":""}" title="${esc(t||"")}"><b>${Number(n).toLocaleString(LOC)}</b>${l}</span>`;
+  const kp=`<div class="pt-k">${k(C.total,L("CVEs fixed","CVE corrette"))}${k(C.exploited,L("exploited (zero-day)","sfruttate (zero-day)"),1)}${k(C.oob,L("out-of-band","fuori ciclo"),1)}${k(C.kev,L("in KEV","in KEV"),1)}${k(C.disclosed,L("publicly disclosed","divulgate"))}${k(C.critical,L("critical","critiche"))}${k(C.more_likely,L("exploitation more likely","sfruttamento più probabile"))}${k(C.poc,L("with public PoC","con PoC pubblico"))}</div>`;
+  const pr=`<h3 class="sub">${L("Patch priority","Priorità di patching")} <span class="muted small" style="font-weight:400">· ${L(`${C.patch_now} to patch now, ${C.this_week} this week`,`${C.patch_now} da patchare subito, ${C.this_week} questa settimana`)}</span></h3>
+    <table class="pt-pr"><thead><tr><th>${L("Priority","Priorità")}</th><th>CVE</th><th class="hide-m">${L("Product","Prodotto")}</th><th class="hide-m">CVSS · EPSS</th><th class="hide-m">${L("Update","Aggiornamento")}</th></tr></thead><tbody>
+    ${P.priority.map(x=>`<tr><td><span class="tag ${TI[x.tier][0]}">${esc(TI[x.tier][1])}</span></td><td>${cve(x)} ${x.severity?`<span class="tag ${SV[x.severity]||"ND"}">${esc(L(x.severity,SVI[x.severity]||x.severity))}</span>`:""}<div class="small">${esc(x.title)}</div><div class="why">${why(x)}</div>${x.groups&&x.groups.length?`<div class="small muted">${L("Groups","Gruppi")}: ${x.groups.map(g=>`<a href="${entUrl("intrusion-set",g)}">${esc(g)}</a>`).join(", ")}</div>`:""}</td>
+      <td class="hide-m">${esc(x.family)}<div class="small muted">${imp(x.impact)}</div></td><td class="hide-m nowrap">${x.cvss??"–"} · ${ep(x)}</td><td class="hide-m">${kb(x)}</td></tr>`).join("")}</tbody></table>
+    <p class="muted small">${L("Patch now: exploited per Microsoft, in KEV or in Trending now. This week: publicly disclosed, public PoC, EPSS top 10%, network RCE without login or user action, out-of-band, critical over the network, or exploitation more likely with CVSS ≥ 7. Every reason comes from a named source.","Subito: sfruttata secondo Microsoft, in KEV o nel Trend del momento. Questa settimana: divulgata, PoC pubblico, EPSS nel 10% più alto, RCE da rete senza login né azione utente, fuori ciclo, critica via rete, o sfruttamento più probabile con CVSS ≥ 7. Ogni motivo viene da una fonte citata.")}</p>`;
+  const pg=`<h3 class="sub">${L("By product","Per prodotto")}</h3><div class="pt-pg">${P.products.map(g=>`<details><summary><h3>${esc(g.group)}</h3><div class="n"><b>${g.total}</b> CVE · ${g.exploited?`<span class="tag CRITICAL">${g.exploited} ${L("exploited","sfruttate")}</span> `:""}${g.critical?`<span class="tag HIGH">${g.critical} ${L("critical","critiche")}</span> `:""}${g.rce} RCE · ${g.more_likely} ${L("more likely","più probabili")}</div><div class="n">${esc(g.families.slice(0,4).join(", "))}</div></summary>
+    ${g.top.map(x=>`<div class="row"><span class="tag ${TI[x.tier][0]}">${esc(TI[x.tier][1])}</span> ${cve(x)} <span class="muted">${x.cvss??""}</span><div>${esc(x.title)}</div><div class="why">${why(x)}</div></div>`).join("")}</details>`).join("")}</div>`;
+  const cal=(P.calendar||[]).length?`<h3 class="sub">${L("Other vendors' patch days","Patch day degli altri vendor")}</h3><table class="pt-cal"><thead><tr><th>Vendor</th><th class="hide-m">${L("Schedule","Calendario")}</th><th>${L("Latest","Ultimo")}</th><th>${L("Next","Prossimo")}</th><th class="hide-m">${L("Latest items","Ultimi bollettini")}</th></tr></thead><tbody>
+    ${P.calendar.map(c=>`<tr><td>${a(c.url,c.vendor)}</td><td class="hide-m small">${esc(c.label)}</td><td class="nowrap">${d(c.last)} · <b>${c.count}</b></td><td class="nowrap">${d(c.next)}</td><td class="hide-m small">${c.items.map(i=>a(i.url,(i.title||"").slice(0,90))).join("<br>")||'<span class="muted">–</span>'}</td></tr>`).join("")}</tbody></table>
+    <p class="muted small">${L("Counts are the advisories and CVEs published by each vendor since its latest release day, from the feeds on the Sources page.","I conteggi sono gli advisory e le CVE pubblicati da ogni vendor dal suo ultimo giorno di rilascio, dai feed della pagina Fonti.")}</p>`:"";
+  $("#pt").innerHTML=oob+kp+pr+pg+cal;
+}
 function explore(){
   const nw=new Date().toISOString().slice(0,10)<=NEW_UNTIL?` <span class="badge-new">${L("New","Nuovo")}</span>`:"";
   const tops=(D.stats?.groups||[]).slice(0,3).map(([g])=>`<a href="${entUrl("intrusion-set",g)}">${esc(g)}</a>`).join("");
@@ -776,7 +824,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=miss.length>6?`<details class="notice"><summary style="cursor:pointer">ⓘ ${L(`${miss.length} sources were not updated in the last run. The rest of the data is current.`,`${miss.length} fonti non aggiornate nell'ultimo aggiornamento. Il resto dei dati è aggiornato.`)}</summary><div style="margin-top:6px">${miss.map(esc).join(", ")}</div></details>`:`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
-  watch();thirdParty();overview();forecast();trending();topCves();explore();tabsNav();
+  watch();thirdParty();overview();forecast();trending();patchTuesday();topCves();explore();tabsNav();
   const h=location.hash.slice(1),U=new URLSearchParams(location.search);
   if(U.get("country")||U.get("group")){const p={};if(U.get("country"))p.f1=U.get("country");if(U.get("group"))p.f2=U.get("group");
     const hh=+U.get("h");if(hh>0&&hh<=48)p.since={iso:new Date(new Date(D.generated).getTime()-hh*36e5).toISOString(),label:hh+"h"};
