@@ -1,19 +1,88 @@
 [
 {
-"victim": "MECA Therapies",
-"group": "incransom",
+"victim": "VROM Automation",
+"group": "qilin",
 "country": "",
 "sector": "",
-"date": "2026-12-13T21:15:55.934825Z",
+"date": "2026-12-13T23:19:40.854089Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
+"url": "https://www.ransomlook.io/group/qilin"
 }
 ],
 "facts": {}
+},
+{
+"victim": "Domingue Szabo & Associates",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-13T23:19:39.772636Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mofax",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-13T23:19:38.691309Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "GAO RFID",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-13T23:19:37.569202Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "MECA Therapies",
+"group": "incransom",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-13T19:39:22.957082Z",
+"domain": "",
+"description": "MECA Therapies is a New Mexico-based provider specializing in maternal health, childhood development services, early intervention, and outpatient therapy. They offer a range of free services including pediatric therapy for infants and toddlers, home visiting programs, and maternal health support for expecting and new mothers.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t"
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T19:10:00Z"
 },
 {
 "victim": "Better Properties Eastside",
@@ -1889,6 +1958,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
