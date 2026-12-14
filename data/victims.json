@@ -1,5 +1,21 @@
 [
 {
+"victim": "Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-14T02:14:25.465016Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Midea",
 "group": "whitearmor",
 "country": "",
@@ -16,68 +32,116 @@
 "facts": {}
 },
 {
-"victim": "VROM Automation",
+"victim": "GAO RFID",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-13T23:19:40.854089Z",
-"domain": "",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-13T22:49:30.277915Z",
+"domain": "gaorfid.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R0FPIFJGSURAcWlsaW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3058e250d2a9494f6508707a92278483.png",
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 72,
+"total": 73
+}
+},
+{
+"victim": "VROM Automation",
+"group": "qilin",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-13T22:13:19.282180Z",
+"domain": "vrominc.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VlJPTSBBdXRvbWF0aW9uQHFpbGlu"
+}
+],
+"facts": {},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/0f9ad19c2d90e81305031d9c7153ba9f.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Domingue Szabo & Associates",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-13T23:19:39.772636Z",
-"domain": "",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-13T22:12:19.347573Z",
+"domain": "dsaengineering.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RG9taW5ndWUgU3phYm8gJiBBc3NvY2lhdGVzQHFpbGlu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/2dc790278e1e7c17b89156712ea208b8.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Mofax",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-13T23:19:38.691309Z",
-"domain": "",
+"country": "Canada",
+"sector": "Technology",
+"date": "2026-12-13T22:11:38.290906Z",
+"domain": "mofax.ca",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
 },
 {
-"victim": "GAO RFID",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-13T23:19:37.569202Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9mYXhAcWlsaW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/afbd6dad636d0868c86427cd60e07009.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Interfaith Community Services",
@@ -11334,29 +11398,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -14054,8 +14095,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -14064,7 +14105,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
