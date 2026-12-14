@@ -226,63 +226,83 @@
 {
 "victim": "FNZ Bank SE",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-14T17:15:22.831704Z",
+"country": "Germany",
+"sector": "Financial Services",
+"date": "2026-12-14T16:23:15.274445Z",
 "domain": "",
-"description": "",
+"description": "Three investor spreadsheets alone contain 299 account-row entries linking people’s names, birth dates and home addresses to holdings and investment performance. One sample includes 28 birth dates after 2008, putting minors among the exposed clients. Co-holders, representatives, contact histories and authorization notes appear alongside the financial profiles.\n\nThe internal material goes further: a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rk5aIEJhbmsgU0VAMjAyNyBEYXRhbGVha3M="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T16:22:40.767471Z",
+"screenshot": "https://images.ransomware.live/victims/d1b9da0a17cfb77261d4ce2736f7f3c5.png"
 },
 {
 "victim": "Larson Gross",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
-"date": "2026-12-14T17:15:21.810096Z",
+"sector": "Professional Services",
+"date": "2026-12-14T16:22:22.153264Z",
 "domain": "",
-"description": "",
+"description": "The accounting files expose client tax returns with Social Security details, household information and financial histories, alongside joint individual returns and tax authorizations. Payroll records include 28 employee summaries, a 49-person payroll totalling $2.49 million, and 2026 wage and direct-deposit records. Personal and business bank statements sit beside them.\n\nClient work also reaches in",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFyc29uIEdyb3NzQDIwMjcgRGF0YWxlYWtz"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T16:21:49.769527Z"
 },
 {
 "victim": "Macpherson Kelley",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
-"date": "2026-12-14T17:15:20.782934Z",
+"sector": "Professional Services",
+"date": "2026-12-14T16:21:31.159350Z",
 "domain": "",
-"description": "",
+"description": "Employee master contains 1,291 distinct employee identifiers, with names, pay rates, working hours and start or termination dates. A separate expense workbook contains 30,015 rows across five years, recording travel, merchants, purposes, approvers and payment types. Payroll, leave and workplace-activity records put employees’ working lives in unusually detailed view.\n\nClient files expose estates,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFjcGhlcnNvbiBLZWxsZXlAMjAyNyBEYXRhbGVha3M="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T16:20:59.172958Z"
 },
 {
 "victim": "thf.cpa",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-14T17:15:19.724426Z",
+"country": "CU",
+"sector": "Professional Services",
+"date": "2026-12-14T16:20:40.374137Z",
 "domain": "thf.cpa",
-"description": "",
+"description": "Client W-2 and retirement records expose full tax identities, home addresses, wages, withholding, compensation and retirement contributions. Newer material includes client payroll generated in 2026, 41 named employee withholding rows, and medical and dental billing records identifying employees, coverage tiers and employer or employee payment shares.\n\nBank statements expose healthcare-client trans",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGhmLmNwYUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -291,7 +311,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-14T16:20:07.043848Z"
 },
 {
 "victim": "Vision Resources of Central Pennsylvania",
@@ -2940,29 +2961,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1595,
-"users": 5728,
-"third_parties": 1509,
-"total": 8832
 }
 },
 {
@@ -15307,8 +15305,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -15317,7 +15315,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
@@ -15333,10 +15331,10 @@
 "data": "351.8 MB"
 },
 "infostealer": {
-"employees": 1594,
-"users": 5726,
+"employees": 1595,
+"users": 5728,
 "third_parties": 1509,
-"total": 8829
+"total": 8832
 },
 "attack_date": "2026-12-07T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/8b9a59fa99c5496a6039c5d66762c7bd.png"
