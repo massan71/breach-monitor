@@ -1,5 +1,21 @@
 [
 {
+"victim": "RYBOA HAIMA TRADING CO LLC",
+"group": "spacebears",
+"country": "",
+"sector": "",
+"date": "2026-12-14T03:14:45.504392Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+}
+],
+"facts": {}
+},
+{
 "victim": "Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K",
 "group": "alduin",
 "country": "",
@@ -18,18 +34,24 @@
 {
 "victim": "Midea",
 "group": "whitearmor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T00:15:12.537205Z",
+"country": "China",
+"sector": "Manufacturing",
+"date": "2026-12-13T23:32:38.262566Z",
 "domain": "",
-"description": "",
+"description": "Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion.\n\nWe hold ~2.25M records: Midea's full employee directory (1.1M accounts with r",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWlkZWFAV2hpdGVhcm1vcg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-13T22:31:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png"
 },
 {
 "victim": "GAO RFID",
@@ -2065,6 +2087,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
