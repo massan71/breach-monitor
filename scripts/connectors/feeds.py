@@ -150,7 +150,6 @@ AGENCIES = {
                         "https://www.bsi.bund.de/SiteGlobals/Functions/RSSFeed/RSSNewsfeed/RSSNewsfeed_WID.xml"],
     "CERT-EU": ["https://cert.europa.eu/publications/security-advisories-rss", "https://cert.europa.eu/publications/threat-intelligence-rss"],
     "NCSC (NL)": "https://advisories.ncsc.nl/rss/advisories",
-    "ACSC (Australia)": ["https://www.cyber.gov.au/acsc/view-all-content/advisories/rss", "https://www.cyber.gov.au/acsc/view-all-content/alerts/rss"],
     "CCCS (Canada)": "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en",
     "JPCERT/CC (Japan)": "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf",
     "FBI IC3 (industry alerts, FLASH/PIN)": ["https://www.ic3.gov/CSA/RSS", "https://www.ic3.gov/rss.xml"],
