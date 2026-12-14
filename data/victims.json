@@ -1,16 +1,36 @@
 [
 {
-"victim": "RYBOA HAIMA TRADING CO LLC",
-"group": "spacebears",
-"country": "UAE",
-"sector": "Other",
-"date": "2026-12-14T03:14:45.504392Z",
-"domain": "ryboahaima.com",
+"victim": "Preface: Data Breaches",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-14T07:13:59.665317Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {}
+},
+{
+"victim": "RYBOA HAIMA TRADING CO LLC",
+"group": "spacebears",
+"country": "UAE",
+"sector": "Other",
+"date": "2026-12-14T02:58:52.688451Z",
+"domain": "ryboahaima.com",
+"description": "Oilfield services contractor, Sultanate of Oman. Water haulage, well testing and intervention, valve maintenance, lifting gear inspection and certification, camp catering, manpower supply, precast and plant hire. PDO Local Community Contractor, OPAL member. Clients: PDO, Occidental Mukhaizna, Weatherford, Petrogas Rima, Daleel Petroleum, Ensign, Halliburton, Schlumberger, Al Tasnim, Al Shawamikh,",
+"sources": [
+{
+"name": "RansomLook",
 "url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UllCT0EgSEFJTUEgVFJBRElORyBDTyBMTENAc3BhY2ViZWFycw=="
 }
 ],
 "facts": {},
@@ -20,7 +40,9 @@
 "users": 1,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-14T02:58:19.010571Z",
+"screenshot": "https://images.ransomware.live/victims/caf4393aadd51ac79fbeab09937c07ca.png"
 },
 {
 "victim": "Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K",
@@ -2115,6 +2137,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
