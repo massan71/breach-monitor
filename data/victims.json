@@ -2,18 +2,30 @@
 {
 "victim": "Preface: Data Breaches",
 "group": "hyflock",
-"country": "",
+"country": "United States",
 "sector": "",
-"date": "2026-12-14T07:13:59.665317Z",
-"domain": "",
-"description": "",
+"date": "2026-12-14T05:22:36.924798Z",
+"domain": "prefacehealth.com",
+"description": "1.04 million detailed patient records, 640,000 medical records, 2.8 million complete logs, and voice recordings—a total of 10 million documents. Preface (prefacehealth.com) is an AI infrastructure platform for connected healthcare designed to automate post-visit patient follow-ups, care navigation, and appointment scheduling. Core Functions • Post-Visit Engagement: Follows up with patients after a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJlZmFjZTogRGF0YSBCcmVhY2hlc0BIWUZMT0NL"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T05:15:29Z",
+"screenshot": "https://images.ransomware.live/victims/3443992facdcc85b40d951524279b0c3.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "RYBOA HAIMA TRADING CO LLC",
@@ -11467,6 +11479,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
