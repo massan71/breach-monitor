@@ -83,7 +83,13 @@ INTEL = {
     "Check Point Research": "https://research.checkpoint.com/feed/",
     "SentinelLabs": "https://www.sentinelone.com/labs/feed/",
     "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
-    "Google Threat Intelligence": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+    "Google Threat Intelligence (Mandiant)": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
+    "Recorded Future (Insikt Group)": ["https://www.recordedfuture.com/feed", "https://www.recordedfuture.com/feed/blog"],
+    "Trend Micro Research": "https://www.trendmicro.com/en_us/research.rss.xml",
+    "Zscaler ThreatLabz": "https://www.zscaler.com/blogs/feeds/security-research",
+    "Elastic Security Labs": ["https://www.elastic.co/security-labs/rss/feed.xml", "https://www.elastic.co/security-labs/rss/categories/reports.xml"],
+    "FortiGuard Labs": ["https://feeds.fortinet.com/fortinet/blog/threat-research", "https://feeds.fortinet.com/fortinet/blog/threat-research&x=1"],
+    "watchTowr Labs": "https://labs.watchtowr.com/rss/",
     "Securelist (Kaspersky)": "https://securelist.com/feed/",
     "ESET WeLiveSecurity": "https://www.welivesecurity.com/en/rss/feed/",
     "The DFIR Report": "https://thedfirreport.com/feed/",
@@ -188,6 +194,13 @@ ADVISORIES = {
     "Android (Google)": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=100&vendor=Google"],
     "Google Chrome": ["https://chromereleases.googleblog.com/feeds/posts/default"],
     "Mozilla": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Mozilla"],
+    # edge and IT-management products that are often mass-exploited
+    "Juniper Networks": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Juniper%20Networks"],
+    "F5": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=F5"],
+    "Progress (MOVEit, WhatsUp Gold)": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Progress%20Software%20Corporation"],
+    "SolarWinds": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SolarWinds"],
+    "Zyxel": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Zyxel"],
+    "Veeam": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Veeam"],
 }
 
 def advisories(per_source=100):

@@ -751,12 +751,12 @@ REPORT_HOSTS = {"cisa.gov": "CISA", "ic3.gov": "FBI IC3", "fbi.gov": "FBI", "ncs
                 "redpiranha.net": "Red Piranha", "ransom-isac.com": "Ransom-ISAC", "ctrlaltintel.com": "ctrlaltintel",
                 "acronis.com": "Acronis TRU", "wiz.io": "Wiz", "watchtowr.com": "watchTowr Labs", "greynoise.io": "GreyNoise",
                 "shadowserver.org": "Shadowserver", "censys.com": "Censys", "vulncheck.com": "VulnCheck", "horizon3.ai": "Horizon3.ai",
-                "msrc.microsoft.com": "Microsoft MSRC", "isc.sans.edu": "SANS ISC"}
+                "msrc.microsoft.com": "Microsoft MSRC", "isc.sans.edu": "SANS ISC", "recordedfuture.com": "Recorded Future"}
 RESEARCH_B = {"The DFIR Report", "Trend Micro", "Sophos", "Cisco Talos", "Unit 42", "Check Point Research", "SentinelOne", "Microsoft Threat Intelligence",
               "Google Threat Intelligence", "Mandiant", "Kaspersky Securelist", "ESET", "Huntress", "CrowdStrike", "Secureworks", "Bitdefender",
               "Symantec", "Arctic Wolf", "Rapid7", "eSentire", "Team Cymru", "KELA", "Group-IB", "FortiGuard Labs", "Proofpoint",
               "Zscaler ThreatLabz", "Elastic Security Labs", "Darktrace", "Red Canary", "Cybereason", "Trellix", "Morphisec", "Forescout",
-              "Acronis TRU", "Wiz", "watchTowr Labs", "GreyNoise", "Shadowserver", "Censys", "VulnCheck", "Horizon3.ai", "Microsoft MSRC", "SANS ISC"}
+              "Acronis TRU", "Wiz", "watchTowr Labs", "GreyNoise", "Shadowserver", "Censys", "VulnCheck", "Horizon3.ai", "Microsoft MSRC", "SANS ISC", "Recorded Future"}
 
 def _mn(n):
     return re.sub(r"[^a-z0-9]", "", re.sub(r"\s+ransomware\s*$", "", (n or "").lower().strip()))
