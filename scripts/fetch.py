@@ -1365,6 +1365,46 @@ def context_features(data, victims):
     print(f"[ok] Context: {len(stats)} groups, {len(spikes)} spikes, {reposts} re-posts, {len(tk)} takedown items, "
           f"{len(pf)} patch-first CVEs", file=sys.stderr)
 
+# ---------- 24-hour forecast (scripts/forecast.py): trend and outlook with a measured reliability ----------
+FORECAST_LOG = "data/forecast_log.json"
+
+def forecast_base(victims):
+    """Longest consistent victim history: ransomware.live's monthly lists (this and last month) when they are
+    complete enough, else Red Pill's own 30-day history (all aggregators, deduplicated)."""
+    uniq = list({id(x): x for x in RL_INDEX.values()}.values())
+    since30 = (NOW - dt.timedelta(days=30)).isoformat()[:19]
+    if sum(1 for x in uniq if (x.get("date") or "") >= since30) >= 200:
+        return uniq, "ransomware.live"
+    return victims, "Red Pill history"
+
+def forecast_24h(data, victims, known=()):
+    import forecast as F
+    base, src = forecast_base(victims)
+    pool, seen = [], set()
+    def add(cid, vendor, product, why, kev=False):
+        if cid and cid not in seen:
+            seen.add(cid); pool.append({"cve": cid, "vendor": vendor or "", "product": product or "", "why": why, "kev": kev})
+    for x in data.get("trending", []):
+        add(x["cve"], x.get("vendor"), x.get("product"), "trending", bool(x.get("kev")))
+    for x in data.get("top_cves", []):
+        add(x["cve"], x.get("vendor"), x.get("product"), "top", bool(x.get("kev")))
+    for x in data.get("kev", []):
+        add(x["id"], x.get("vendor"), x.get("product"), "kev", True)
+    for x in data.get("patch_first", [])[:60]:
+        add(x["cve"], x.get("vendor"), x.get("product"), "patch-first", True)
+    for x in data.get("cves", []):
+        add(x["id"], x.get("vendor"), x.get("product"), "new", False)
+    log = load_history(FORECAST_LOG)
+    vols = {k: data.get(k, []) for k in ("iocs", "phishing", "advisories", "exploits", "intel", "news")}
+    out, log = F.build(base, NOW, kev_all=KEV_ALL, epss=EPSS_CACHE, cve_pool=pool, volumes=vols, log=log, source=src, known=known)
+    os.makedirs(os.path.dirname(FORECAST_LOG), exist_ok=True)
+    with open(FORECAST_LOG, "w", encoding="utf-8") as f:
+        json.dump(log, f, separators=(",", ":"))
+    r = out["ransomware"]
+    print(f"[ok] Forecast: {r['mean']} victims next 24h (80% {r['lo80']}-{r['hi80']}), reliability {r['reliability']}%, "
+          f"{len(out['groups'])} groups, track record {r['track'].get('n', 0)} scored", file=sys.stderr)
+    return out
+
 # ---------- Most used CVEs: the vulnerabilities that the most threat groups and reports point to ----------
 def cve_summary(cid):
     """One-line description from the CVE record (cve.org), for CVEs that are not in KEV."""
@@ -1686,7 +1726,7 @@ def write_exports(data, outdir):
     # JSON API
     api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
-           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", [])}
+           "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", []), "forecast": data.get("forecast") or {}}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
@@ -2233,6 +2273,12 @@ def main(outpath):
     context_features(data, dedup)
     confirm_victims(data)
     profiled = {p["group"] for p in data["mitre"]["profiles"]} | set(data["malpedia"]) | set(data["rl_groups"])
+    try:  # 24-hour forecast: an extra, never blocks the update
+        data["forecast"] = forecast_24h(data, dedup, profiled)
+    except Exception as e:
+        errors.append(f"Forecast: {e}")
+        print(f"[error] Forecast: {e}", file=sys.stderr)
+        data["forecast"] = None
     gcount = Counter(v.get("group") for v in dedup)
     for v in data["ransomware"]:
         v["confidence"], v["confidence_why"] = confidence(v, profiled, gcount)

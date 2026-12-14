@@ -48,6 +48,18 @@ details.watch summary::after{content:"▾";margin-left:auto;color:var(--muted);t
 .kpi .s{font-size:12px;color:var(--muted)}.kpi.hot .v{color:var(--crit)}
 .spark{display:flex;align-items:flex-end;gap:2px;height:26px;margin-top:8px}.spark i{flex:1;background:var(--accent);opacity:.45;border-radius:2px 2px 0 0;min-height:2px}.spark i:last-child{opacity:1}
 /* most used CVEs: ranked top 10 */
+.fc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:16px;align-items:center}
+.fc .big{font-size:34px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1}.fc .big small{font-size:14px;font-weight:500;color:var(--muted)}
+.fc .pp{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.fc .pp>span:not(.tag){background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:2px 9px;font-size:12px}
+.fc svg{width:100%;height:110px;display:block}.fc svg .b{fill:var(--accent);opacity:.45}.fc svg .f{fill:var(--high);opacity:.85}.fc svg .r{stroke:var(--high);stroke-width:2}.fc svg text{fill:var(--muted);font-size:9px}
+.fcg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:10px}
+.fcg .c{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;min-width:0}.fcg h3{font-size:13px;margin:0 0 8px;display:flex;justify-content:space-between;gap:6px;align-items:center}
+.fcg .row{display:grid;grid-template-columns:minmax(0,1fr) 46px 78px;gap:6px;align-items:center;font-size:12.5px;padding:3px 0;border-top:1px solid var(--line)}.fcg .row:first-of-type{border-top:0}
+.fcg .row .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.fcg .row .p{font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.pbar{height:5px;background:var(--panel2);border-radius:3px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--accent)}
+.up{color:var(--crit)}.down{color:var(--low)}
+details.fcm{margin-top:10px;font-size:12.5px}details.fcm summary{cursor:pointer;color:var(--muted)}details.fcm table{margin-top:8px;font-size:12px}details.fcm td,details.fcm th{padding:4px 8px}
+@media (max-width:900px){.fc{grid-template-columns:1fr}.fcg{grid-template-columns:1fr 1fr}}@media (max-width:600px){.fcg{grid-template-columns:1fr}.fc .big{font-size:28px}}
 .topc{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .topc li{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;display:flex;gap:12px;min-width:0}
 .topc .rk{font-size:26px;font-weight:700;font-variant-numeric:tabular-nums;color:var(--accent);min-width:34px;line-height:1.1}
@@ -188,6 +200,13 @@ footer{font-size:11px}
   <div class="kpis" id="kpis"></div>
 </section>
 <div id="watch" style="margin-top:12px"></div>
+<section id="forecast" aria-labelledby="h-fc" hidden>
+  <div class="sec-h"><h2 id="h-fc">Next 24 hours: forecast</h2></div>
+  <p class="muted small" id="fc-note" style="margin:0 0 10px"></p>
+  <div class="fc" id="fc"></div>
+  <div class="fcg" id="fcg"></div>
+  <details class="fcm" id="fcm"></details>
+</section>
 <section id="trending" aria-labelledby="h-tr" hidden>
   <div class="sec-h"><h2 id="h-tr">Trending now</h2></div>
   <p class="muted small" id="tr-note" style="margin:0 0 10px"></p>
@@ -619,6 +638,52 @@ function overview(){
   $("#kpis").innerHTML=K.map(([l,n,sub,,hot,extra],i)=>`<button class="kpi${hot?" hot":""}" data-k="${i}"><span class="l">${esc(l)}</span><span class="v">${Number(n).toLocaleString(LOC)}</span><span class="s">${esc(sub)}</span>${extra}</button>`).join("");
   document.querySelectorAll(".kpi").forEach(el=>el.onclick=e=>{if(e.target.closest("a"))return;K[el.dataset.k][3]()});
 }
+// "Next 24 hours": forecast from the collected data (scripts/forecast.py), each part with a reliability measured on past data
+function forecast(){
+  const F=D.forecast;$("#forecast").hidden=!(F&&F.ransomware);if(!F||!F.ransomware)return;const R=F.ransomware;
+  const pc=x=>x==null?"–":Math.round(x*100)+"%", n=x=>Number(x).toLocaleString(LOC);
+  const rel=(r,t)=>{if(r==null)return"";const[k]=flagOf(r);return `<span class="tag ${k}" title="${esc(t||"")}">${L("Reliability","Attendibilità")} ${r}%</span>`};
+  const TR={"rising":["▲",L("rising","in aumento"),"up"],"slightly rising":["↗",L("slightly rising","in leggero aumento"),"up"],"falling":["▼",L("falling","in calo"),"down"],"slightly falling":["↘",L("slightly falling","in leggero calo"),"down"],"stable":["→",L("stable","stabile"),""]};
+  const tr=l=>{const t=TR[l]||TR.stable;return `<span class="${t[2]}" title="${esc(t[1])}">${t[0]}</span>`};
+  const WD={Mon:L("Monday","lunedì"),Tue:L("Tuesday","martedì"),Wed:L("Wednesday","mercoledì"),Thu:L("Thursday","giovedì"),Fri:L("Friday","venerdì"),Sat:L("Saturday","sabato"),Sun:L("Sunday","domenica")};
+  const until=new Date(F.end).toLocaleString(LOC,{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+  $("#h-fc").textContent=L("Next 24 hours: forecast","Prossime 24 ore: previsione");
+  $("#fc-note").textContent=L(`Statistical outlook until ${until}, computed only from the data Red Pill collects (baseline: ${F.source}, ${R.days_used} days). Reliability is measured: the share of past forecasts that turned out right. It is a probability, not a certainty.`,
+    `Previsione statistica fino a ${until}, calcolata solo sui dati raccolti da Red Pill (base: ${F.source}, ${R.days_used} giorni). L'attendibilità è misurata: la quota di previsioni passate risultate corrette. È una probabilità, non una certezza.`);
+  const tl=TR[R.trend.label]||TR.stable;
+  const ser=R.series||[], all=ser.map(x=>x[1]).concat([R.hi80]), mx=Math.max(1,...all), W=300,H=100,bw=W/(ser.length+1);
+  const y=v=>H-12-(v/mx)*(H-22);
+  const bars=ser.map(([d,v],i)=>`<rect class="b" x="${(i*bw+1).toFixed(1)}" y="${y(v).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${(H-12-y(v)).toFixed(1)}"><title>${esc(new Date(d).toLocaleDateString(LOC,{day:"numeric",month:"short"}))}: ${v}</title></rect>`).join("");
+  const fx=ser.length*bw;
+  const svg=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="${esc(L("Victims per 24 hours, last 14 days, and the forecast","Vittime ogni 24 ore, ultimi 14 giorni, e la previsione"))}">${bars}
+    <rect class="f" x="${(fx+1).toFixed(1)}" y="${y(R.mean).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${(H-12-y(R.mean)).toFixed(1)}"><title>${esc(L("Forecast","Previsione"))}: ${R.mean} (${R.lo80}–${R.hi80})</title></rect>
+    <line class="r" x1="${(fx+bw/2).toFixed(1)}" x2="${(fx+bw/2).toFixed(1)}" y1="${y(R.hi80).toFixed(1)}" y2="${y(R.lo80).toFixed(1)}"/>
+    <text x="0" y="${H-1}">${esc(L("14 days ago","14 giorni fa"))}</text><text x="${W}" y="${H-1}" text-anchor="end">${esc(L("next 24h","prossime 24h"))}</text></svg>`;
+  $("#fc").innerHTML=`<div><div class="muted small">${L("Ransomware victims expected in the next 24 hours","Vittime ransomware attese nelle prossime 24 ore")} · ${esc(WD[R.weekday]||R.weekday)}</div>
+    <div class="big">${n(Math.round(R.mean))} <small>${L(`likely ${R.lo80}–${R.hi80} · almost surely ${R.lo95}–${R.hi95}`,`probabile ${R.lo80}–${R.hi80} · quasi certo ${R.lo95}–${R.hi95}`)}</small></div>
+    <div class="small" style="margin-top:4px">${L("Trend","Tendenza")}: <span class="${tl[2]}">${tl[0]} ${esc(tl[1])}</span> · ${L(`${R.trend.week[0]} victims in the last 7 days vs ${R.trend.week[1]}`,`${R.trend.week[0]} vittime negli ultimi 7 giorni contro ${R.trend.week[1]}`)} · ${L("last 24h","ultime 24h")}: <b>${R.last24}</b>${R.anomaly.label!=="normal"?` <span class="tag HIGH">${esc(L(R.anomaly.label,R.anomaly.label==="unusually high"?"insolitamente alto":"insolitamente basso"))}</span>`:""}</div>
+    <div class="pp"><span>${L("More than the last 24h","Più delle ultime 24h")}: <b>${pc(R.p_above_last24)}</b></span><span>${L(`Above the ${R.days_used}-day average (${R.avg})`,`Sopra la media di ${R.days_used} giorni (${R.avg})`)}: <b>${pc(R.p_above_avg)}</b></span><span>${L(`Spike (≥${R.spike_threshold})`,`Picco (≥${R.spike_threshold})`)}: <b>${pc(R.p_spike)}</b></span>
+    ${rel(R.reliability,L(`The actual count fell inside the "likely" range in ${Math.round((R.backtest.coverage80||0)*100)}% of ${R.backtest.n} past days${R.track.n?` and ${Math.round(R.track.coverage80*100)}% of ${R.track.n} live forecasts`:""}`,`Il valore reale è caduto nell'intervallo "probabile" nel ${Math.round((R.backtest.coverage80||0)*100)}% di ${R.backtest.n} giorni passati${R.track.n?` e nel ${Math.round(R.track.coverage80*100)}% di ${R.track.n} previsioni reali`:""}`))}</div></div>
+    <div>${svg}</div>`;
+  const ent=(list,meta,kind,lnk)=>list.length?`<div class="c"><h3>${kind}${rel(meta&&meta.accuracy,L(`Right in ${meta&&meta.accuracy}% of ${meta&&meta.n} past yes/no calls (Brier ${meta&&meta.brier} vs ${meta&&meta.brier_climatology} for the plain average)`,`Corretta nel ${meta&&meta.accuracy}% di ${meta&&meta.n} previsioni sì/no passate (Brier ${meta&&meta.brier} contro ${meta&&meta.brier_climatology} della media semplice)`))}</h3>
+    <div class="row muted" style="font-size:11px"><div class="n">${L("trend · name · ~expected victims","tendenza · nome · ~vittime attese")}</div><div></div><div class="p" style="font-weight:400">${L("chance · reliab.","prob. · attend.")}</div></div>
+    ${list.map(x=>`<div class="row"><div class="n">${tr(x.trend)} ${lnk(x.name)} <span class="muted small" title="${esc(L("expected victims","vittime attese"))}">~${x.expected}</span></div><div class="pbar" title="${esc(L(`Beta ${pc(x.models.beta)} · Markov ${pc(x.models.markov)} · Poisson ${pc(x.models.poisson)}`,`Beta ${pc(x.models.beta)} · Markov ${pc(x.models.markov)} · Poisson ${pc(x.models.poisson)}`))}"><i style="width:${Math.round(x.p*100)}%"></i></div><div class="p" title="${esc(x.reliability!=null?L(`Reliability for this one: ${x.reliability}% (${x.backtest_n} past days)`,`Attendibilità per questa voce: ${x.reliability}% (${x.backtest_n} giorni passati)`):"")}">${pc(x.p)}${x.reliability!=null?` <span class="muted" style="font-weight:400;font-size:10.5px">${x.reliability}%</span>`:""}</div></div>`).join("")}</div>`:"";
+  const gl=g=>`<a href="${entUrl("intrusion-set",g)}">${esc(g)}</a>`, cl=c=>`<a href="#" data-c="${esc(c)}">${esc(c)}</a>`, sl=s=>`<a href="#" data-s="${esc(s)}">${esc(s)}</a>`;
+  const K=F.kev, E=F.epss24||[], V=F.volumes||[], NG=F.emerging||[];
+  const VK={iocs:L("New IoCs","Nuovi IoC"),phishing:L("Phishing reports","Segnalazioni phishing"),advisories:L("Advisories","Bollettini"),exploits:L("Exploits & PoCs","Exploit e PoC"),intel:L("Threat intel reports","Report threat intel"),news:L("Security news","Notizie di sicurezza")};
+  $("#fcg").innerHTML=ent(F.groups,F.groups_meta,L("Groups most likely to post a victim","Gruppi che più probabilmente pubblicheranno"),gl)+ent(F.countries,F.countries_meta,L("Countries most likely hit","Paesi più probabilmente colpiti"),cl)+ent(F.sectors,F.sectors_meta,L("Sectors most likely hit","Settori più probabilmente colpiti"),sl)
+    +(K?`<div class="c"><h3>${L("CISA adds exploited CVEs (KEV)","CISA aggiunge CVE sfruttate (KEV)")}${rel(K.reliability,L(`Right on ${K.reliability}% of the last ${K.backtest_n} days`,`Corretta nel ${K.reliability}% degli ultimi ${K.backtest_n} giorni`))}</h3><div class="big" style="font-size:26px">${pc(K.p_any)}</div><div class="small muted">${L(`chance of at least one addition (${WD[K.weekday]}); expected ~${K.expected}. ${K.last30} added in 30 days.`,`probabilità di almeno un'aggiunta (${WD[K.weekday]}); attese ~${K.expected}. ${K.last30} aggiunte in 30 giorni.`)}</div></div>`:"")
+    +(E.length?`<div class="c"><h3>${L("CVEs most likely exploited in 24h","CVE più probabilmente sfruttate in 24h")}<span class="tag ND" title="${esc(L("EPSS by FIRST.org: probability of exploitation activity in 30 days, converted to 24 hours","EPSS di FIRST.org: probabilità di attività di sfruttamento in 30 giorni, convertita a 24 ore"))}">EPSS</span></h3>${E.slice(0,6).map(x=>`<div class="row"><div class="n"><a href="${entUrl("vulnerability",x.cve)}">${esc(x.cve)}</a> <span class="muted small">${esc(x.product||x.vendor)}</span></div><div class="pbar"><i style="width:${Math.min(100,x.p24*100*8).toFixed(0)}%"></i></div><div class="p" title="${esc(L(`30 days: ${pc(x.epss)}`,`30 giorni: ${pc(x.epss)}`))}">${(x.p24*100).toFixed(1)}%</div></div>`).join("")}</div>`:"")
+    +((V.length||NG.length)?`<div class="c"><h3>${L("Other activity expected","Altra attività attesa")}</h3>${V.map(v=>`<div class="row"><div class="n">${esc(VK[v.kind]||v.kind)}</div><div class="small muted" style="text-align:right">${v.lo80}–${v.hi80}</div><div class="p">~${Math.round(v.mean)}${v.reliability!=null?` <span class="muted" style="font-weight:400;font-size:10.5px">${v.reliability}%</span>`:""}</div></div>`).join("")}
+      ${NG.length?`<div class="small" style="margin-top:8px"><b>${L("New groups to watch","Nuovi gruppi da seguire")}:</b> ${NG.map(g=>`${gl(g.name)} <span class="muted">(${g.d7})</span>`).join(", ")}</div>`:""}</div>`:"");
+  const bt=R.backtest;
+  $("#fcm").innerHTML=`<summary>${L("How the forecast is calculated","Come viene calcolata la previsione")}</summary>
+    <p>${L(`Total victims: weighted ensemble of ${R.methods.length} methods (weights from their error on the last ${bt.n} days). Range: negative binomial fitted to past errors (dispersion ${R.dispersion??"–"}), checked with a Monte Carlo bootstrap (${R.bootstrap80[0]}–${R.bootstrap80[1]}). Trend: Mann-Kendall test (p=${R.trend.mann_kendall_p}), Theil-Sen slope ${R.trend.theil_sen_per_day}/day, week-over-week Poisson test (p=${R.trend.week_p}). Weekday factor ${R.weekday_factor}. Average error ${bt.mae} vs ${bt.mae_naive} for "same as yesterday" (skill ${bt.skill}).`,
+      `Vittime totali: insieme pesato di ${R.methods.length} metodi (pesi dal loro errore sugli ultimi ${bt.n} giorni). Intervallo: binomiale negativa adattata agli errori passati (dispersione ${R.dispersion??"–"}), verificata con bootstrap Monte Carlo (${R.bootstrap80[0]}–${R.bootstrap80[1]}). Tendenza: test di Mann-Kendall (p=${R.trend.mann_kendall_p}), pendenza Theil-Sen ${R.trend.theil_sen_per_day}/giorno, test di Poisson settimana su settimana (p=${R.trend.week_p}). Fattore giorno della settimana ${R.weekday_factor}. Errore medio ${bt.mae} contro ${bt.mae_naive} di "uguale a ieri" (skill ${bt.skill}).`)}</p>
+    <table><tr><th>${L("Method","Metodo")}</th><th>${L("Forecast","Previsione")}</th><th>${L("Past error","Errore passato")}</th><th>${L("Weight","Peso")}</th></tr>${R.methods.map(m=>`<tr><td>${esc(m.name)}</td><td>${m.pred}</td><td>${m.mae}</td><td>${Math.round(m.weight*100)}%</td></tr>`).join("")}</table>
+    <p>${L(`Groups, countries, sectors: chance of at least one new victim from three models (decayed Beta-Binomial, two-state Markov chain, Gamma-Poisson), pooled with weights from their Brier scores (${Object.entries(F.groups_meta.weights||{}).map(([k,v])=>k+" "+Math.round(v*100)+"%").join(", ")}). KEV: weekday Beta-Binomial over ${K?K.days_used:"–"} days of the CISA catalogue. CVEs: EPSS 30-day probability converted to 24 hours with a constant daily hazard. ${R.track.n?`Live track record since ${new Date(R.track.since).toLocaleDateString(LOC)}: ${R.track.n} forecasts scored, ${Math.round(R.track.coverage80*100)}% inside the range, average error ${R.track.mae}.`:"The live track record starts with this version: every hourly forecast is saved and scored after 24 hours."}`,
+      `Gruppi, paesi, settori: probabilità di almeno una nuova vittima da tre modelli (Beta-Binomiale con decadimento, catena di Markov a due stati, Gamma-Poisson), combinati con pesi dai loro punteggi di Brier (${Object.entries(F.groups_meta.weights||{}).map(([k,v])=>k+" "+Math.round(v*100)+"%").join(", ")}). KEV: Beta-Binomiale per giorno della settimana su ${K?K.days_used:"–"} giorni del catalogo CISA. CVE: probabilità EPSS a 30 giorni convertita a 24 ore con rischio giornaliero costante. ${R.track.n?`Storico reale dal ${new Date(R.track.since).toLocaleDateString(LOC)}: ${R.track.n} previsioni verificate, ${Math.round(R.track.coverage80*100)}% dentro l'intervallo, errore medio ${R.track.mae}.`:"Lo storico reale parte con questa versione: ogni previsione oraria viene salvata e verificata dopo 24 ore."}`)} <a href="api/forecast.json">JSON</a></p>`;
+}
 // "Top 5 most used CVEs": ranked by the number of threat groups linked to each CVE, then by recent mentions
 function topCves(){
   const T=D.top_cves||[];$("#topcves").hidden=!T.length;if(!T.length)return;
@@ -711,7 +776,7 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
   if(miss.length)$("#errs").innerHTML=miss.length>6?`<details class="notice"><summary style="cursor:pointer">ⓘ ${L(`${miss.length} sources were not updated in the last run. The rest of the data is current.`,`${miss.length} fonti non aggiornate nell'ultimo aggiornamento. Il resto dei dati è aggiornato.`)}</summary><div style="margin-top:6px">${miss.map(esc).join(", ")}</div></details>`:`<div class="notice">ⓘ Not updated today: ${miss.map(esc).join(", ")}. The rest of the data is current.</div>`;
   mapped=new Set([...(D.mitre?.profiles||[]).map(p=>p.group),...Object.keys(D.malpedia||{}),...Object.keys(D.rl_groups||{})]);
-  watch();thirdParty();overview();trending();topCves();explore();tabsNav();
+  watch();thirdParty();overview();forecast();trending();topCves();explore();tabsNav();
   const h=location.hash.slice(1),U=new URLSearchParams(location.search);
   if(U.get("country")||U.get("group")){const p={};if(U.get("country"))p.f1=U.get("country");if(U.get("group"))p.f2=U.get("group");
     const hh=+U.get("h");if(hh>0&&hh<=48)p.since={iso:new Date(new Date(D.generated).getTime()-hh*36e5).toISOString(),label:hh+"h"};
