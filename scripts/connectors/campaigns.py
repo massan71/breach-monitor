@@ -10,6 +10,7 @@ Pages come from the news, research and advisory feeds Red Pill already reads. Ca
 the data branch, one fetch per page per day, at most REDPILL_MAX_CAMPAIGN_PAGES new pages per run."""
 import html, json, os, re, sys, time, datetime as dt
 from .core import source, get, NOW, CVE_RE
+from .exposure import exposure_counts
 
 TID_RE = re.compile(r"(?<![\w.])T1\d{3}(?:\.\d{3})?(?![\w])")
 CACHE = "data/campaign_cache.json"
@@ -130,7 +131,8 @@ def _text(raw):
 def parse_page(raw):
     title, text = _text(raw)
     return {"title": title, "ttps": sorted(set(TID_RE.findall(text))), "cves": sorted({c.upper() for c in CVE_RE.findall(text)})[:60],
-            "nicks": sorted({f"{n}|{c or ''}" for n, c in nicknames(title, True) + nicknames(text)})[:12], "kinds": activities(text), "iocs": indicators(text)}
+            "nicks": sorted({f"{n}|{c or ''}" for n, c in nicknames(title, True) + nicknames(text)})[:12], "kinds": activities(text), "iocs": indicators(text),
+            "exposure": exposure_counts(text)[:8]}  # "N vulnerable instances" figures, cross-checked on the Exposure page
 
 def _load_cache():
     try:

@@ -15,6 +15,7 @@ update goes on), records its status for the [Sources page](../../site/sources.ht
 | `breaches.py` | Have I Been Pwned, crt.sh |
 | `isc.py` | SANS Internet Storm Center / DShield: Infocon, top ports, top source IPs, daily summary (CC BY-NC-SA 4.0, cached per day) |
 | `patchday.py` | Microsoft Patch Tuesday from the MSRC CVRF API (exploited / disclosed / more-likely flags, out-of-band fixes, KBs; cached per release) and the patch-day calendar of other vendors |
+| `exposure.py` | Internet exposure: Shadowserver public dashboard statistics (vulnerable IPs and honeypot attackers per CVE and per country, aggregate counts only, cached per day), scanner posts on Bluesky (Shadowserver, ONYPHE, GreyNoise, Censys) and exposure figures quoted in articles |
 | `campaigns.py` | pages about vulnerabilities exploited at scale ("Trending now"): nickname, payload types, ATT&CK IDs, defanged IoCs (cached per page) |
 | `ai.py` | offensive.agency, OpenAttacks.ai, MITRE ATLAS, Anthropic threat reports |
 | `breachsense.py` | example drop-in plugin (disabled by default) |
