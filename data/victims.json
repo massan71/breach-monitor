@@ -1,5 +1,97 @@
 [
 {
+"victim": "Grupo - JRC",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-14T18:14:48.816643Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "zacco.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T18:14:19.892528Z",
+"domain": "zacco.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Lexipol",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T18:14:18.911176Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Lumsden & McCormick",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T18:14:17.930212Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "rimonlaw.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T18:14:16.914661Z",
+"domain": "rimonlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "meg*********tel.ru",
 "group": "gargona",
 "country": "Russia",
@@ -31,190 +123,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "gr-groups.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:48:55.717276Z",
-"domain": "gr-groups.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "etrann.com",
-"group": "gargona",
-"country": "Russia",
-"sector": "Not Found",
-"date": "2026-12-14T17:48:36.915546Z",
-"domain": "etrann.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "glaza63.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:48:16.219644Z",
-"domain": "glaza63.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "railsrv.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:47:57.351545Z",
-"domain": "railsrv.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "tr-gruz.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:47:40.679064Z",
-"domain": "tr-gruz.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "tr-tech.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:47:00.474683Z",
-"domain": "tr-tech.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "vertex-awp.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:46:45.317034Z",
-"domain": "vertex-awp.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "raiden.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-14T17:46:25.148058Z",
-"domain": "raiden.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "FNZ Bank SE",
@@ -289,10 +197,10 @@
 {
 "victim": "Globecast",
 "group": "qilin",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Technology",
 "date": "2026-12-14T16:14:43.699104Z",
-"domain": "",
+"domain": "www.globecast.com",
 "description": "",
 "sources": [
 {
@@ -300,15 +208,22 @@
 "url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "MASTERPATH INC",
 "group": "booba",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-14T15:14:13.180793Z",
-"domain": "",
+"domain": "masterpath.org",
 "description": "",
 "sources": [
 {
@@ -316,15 +231,22 @@
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "MASTERRESE",
 "group": "booba",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Not Found",
 "date": "2026-12-14T15:14:12.130466Z",
-"domain": "",
+"domain": "rese.fr",
 "description": "",
 "sources": [
 {
@@ -332,7 +254,71 @@
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "gr-groups.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "Other",
+"date": "2026-12-14T14:25:41.265306Z",
+"domain": "gr-groups.ru",
+"description": "Revenue: 4.8m$ · Employees: 30+",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z3ItZ3JvdXBzLnJ1QEdvcmdvbmE="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-14T14:25:40.230765Z"
+},
+{
+"victim": "MASTERPATH INC",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-14T14:21:08.298087Z",
+"domain": "masterpath.org",
+"description": "Textiles & Apparel Stolen data: 4 GB",
+"attack_date": "2026-12-14T14:03:49.899000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUFTVEVSUEFUSCBJTkNAQm9vYmEgUHJvamVjdA=="
+}
+],
+"facts": {
+"data": "4 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ProTitleUSA Inc.",
@@ -1375,23 +1361,23 @@
 },
 {
 "victim": "etrann.com",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "",
 "date": "2026-12-13T08:25:39.990382Z",
 "domain": "etrann.com",
 "description": "Revenue: 23.6m$ · Employees: 250-400 · Data exfiltrated: 100gb · Sample: 4.3 MB · filelist.txt",
-"attack_date": "2026-12-13T08:25:38.919246Z",
-"data_size": "100gb",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZXRyYW5uLmNvbUBHb3Jnb25h"
 }
 ],
+"country_src": "ransomware.live",
 "facts": {
 "employees": "250",
 "data": "100 GB"
@@ -1401,27 +1387,29 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:38.919246Z",
+"data_size": "100gb"
 },
 {
 "victim": "glaza63.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "Other",
 "date": "2026-12-13T08:25:37.618123Z",
 "domain": "glaza63.ru",
 "description": "Revenue: 6.8m$ · Employees: 100+ · Data exfiltrated: 300.000 · Sample: 220.0 MB · medcards.csv",
-"attack_date": "2026-12-13T08:25:36.666547Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z2xhemE2My5ydUBHb3Jnb25h"
 }
 ],
+"country_src": "domain",
 "facts": {
 "employees": "100",
 "data": "220.0 MB"
@@ -1431,27 +1419,28 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:36.666547Z"
 },
 {
 "victim": "railsrv.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "Transportation",
 "date": "2026-12-13T08:25:35.421435Z",
 "domain": "railsrv.ru",
 "description": "Revenue: 25m$ · Employees: 15 · Data exfiltrated: 150Gb · Sample: Sample",
-"attack_date": "2026-12-13T08:25:34.534073Z",
-"data_size": "150Gb",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFpbHNydi5ydUBHb3Jnb25h"
 }
 ],
+"country_src": "domain",
 "facts": {
 "employees": "15",
 "data": "150 GB"
@@ -1461,27 +1450,29 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:34.534073Z",
+"data_size": "150Gb"
 },
 {
 "victim": "tr-gruz.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "Transportation",
 "date": "2026-12-13T08:25:33.110275Z",
 "domain": "tr-gruz.ru",
 "description": "Revenue: 20m$ · Employees: 25 · Data exfiltrated: 150Gb · Sample: Sample",
-"attack_date": "2026-12-13T08:25:32.097611Z",
-"data_size": "150Gb",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dHItZ3J1ei5ydUBHb3Jnb25h"
 }
 ],
+"country_src": "domain",
 "facts": {
 "employees": "25",
 "data": "150 GB"
@@ -1491,27 +1482,29 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:32.097611Z",
+"data_size": "150Gb"
 },
 {
 "victim": "tr-tech.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "Technology",
 "date": "2026-12-13T08:25:30.781063Z",
 "domain": "tr-tech.ru",
 "description": "Revenue: 48m$ · Employees: 50 · Data exfiltrated: 150Gb · Sample: Sample",
-"attack_date": "2026-12-13T08:25:29.810021Z",
-"data_size": "150Gb",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dHItdGVjaC5ydUBHb3Jnb25h"
 }
 ],
+"country_src": "domain",
 "facts": {
 "employees": "50",
 "data": "150 GB"
@@ -1521,27 +1514,29 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:29.810021Z",
+"data_size": "150Gb"
 },
 {
 "victim": "vertex-awp.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "",
 "date": "2026-12-13T08:25:28.531604Z",
 "domain": "vertex-awp.ru",
 "description": "Revenue: 99m$ · Employees: 300-500 · Data exfiltrated: 218Gb · Sample: Sample",
-"attack_date": "2026-12-13T08:25:27.598491Z",
-"data_size": "218Gb",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dmVydGV4LWF3cC5ydUBHb3Jnb25h"
 }
 ],
+"country_src": "domain",
 "facts": {
 "employees": "300",
 "data": "218 GB"
@@ -1551,27 +1546,29 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:27.598491Z",
+"data_size": "218Gb"
 },
 {
 "victim": "raiden.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
 "sector": "Technology",
 "date": "2026-12-13T08:25:26.268762Z",
 "domain": "raiden.ru",
 "description": "Revenue: $3m",
-"attack_date": "2026-12-13T08:25:25.237434Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFpZGVuLnJ1QEdvcmdvbmE="
 }
 ],
+"country_src": "domain",
 "facts": {
 "revenue": "$3m"
 },
@@ -1580,7 +1577,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T08:25:25.237434Z"
 },
 {
 "victim": "Waste Cost Solutions",
@@ -12480,29 +12478,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -15200,8 +15175,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -15210,7 +15185,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
