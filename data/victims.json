@@ -48,6 +48,48 @@
 "facts": {}
 },
 {
+"victim": "Globe Telecom",
+"group": "byod",
+"country": "Philippines",
+"sector": "Technology",
+"date": "2026-12-14T07:56:54.483700Z",
+"domain": "",
+"description": "Reach out as soon as possible. Consider this a first warning, you know where to find us (contact tab). We will take you down when communication has been established between our team and yours",
+"attack_date": "2026-12-13T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R2xvYmUgVGVsZWNvbUBCWU9E"
+}
+],
+"facts": {}
+},
+{
+"victim": "Smithfield Foods",
+"group": "byod",
+"country": "United States",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-14T07:56:42.336981Z",
+"domain": "",
+"description": "Reach out as soon as possible. Consider this a first warning, you know where to find us (contact tab). We will take you down when communication has been established between our team and yours",
+"attack_date": "2026-12-13T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U21pdGhmaWVsZCBGb29kc0BCWU9E"
+}
+],
+"facts": {}
+},
+{
 "victim": "Preface: Data Breaches",
 "group": "hyflock",
 "country": "United States",
@@ -2203,6 +2245,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
