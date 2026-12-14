@@ -1,5 +1,44 @@
 [
 {
+"victim": "takaful.ae",
+"group": "lockbit5",
+"country": "UAE",
+"sector": "",
+"date": "2026-12-14T23:14:54.297512Z",
+"domain": "takaful.ae",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 55,
+"third_parties": 2,
+"total": 57
+}
+},
+{
+"victim": "mortenson",
+"group": "iah647",
+"country": "",
+"sector": "",
+"date": "2026-12-14T23:14:36.005741Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/iah647"
+}
+],
+"facts": {}
+},
+{
 "victim": "World Freight Company",
 "group": "qilin",
 "country": "",
@@ -291,18 +330,30 @@
 {
 "victim": "Grupo - JRC",
 "group": "qilin",
-"country": "",
-"sector": "",
+"country": "Portugal",
+"sector": "Other",
 "date": "2026-12-14T18:14:48.816643Z",
-"domain": "",
+"domain": "grupojrc.pt",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3J1cG8gLSBKUkNAcWlsaW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b3f7b146b8a4d0f02fd2633268872de5.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "zacco.com",
@@ -3327,6 +3378,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1595,
+"users": 5730,
+"third_parties": 1509,
+"total": 8834
 }
 },
 {
