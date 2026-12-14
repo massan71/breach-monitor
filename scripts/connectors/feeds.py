@@ -162,7 +162,9 @@ AGENCIES = {
     "Europol": ["https://www.europol.europa.eu/rss/news", "https://www.europol.europa.eu/rss.xml"],
 }
 # Only keep items about cybercrime from broad newsrooms
-TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I)}
+TITLE_FILTER = {"Europol": re.compile(r"cyber|ransom|hack|malware|botnet|phish|dark ?web|takedown|DDoS|crypto|fraud|stealer|exploit|server", re.I),
+                "Android (Google)": re.compile(r"\bandroid\b|\bpixel\b", re.I),
+                "Google Chrome": re.compile(r"stable channel update for desktop|security fix|extended stable", re.I)}
 
 ADVISORIES = {
     "Microsoft MSRC": "https://api.msrc.microsoft.com/update-guide/rss",
@@ -180,6 +182,12 @@ ADVISORIES = {
     "SAP": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP_SE", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=SAP"],
     "Apple": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Apple"],
     "Adobe": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Adobe"],
+    # vendors with a fixed monthly patch day (Patch Tuesday section): ICS vendors, Android, browsers
+    "Siemens ProductCERT": ["https://cert-portal.siemens.com/productcert/rss/advisories.atom", "https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Siemens"],
+    "Schneider Electric": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Schneider%20Electric"],
+    "Android (Google)": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=100&vendor=Google"],
+    "Google Chrome": ["https://chromereleases.googleblog.com/feeds/posts/default"],
+    "Mozilla": ["https://vulnerability.circl.lu/recent/cvelistv5.rss?per_page=50&vendor=Mozilla"],
 }
 
 def advisories(per_source=100):
