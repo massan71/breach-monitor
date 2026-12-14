@@ -198,7 +198,7 @@ footer{font-size:11px}
 <header>
   <div class="brand"><span class="dot"></span><h1>Red Pill</h1><span class="quote" id="quote">“You take the red pill… and I show you how deep the rabbit hole goes.”</span></div>
   <span class="muted small meta"><span id="gen">Loading…</span><select id="lang" class="lang" aria-label="Language" onchange="setLang(this.value)"><option value="en">English</option><option value="it">Italiano</option></select></span>
-  <nav class="topnav" aria-label="Pages"><a class="on" href="./">Dashboard</a><a href="graph.html">🕸 Graph</a><a href="matrix.html">▦ ATT&amp;CK matrix</a><a href="heatmap.html">🗺 Heatmap</a><a href="#exports" id="navexp">⬇ Exports</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav>
+  <nav class="topnav" aria-label="Pages"><a class="on" href="./">Dashboard</a><a href="graph.html">🕸 Graph</a><a href="matrix.html">▦ ATT&amp;CK matrix</a><a href="heatmap.html">🗺 Heatmap</a><a href="./#supply" id="navsc" onclick="if(window.D){go('supply',{scroll:true});return false}">📦 Supply chain</a><a href="#exports" id="navexp">⬇ Exports</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav>
 </header>
 <div id="errs"></div>
 <div id="tp"></div>
@@ -307,6 +307,13 @@ const IT={
 "Loading map…":"Caricamento mappa…","Map unavailable.":"Mappa non disponibile.","Most active groups, day by day (30 days)":"Gruppi più attivi, giorno per giorno (30 giorni)","Sectors × most targeted countries (30 days)":"Settori × paesi più colpiti (30 giorni)",
 "Drag the slider from 1 to 48 hours, or pick 7 or 30 days. Click a country to see its victims. Dates are when the claim was first seen by the trackers. Map: Natural Earth.":"Trascina il cursore da 1 a 48 ore, oppure scegli 7 o 30 giorni. Clicca un paese per vederne le vittime. Le date sono quelle in cui i tracker hanno visto la rivendicazione per la prima volta. Mappa: Natural Earth."
 };
+Object.assign(IT,{"Malicious packages":"Pacchetti malevoli","Supply-chain news":"Notizie supply chain","All ecosystems":"Tutti gli ecosistemi","All types":"Tutti i tipi",
+"Only some versions (possible hijack)":"Solo alcune versioni (possibile dirottamento)","Whole package malicious":"Pacchetto interamente malevolo","Install script":"Script di installazione","With IoCs":"Con IoC",
+"Hijacked releases of legitimate packages":"Versioni dirottate di pacchetti legittimi","New malicious packages per day":"Nuovi pacchetti malevoli al giorno","Waves: many packages with the same name pattern":"Ondate: molti pacchetti con lo stesso schema di nome",
+"malicious packages (7 days)":"pacchetti malevoli (7 giorni)","only some versions malicious":"solo alcune versioni malevole","hijacked legitimate packages (30 days)":"pacchetti legittimi dirottati (30 giorni)","with IoCs":"con IoC",
+"whole package":"intero pacchetto","in the news":"nelle notizie","Published":"Pubblicato","Package":"Pacchetto","Reported by":"Segnalato da","None published recently.":"Nessuno pubblicato di recente.","report":"report",
+"A word shared by five or more malicious packages of one registry in 7 days: usually one campaign or a self-spreading worm. Click to see them.":"Una parola comune a cinque o più pacchetti malevoli dello stesso registro in 7 giorni: di solito una sola campagna o un worm che si autopropaga. Clicca per vederli.",
+"GitHub-reviewed advisories with CWE-506 (embedded malicious code): real projects or GitHub Actions whose genuine releases shipped malware, usually after a maintainer account, a publishing token or a CI pipeline was compromised. If you use one of these, assume the machine and the CI secrets that ran it are compromised.":"Advisory verificati da GitHub con CWE-506 (codice malevolo incorporato): progetti reali o GitHub Actions le cui release autentiche contenevano malware, di solito dopo la compromissione dell'account di un maintainer, di un token di pubblicazione o di una pipeline CI. Se ne usi uno, considera compromessi la macchina e i segreti CI che lo hanno eseguito."});
 const RX=[
 [/^Most attacked ports \((.*)\)$/,"Porte più attaccate ($1)"],[/^Reports per day, last (\d+) days$/,"Report al giorno, ultimi $1 giorni"],[/^1 target$/,"1 bersaglio"],[/^([\d.,]+) targets?$/,"$1 bersagli"],
 [/^(\d+) exposed consoles$/,"$1 console esposte"],[/^offensive AI agent consoles seen exposed on the internet in the last 7 days:$/,"console di agenti AI offensivi viste esposte su internet negli ultimi 7 giorni:"],
@@ -349,7 +356,7 @@ function setLang(l){localStorage.setItem("rp_lang",l);location.reload()}
 const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmt=d=>d?new Date(d).toLocaleString(LOC,{day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit"}):"";
 const safe=u=>/^https?:\/\//i.test(u||"")?u:"", escU=u=>esc(safe(u)||"#");
-const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["insights","Insights"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"]];
+const TABS=[["ransomware","Ransomware"],["cves","New CVEs"],["kev","Exploited (KEV)"],["exploits","Exploits &amp; PoCs"],["advisories","Agencies &amp; advisories"],["phishing","Phishing"],["iocs","IoCs"],["breaches","Data breaches"],["certs","Certificates"],["insights","Insights"],["mitre","Threat groups"],["ai","AI threats"],["intel","Threat intel"],["news","News"],["charts","Statistics"],["supply","Malicious packages"],["supplynews","Supply-chain news"]];
 let D, tab="ransomware", since=null, mapped=new Set();
 const lastVisit=localStorage.getItem("bm_last")||"";
 const isNew=d=>lastVisit&&d&&d>lastVisit;
@@ -375,6 +382,7 @@ function setupFilters(p={}){
   else if(tab==="certs"){opts(f1,"All domains",uniq(D.certs.map(v=>v.domain)),p.f1);opts(f2,"",[])}
   else if(tab==="charts"||tab==="mitre"||tab==="insights"){opts(f1,"",[]);opts(f2,"",[])}
   else if(tab==="ai"){opts(f1,"All sources",uniq(D.ai.map(v=>v.source)),p.f1);opts(f2,"",[])}
+  else if(tab==="supply"){opts(f1,"All ecosystems",uniq(D.supply.map(v=>v.ecosystem)),p.f1);opts(f2,"All types",SC_TYPES.map(t=>t[0]),p.f2)}
   else {opts(f1,"All sources",uniq(D[tab].map(v=>v.source)),p.f1);opts(f2,"",[])}
   $("#q").hidden=tab==="charts"||tab==="insights";
 }
@@ -533,14 +541,35 @@ function render(){
     const top=T.length?`<div class="chart" style="margin-bottom:14px">${hbars("Most impersonated brands (PhishTank)",T,"").replace(/^<div class="chart">|<\/div>$/g,"")}</div>`:"";
     $("#out").innerHTML=`${top}<p class="count">${rows.length} campaigns and reports · ${live} live phishing URLs in the <a href="#iocs" onclick="go('iocs',{q:'phishing'});return false">IoCs tab</a></p>`+(rows.length?`<table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>');
     return;
+  } else if(tab==="supply"){return supply(q,a,b,match)
   } else {
     rows=D[tab].filter(v=>match(v)&&(!a||v.source===a)&&(tab!=="advisories"||!b||(b==="#StopRansomware"?/#?StopRansomware/i.test(v.title||""):(b==="Agencies")===(v.category==="Agency"))));
     head="<th>Date</th><th>Title</th><th class='hide-m'>Source</th>";
-    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}</td><td class="hide-m">${esc(v.source)}</td>`));
+    rows=rows.map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="ttl">${esc(v.title)}</span>${ext}${v.ai?' <span class="tag HIGH">AI</span>':""}${(v.packages||[]).map(n=>` <a class="tag CRITICAL" href="#" data-pkg="${esc(n)}" title="Malicious package named in this article">${esc(n)}</a>`).join("")}</td><td class="hide-m">${esc(v.source)}</td>`));
   }
   const note=tab==="iocs"&&!D.iocs.some(v=>v.source!=="Feodo Tracker")?" · ThreatFox and URLhaus need a free abuse.ch key (see README)":"";
   $("#out").innerHTML=rows.length?`<p class="count">${rows.length.toLocaleString(LOC)} result${rows.length===1?"":"s"}${note}</p><table><thead><tr>${head}</tr></thead><tbody>${rows.join("")}</tbody></table>`:'<div class="empty">No results.</div>';
 }
+// ---- Supply chain: malicious and hijacked open-source packages ----
+const SC_TYPES=[["Only some versions (possible hijack)",v=>v.kind==="hijacked"],["Whole package malicious",v=>v.kind!=="hijacked"],["Dependency confusion",v=>v.tactic==="dependency confusion"],["Install script",v=>v.tactic==="install script"],["With IoCs",v=>(v.iocs||[]).length]];
+function supply(q,a,b,match){const I=D.supply_info||{},C=I.compromised||[],W=I.waves||[],BD=I.by_day||[];
+  const ft=(SC_TYPES.find(t=>t[0]===b)||[0,()=>true])[1];
+  const rows=D.supply.filter(v=>match(v)&&(!a||v.ecosystem===a)&&ft(v));
+  const max=Math.max(1,...BD.map(d=>d[1]));
+  const k=(n,l,hot,t)=>`<span${hot?' class="hot"':""}${t?` title="${esc(t)}"`:""}><b>${Number(n||0).toLocaleString(LOC)}</b>${l}</span>`;
+  const kp=`<div class="pt-k">${k(I.total,"malicious packages (7 days)")}${k(I.hijacked,"only some versions malicious",I.hijacked>0,"Only listed releases are malicious, not the whole package: often a legitimate project whose publishing token or maintainer account was taken over, or a worm. Check the versions.")}${k(C.filter(c=>c.date>new Date(new Date(D.generated).getTime()-30*864e5).toISOString()).length,"hijacked legitimate packages (30 days)",C.length>0)}${k(I.dependency_confusion,"dependency confusion","","Version 90 or higher, published to outrank a company's internal package of the same name")}${k(I.with_iocs,"with IoCs","","Domains and URLs from the package reports; they are also in the IoCs tab")}</div>`;
+  const pk=x=>`<span class="tag ND">${esc(x.ecosystem)}</span> <b class="mono">${esc(x.name)}</b>${x.versions?` <span class="muted small">${esc(x.versions)}</span>`:""}${x.fixed?` <span class="muted small">· fixed in ${esc(x.fixed)}</span>`:""}`;
+  const comp=`<div class="chart" style="margin-bottom:14px"><h3>Hijacked releases of legitimate packages</h3><p class="muted small" style="margin:0 0 8px">GitHub-reviewed advisories with CWE-506 (embedded malicious code): real projects or GitHub Actions whose genuine releases shipped malware, usually after a maintainer account, a publishing token or a CI pipeline was compromised. If you use one of these, assume the machine and the CI secrets that ran it are compromised.</p>
+    ${C.length?`<table class="mini"><tbody>${C.slice(0,12).map(c=>`<tr data-href="${escU(c.url)}"><td class="nowrap">${fmt(c.date)}${newTag(c.date)}</td><td><span class="ttl">${esc(c.title)}</span> ${c.severity?`<span class="tag ${esc(c.severity)}">${esc(c.severity)}</span>`:""} <span class="muted small mono">${esc(c.cve||c.id)}</span><div class="small">${(c.packages||[]).map(pk).join("<br>")}</div>${c.description?`<div class="desc">${esc(c.description.slice(0,300))}${c.description.length>300?"…":""}</div>`:""}</td></tr>`).join("")}</tbody></table>`:'<div class="muted small">None published recently.</div>'}</div>`;
+  const waves=W.length?`<div class="chart"><h3>Waves: many packages with the same name pattern</h3><p class="muted small" style="margin:0 0 8px">A word shared by five or more malicious packages of one registry in 7 days: usually one campaign or a self-spreading worm. Click to see them.</p>${W.map(w=>`<button class="btn" style="margin:3px" data-scq="${esc(w.token)}" title="${esc(w.examples.join(", "))}">${esc(w.ecosystem)} · “${esc(w.token)}” · ${w.count}${w.hijacked?` <span class="tag HIGH">${w.hijacked} only some versions</span>`:""}</button>`).join("")}</div>`:"";
+  const days=BD.length?`<div class="chart"><h3>New malicious packages per day</h3><div class="cols" style="height:110px">${BD.map(([d,n,e])=>`<div style="height:${(n/max*100).toFixed(1)}%" data-t="${esc(d)}: ${n} (${esc(Object.entries(e).map(([x,y])=>x+" "+y).join(", "))})"></div>`).join("")}</div><p class="muted small" style="margin:6px 0 0">By registry: ${(I.by_ecosystem||[]).map(([e,n])=>`<a href="#" class="link" data-sce="${esc(e)}">${esc(e)} ${n}</a>`).join(" · ")}<br>Reported by: ${(I.by_origin||[]).map(([o,n])=>`${esc(o)} ${n}`).join(" · ")}</p></div>`:"";
+  const tr=rows.slice(0,800).map(v=>row(v.url,`<td class="nowrap">${fmt(v.date)}${newTag(v.date)}${cchip(v)}</td><td><span class="tag ND">${esc(v.ecosystem)}</span> <span class="ttl mono">${esc(v.name)}</span>${ext}${v.kind==="hijacked"?` <span class="tag HIGH" title="Only these releases are listed as malicious: possibly a hijacked legitimate package">only v${esc(v.versions.slice(0,3).join(", "))}${v.n_versions>3?"…":""}</span>`:` <span class="tag CRITICAL">whole package</span>`}${v.tactic?` <span class="tag MEDIUM">${esc(v.tactic)}</span>`:""}${(D.supplynews||[]).some(n=>(n.packages||[]).includes(v.name.toLowerCase()))?' <span class="tag OK">in the news</span>':""}${v.description?`<div class="desc">${esc(v.description.slice(0,260))}${v.description.length>260?"…":""}</div>`:""}${(v.iocs||[]).length?`<div class="small mono" style="margin-top:3px">IoCs: ${v.iocs.slice(0,4).map(esc).join(" · ")}${v.iocs.length>4?" …":""}</div>`:""}</td><td class="hide-m small">${esc((v.origins||[]).join(", "))}${v.report?`<div><a href="${escU(v.report)}" target="_blank" rel="noopener">report</a></div>`:""}</td><td class="hide-m small mono nowrap">${esc(v.id)}${(v.aliases||[]).length?`<div class="muted">${esc(v.aliases.join(", "))}</div>`:""}</td>`));
+  $("#out").innerHTML=`<p class="muted small" style="margin:0 0 10px">Packages published with malicious code on npm, PyPI, RubyGems, crates.io, Go, NuGet, Maven, Packagist and the VS Code marketplace, from the <a class="link" href="https://github.com/ossf/malicious-packages" target="_blank" rel="noopener">OpenSSF Malicious Packages</a> database via <a class="link" href="https://osv.dev" target="_blank" rel="noopener">OSV.dev</a>. Each row links to its OSV record. A name here is a name to block in your registry proxy and to search for in your lockfiles. News and research about supply-chain attacks are in the <a href="#" class="link" onclick="go('supplynews');return false">Supply-chain news</a> tab.</p>${kp}${comp}<div class="grid2" style="margin-bottom:14px">${days}${waves}</div>`+
+    (tr.length?`<p class="count">${rows.length.toLocaleString(LOC)} package${rows.length===1?"":"s"}${rows.length>800?" · first 800 shown, use search or filters":""}</p><table><thead><tr><th>Published</th><th>Package</th><th class="hide-m">Reported by</th><th class="hide-m">ID</th></tr></thead><tbody>${tr.join("")}</tbody></table>`:'<div class="empty">No results.</div>');
+}
+document.addEventListener("click",e=>{const w=e.target.closest("[data-scq]");if(w){e.preventDefault();e.stopPropagation();go("supply",{q:w.dataset.scq});return}
+  const x=e.target.closest("[data-sce]");if(x){e.preventDefault();e.stopPropagation();go("supply",{f1:x.dataset.sce});return}
+  const pk=e.target.closest("[data-pkg]");if(pk){e.preventDefault();e.stopPropagation();go("supply",{q:pk.dataset.pkg,scroll:true})}},true);
 function hbars(title,list,field){const max=Math.max(1,...list.map(x=>x[1]));return `<div class="chart"><h3>${title}</h3>${list.map(([k,n])=>`<button class="hbar" ${field?`data-${field}="${esc(k)}"`:""} title="Show ${esc(k)}"><span>${esc(k)}</span><i style="width:${(n/max*100).toFixed(1)}%"></i><b>${n}</b></button>`).join("")}</div>`}
 function charts(){const S=D.stats||{days:[],groups:[],countries:[],sectors:[],total:0};const max=Math.max(1,...S.days.map(d=>d[1]));
   $("#out").innerHTML=`<p class="count">Ransomware victims recorded in the last 30 days: ${S.total}. History grows with each update. Click a bar to see those victims.</p><div class="charts">
@@ -625,7 +654,7 @@ function insights(){const T=D.trends||{groups:[],countries:[],sectors:[],spikes:
   <div class="chart" style="margin-top:14px"><h3>Exports and API</h3><p class="small">Use Red Pill data in other tools. Files are refreshed with every update.</p><div class="btns"><a class="btn" href="iocs.csv">IoCs (CSV)</a><a class="btn" href="iocs.stix.json">IoCs (STIX 2.1)</a><a class="btn" href="api/graph.stix.json">Graph · STIX 2.1</a><a class="btn" href="feed.xml">RSS feed</a><a class="btn" href="api/index.json">JSON API</a></div></div>`}
 const L=(en,it)=>LANG==="it"?it:en;
 const GROUPS=[["threats","Ransomware",["ransomware","mitre","breaches"]],["vulns","Vulnerabilities",["cves","kev","exploits"]],
-  ["intel","Intelligence",["advisories","intel","news","phishing","ai"]],["ind","Indicators",["iocs","certs"]],["analysis","Analysis",["insights","charts"]]];
+  ["intel","Intelligence",["advisories","intel","news","phishing","ai"]],["ind","Indicators",["iocs","certs"]],["analysis","Analysis",["insights","charts"]],["supply","Supply chain",["supply","supplynews"]]];
 const grpOf=t=>GROUPS.find(g=>g[2].includes(t))||GROUPS[0];
 const NEW_UNTIL="2027-01-31";
 // "Today at a glance": one sentence and four key figures; everything else is one click away
@@ -818,7 +847,7 @@ document.addEventListener("click",e=>{
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCtx()});
 ["#q","#f1","#f2","#f3"].forEach(s=>$(s).addEventListener("input",render));
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing","ai"])D[k]=D[k]||[];
+  D=d;for(const k of ["intel","advisories","iocs","breaches","watch","news","kev","cves","ransomware","exploits","certs","phishing","ai","supply","supplynews"])D[k]=D[k]||[];
   $("#lang").value=LANG;
   $("#gen").textContent="Updated "+new Date(d.generated).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"})+(lastVisit?" · last visit "+new Date(lastVisit).toLocaleString(LOC,{dateStyle:"medium",timeStyle:"short"}):"");
   const miss=[...new Set((d.errors||[]).map(e=>String(e).split(":")[0].trim()).filter(Boolean))];
