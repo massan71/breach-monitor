@@ -1,5 +1,21 @@
 [
 {
+"victim": "Alameda County Community Food Bank",
+"group": "shiba",
+"country": "",
+"sector": "",
+"date": "2026-12-14T13:15:17.613564Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shiba"
+}
+],
+"facts": {}
+},
+{
 "victim": "Relias.com / Nurse.com",
 "group": "azur",
 "country": "",
@@ -18,10 +34,10 @@
 {
 "victim": "CGN Korea Holdings Co., Ltd.",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Energy & Utilities",
 "date": "2026-12-14T10:14:08.993422Z",
-"domain": "",
+"domain": "cgnkr.com",
 "description": "",
 "sources": [
 {
@@ -29,15 +45,22 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Furla",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-14T10:14:07.940170Z",
-"domain": "",
+"domain": "www.furla.com",
 "description": "",
 "sources": [
 {
@@ -45,13 +68,20 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "casalsreig",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "Spain",
+"sector": "Other",
 "date": "2026-12-14T10:14:06.840931Z",
 "domain": "",
 "description": "",
@@ -61,7 +91,8 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Globe Telecom",
@@ -7161,10 +7192,10 @@
 {
 "victim": "Pirkey Barber",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-09T20:20:21.751902Z",
-"domain": "",
+"domain": "pirkeybarber.com",
 "description": "Confidential legal files expose the positions clients normally keep behind closed doors: mediator-only settlement requirements, candid assessments of litigation success, witness preparation, damages calculations and enforcement priorities. These are working legal strategies, not just trademark registrations pulled from public databases.\n\nOne protected intake collection has 1,623 records, including",
 "attack_date": "2026-12-09T20:20:04.851764Z",
 "data_size": "",
@@ -7179,9 +7210,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40190"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "W... W... H...",
@@ -8489,7 +8530,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-09T16:50:14.143160Z",
-"domain": "",
+"domain": "goldenstepsaba.com",
 "description": "Children’s autism records make up the most sensitive part of this leak. Readable evaluations include birth dates, developmental milestones, speech and sensory assessments, behavior observations, family circumstances and diagnostic conclusions. Care plans, reassessments, referrals and medical-necessity documents extend that exposure into ongoing therapy.\n\nThe staff side is equally broad. A March 20",
 "attack_date": "2026-12-09T16:50:07.932087Z",
 "data_size": "",
@@ -8504,9 +8545,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40189"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Coming soon...",
@@ -11591,6 +11642,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
