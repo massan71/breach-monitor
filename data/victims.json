@@ -1,5 +1,101 @@
 [
 {
+"victim": "Hanssak Co., Ltd.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:16:12.704571Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "ICOMER Technology Co., Ltd.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:16:11.675621Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "SHINWOO ENG CO., LTD.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:16:10.639350Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Doowon.Co., Ltd.",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:16:09.646378Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "KCC Information & Communication",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:16:08.627475Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Swanson, Martin & Bell",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T21:15:43.012658Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "Resnick & Louis",
 "group": "2027dataleaks",
 "country": "",
@@ -12605,6 +12701,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1595,
+"users": 5730,
+"third_parties": 1509,
+"total": 8834
 }
 },
 {
