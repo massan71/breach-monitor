@@ -85,7 +85,7 @@ INTEL = {
     "Microsoft Security": "https://www.microsoft.com/en-us/security/blog/feed/",
     "Google Threat Intelligence (Mandiant)": "https://feeds.feedburner.com/threatintelligence/pvexyqv7v0v",
     "Recorded Future (Insikt Group)": ["https://www.recordedfuture.com/feed", "https://www.recordedfuture.com/feed/blog"],
-    "Trend Micro Research": "https://www.trendmicro.com/en_us/research.rss.xml",
+    "Trend Micro Research": ["https://feeds.trendmicro.com/TrendMicroResearch", "http://feeds.trendmicro.com/TrendMicroResearch"],
     "Zscaler ThreatLabz": "https://www.zscaler.com/blogs/feeds/security-research",
     "Elastic Security Labs": ["https://www.elastic.co/security-labs/rss/feed.xml", "https://www.elastic.co/security-labs/rss/categories/reports.xml"],
     "FortiGuard Labs": ["https://feeds.fortinet.com/fortinet/blog/threat-research", "https://feeds.fortinet.com/fortinet/blog/threat-research&x=1"],
