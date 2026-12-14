@@ -1,5 +1,292 @@
 [
 {
+"victim": "meg*********tel.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "Technology",
+"date": "2026-12-14T17:49:29.556180Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "f***.ru",
+"group": "gargona",
+"country": "",
+"sector": "",
+"date": "2026-12-14T17:49:13.588807Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"facts": {}
+},
+{
+"victim": "gr-groups.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:48:55.717276Z",
+"domain": "gr-groups.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "etrann.com",
+"group": "gargona",
+"country": "Russia",
+"sector": "Not Found",
+"date": "2026-12-14T17:48:36.915546Z",
+"domain": "etrann.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "glaza63.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:48:16.219644Z",
+"domain": "glaza63.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "railsrv.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:47:57.351545Z",
+"domain": "railsrv.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tr-gruz.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:47:40.679064Z",
+"domain": "tr-gruz.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tr-tech.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:47:00.474683Z",
+"domain": "tr-tech.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "vertex-awp.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:46:45.317034Z",
+"domain": "vertex-awp.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "raiden.ru",
+"group": "gargona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-14T17:46:25.148058Z",
+"domain": "raiden.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gargona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "FNZ Bank SE",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T17:15:22.831704Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Larson Gross",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T17:15:21.810096Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Macpherson Kelley",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T17:15:20.782934Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "thf.cpa",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T17:15:19.724426Z",
+"domain": "thf.cpa",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Globecast",
 "group": "qilin",
 "country": "",
@@ -48,102 +335,6 @@
 "facts": {}
 },
 {
-"victim": "Envoy Source",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:09.941409Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Construction and Restoration",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:08.886951Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Scorziello Sasa",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:07.877646Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Chamberlain Companies",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:06.821811Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "IPLOCA",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:05.699560Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "NaturaSì, Healtion, la Finestra Dul Cielo",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-14T15:14:04.644714Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
 "victim": "ProTitleUSA Inc.",
 "group": "metaencryptor",
 "country": "United States",
@@ -159,6 +350,156 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "Envoy Source",
+"group": "akira",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-14T13:29:56.278480Z",
+"domain": "",
+"description": "Envoy Source specializes in custom-tailored third-party logistics (3PL) solutions, focusing on \nhigh-value electronics packaging and e-commerce logistics.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports).",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RW52b3kgU291cmNlQGFraXJh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "Construction and Restoration",
+"group": "akira",
+"country": "",
+"sector": "Manufacturing",
+"date": "2026-12-14T13:29:36.630822Z",
+"domain": "",
+"description": "Guain Costruzioni e Restauri sas is based in San Biagio di Callalta in the province of Treviso.\nOver the course of its more than 50 years of local business as a construction company focused \non residential renovations, it has specialized in the restoration and structural consolidation \nof historic buildings and large residential complexes such as condominiums, ensuring both minor\nand major mainten",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29uc3RydWN0aW9uIGFuZCBSZXN0b3JhdGlvbkBha2lyYQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "Scorziello Sasa",
+"group": "akira",
+"country": "",
+"sector": "",
+"date": "2026-12-14T13:29:16.392004Z",
+"domain": "",
+"description": "Scorziello SASA has been dedicated to serving fishing enthusiasts for over ninety years, focusi\nng on research and development to meet the needs of discerning anglers.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports), personal files and customers data.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2NvcnppZWxsbyBTYXNhQGFraXJh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "Chamberlain Companies",
+"group": "akira",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-14T13:28:56.642740Z",
+"domain": "",
+"description": "Chamberlain Companies, Inc. is a full service millwork firm, with state of the art equipment an\nd facilities.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports, invoices), employees and customers information, a bit of personal files and \ncustomers data.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hhbWJlcmxhaW4gQ29tcGFuaWVzQGFraXJh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "IPLOCA",
+"group": "akira",
+"country": "United Kingdom",
+"sector": "Technology",
+"date": "2026-12-14T13:28:36.811219Z",
+"domain": "",
+"description": "During a meeting in Paris, France on 20-21 June 1966, the then leaders of the international Ene\nrgy and Pipeline construction industry established the International Division of the Pipe Line \nContractors Association as a division of the Pipe Line Contractors Association (PLCA) of the Un\nited States.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfi",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVBMT0NBQGFraXJh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "NaturaSì, Healtion, la Finestra Dul Cielo",
+"group": "akira",
+"country": "Italy",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-14T13:28:17.182831Z",
+"domain": "",
+"description": "We are going to upload about 309.5 GB of essential corporate documents of a bunch of companies.\nYou will find in the archives: financial data (audit, payment details,financial reports, invoi\nces), employees and customers information (passports, Social Security Numbers, emails, phones) \nconfidential informationand other documents with detailed personal information so on.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/akira"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmF0dXJhU8OsLCBIZWFsdGlvbiwgbGEgRmluZXN0cmEgRHVsIENpZWxvQGFraXJh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z"
+},
+{
+"victim": "meg*********tel.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "Technology",
+"date": "2026-12-14T13:21:56.509820Z",
+"domain": "",
+"description": "Revenue: 10.5m$ · Employees: 150-200 · Data exfiltrated: 1.7gb financial data",
+"attack_date": "2026-12-14T13:21:55.838139Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWVnKioqKioqKioqdGVsLnJ1QEdvcmdvbmE="
+}
+],
+"facts": {
+"employees": "150",
+"data": "1.7 GB"
+}
 },
 {
 "victim": "Alameda County Community Food Bank",
@@ -211,7 +552,7 @@
 {
 "victim": "f***.ru",
 "group": "gorgona",
-"country": "",
+"country": "Russia",
 "sector": "",
 "date": "2026-12-14T10:23:37.195465Z",
 "domain": "",
@@ -1012,7 +1353,7 @@
 {
 "victim": "gr*gro****.ru",
 "group": "gorgona",
-"country": "",
+"country": "Russia",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-13T08:25:40.612041Z",
 "domain": "",
@@ -12136,6 +12477,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
