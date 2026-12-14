@@ -13025,6 +13025,29 @@
 }
 },
 {
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1595,
+"users": 5730,
+"third_parties": 1509,
+"total": 8834
+}
+},
+{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
