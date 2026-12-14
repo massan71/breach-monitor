@@ -1,5 +1,104 @@
 [
 {
+"victim": "Resnick & Louis",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T19:14:12.640596Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "Derrick Law Firm",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T19:14:11.611997Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "greatgray.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T19:14:10.612057Z",
+"domain": "greatgray.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "cgw.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-14T19:14:09.611152Z",
+"domain": "cgw.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "synlab.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-14T19:14:08.594543Z",
+"domain": "synlab.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1293,
+"users": 543,
+"third_parties": 44,
+"total": 1880
+}
+},
+{
 "victim": "Grupo - JRC",
 "group": "qilin",
 "country": "",
@@ -195,56 +294,35 @@
 }
 },
 {
-"victim": "Globecast",
-"group": "qilin",
-"country": "France",
-"sector": "Technology",
-"date": "2026-12-14T16:14:43.699104Z",
-"domain": "www.globecast.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "MASTERPATH INC",
-"group": "booba",
+"victim": "Vision Resources of Central Pennsylvania",
+"group": "osiris",
 "country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-14T15:14:13.180793Z",
-"domain": "masterpath.org",
-"description": "",
+"sector": "Energy & Utilities",
+"date": "2026-12-14T15:47:31.450001Z",
+"domain": "",
+"description": "Status: Countdown (publication 2026-12-21T15:26:05+00:00) | Country: United States | Revenue: $3,000,000 | Employees: 51-200",
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "103.6GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
 "sources": [
 {
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmlzaW9uIFJlc291cmNlcyBvZiBDZW50cmFsIFBlbm5zeWx2YW5pYUBvc2lyaXM="
 }
 ],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"facts": {
+"revenue": "$3,000,000",
+"employees": "51",
+"deadline": "2026-12-21"
 }
 },
 {
 "victim": "MASTERRESE",
 "group": "booba",
 "country": "France",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-14T15:14:12.130466Z",
 "domain": "rese.fr",
 "description": "",
@@ -262,6 +340,36 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Globecast",
+"group": "qilin",
+"country": "France",
+"sector": "Technology",
+"date": "2026-12-14T15:01:08.051077Z",
+"domain": "globecast.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "2000 GB",
+"screenshot": "https://images.ransomware.live/victims/fb11c94d28ce4806e9e4753a7539bf49.png"
 },
 {
 "victim": "gr-groups.ru",
@@ -293,18 +401,17 @@
 },
 {
 "victim": "MASTERPATH INC",
-"group": "boobaproject",
+"group": "booba",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T14:21:08.298087Z",
 "domain": "masterpath.org",
 "description": "Textiles & Apparel Stolen data: 4 GB",
-"attack_date": "2026-12-14T14:03:49.899000Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TUFTVEVSUEFUSCBJTkNAQm9vYmEgUHJvamVjdA=="
@@ -313,12 +420,14 @@
 "facts": {
 "data": "4 GB"
 },
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-14T14:03:49.899000Z"
 },
 {
 "victim": "ProTitleUSA Inc.",
@@ -2831,6 +2940,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1595,
+"users": 5728,
+"third_parties": 1509,
+"total": 8832
 }
 },
 {
