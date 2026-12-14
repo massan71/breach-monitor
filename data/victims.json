@@ -32,6 +32,27 @@
 "facts": {}
 },
 {
+"victim": "Atlantique Caisses Systèmes (ACS)",
+"group": "alduin",
+"country": "France",
+"sector": "Financial Services",
+"date": "2026-12-14T01:20:07.719343Z",
+"domain": "",
+"description": "Atlantique Caisses Systèmes, a company specialized in the sale and installation of payment solutions for professionals, reportedly had a leaked 8,468 KB JSONL file containing CRM data, including code, legal form, company name, trade name, contact type, telephone, mobile, phone 3, phone 4, email, website, address, address complement, postal code, city, country, customer code, SIRET number, SIRET NI",
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXRsYW50aXF1ZSBDYWlzc2VzIFN5c3TDqG1lcyAoQUNTKUBBbGR1aW4="
+}
+],
+"facts": {}
+},
+{
 "victim": "Midea",
 "group": "whitearmor",
 "country": "China",
@@ -11417,6 +11438,29 @@
 "users": 226,
 "third_parties": 0,
 "total": 229
+}
+},
+{
+"victim": "Nestle - Partial",
+"group": "thecabal",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-08T00:20:59.284561Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1594,
+"users": 5726,
+"third_parties": 1509,
+"total": 8829
 }
 },
 {
