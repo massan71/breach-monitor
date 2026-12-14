@@ -1,5 +1,53 @@
 [
 {
+"victim": "CGN Korea Holdings Co., Ltd.",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-14T10:14:08.993422Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "Furla",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-14T10:14:07.940170Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "casalsreig",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-14T10:14:06.840931Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
 "victim": "Preface: Data Breaches",
 "group": "hyflock",
 "country": "United States",
@@ -974,29 +1022,6 @@
 }
 },
 {
-"victim": "Mississippi Department of Transportation",
-"group": "pear",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-13T08:15:03.499135Z",
-"domain": "mdot.ms.gov",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/pear"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "sasol.com",
 "group": "scarlett",
 "country": "South Africa",
@@ -1023,6 +1048,35 @@
 },
 "attack_date": "2026-12-13T05:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/3deb1a54cefc5fd7f931caa18ce9043f.png"
+},
+{
+"victim": "Mississippi Department of Transportation",
+"group": "pear",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-13T07:13:24.914935Z",
+"domain": "mdot.ms.gov",
+"description": "The Mississippi Department of Transportation is responsible for the planning, construction, and maintenance of the state's transportation infrastructure",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWlzc2lzc2lwcGkgRGVwYXJ0bWVudCBvZiBUcmFuc3BvcnRhdGlvbkBwZWFy"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-13T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/0d0688b8c0b7c40d256fde9ab8653af0.png"
 },
 {
 "victim": "Pôle Éco-conception - 5.6K",
@@ -11482,29 +11536,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1594,
-"users": 5726,
-"third_parties": 1509,
-"total": 8829
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -14202,8 +14233,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -14212,7 +14243,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
