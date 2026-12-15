@@ -1,5 +1,37 @@
 [
 {
+"victim": "Fives Group",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-15T11:15:38.029291Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brillio",
+"group": "takahashi",
+"country": "",
+"sector": "",
+"date": "2026-12-15T11:15:37.003076Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+],
+"facts": {}
+},
+{
 "victim": "Vision Resources of Central Pennsylvania",
 "group": "osiris2026",
 "country": "United States",
