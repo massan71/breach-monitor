@@ -1653,6 +1653,7 @@ def exposure(data, raw, posts, countries=EXPOSURE_COUNTRIES, pages=None):
                 "share": round(100 * geo.get(ccn, 0) / max(1, sum(geo.values())), 2), "of": len(order)}
     day = (sdays or hdays or [raw.get("day") or ""])[-1]
     summary = {"day": day, "fetched": raw.get("fetched"), "country": cc, "country_name": ccn,
+               "shadowserver_ok": bool(sw or hw), "shadowserver_day": raw.get("day") if (sw or hw) else None,
                "cves_exposed": len(sw), "cves_attacked": len(hw), "both": len(set(sw) & set(hw)),
                "exposed_total_ips": sum(sgeo.values()), "attacking_total_ips": sum(hgeo.values()),
                "country_exposed": place(sgeo), "country_attacking": place(hgeo),
