@@ -51,84 +51,182 @@
 "facts": {}
 },
 {
+"victim": "Municipality of Salvador",
+"group": "handsomeboyhackingclub",
+"country": "Brazil",
+"sector": "Government & Defense",
+"date": "2026-12-15T05:56:52.088185Z",
+"domain": "",
+"description": "Prefeitura Municipal de Salvador is the municipal government of Salvador, the capital of the state of Bahia and Brazil's fourth-largest city (population ~2.9 million). It's a mayor–council system with 18 secretariats covering health, education, infrastructure, culture, finance, and more.\nIndustry: Governance\nStatus: Leaked",
+"attack_date": "2026-12-15T05:56:34.894206Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/2558290d9e039aaba1a676c20ff68087.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXVuaWNpcGFsaXR5IG9mIFNhbHZhZG9yQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI="
+}
+],
+"facts": {}
+},
+{
+"victim": "FusionConnect",
+"group": "handsomeboyhackingclub",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-15T05:56:16.346451Z",
+"domain": "",
+"description": "Fusion Connect is a US-based managed communications service provider headquartered in Atlanta, Georgia, founded in 1997. Serving around 12,000 business customers—including Chipotle, Jiffy Lube, and Shake Shack—with a single-source portfolio of cloud communications (UCaaS, CCaaS, Microsoft Teams Calling, Cisco Webex)\nIndustry: IT Infrastructure\nStatus: Leaked",
+"attack_date": "2026-12-15T05:55:59.064594Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b5d7c7596ee017d2aae0bf34457b70ad.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnVzaW9uQ29ubmVjdEBIYW5kc29tZSBCb3kgSGFja2luZyBDbHVi"
+}
+],
+"facts": {}
+},
+{
+"victim": "William Blair & Company",
+"group": "handsomeboyhackingclub",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-15T05:55:40.467810Z",
+"domain": "",
+"description": "William Blair & Company is an American multinational independent investment bank and financial services company focusing on investment banking, investment management, and private wealth management.\nIndustry: Investment banking\nStatus: Leaked",
+"attack_date": "2026-12-15T05:55:22.985195Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a4724a821d388c9e9b4e3a6a18de6014.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2lsbGlhbSBCbGFpciAmIENvbXBhbnlASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "Fannie Mae",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-15T04:57:00Z",
 "domain": "",
-"description": "",
+"description": "Fannie Mae is the US government-sponsored mortgage securitisation enterprise.\n\nWe hold two exports from their Tableau analytics estate: the PII master, 40,967 rows, and the full roster, 41,485 rows with site role and last login - a privilege audit in the second file.\n\n- 4,292 accounts with a mailbox, 887 on @fanniemae.com\n- 1,275 distinct partner and bank domains behind the rest\n- 983 distinct las",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T04:57:00Z",
+"data_size": "2.0 MB",
+"screenshot": "https://images.ransomware.live/victims/bd54d8e131d9157fa88711facd8eeaf8.png"
 },
 {
 "victim": "Brunello Cucinelli",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:56:00Z",
 "domain": "",
-"description": "",
+"description": "Brunello Cucinelli is the Italian luxury house listed on Borsa Italiana, roughly EUR 1.28bn revenue.\n\nWe hold the applicant database behind their corporate careers portal, 2016 to 2022:\n\n- 83,927 applicant rows, every one carrying first name, last name, date of birth, birthplace code, gender and email\n- 57,122 distinct addresses · 46,361 female / 37,549 male · overwhelmingly Italian\n- 132,793 cons",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T04:56:00Z",
+"data_size": "9.8 MB",
+"screenshot": "https://images.ransomware.live/victims/f39465b9dcd675e1910dd7f5751517a1.png"
 },
 {
 "victim": "Loro Piana",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:55:00Z",
 "domain": "",
-"description": "",
+"description": "Loro Piana is the LVMH-owned Italian cashmere and ready-to-wear house.\n\nWe hold the user export from their digital asset management platform, a Hyphen Group build - staff, not customers, on corporate @loropiana.com mailboxes:\n\n- 5,899 accounts total, every one with a password hash\n- stage damapistage.loropiana.com: 3,543 rows · prod dam.loropiana.com: 2,356 rows\n- 2,349 distinct hashes are byte-id",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TG9ybyBQaWFuYUBlbXBlcmFkb3I="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T04:55:00Z",
+"data_size": "307.2 KB",
+"screenshot": "https://images.ransomware.live/victims/89bb67e87f36e64d7b0d230f27d6603b.png"
 },
 {
 "victim": "Prada Group",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:54:00Z",
 "domain": "",
-"description": "",
+"description": "Prada Group is the Milan-listed luxury house behind Prada, Miu Miu, Church's and Car Shoe, roughly EUR 4.7bn revenue.\n\nWe hold two files covering the brand surface on one owner:\n\n- 22,081 event participants: name, email, mobile, company, country, RSVP, check-in\n- 619 stores across Prada 406, MiuMiu 188, Church's 23, CarShoe 2\n- 584 store emails and 589 direct telephone numbers\n- 438 distinct manag",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T04:54:00Z",
+"data_size": "819.2 KB",
+"screenshot": "https://images.ransomware.live/victims/5ec7b6e5f066d4233f39f8c157231240.png"
 },
 {
 "victim": "Gucci",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:53:00Z",
 "domain": "",
-"description": "",
+"description": "Gucci is the flagship house of Kering, roughly EUR 9.9bn revenue, running its own e-commerce on the Kering stack.\n\nWe hold a ten-table export from a Gucci web platform:\n\n- 32,583 accounts, 25,324 carrying a password value\n- 2,016 corporate addresses, 1,819 of them @gucci.com\n- 6,952 stored cards with holder name, card type and expiry\n- 4,952 orders, each with client IP and user agent\n- 5,633 carts",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T04:53:00Z",
+"data_size": "6.9 MB",
+"screenshot": "https://images.ransomware.live/victims/0bde935c8dd2665e3e809e6e238bb793.png"
 },
 {
 "victim": "Fabtek Aero",
@@ -19105,7 +19203,7 @@
 "victim": "ConnorGP",
 "group": "handsomeboyhackingclub",
 "country": "United States",
-"sector": "",
+"sector": "Other",
 "date": "2026-12-04T17:03:05.702612Z",
 "domain": "connorgp.com",
 "description": "Countdown\nLocation: Santa Clara, California, USA\nIndustry: IPO advisors\nConnor Group is a professional services firm (est. 2006, Santa Clara, CA) with 500+ experts serving the CFO, CIO/CTO, and CHRO. Key strengths: IPO advisory (54% Bay Area market share, 270+ deals), M&A (750+ deals), accounting advisory, financial close, and AI/automation.\nDisclosure countdown: 00 days 22 hrs 53 min 55 sec",
@@ -19120,6 +19218,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29ubm9yR1BASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
 }
 ],
 "facts": {},
@@ -19128,7 +19230,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-15T05:57:02.793280Z",
+"screenshot": "https://images.ransomware.live/victims/0fe8344ddfbb539749031fee5075f1a9.png"
 },
 {
 "victim": "Infor",
