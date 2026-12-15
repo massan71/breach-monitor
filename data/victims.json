@@ -1,5 +1,21 @@
 [
 {
+"victim": "State of Alberta [UPDATE]",
+"group": "azur",
+"country": "",
+"sector": "",
+"date": "2026-12-15T14:15:15.479668Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/azur%20group"
+}
+],
+"facts": {}
+},
+{
 "victim": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
 "group": "bavacai",
 "country": "",
