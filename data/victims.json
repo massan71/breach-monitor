@@ -3866,6 +3866,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SW5kdXN0cmllcyBvZiB0aGUgQmxpbmRAU2hhcmQ="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40259"
 }
 ],
 "facts": {},
@@ -3896,6 +3900,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWFkcm9uZSBFbnZpcm9ubWVudGFsIFNlcnZpY2VzQFNoYXJk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40260"
 }
 ],
 "facts": {},
@@ -3926,6 +3934,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2l0eSBvZiBNb3JhaW5lQFNoYXJk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40261"
 }
 ],
 "facts": {},
@@ -3956,6 +3968,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3VwcGx5IENoYWluIFNlcnZpY2VzIEludGVybmF0aW9uYWxAU2hhcmQ="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40262"
 }
 ],
 "facts": {},
@@ -3986,6 +4002,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2lyY3VpdCBUZWNoIEluY0BTaGFyZA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40263"
 }
 ],
 "facts": {},
@@ -4016,6 +4036,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QW1lcmljYW4gR2xvYmFsIExvZ2lzdGljc0BTaGFyZA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40264"
 }
 ],
 "facts": {},
@@ -4046,6 +4070,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2FudGEgQ2xhcmEgUHVlYmxvQFNoYXJk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40265"
 }
 ],
 "facts": {},
@@ -4076,6 +4104,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q09OU1BFQyBDb250cm9sc0BTaGFyZA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40266"
 }
 ],
 "facts": {},
@@ -4106,6 +4138,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tbXVuaXR5SGVhbHRoQFNoYXJk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40267"
 }
 ],
 "facts": {},
@@ -4132,6 +4168,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40268"
 }
 ],
 "facts": {},
@@ -4243,6 +4283,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SHViYmFyZCBTdXBwbHlAcGxheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40251"
 }
 ],
 "facts": {},
@@ -4258,34 +4302,54 @@
 {
 "victim": "Tokyo Century",
 "group": "thegentlemen",
-"country": "",
+"country": "Japan",
 "sector": "",
 "date": "2026-12-11T21:36:23.335903Z",
-"domain": "",
-"description": "",
+"domain": "tokyocentury.co.jp",
+"description": "www.tokyocentury.co.jp Revenue $9.4 Billion https://www.zoominfo.com/c/tokyo-century-corp/372137320 Tokyo Century Corporation is a leading financial and service company that originated from leasing and has developed a business model that integrates finance, services, and business through collaboration with domestic and international partners. The company offers unique financial and service solutio",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40253"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Intel",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-11T21:36:22.344838Z",
-"domain": "",
-"description": "",
+"domain": "intel.com",
+"description": "www.intel.com Stock Symbol INTC https://www.zoominfo.com/c/intel/19513364 Intel Corporation is an American multinational technology company headquartered in Santa Clara, California, that designs, develops, manufactures, markets, and sells computer components and related products and services. The company's product portfolio comprises microprocessors, chipsets, embedded processors and microcontroll",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40254"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 661,
+"users": 184576,
+"third_parties": 1251,
+"total": 186488
+}
 },
 {
 "victim": "Project Courage & Chemical Abuse Services Agency",
@@ -4303,6 +4367,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJvamVjdCBDb3VyYWdlICYgQ2hlbWljYWwgQWJ1c2UgU2VydmljZXMgQWdlbmN5QERhcmsgUHJvamVjdA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40252"
 }
 ],
 "facts": {},
@@ -4322,11 +4390,15 @@
 "sector": "",
 "date": "2026-12-11T21:20:30.540370Z",
 "domain": "hamiltoncompany.com",
-"description": "",
+"description": "As a result of the attack on Hamilton, more than 900 GB of confidential data was stolen. This data includes more than 1,700,000 files containing drawings and designs marked as confidential, employees’ personal information, financial reports, banking data, and other important company data.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40255"
 }
 ],
 "facts": {},
@@ -4354,6 +4426,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VHJpZGVudCBXaW5lc0BEYXJrIFByb2plY3Q="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40257"
 }
 ],
 "facts": {},
@@ -4382,6 +4458,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QkdDIEdyb3VwLCBJbmMuQERhcmsgUHJvamVjdA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40256"
 }
 ],
 "facts": {},
@@ -4400,24 +4480,34 @@
 "country": "United Kingdom",
 "sector": "Professional Services",
 "date": "2026-12-11T19:16:07.064988Z",
-"domain": "",
-"description": "",
+"domain": "arup.com",
+"description": "engineering and design consultancy · United Kingdom",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40248"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 81,
+"users": 1050,
+"third_parties": 108,
+"total": 1239
+}
 },
 {
 "victim": "KKG Legal",
 "group": "anubis",
-"country": "",
+"country": "Poland",
 "sector": "Professional Services",
 "date": "2026-12-11T18:41:50.844131Z",
-"domain": "",
+"domain": "kkg.pl",
 "description": "A law firm's confidential files exposed.",
 "sources": [
 {
@@ -4427,11 +4517,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/S0tHIExlZ2FsQGFudWJpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40249"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-11T18:41:04.821807Z",
-"screenshot": "https://images.ransomware.live/victims/2c6d8c13ca3b8ec5e404dd4815412dbd.png"
+"screenshot": "https://images.ransomware.live/victims/2c6d8c13ca3b8ec5e404dd4815412dbd.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Tracerfy / FastAppend",
@@ -4439,7 +4539,7 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-11T18:18:00Z",
-"domain": "",
+"domain": "fastappend.com",
 "description": "We are in possession of a large body of personal and operational data tied to traced individuals, property owners, and skip-tracing activity at Tracerfy / FastAppend.\n\nThe collection spans over 1,000,000 records of sensitive personal, contact, and operational details covering customers, traced property owners, company owners, and internal employees.\n\nThe personal data covers full names of individu",
 "sources": [
 {
@@ -4449,12 +4549,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VHJhY2VyZnkgLyBGYXN0QXBwZW5kQGVtcGVyYWRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40250"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-11T18:18:00Z",
 "data_size": "107.3 MB",
-"screenshot": "https://images.ransomware.live/victims/fb268712b6847b5094ad42f5410d085c.png"
+"screenshot": "https://images.ransomware.live/victims/fb268712b6847b5094ad42f5410d085c.png",
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "alltech",
