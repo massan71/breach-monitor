@@ -18,34 +18,76 @@
 {
 "victim": "Fives Group",
 "group": "takahashi",
-"country": "",
-"sector": "",
-"date": "2026-12-15T11:15:38.029291Z",
+"country": "France",
+"sector": "Manufacturing",
+"date": "2026-12-15T09:45:48.582903Z",
 "domain": "",
-"description": "",
+"description": "9,660 project documents · 2.9 GB · 7,592 marked confidential · 1,893 POs and quotes · EUR 15.78M itemized · sample public | Publication deadline: 2027-01-04T08:35:07Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T09:45:29.998504Z",
+"screenshot": "https://images.ransomware.live/victims/bb38ef90bd703677ca91cbd1baec505d.png"
 },
 {
 "victim": "Brillio",
 "group": "takahashi",
-"country": "",
-"sector": "",
-"date": "2026-12-15T11:15:37.003076Z",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-15T09:45:11.238713Z",
 "domain": "",
-"description": "",
+"description": "25,685 employees · 13,862 PAN · 13,961 Aadhaar · 4,496 SSN/ITIN · 13,979 bank records · sample public | Publication deadline: 2027-01-04T08:35:07Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takahashi"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T09:44:53.838387Z",
+"screenshot": "https://images.ransomware.live/victims/79446a4e3695049d280bfa69cbe0c797.png"
+},
+{
+"victim": "fijisportclub.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "Hospitality",
+"date": "2026-12-15T09:23:43.676450Z",
+"domain": "fijisportclub.ru",
+"description": "Revenue: 4.8m$ · Employees: 20-50 · Data exfiltrated: 1gb financial data",
+"attack_date": "2026-12-15T09:23:42.374165Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmlqaXNwb3J0Y2x1Yi5ydUBHb3Jnb25h"
+}
+],
+"facts": {
+"employees": "20",
+"data": "1 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Vision Resources of Central Pennsylvania",
