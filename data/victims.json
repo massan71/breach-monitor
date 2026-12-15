@@ -1,5 +1,56 @@
 [
 {
+"victim": "Vision Resources of Central Pennsylvania",
+"group": "osiris2026",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-15T08:15:11.778868Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "Troll Systems",
+"group": "osiris2026",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-15T08:15:10.791075Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "macefield ventures",
+"group": "osiris2026",
+"country": "RW",
+"sector": "Other",
+"date": "2026-12-15T08:15:09.745923Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
 "victim": "Fannie Mae",
 "group": "emperador",
 "country": "",
