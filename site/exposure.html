@@ -95,6 +95,7 @@ function heat(n,max,attack){if(!n)return"var(--line)";const t=Math.log(1+n)/Math
 
 fetch("api/exposure.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
   E=d.data||{};$("#gen").textContent=RP.t("Updated ")+fmt(d.generated);
+  if(E.rows&&!E.shadowserver_ok)$("#intro").insertAdjacentHTML("afterend",`<p class="notice" style="border-left:3px solid var(--high);padding-left:10px">${L("Shadowserver's statistics could not be read in this update, so only the figures published by scanning organisations and articles are shown. They are fetched again every few hours.","Le statistiche di Shadowserver non sono state lette in questo aggiornamento: sono mostrate solo le cifre pubblicate da organizzazioni di scansione e articoli. Vengono richieste di nuovo ogni poche ore.")}</p>`);
   if(!E.rows){$("#loading").textContent=L("No exposure data in this update.","Nessun dato di esposizione in questo aggiornamento.");return}
   init();
   fetch("world.json").then(r=>r.json()).then(w=>{W=w;drawMap()}).catch(()=>$("#map").innerHTML=`<p class="muted small">${L("Map unavailable.","Mappa non disponibile.")}</p>`);

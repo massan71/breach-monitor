@@ -26,6 +26,7 @@ CACHE = "data/exposure_cache.json"
 PAUSE = 1.0
 MAX_MAPS = 16          # CVEs per day with a country map (2 requests each)
 KEEP_DAYS = 60
+RETRY_HOURS = 6     # after a failed day fetch
 # Scan sources whose tags carry CVE IDs (IPv4; the IPv6 twins add little and double the work).
 SCAN_SOURCES = ("http_vulnerable", "exchange", "isakmp_vulnerable", "ssh", "rdp", "smtp_vulnerable", "ics")
 BSKY = "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed"
@@ -71,13 +72,17 @@ def _dash(path, params):
         raise Refused(_STOP["why"])
     q = urllib.parse.urlencode([(k, x) for k, v in params.items() for x in (v if isinstance(v, (list, tuple)) else [v])])
     try:
-        body = get(f"{DASH}{path}?json=1&{q}", timeout=60, headers={"User-Agent": _UA, "Accept": "application/json"},
+        body = get(f"{DASH}{path}?json=1&{q}", timeout=25, headers={"User-Agent": _UA, "Accept": "application/json"},
                    max_bytes=20_000_000)
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 429):
             _STOP["why"] = f"HTTP {e.code}: stopped for today"
             raise Refused(_STOP["why"])
         raise
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        # the dashboard does not answer from some networks (e.g. cloud CI runners): don't wait again this run
+        _STOP["why"] = f"unreachable ({getattr(e, 'reason', e)})"
+        raise Refused(_STOP["why"])
     finally:
         time.sleep(PAUSE)
     js = json.loads(body)
@@ -295,7 +300,9 @@ def exposure_raw(focus=(), countries=("IT",), describe=None):
     for CVEs Red Pill knows nothing else about (cached for KEEP_DAYS)."""
     today = NOW.date().isoformat()
     c = _load()
-    if c.get("day") != today or not c.get("scan"):
+    last_fail = c.get("last_fail") or ""
+    retry = not last_fail or last_fail < (NOW - dt.timedelta(hours=RETRY_HOURS)).isoformat()[:19]
+    if (c.get("day") != today or not c.get("scan")) and retry:
         _STOP["why"] = ""
         scan = scan_stats(countries)
         hp = honeypot_stats(countries)
@@ -311,7 +318,11 @@ def exposure_raw(focus=(), countries=("IT",), describe=None):
             c = {"day": today, "fetched": NOW.isoformat()[:19] + "Z", "countries": list(countries),
                  "scan": scan or c.get("scan") or {}, "honeypot": hp or c.get("honeypot") or {}, "maps": {},
                  "history": hist, "desc": c.get("desc") or {}}
+        else:
+            c["last_fail"] = NOW.isoformat()[:19]  # try again in RETRY_HOURS, not at every hourly run
         _save(c)
+    elif not retry:
+        _STOP["why"] = f"unreachable at {last_fail}Z, next try after {RETRY_HOURS} h"
     # per-CVE country maps: only for CVEs Shadowserver has data on, MAX_MAPS a day
     sw, hw = (c.get("scan") or {}).get("world", {}), (c.get("honeypot") or {}).get("world", {})
     # the CVEs Red Pill already follows first, then the most exposed ones that are also being attacked
