@@ -83,49 +83,64 @@
 "victim": "Fabtek Aero",
 "group": "endzone",
 "country": "",
-"sector": "",
-"date": "2026-12-15T04:14:46.127544Z",
+"sector": "Manufacturing",
+"date": "2026-12-15T03:21:53.984760Z",
 "domain": "",
-"description": "",
+"description": "Revenue: $5 million\n\nFabtek Aero is an American, family-owned manufacturer based in Sandwich, Illinois, specializing in stainless steel boiler room equipment, condensate return units, boiler feed systems, pumps, and tanks. We have exfiltrated sensitive information and locked systems on the network.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmFidGVrIEFlcm9ARW5kWm9uZQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T03:21:53.140078Z"
 },
 {
 "victim": "Jakacki Bag & Barrel, Inc",
 "group": "endzone",
 "country": "",
-"sector": "",
-"date": "2026-12-15T04:14:45.163476Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T03:21:34.446699Z",
 "domain": "",
-"description": "",
+"description": "Revenue: $11.4 million\n\nJakacki Bag & Barrel, Inc. is an industrial drum and barrel company based in Chicago, Illinois, founded in 1942 by Frank J. Jakacki. We have exfiltrated a large volume of information from Quickbooks and locked systems on the network.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SmFrYWNraSBCYWcgJiBCYXJyZWwsIEluY0BFbmRab25l"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T03:21:33.485972Z"
 },
 {
 "victim": "M********** I**",
 "group": "endzone",
 "country": "",
 "sector": "",
-"date": "2026-12-15T04:14:44.155988Z",
+"date": "2026-12-15T03:21:14.715847Z",
 "domain": "",
-"description": "",
+"description": "Revenue: Redacted\n\nM********** I** is in the education sector and is a mid-size to large company and a leading provider in their core services. We have over 500GB of data and have encrypted systems on the network.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TSoqKioqKioqKiogSSoqQEVuZFpvbmU="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T03:21:14.038583Z"
 },
 {
 "victim": "360 Behavioral Health",
