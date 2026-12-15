@@ -16,6 +16,21 @@ FEEDS = {
     "Cybersecurity360": "https://www.cybersecurity360.it/feed/",
 }
 
+def blurb(raw, n=320):
+    """The short summary a feed publishes next to a headline, as plain text (for the newspaper page).
+    Tags, entities and the usual feed boilerplate are removed; cut at a word boundary."""
+    import html as H
+    if not raw:
+        return ""
+    t = re.sub(r"<!\[CDATA\[|\]\]>", "", str(raw))
+    t = re.sub(r"(?is)<(script|style|figure|figcaption)\b.*?</\1>", " ", t)
+    t = H.unescape(re.sub(r"<[^>]+>", " ", H.unescape(t)))
+    t = re.sub(r"(?i)\s*(the post .{3,200}? appeared first on .{2,80}?\.?$|continue reading.*$|read more.*$|\[(…|\.\.\.)\]\s*$)", "", t.strip())
+    t = re.sub(r"\s+", " ", t).strip()
+    if len(t) > n:
+        t = t[:n].rsplit(" ", 1)[0].rstrip(",;:-–—") + "…"
+    return t
+
 def regex_feed(name, txt):
     """Last resort for broken XML: pull title, link and date out of each item or entry."""
     import html as H
@@ -24,10 +39,12 @@ def regex_feed(name, txt):
         t = re.search(r"<title[^>]*>(.*?)</title>", blk, re.S)
         l = re.search(r"<link[^>]*href=\"([^\"]+)\"", blk) or re.search(r"<link>(.*?)</link>", blk, re.S)
         d = re.search(r"<(?:updated|published|pubDate|dc:date)>(.*?)</", blk, re.S)
+        b = re.search(r"<(description|summary|content)\b[^>]*>(.*?)</\1>", blk, re.S)
         if t:
             title = H.unescape(re.sub(r"<!\[CDATA\[|\]\]>", "", t.group(1))).strip()
             out.append({"title": title, "url": H.unescape(l.group(1).strip()) if l else "",
-                        "date": iso(d.group(1).strip()) if d else None, "source": name})
+                        "date": iso(d.group(1).strip()) if d else None, "source": name,
+                        "blurb": blurb(b.group(2)) if b else ""})
     if not out:
         raise ValueError("unreadable feed")
     return out
@@ -50,19 +67,20 @@ def parse_feed(name, raw):
     if items and items[0].tag.startswith("{http://purl.org/rss/1.0/}"):
         R, DC = "{http://purl.org/rss/1.0/}", "{http://purl.org/dc/elements/1.1/}"
         return [{"title": (it.findtext(R + "title") or "").strip(), "url": (it.findtext(R + "link") or "").strip(),
-                 "date": iso(it.findtext(DC + "date")), "source": name} for it in items]
+                 "date": iso(it.findtext(DC + "date")), "source": name, "blurb": blurb(it.findtext(R + "description"))} for it in items]
     out = []
     if items:
         for it in items:
             out.append({"title": (it.findtext("title") or "").strip(), "url": (it.findtext("link") or "").strip(),
-                        "date": iso(it.findtext("pubDate")), "source": name})
+                        "date": iso(it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date")), "source": name,
+                        "blurb": blurb(it.findtext("description") or it.findtext("{http://purl.org/rss/1.0/modules/content/}encoded"))})
     else:
         for it in root.findall(".//a:entry", ns):
             link = it.find("a:link", ns)
             out.append({"title": (it.findtext("a:title", namespaces=ns) or "").strip(),
                         "url": link.get("href") if link is not None else "",
                         "date": iso(it.findtext("a:updated", namespaces=ns) or it.findtext("a:published", namespaces=ns)),
-                        "source": name})
+                        "source": name, "blurb": blurb(it.findtext("a:summary", namespaces=ns) or it.findtext("a:content", namespaces=ns))})
     return out
 
 PHISHING = {
@@ -138,7 +156,7 @@ def hn_security():
             if h["objectID"] in seen:
                 continue
             seen.add(h["objectID"])
-            out.append({"title": h.get("title") or "", "date": iso(h.get("created_at")), "source": "Hacker News",
+            out.append({"title": h.get("title") or "", "date": iso(h.get("created_at")), "source": "Hacker News", "points": h.get("points"),
                         "url": h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"})
     return out
 
