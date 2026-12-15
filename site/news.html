@@ -121,7 +121,7 @@ mark{background:rgba(179,38,30,.18);color:inherit;padding:0 1px}
 <div class="sheet">
 <div class="util">
   <a class="brand" href="./"><span class="dot"></span>Red Pill</a>
-  <nav aria-label="Pages"><a href="./">Dashboard</a><a class="on" href="news.html">📰 News</a><a href="graph.html">🕸 Graph</a><a href="matrix.html">▦ ATT&amp;CK matrix</a><a href="heatmap.html">🗺 Heatmap</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav>
+  <nav aria-label="Pages"><a href="./">Dashboard</a><a class="on" href="news.html">📰 News</a><a href="graph.html">🕸 Graph</a><a href="matrix.html">▦ ATT&amp;CK matrix</a><a href="heatmap.html">🗺 Heatmap</a><a href="./#supply">📦 Supply chain</a><a href="sources.html">Sources</a><a href="about.html">About</a></nav>
   <select id="lang" aria-label="Language"><option value="en">English</option><option value="it">Italiano</option></select>
 </div>
 <header class="mast">
@@ -164,7 +164,7 @@ const rel=d=>{if(!d)return"";const m=(Date.now()-new Date(d))/6e4;if(m<2)return 
   const h=m/60;if(h<24)return LANG==="it"?`${Math.round(h)} h fa`:`${Math.round(h)} h ago`;if(h<48)return t("yesterday");
   return new Date(d).toLocaleDateString(LOC,{weekday:"short",day:"numeric",month:"short"})};
 const hm=d=>new Date(d).toLocaleTimeString(LOC,{hour:"2-digit",minute:"2-digit"});
-document.querySelectorAll(".util nav a").forEach(a=>{const k={"Dashboard":"Dashboard","📰 News":LANG==="it"?"📰 Notizie":"📰 News","🕸 Graph":LANG==="it"?"🕸 Grafo":"🕸 Graph","▦ ATT&CK matrix":LANG==="it"?"▦ Matrice ATT&CK":"▦ ATT&CK matrix","🗺 Heatmap":LANG==="it"?"🗺 Mappa di calore":"🗺 Heatmap","Sources":LANG==="it"?"Fonti":"Sources","About":LANG==="it"?"Info":"About"}[a.textContent];if(k)a.textContent=k});
+document.querySelectorAll(".util nav a").forEach(a=>{const k={"Dashboard":"Dashboard","📰 News":LANG==="it"?"📰 Notizie":"📰 News","🕸 Graph":LANG==="it"?"🕸 Grafo":"🕸 Graph","▦ ATT&CK matrix":LANG==="it"?"▦ Matrice ATT&CK":"▦ ATT&CK matrix","🗺 Heatmap":LANG==="it"?"🗺 Mappa di calore":"🗺 Heatmap","📦 Supply chain":LANG==="it"?"📦 Supply chain":"📦 Supply chain","Sources":LANG==="it"?"Fonti":"Sources","About":LANG==="it"?"Info":"About"}[a.textContent];if(k)a.textContent=k});
 $("#lang").value=LANG;$("#lang").onchange=e=>{localStorage.setItem("rp_lang",e.target.value);location.reload()};
 $("#loading").textContent=t("Loading…");
 

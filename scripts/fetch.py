@@ -21,6 +21,7 @@ from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
 from connectors.patchday import (msrc_release, MSRC_META, PATCH_DAYS, schedule_dates)
 from connectors.campaigns import (read_campaign_pages, _ok_nick, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
+from connectors.supplychain import (malicious_packages, compromised_packages, research_feeds)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
 TLD_COUNTRY = {"it": "Italy", "de": "Germany", "fr": "France", "es": "Spain", "uk": "United Kingdom", "nl": "Netherlands",
@@ -490,7 +491,7 @@ def assess(data):
     for k in data.get("kev", []):
         srcs = [{"CISA": "CISA KEV", "VulnCheck": "VulnCheck KEV"}.get(x, x) for x in k.get("kev_sources") or ["CISA"]]
         mark(k, srcs, digit=1)  # exploitation confirmed by the catalogue owner
-    for name in ("cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs"):
+    for name in ("cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs", "supplynews"):
         for it in data.get(name, []):
             srcs = [it.get("source") or LIST_SOURCE.get(name) or (f'crt.sh {it.get("domain")}' if name == "certs" else None)] + list(it.get("also") or [])
             extra = 0
@@ -510,7 +511,7 @@ def assess(data):
         v["tlp"] = victim_tlp(v)
     # TLP: the site is public, so only TLP:CLEAR data is published
     dropped = Counter()
-    for name in ("ransomware", "kev", "cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs"):
+    for name in ("ransomware", "kev", "cves", "advisories", "exploits", "phishing", "iocs", "breaches", "news", "intel", "certs", "supplynews"):
         if name in data:
             keep = [it for it in data[name] if it.get("tlp", "clear") == "clear"]
             dropped[name] = len(data[name]) - len(keep)
@@ -1834,7 +1835,8 @@ def write_exports(data, outdir):
     api = {"victims": data["ransomware"], "cves": data["cves"], "kev": data["kev"], "iocs": data["iocs"],
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
            "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", []), "forecast": data.get("forecast") or {},
-           "patch-tuesday": dict(data.get("patch_tuesday") or {}, cves=MSRC_ROWS) if data.get("patch_tuesday") else {}}
+           "patch-tuesday": dict(data.get("patch_tuesday") or {}, cves=MSRC_ROWS) if data.get("patch_tuesday") else {},
+           "supply-chain": dict(data.get("supply_info") or {}, packages=data.get("supply", []), news=data.get("supplynews", []))}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
@@ -2273,6 +2275,85 @@ def ai_sources(data, atl, oa=None, aliases=None):
     return {"atlas": a, "vulns": vulns, "misuse": misuse[:60], "aiid": aiid[:80], "greynoise": gn[:40], "openattacks": attacks[:120]}
 
 
+# ---------- Software supply chain ----------
+SC_RE = re.compile(r"supply[- ]chain|malicious (?:npm |pypi |python |ruby |rust |go |nuget |vs ?code |open ?vsx |chrome |firefox |browser |docker )?"
+                   r"(?:packages?|librar(?:y|ies)|extensions?|add-?ons?|gems?|crates?|modules?|images?|dependenc(?:y|ies))|typo-?squat|slop-?squat|"
+                   r"dependency confusion|starjack|protestware|\bnpm\b|\bpypi\b|rubygems|crates\.io|\bnuget\b|open ?vsx|vs ?code (?:extension|marketplace)|"
+                   r"github actions?|\bci/cd\b|build (?:system|pipeline|server)|code[- ]signing|signing (?:key|certificate)|"
+                   r"compromised (?:package|maintainer|update|extension|librar|dependenc|developer account|npm|pypi)|"
+                   r"trojani[sz]ed (?:update|installer|package|version)|backdoor(?:ed)? (?:package|librar|update|dependenc|release|version)|"
+                   r"shai-?hulud|xz utils|docker hub|hugging ?face|malicious (?:ai )?models?|package registr|open[- ]source (?:package|maintainer|ecosystem)", re.I)
+SC_ATTACK_RE = re.compile(r"malicious|malware|compromis|backdoor|stealer|worm|hijack|attack|threat|campaign|typosquat|exfiltrat|credential", re.I)
+WAVE_STOP = {"arm64", "x64", "amd64", "linux", "musl", "gnu", "win32", "windows", "ia32", "x86_64", "core", "utils", "util", "test", "tests", "plugin", "plugins", "node", "react", "types", "client", "server", "helper",
+             "helpers", "tools", "tool", "config", "common", "build", "with", "from", "package", "module", "lib", "libs", "python",
+             "sdk", "cli", "api", "app", "web", "dev", "next", "vue", "eslint", "babel", "webpack", "vite", "lite", "pro", "demo"}
+
+def supply_chain(data, pkgs, comp, research, days=30):
+    """data.supply (malicious and hijacked packages), data.supplynews (supply-chain news and research), data.supply_info."""
+    from collections import Counter, defaultdict
+    for p in pkgs:
+        n = max(1, len(p.get("origins") or []))
+        p["confidence"] = min(95, 65 + 10 * n + (5 if p.get("description") else 0))
+        p["admiralty"] = "B" + ("1" if n >= 3 else "2" if n == 2 else "3")
+        p["sources_n"], p["source"] = n, "OpenSSF malicious packages (OSV)"
+    # waves: the same word in the names of many packages of one ecosystem (a campaign or a worm)
+    tok = defaultdict(list)
+    for p in pkgs:
+        for t in {t for t in re.split(r"[@/_.\-]+", p["name"].lower()) if len(t) >= 4 and not t.isdigit() and t not in WAVE_STOP}:
+            tok[(p["ecosystem"], t)].append(p)
+    waves = []
+    for (eco, t), L in sorted(tok.items(), key=lambda x: -len(x[1])):
+        if len(L) < 5 or len(waves) >= 10:
+            continue
+        names = {x["name"] for x in L}
+        if any(names <= set(w["_names"]) for w in waves if w["ecosystem"] == eco):
+            continue
+        ds = sorted(x["date"] for x in L if x.get("date"))
+        waves.append({"ecosystem": eco, "token": t, "count": len(L), "hijacked": sum(x["kind"] == "hijacked" for x in L),
+                      "first": ds[0] if ds else None, "last": ds[-1] if ds else None, "examples": sorted(names)[:8], "_names": sorted(names)})
+    for w in waves:
+        del w["_names"]
+    # news and research about supply-chain attacks, linked to the packages they name
+    names = {p["name"].lower() for p in pkgs if len(p["name"]) >= 6}
+    seen, news = set(), []
+    pool = [(i, False) for k in ("news", "intel", "advisories") for i in data.get(k, []) if not (k == "advisories" and i.get("category") == "Vendor")]
+    pool += [(i, True) for i in research]
+    for i, specialist in pool:
+        t = i.get("title") or ""
+        if not t or (i.get("url") or t) in seen:
+            continue
+        if not (SC_RE.search(t) or (specialist and SC_ATTACK_RE.search(t))):
+            continue
+        seen.add(i.get("url") or t)
+        it = dict(i) if specialist else i
+        hit = sorted({w for w in re.findall(r"[@\w][\w@./-]*[\w]", t.lower()) if w in names})
+        if hit:
+            it["packages"] = hit[:6]
+        it["specialist"] = specialist
+        news.append(it)
+    news = sorted(recent(news, days), key=lambda x: x.get("date") or "", reverse=True)[:250]
+    # defanged domains and URLs written in the package reports become IoCs
+    for p in pkgs:
+        for v in p.get("iocs") or []:
+            data["iocs"].append({"type": "url" if "://" in v else "domain", "ioc": v, "malware": f'malicious {p["ecosystem"]} package {p["name"]}',
+                                 "date": p.get("date"), "status": "", "country": "", "source": "OpenSSF malicious packages (OSV)", "url": p["url"]})
+    days7 = [(NOW - dt.timedelta(days=d)).strftime("%Y-%m-%d") for d in range(6, -1, -1)]
+    per_day = {d: Counter() for d in days7}
+    for p in pkgs:
+        d = (p.get("date") or "")[:10]
+        if d in per_day:
+            per_day[d][p["ecosystem"]] += 1
+    info = {"compromised": comp[:25],
+            "waves": waves,
+            "by_ecosystem": Counter(p["ecosystem"] for p in pkgs).most_common(),
+            "by_origin": Counter(o for p in pkgs for o in p.get("origins") or []).most_common(10),
+            "by_day": [[d, sum(per_day[d].values()), dict(per_day[d])] for d in days7],
+            "hijacked": sum(p["kind"] == "hijacked" for p in pkgs),
+            "dependency_confusion": sum(p.get("tactic") == "dependency confusion" for p in pkgs),
+            "with_iocs": sum(bool(p.get("iocs")) for p in pkgs),
+            "total": len(pkgs), "news": len(news)}
+    return pkgs, news, info
+
 def main(outpath):
     import os
     hist = load_history(HISTORY)
@@ -2417,6 +2498,13 @@ def main(outpath):
         errors.append(f"Patch Tuesday: {e}")
         print(f"[error] Patch Tuesday: {e}", file=sys.stderr)
         data["patch_tuesday"] = None
+    try:  # software supply chain: an extra, never blocks the update
+        data["supply"], data["supplynews"], data["supply_info"] = supply_chain(data, malicious_packages(), compromised_packages(), research_feeds())
+        data["iocs"] = drop_benign_iocs(data["iocs"])
+    except Exception as e:
+        errors.append(f"Supply chain: {e}")
+        print(f"[error] Supply chain: {e}", file=sys.stderr)
+        data["supply"], data["supplynews"], data["supply_info"] = [], [], {}
     del data["_msrc"]
     gcount = Counter(v.get("group") for v in dedup)
     for v in data["ransomware"]:

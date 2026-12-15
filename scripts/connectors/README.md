@@ -16,6 +16,7 @@ update goes on), records its status for the [Sources page](../../site/sources.ht
 | `isc.py` | SANS Internet Storm Center / DShield: Infocon, top ports, top source IPs, daily summary (CC BY-NC-SA 4.0, cached per day) |
 | `patchday.py` | Microsoft Patch Tuesday from the MSRC CVRF API (exploited / disclosed / more-likely flags, out-of-band fixes, KBs; cached per release) and the patch-day calendar of other vendors |
 | `campaigns.py` | pages about vulnerabilities exploited at scale ("Trending now"): nickname, payload types, ATT&CK IDs, defanged IoCs (cached per page) |
+| `supplychain.py` | OpenSSF Malicious Packages via OSV.dev (MAL-* records of npm, PyPI, RubyGems, crates.io, Go, NuGet, Maven, Packagist, VS Code; cached per record), GitHub reviewed advisories with CWE-506 (hijacked legitimate packages and Actions), supply-chain research feeds (Socket, Aikido, StepSecurity, ReversingLabs, SafeDep, JFrog, Checkmarx, Snyk, OpenSSF) |
 | `ai.py` | offensive.agency, OpenAttacks.ai, MITRE ATLAS, Anthropic threat reports |
 | `breachsense.py` | example drop-in plugin (disabled by default) |
 
