@@ -2,8 +2,8 @@
 {
 "victim": "mortenson",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-14T23:14:36.005741Z",
 "domain": "",
 "description": "",
@@ -13,7 +13,8 @@
 "url": "https://www.ransomlook.io/group/iah647"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "apollo",
@@ -44,6 +45,27 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "mortenson",
+"group": "iah6477",
+"country": "United States",
+"sector": "",
+"date": "2026-12-14T21:46:46.098727Z",
+"domain": "",
+"description": "Size: 4.3 TiB",
+"attack_date": "2026-12-14T21:46:29.253333Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d186d6fb0f479c08e40d505580c71c9f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bW9ydGVuc29uQGlhaDY0Nzc="
 }
 ],
 "facts": {}
@@ -3448,29 +3470,6 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
-}
-},
-{
-"victim": "Nestlé",
-"group": "onslaught",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-12T01:40:29.936934Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1595,
-"users": 5730,
-"third_parties": 1509,
-"total": 8834
 }
 },
 {
@@ -15815,8 +15814,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
+"victim": "Nestlé",
+"group": "onslaught",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -15825,7 +15824,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/onslaught"
 },
 {
 "name": "ransomware.live",
