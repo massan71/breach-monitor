@@ -1,5 +1,50 @@
 [
 {
+"victim": "360 Behavioral Health",
+"group": "subrosa",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-14T23:36:50.461000Z",
+"domain": "",
+"description": "61,268 clients · 142,545 claims · 854 incidents. First batch from the 360 Behavioral Health network. Two systems were fully taken, not one. Everything is released in full below — no samples, no withholdings from these two systems.",
+"attack_date": "2026-12-14T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/MzYwIEJlaGF2aW9yYWwgSGVhbHRoQFN1Yi1Sb3Nh"
+}
+],
+"facts": {}
+},
+{
+"victim": "fi*********ub.ru",
+"group": "gorgona",
+"country": "",
+"sector": "",
+"date": "2026-12-14T23:24:38.330710Z",
+"domain": "",
+"description": "Revenue: 4.8m$ · Employees: 20-50 · Data exfiltrated: 1gb financial data",
+"attack_date": "2026-12-14T23:24:37.743576Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmkqKioqKioqKip1Yi5ydUBHb3Jnb25h"
+}
+],
+"facts": {
+"employees": "20",
+"data": "1 GB"
+}
+},
+{
 "victim": "mortenson",
 "group": "iah647",
 "country": "United States",
@@ -64,17 +109,22 @@
 "victim": "TWPD Law",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-14T22:14:43.785049Z",
 "domain": "",
-"description": "",
+"description": "Hundreds of clinical files sit beside case evidence: injury chronologies, imaging, surgery and pharmacy records, treatment-cost projections and psychological examinations. The people identified include injured plaintiffs, children and overseas workers pursuing trauma-related claims.\n\nDeposition notes and intake files expose family histories, home addresses, employment, earnings, medical treatment,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VFdQRCBMYXdAMjAyNyBEYXRhbGVha3M="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T23:20:08.487878Z"
 },
 {
 "victim": "mortenson",
@@ -101,17 +151,22 @@
 "victim": "Swanson, Martin & Bell",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-14T21:15:43.012658Z",
 "domain": "",
-"description": "",
+"description": "Medical files tie identifiable patients to diagnoses, treatment histories, reproductive and genetic information, and dated provider records. One litigation chronology connects those details to an active asbestos case and the law firm’s own review of the medical evidence.\n\nHundreds of scheduling entries expose case captions, witnesses, represented clients and attorneys. Matter-billing and originati",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3dhbnNvbiwgTWFydGluICYgQmVsbEAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T23:20:31.485685Z"
 },
 {
 "victim": "takaful.ae",
