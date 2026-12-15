@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0d0f13">
+<title>Internet exposure · Red Pill</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23e5484d'/><circle cx='16' cy='16' r='6' fill='white'/></svg>">
+<link rel="stylesheet" href="rp-graph.css">
+<style>
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:14px}
+.tile{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px}
+.tile span{display:block;font-size:12px;color:var(--muted)}.tile b{display:block;font-size:22px;font-weight:650;font-variant-numeric:tabular-nums}
+.tile i{font-style:normal;font-size:12px;color:var(--muted)}.tile.cc{border-left:3px solid var(--accent)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px}
+@media (max-width:980px){.grid2{grid-template-columns:1fr}}
+#map svg{width:100%;height:auto;display:block}#map path{stroke:var(--bg);stroke-width:.4}#map path.on:hover,#map circle:hover{stroke:var(--text);stroke-width:1}
+#map path.cc{stroke:var(--accent);stroke-width:1.4}
+.hl{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted);margin-top:6px}.hl i{display:inline-block;width:18px;height:9px;border-radius:2px}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:center}.ctl input[type=search]{flex:1;min-width:200px}
+.ctl label{font-size:12px;color:var(--muted);display:inline-flex;gap:4px;align-items:center}
+table.mini td{font-variant-numeric:tabular-nums}tr.row{cursor:pointer}tr.row:hover td{background:var(--accent-soft)}tr.row.open td{background:var(--accent-soft)}
+.num{text-align:right!important;white-space:nowrap}.up{color:var(--crit)}.down{color:var(--low)}
+.spark{vertical-align:middle;margin-left:4px}
+.sig{display:inline-block;font-size:11px;font-weight:600;border-radius:5px;padding:0 6px;margin:1px 2px 1px 0;background:var(--panel2);border:1px solid var(--line);white-space:nowrap}
+.sig.k{border-color:var(--crit);color:var(--crit)}.sig.r{background:var(--crit);color:#fff;border-color:var(--crit)}.sig.t{border-color:var(--high);color:var(--high)}.sig.g{border-color:#a970ff;color:#a970ff}
+.tier{font-size:11px;font-weight:650;border-radius:99px;padding:1px 8px;white-space:nowrap}
+.t-ee{background:var(--crit);color:#fff}.t-e{background:var(--high);color:#111}.t-x{background:var(--med);color:#111}.t-r{background:var(--panel2);color:var(--muted);border:1px solid var(--line)}
+.detail td{background:var(--panel2)!important;padding:12px 14px!important}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.dgrid h4{margin:0 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.bar{display:flex;align-items:center;gap:6px;font-size:12px;margin:2px 0}.bar span{flex:0 0 120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar i{display:block;height:8px;border-radius:3px;background:var(--high)}.bar i.a{background:var(--crit)}.bar b{font-weight:500;color:var(--muted)}
+.rep{font-size:12.5px;border-bottom:1px solid var(--line);padding:5px 0}.rep:last-child{border:0}.rep q{color:var(--muted);font-style:italic}
+.agree{font-size:11px;font-weight:650;border-radius:5px;padding:0 6px}.agree.ok{background:#1f9d55;color:#fff}.agree.mid{background:var(--med);color:#111}.agree.off{background:var(--panel);color:var(--muted);border:1px solid var(--line)}
+.hscroll{overflow-x:auto}@media (max-width:760px){table.mini{min-width:760px}}
+.notice{font-size:12.5px;color:var(--muted);max-width:110ch}
+.more{margin-top:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><span class="dot"></span><h1><a href="./">Red Pill</a></h1><span class="muted" id="ttl">Internet exposure</span></div>
+  <span class="muted small"><span id="gen"></span> · <a href="./" data-t>Dashboard</a> · <a href="graph.html" data-t>Knowledge graph</a> · <a href="matrix.html" data-t>ATT&amp;CK matrix</a> · <a href="heatmap.html" data-t>Heatmap</a> · <a href="sources.html" data-t>Sources</a> · <a href="about.html" data-t>About &amp; sources</a> · <a href="api/exposure.json">JSON</a></span>
+</header>
+<p class="notice" id="intro"></p>
+<div class="tiles" id="tiles"></div>
+<div class="grid2">
+  <div class="card"><h3 id="maptitle"></h3>
+    <div class="ctl" id="mapctl"></div>
+    <div id="map"><p class="muted" id="loading">Loading…</p></div><div id="maplegend"></div>
+  </div>
+  <div class="card"><h3 id="cctitle"></h3><div id="cclist"></div></div>
+</div>
+<div class="card">
+  <h3 id="tabtitle"></h3>
+  <div class="ctl">
+    <input type="search" id="q" autocomplete="off">
+    <select id="tier"></select>
+    <select id="sort"></select>
+    <label><input type="checkbox" id="onlycc"> <span id="onlycclbl"></span></label>
+    <label><input type="checkbox" id="onlykev"> KEV</label>
+    <label><input type="checkbox" id="onlyrep"> <span id="onlyreplbl"></span></label>
+  </div>
+  <p class="count small muted" id="count"></p>
+  <div class="hscroll"><table class="mini" id="tab"></table></div>
+  <div class="more" id="more"></div>
+</div>
+<div class="card" id="method"></div>
+<footer id="foot"></footer>
+</div>
+<script src="rp-graph.js"></script>
+<script>
+"use strict";
+const {LANG,LOC,$,esc,escU,fmt,fmtDay,safe}=RP;
+const L=(en,it)=>LANG==="it"?it:en;
+document.querySelectorAll("[data-t]").forEach(e=>e.textContent=RP.t(e.textContent));
+const nf=n=>n==null?"–":Number(n).toLocaleString(LOC);
+const short=n=>n>=1e6?(n/1e6).toFixed(n>=1e7?0:1)+"M":n>=1e4?Math.round(n/1e3)+"K":n>=1e3?(n/1e3).toFixed(1)+"K":String(n);
+let E=null,W=null,MODE="scan",SEL=null,SHOWN=60,OPEN=null,CCL="";
+const ccLabel=()=>{try{return new Intl.DisplayNames([LOC],{type:"region"}).of(E.country)||E.country_name}catch(e){return E.country_name}};
+const TIERS={"Exposed and exploited":["t-ee",L("Exposed and exploited","Esposta e sfruttata")],"Exposed":["t-e",L("Exposed","Esposta")],"Exploited":["t-x",L("Exploited","Sfruttata")],"Reported":["t-r",L("Reported only","Solo segnalata")]};
+$("#ttl").textContent=L("Internet exposure","Esposizione su Internet");
+document.title=L("Internet exposure","Esposizione su Internet")+" · Red Pill";
+
+function spark(v,cls){if(!v||v.length<2)return"";const w=70,h=18,max=Math.max(...v,1),min=Math.min(...v);
+  const pts=v.map((x,i)=>`${(i/(v.length-1)*w).toFixed(1)},${(h-1-(x-min)/Math.max(1,max-min)*(h-2)).toFixed(1)}`).join(" ");
+  return `<svg class="spark" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-hidden="true"><polyline fill="none" stroke="var(${cls==="a"?"--crit":"--high"})" stroke-width="1.4" points="${pts}"/></svg>`}
+function delta(p){if(p==null)return"";const c=p>0?"up":p<0?"down":"muted";return ` <span class="small ${c}" title="${esc(L("Change in 7 days","Variazione in 7 giorni"))}">${p>0?"+":""}${p}%</span>`}
+function heat(n,max,attack){if(!n)return"var(--line)";const t=Math.log(1+n)/Math.log(1+max);
+  return attack?`rgba(229,72,77,${(.18+.82*t).toFixed(3)})`:`rgba(242,147,60,${(.18+.82*t).toFixed(3)})`}
+
+fetch("api/exposure.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  E=d.data||{};$("#gen").textContent=RP.t("Updated ")+fmt(d.generated);
+  if(!E.rows){$("#loading").textContent=L("No exposure data in this update.","Nessun dato di esposizione in questo aggiornamento.");return}
+  init();
+  fetch("world.json").then(r=>r.json()).then(w=>{W=w;drawMap()}).catch(()=>$("#map").innerHTML=`<p class="muted small">${L("Map unavailable.","Mappa non disponibile.")}</p>`);
+}).catch(e=>$("#loading").textContent=RP.t("Error loading data: ")+e.message);
+
+function init(){
+  CCL=ccLabel();const cc=CCL,ce=E.country_exposed||{},ca=E.country_attacking||{};
+  $("#intro").innerHTML=L(`How many systems on the Internet are vulnerable to each CVE, where they are, and how many sources try to exploit it, from the daily scans and honeypots of <a href="https://www.shadowserver.org" target="_blank" rel="noopener">The Shadowserver Foundation</a> (day ${esc(E.day)}), cross-checked with CISA KEV, Microsoft, EPSS, ransomware reports and the figures that scanning organisations and articles publish. Counts are unique IP addresses per day, never the addresses themselves.`,
+    `Quanti sistemi su Internet sono vulnerabili a ogni CVE, dove si trovano e quante fonti cercano di sfruttarla, dalle scansioni giornaliere e dagli honeypot di <a href="https://www.shadowserver.org" target="_blank" rel="noopener">The Shadowserver Foundation</a> (giorno ${esc(E.day)}), incrociati con CISA KEV, Microsoft, EPSS, report ransomware e le cifre pubblicate da organizzazioni di scansione e articoli. I conteggi sono indirizzi IP unici al giorno, mai gli indirizzi stessi.`);
+  const tile=(k,v,sub,c)=>`<div class="tile${c?" cc":""}"><span>${k}</span><b>${v}</b>${sub?`<i>${sub}</i>`:""}</div>`;
+  $("#tiles").innerHTML=[
+    tile(L("CVEs with exposed systems","CVE con sistemi esposti"),nf(E.cves_exposed),L("Shadowserver scans","scansioni Shadowserver")),
+    tile(L("CVEs attacked (honeypots)","CVE attaccate (honeypot)"),nf(E.cves_attacked),L("exploitation attempts","tentativi di sfruttamento")),
+    tile(L("Exposed and exploited","Esposte e sfruttate"),nf(E.rows.filter(r=>r.tier==="Exposed and exploited").length),L("exposed + exploited signal","esposte + segnale di sfruttamento")),
+    tile(L("Exposed and in KEV","Esposte e nel KEV"),nf(E.kev_exposed),"CISA KEV"),
+    tile(esc(cc)+": "+L("CVEs exposed","CVE esposte"),nf(E.cc_cves_exposed),L("CVEs with vulnerable IPs","CVE con IP vulnerabili"),1),
+    tile(esc(cc)+": "+L("vulnerable IPs","IP vulnerabili"),nf(ce.count),ce.rank?L(`#${ce.rank} of ${ce.of} countries · ${ce.share}%`,`#${ce.rank} di ${ce.of} paesi · ${ce.share}%`):"",1),
+    tile(esc(cc)+": "+L("attacking IPs","IP attaccanti"),nf(ca.count),ca.rank?L(`#${ca.rank} of ${ca.of} countries`,`#${ca.rank} di ${ca.of} paesi`):"",1),
+    tile(L("Figures cross-checked","Cifre incrociate"),nf(E.reported),L(`${E.multi_source} CVEs with 3+ signals`,`${E.multi_source} CVE con 3+ segnali`)),
+  ].join("");
+  $("#tabtitle").textContent=L("Vulnerabilities by exposure","Vulnerabilità per esposizione");
+  $("#q").placeholder=L("Filter: CVE, product, nickname, group…","Filtra: CVE, prodotto, soprannome, gruppo…");
+  $("#tier").innerHTML=`<option value="">${L("All","Tutte")}</option>`+Object.entries(TIERS).map(([k,v])=>`<option value="${esc(k)}">${esc(v[1])}</option>`).join("");
+  $("#sort").innerHTML=[["score",L("Sort: risk","Ordina: rischio")],["exposed",L("Sort: exposed worldwide","Ordina: esposti nel mondo")],["cc",L("Sort: exposed in ","Ordina: esposti in ")+cc],["attackers",L("Sort: attacking IPs","Ordina: IP attaccanti")],["growth",L("Sort: growth 7 days","Ordina: crescita 7 giorni")],["signals",L("Sort: signals","Ordina: segnali")]].map(([v,l])=>`<option value="${v}">${esc(l)}</option>`).join("");
+  $("#onlycclbl").textContent=L("Only exposed in ","Solo esposte in ")+cc;
+  $("#onlyreplbl").textContent=L("Only with reported figures","Solo con cifre segnalate");
+  ["q","tier","sort","onlycc","onlykev","onlyrep"].forEach(id=>$("#"+id).addEventListener(id==="q"?"input":"change",()=>{SHOWN=60;drawTable()}));
+  const h=new URLSearchParams(location.hash.slice(1));if(h.get("cve")){$("#q").value=h.get("cve");OPEN=h.get("cve").toUpperCase()}
+  drawMapCtl();drawTable();drawMethod();
+}
+function drawMapCtl(){
+  const opts=[["scan",L("Vulnerable systems (all CVEs)","Sistemi vulnerabili (tutte le CVE)")],["attack",L("Attacking IPs (honeypots)","IP attaccanti (honeypot)")]];
+  const cves=Object.keys(E.maps||{});
+  $("#mapctl").innerHTML=opts.map(([k,l])=>`<button class="btn${MODE===k&&!SEL?" on":""}" data-m="${k}">${esc(l)}</button>`).join("")+
+    (cves.length?` <select id="mapcve"><option value="">${L("…or one CVE","…oppure una CVE")}</option>${cves.map(c=>{const r=E.rows.find(x=>x.cve===c)||{};return `<option value="${esc(c)}"${SEL===c?" selected":""}>${esc(c)}${r.nickname?" "+esc(r.nickname):r.product?" · "+esc(r.product):""}</option>`}).join("")}</select>`:"");
+  $("#mapctl").querySelectorAll("button").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;SEL=null;drawMapCtl();drawMap()});
+  const s=$("#mapcve");if(s)s.onchange=()=>{SEL=s.value||null;if(SEL)MODE=(E.maps[SEL]||{}).scan&&Object.keys(E.maps[SEL].scan).length?"scan":"attack";drawMapCtl();drawMap()};
+}
+function geoNow(){if(SEL){const m=E.maps[SEL]||{};return m[MODE]&&Object.keys(m[MODE]).length?m[MODE]:(m.scan||m.attack||{})}return (E.geo||{})[MODE]||{}}
+function drawMap(){
+  const g=geoNow(),att=MODE==="attack",vals=Object.values(g),max=Math.max(1,...vals),tot=vals.reduce((a,b)=>a+b,0),cc=E.country_name;
+  $("#maptitle").textContent=(SEL?SEL+" · ":"")+(att?L("Attacking IPs by country","IP attaccanti per paese"):L("Vulnerable IPs by country","IP vulnerabili per paese"))+` · ${E.day}`;
+  if(W){$("#map").innerHTML=`<svg viewBox="0 0 ${W.w} ${W.h}" role="img" aria-label="${esc($("#maptitle").textContent)}">${W.countries.map(([n,d])=>`<path d="${d}" fill="${heat(g[n]||0,max,att)}" class="${g[n]?"on":""}${n===cc?" cc":""}"><title>${esc(n)}: ${nf(g[n]||0)}</title></path>`).join("")}${W.dots.filter(([n])=>g[n]).map(([n,x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="${heat(g[n],max,att)}" stroke="var(--text)" stroke-width=".5"><title>${esc(n)}: ${nf(g[n])}</title></circle>`).join("")}</svg>`;
+    $("#maplegend").innerHTML=`<div class="hl">0 <i style="background:var(--line)"></i><i style="background:${heat(1,max,att)}"></i><i style="background:${heat(Math.sqrt(max),max,att)}"></i><i style="background:${heat(max,max,att)}"></i> ${nf(max)} · ${L("total","totale")} ${nf(tot)} · ${L("log scale","scala logaritmica")}</div>`}
+  const top=Object.entries(g).slice(0,12),i=Object.keys(g).indexOf(cc);
+  $("#cctitle").textContent=L("Top countries","Paesi principali")+(SEL?" · "+SEL:"");
+  const row=([k,n],rank)=>`<div class="bar"${k===cc?' style="font-weight:650"':""}><span>${rank}. ${esc(k===cc?CCL:k)}</span><i class="${att?"a":""}" style="width:${Math.max(2,Math.round(140*n/max))}px"></i><b>${nf(n)}${tot?` · ${(100*n/tot).toFixed(1)}%`:""}</b></div>`;
+  $("#cclist").innerHTML=(top.length?top.map((x,j)=>row(x,j+1)).join(""):`<p class="muted small">${L("No data.","Nessun dato.")}</p>`)+
+    (i>=12?`<div style="margin-top:6px">${row([cc,g[cc]],i+1)}</div>`:i<0&&top.length?`<p class="small muted">${esc(CCL)}: 0</p>`:"")+
+    `<p class="small muted" style="margin-top:8px">${att?L("Countries where the attacking IP addresses are registered (not the victims).","Paesi in cui sono registrati gli IP che attaccano (non le vittime)."):L("Countries where the vulnerable systems are.","Paesi in cui si trovano i sistemi vulnerabili.")} ${L("Source","Fonte")}: Shadowserver.</p>`;
+}
+function rows(){
+  const q=$("#q").value.trim().toLowerCase(),t=$("#tier").value,s=$("#sort").value;
+  let R=E.rows.filter(r=>(!t||r.tier===t)&&(!$("#onlycc").checked||r.exposed_cc>0||r.attackers_cc>0)&&(!$("#onlykev").checked||r.kev)&&(!$("#onlyrep").checked||r.reported.length)&&
+    (!q||[r.cve,r.title,r.product,r.nickname,r.description,...r.groups].join(" ").toLowerCase().includes(q)));
+  const key={score:r=>-r.score,exposed:r=>-r.exposed,cc:r=>-(r.exposed_cc*1e6+r.attackers_cc),attackers:r=>-r.attackers,growth:r=>-(r.exposed_7d??-1e9),signals:r=>-(r.source_count*1e9+r.score)}[s];
+  if(key)R=R.slice().sort((a,b)=>key(a)-key(b));
+  return R;
+}
+function sigs(r){const o=[];
+  if(r.kev)o.push(`<span class="sig ${r.kev_ransomware?"r":"k"}" title="CISA KEV ${esc((r.kev_added||"").slice(0,10))}">KEV${r.kev_ransomware?" · ransomware":""}</span>`);
+  if(r.msrc_exploited)o.push(`<span class="sig k">${L("Microsoft: exploited","Microsoft: sfruttata")}</span>`);
+  if(r.trending)o.push(`<span class="sig t">${L("Trending now","Trend del momento")}</span>`);
+  if(r.groups.length)o.push(`<span class="sig g" title="${esc(r.groups.join(", "))}">${r.groups.length} ${L(r.groups.length>1?"groups":"group",r.groups.length>1?"gruppi":"gruppo")}</span>`);
+  if(r.poc)o.push(`<span class="sig">PoC</span>`);
+  if(r.epss!=null&&r.epss>=.1)o.push(`<span class="sig" title="EPSS percentile ${Math.round(100*(r.epss_pct||0))}">EPSS ${Math.round(100*r.epss)}%</span>`);
+  return o.join("")}
+function agree(r){ // the reported figure vs Shadowserver the same day
+  const x=r.reported.find(p=>p.shadowserver_same_day);if(!x)return r.reported.length?`<span class="agree off">${r.reported.length}</span>`:"";
+  const ratio=x.n/Math.max(1,x.shadowserver_same_day),ok=ratio>=.5&&ratio<=2;
+  return `<span class="agree ${ok?"ok":"mid"}" title="${esc(x.source)}: ${nf(x.n)} · Shadowserver ${nf(x.shadowserver_same_day)} (${esc(x.day)})">${r.reported.length} · ${ok?"≈":"≠"}</span>`}
+function drawTable(){
+  const R=rows(),cc=CCL;
+  $("#count").textContent=L(`${R.length} vulnerabilities`,`${R.length} vulnerabilità`)+(R.length>SHOWN?L(` · showing ${SHOWN}`,` · mostrate ${SHOWN}`):"");
+  const head=`<tr><th>#</th><th>CVE</th><th>${L("Status","Stato")}</th><th class="num">${L("Exposed (world)","Esposti (mondo)")}</th><th class="num">${esc(cc)}</th><th class="num">${L("Attacking IPs","IP attaccanti")}</th><th>${L("Exploitation signals","Segnali di sfruttamento")}</th><th title="${esc(L("Figures published by scanning organisations and articles; ≈ when they match Shadowserver on the same day","Cifre pubblicate da organizzazioni di scansione e articoli; ≈ quando corrispondono a Shadowserver nello stesso giorno"))}">${L("Reported","Segnalate")}</th><th class="num" title="${esc(L("Independent signals that agree","Segnali indipendenti concordi"))}">${L("Signals","Segnali")}</th></tr>`;
+  $("#tab").innerHTML=head+R.slice(0,SHOWN).map(r=>{const T=TIERS[r.tier]||["t-r",r.tier];
+    return `<tr class="row${OPEN===r.cve?" open":""}" data-c="${esc(r.cve)}"><td class="muted">${r.rank}</td>
+     <td><b class="mono" style="word-break:normal">${esc(r.cve)}</b>${r.nickname?` <span class="sig t">${esc(r.nickname)}</span>`:""}<div class="small muted">${esc(r.product||r.title||"")}</div></td>
+     <td><span class="tier ${T[0]}">${esc(T[1])}</span></td>
+     <td class="num">${r.exposed?nf(r.exposed)+delta(r.exposed_7d)+spark(r.exposed_series):"–"}</td>
+     <td class="num">${r.exposed_cc?nf(r.exposed_cc):"–"}${r.attackers_cc?`<div class="small up" title="${esc(L("attacking IPs in ","IP attaccanti in ")+cc)}">⚔ ${nf(r.attackers_cc)}</div>`:""}</td>
+     <td class="num">${r.attackers?nf(r.attackers)+delta(r.attackers_7d)+spark(r.attackers_series,"a"):"–"}</td>
+     <td>${sigs(r)}</td><td>${agree(r)}</td><td class="num"><b>${r.source_count}</b></td></tr>`+(OPEN===r.cve?`<tr class="detail"><td colspan="9">${detail(r)}</td></tr>`:"")}).join("");
+  $("#tab").querySelectorAll("tr.row").forEach(tr=>tr.onclick=()=>{OPEN=OPEN===tr.dataset.c?null:tr.dataset.c;drawTable();if(OPEN&&E.maps[OPEN]){SEL=OPEN;MODE=(E.maps[OPEN].scan&&Object.keys(E.maps[OPEN].scan).length)?"scan":"attack";drawMapCtl();drawMap()}});
+  $("#more").innerHTML=R.length>SHOWN?`<button class="btn" id="morebtn">${L("Show more","Mostra altre")}</button>`:"";
+  const mb=$("#morebtn");if(mb)mb.onclick=()=>{SHOWN+=100;drawTable()};
+}
+function bars(list,cls){if(!list||!list.length)return `<p class="small muted">${L("No country map for this CVE today (maps are fetched for the CVEs Red Pill follows and the most exposed ones).","Nessuna mappa per paese oggi per questa CVE (le mappe si scaricano per le CVE seguite da Red Pill e per le più esposte).")}</p>`;
+  const max=Math.max(...list.map(x=>x[1]));return list.map(([k,n])=>`<div class="bar"><span>${esc(k)}</span><i class="${cls||""}" style="width:${Math.max(2,Math.round(110*n/max))}px"></i><b>${nf(n)}</b></div>`).join("")}
+function detail(r){
+  const L2=r.links||{},cc=CCL;
+  const reps=r.reported.map(p=>{const kind={exposed:L("exposed / vulnerable","esposti / vulnerabili"),compromised:L("compromised","compromessi"),attacking:L("attacking","attaccanti")}[p.kind]||p.kind;
+    const cmp=p.shadowserver_same_day?(()=>{const ratio=p.n/Math.max(1,p.shadowserver_same_day);return ` · Shadowserver ${esc(p.day)}: <b>${nf(p.shadowserver_same_day)}</b> <span class="agree ${ratio>=.5&&ratio<=2?"ok":"mid"}">${ratio>=.5&&ratio<=2?L("consistent","coerente"):L("differs","diverge")} ×${ratio.toFixed(2)}</span>`})():"";
+    return `<div class="rep"><b>${p.approx?"≥ ":""}${nf(p.n)}</b> ${esc(kind)} · ${p.by&&p.by!==p.source?esc(p.by)+L(" via "," tramite "):""}${safe(p.url)?`<a href="${escU(p.url)}" target="_blank" rel="noopener">${esc(p.source)}</a>`:esc(p.source)} <span class="muted">${esc(fmtDay(p.date))}</span>${cmp}<div><q>${esc(p.text)}</q></div></div>`}).join("");
+  return `<div class="dgrid">
+   <div><h4>${L("What it is","Cos'è")}</h4><p class="small" style="margin:0 0 6px">${esc(r.title||"")}${r.description?`<br><span class="muted">${esc(r.description)}</span>`:""}</p>
+     <p class="small" style="margin:0">${L("Signals","Segnali")}: ${r.evidence.map(esc).join(" · ")}</p>
+     ${r.groups.length?`<p class="small" style="margin:6px 0 0">${L("Ransomware groups linked","Gruppi ransomware collegati")}: ${r.groups.map(esc).join(", ")}</p>`:""}
+     <p class="small" style="margin:6px 0 0">${L2.scan?`<a href="${escU(L2.scan)}" target="_blank" rel="noopener">${L("Shadowserver: vulnerable map","Shadowserver: mappa vulnerabili")}</a> · `:""}${L2.attack?`<a href="${escU(L2.attack)}" target="_blank" rel="noopener">${L("Shadowserver: attacks","Shadowserver: attacchi")}</a> · `:""}<a href="${escU(L2.nvd)}" target="_blank" rel="noopener">NVD</a> · <a href="entity.html?id=${encodeURIComponent("vulnerability--"+r.cve)}">${L("Entity page","Scheda")}</a></p></div>
+   <div><h4>${L("Vulnerable IPs by country","IP vulnerabili per paese")}</h4>${bars(r.top_countries)}${r.exposed_cc?`<p class="small" style="margin:4px 0 0">${esc(cc)}: <b>${nf(r.exposed_cc)}</b></p>`:""}</div>
+   <div><h4>${L("Attacking IPs by country","IP attaccanti per paese")}</h4>${r.attackers?bars(r.attack_countries,"a"):`<p class="small muted">${L("No exploitation attempts seen by Shadowserver's honeypots today.","Nessun tentativo di sfruttamento visto oggi dagli honeypot di Shadowserver.")}</p>`}</div>
+   <div style="grid-column:1/-1"><h4>${L("Reported figures and cross-check","Cifre segnalate e verifica incrociata")}</h4>${reps||`<p class="small muted">${L("No published figure found for this CVE in the posts and articles Red Pill reads.","Nessuna cifra pubblicata per questa CVE nei post e articoli letti da Red Pill.")}</p>`}</div>
+  </div>`}
+function drawMethod(){
+  $("#method").innerHTML=`<h3>${L("How to read it","Come leggerla")}</h3><div class="small" style="max-width:110ch">${L(
+   `<p><b>Exposed</b>: unique IP addresses that Shadowserver's daily Internet scans found vulnerable to the CVE (a version check or a safe probe, as each scan describes). <b>Attacking IPs</b>: unique source addresses that tried to exploit the CVE against Shadowserver's honeypots; the map of attackers shows where those addresses are registered, not where the victims are. Both are counts for one day (${esc(E.day)}); the small chart is the last 30 days and the % is the change in 7 days.</p>
+    <p><b>Status</b>: <i>exposed and exploited</i> when Shadowserver sees vulnerable systems and at least one source reports exploitation (honeypots, CISA KEV, Microsoft, Trending now, or an article or scanner post about attacks or compromised systems). <b>Signals</b> counts the independent sources that agree. <b>Reported</b>: figures published by scanning organisations (Shadowserver, ONYPHE, GreyNoise, Censys posts) and by the articles Red Pill reads; when the same day is in Shadowserver's series the two are compared (≈ within a factor of 2: different scanners count differently, so a gap is a reason to look, not an error).</p>
+    <p>${esc(CCL)} is the country followed (repository variable <code>REDPILL_EXPOSURE_COUNTRIES</code>). Country maps are fetched each day for the CVEs Red Pill follows (Trending now, Top CVEs, Patch Tuesday, KEV) and the most exposed ones that are also attacked. Data © <a href="https://www.shadowserver.org" target="_blank" rel="noopener">The Shadowserver Foundation</a>, aggregate statistics from its <a href="https://dashboard.shadowserver.org" target="_blank" rel="noopener">public dashboard</a>, read once a day; no IP address is collected or shown. Network owners can get the list of their own exposed systems free from <a href="https://www.shadowserver.org/what-we-do/network-reporting/get-reports/" target="_blank" rel="noopener">Shadowserver's daily reports</a>.</p>`,
+   `<p><b>Esposti</b>: indirizzi IP unici che le scansioni giornaliere di Internet di Shadowserver hanno trovato vulnerabili alla CVE (controllo di versione o verifica sicura, come descritto da ogni scansione). <b>IP attaccanti</b>: indirizzi sorgente unici che hanno tentato di sfruttare la CVE contro gli honeypot di Shadowserver; la mappa degli attaccanti mostra dove sono registrati quegli indirizzi, non dove sono le vittime. Entrambi sono conteggi di un giorno (${esc(E.day)}); il grafico piccolo mostra gli ultimi 30 giorni e la % è la variazione in 7 giorni.</p>
+    <p><b>Stato</b>: <i>esposta e sfruttata</i> quando Shadowserver vede sistemi vulnerabili e almeno una fonte segnala sfruttamento (honeypot, CISA KEV, Microsoft, Trend del momento, o un articolo o post di uno scanner su attacchi o sistemi compromessi). <b>Segnali</b> conta le fonti indipendenti concordi. <b>Segnalate</b>: cifre pubblicate da organizzazioni di scansione (post di Shadowserver, ONYPHE, GreyNoise, Censys) e dagli articoli letti da Red Pill; quando lo stesso giorno è nella serie di Shadowserver le due cifre vengono confrontate (≈ entro un fattore 2: scanner diversi contano in modo diverso, quindi uno scarto è un motivo per approfondire, non un errore).</p>
+    <p>${esc(CCL)} è il paese seguito (variabile del repository <code>REDPILL_EXPOSURE_COUNTRIES</code>). Le mappe per paese si scaricano ogni giorno per le CVE seguite da Red Pill (Trend del momento, Top CVE, Patch Tuesday, KEV) e per le più esposte che sono anche attaccate. Dati © <a href="https://www.shadowserver.org" target="_blank" rel="noopener">The Shadowserver Foundation</a>, statistiche aggregate dalla sua <a href="https://dashboard.shadowserver.org" target="_blank" rel="noopener">dashboard pubblica</a>, lette una volta al giorno; nessun indirizzo IP viene raccolto o mostrato. Chi gestisce una rete può ricevere gratis l'elenco dei propri sistemi esposti con i <a href="https://www.shadowserver.org/what-we-do/network-reporting/get-reports/" target="_blank" rel="noopener">report giornalieri di Shadowserver</a>.</p>`)}</div>`;
+  $("#foot").innerHTML=L("Data: © The Shadowserver Foundation (aggregate statistics), CISA KEV, Microsoft MSRC, FIRST/Empirical EPSS, public posts and articles. Red Pill is free and non-commercial.","Dati: © The Shadowserver Foundation (statistiche aggregate), CISA KEV, Microsoft MSRC, EPSS di FIRST/Empirical, post e articoli pubblici. Red Pill è gratuito e non commerciale.");
+}
+</script>
+</body>
+</html>

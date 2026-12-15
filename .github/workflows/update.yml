@@ -68,7 +68,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}   # read-only here: only raises GitHub API rate limits
           ABUSECH_AUTH_KEY: ${{ secrets.ABUSECH_AUTH_KEY }}
-          ISC_CONTACT: ${{ vars.ISC_CONTACT }}   # optional: contact (email or URL) sent to SANS ISC in the User-Agent, as ISC asks
+          ISC_CONTACT: ${{ vars.ISC_CONTACT }}
+          REDPILL_EXPOSURE_COUNTRIES: ${{ vars.REDPILL_EXPOSURE_COUNTRIES }}   # optional: country followed on the Exposure page (ISO code, default IT)   # optional: contact (email or URL) sent to SANS ISC in the User-Agent, as ISC asks
           VULNCHECK_API_TOKEN: ${{ secrets.VULNCHECK_API_TOKEN }}
           ECRIME_API_KEY: ${{ secrets.ECRIME_API_KEY }}
           OTX_API_KEY: ${{ secrets.OTX_API_KEY }}

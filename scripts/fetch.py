@@ -21,6 +21,7 @@ from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
 from connectors.patchday import (msrc_release, MSRC_META, PATCH_DAYS, schedule_dates)
 from connectors.campaigns import (read_campaign_pages, _ok_nick, nicknames as title_nicknames, activities as title_activities, ACTIVITY)
+from connectors.exposure import (exposure_raw, scanner_posts, exposure_counts, dashboard_link, country_name as expo_country)
 from connectors.supplychain import (malicious_packages, compromised_packages, research_feeds)
 from connectors.ai import (offensive_agency, offensive_iocs, _fwkey, openattacks, openattacks_iocs, atlas, anthropic_reports)
 # ---------- Victim enrichment ----------
@@ -1513,6 +1514,161 @@ def patch_tuesday(data, rows, meta, now=None, n_priority=15, per_group=8):
             "out_of_band": [slim(x) for x in oob[:10]], "priority": [slim(x) for x in out[:n_priority]],
             "products": products, "calendar": cal}
 
+# ---------- Internet exposure: vulnerable systems per CVE and per country, cross-checked across sources ----------
+EXPOSURE_COUNTRIES = tuple(c.strip().upper() for c in os.environ.get("REDPILL_EXPOSURE_COUNTRIES", "IT").split(",") if c.strip()) or ("IT",)
+EXPOSURE = {}  # full table for api/exposure.json (the Exposure page); data.json only gets a summary
+
+def _pct_change(series, back=7):
+    """Change in % between the last value and the value `back` days earlier (None when not measurable)."""
+    if not series or len(series) <= back:
+        return None
+    old, cur = series[-1 - back], series[-1]
+    return None if not old else round(100 * (cur - old) / old)
+
+def _from_hist(h, days=30):
+    """Daily values from the cache history (for CVEs outside Shadowserver's 30-day top 100)."""
+    if not h:
+        return []
+    ks = sorted(h)[-days:]
+    return [h[k] for k in ks]
+
+def exposure_focus(data):
+    """CVEs Red Pill already follows, most important first: they get a per-country map."""
+    out = [x["cve"] for x in data.get("trending", [])] + [x["cve"] for x in data.get("top_cves", [])]
+    out += [x["cve"] for x in MSRC_ROWS if x.get("exploited") or x.get("kev")]
+    out += [x["cve"] for x in data.get("patch_first", [])[:10]] + [k["id"] for k in data.get("kev", [])[:20]]
+    return [c.upper() for c in dict.fromkeys(out) if c]
+
+def reported_counts(data, posts, pages=None):
+    """{CVE: [reported figure]} from scanner posts, article pages read for "Trending now" and headlines."""
+    from collections import defaultdict
+    rep, seen = defaultdict(list), set()
+    def add(c, r):
+        k = (c, r.get("url"), r["n"], r["kind"])
+        if k not in seen:
+            seen.add(k); rep[c].append(r)
+    for p in posts or []:
+        for c in p["cves"]:
+            add(c, {"n": p["n"], "approx": p["approx"], "kind": p["kind"], "by": p["by"], "source": p["source"] + " (Bluesky)",
+                    "url": p["url"], "date": p["date"], "day": p.get("day"), "text": p["text"], "rel": "B"})
+    if pages is None:
+        try:
+            with open("data/campaign_cache.json", encoding="utf-8") as f:
+                pages = json.load(f)
+        except (FileNotFoundError, ValueError):
+            pages = {}
+    for u, pg in pages.items():
+        if not pg.get("ok") or not pg.get("exposure") or not u.startswith("http"):
+            continue
+        name, rel = report_source(u)
+        for x in pg["exposure"]:
+            for c in x["cves"]:
+                add(c, {"n": x["n"], "approx": x["approx"], "kind": x["kind"], "by": x.get("by") or name, "source": name,
+                        "url": u, "date": (pg.get("t") or "")[:19] + "Z", "day": (pg.get("t") or "")[:10], "text": x["text"], "rel": rel})
+    for kind in ("news", "intel", "advisories"):
+        for it in data.get(kind, []):
+            t = it.get("title") or ""
+            if not CVE_RE.search(t):
+                continue
+            for x in exposure_counts(t):
+                name, rel = report_source(it.get("url") or "", it.get("source"))
+                for c in x["cves"]:
+                    add(c, {"n": x["n"], "approx": x["approx"], "kind": x["kind"], "by": x.get("by") or name, "source": name,
+                            "url": it.get("url"), "date": it.get("date"), "day": (it.get("date") or "")[:10], "text": t, "rel": rel})
+    return rep
+
+def exposure(data, raw, posts, countries=EXPOSURE_COUNTRIES, pages=None):
+    """One row per CVE that Shadowserver sees exposed or attacked, or that a source reports a count for, with every
+    independent signal side by side: Shadowserver scans (vulnerable IPs) and honeypots (attacking IPs), counts
+    reported by scanning organisations and articles (and how they compare with Shadowserver on the same day),
+    CISA KEV, Microsoft's exploited flag, EPSS, public exploits, ransomware groups and Trending now."""
+    from collections import defaultdict
+    import math
+    sc, hp = raw.get("scan") or {}, raw.get("honeypot") or {}
+    sw, hw = sc.get("world") or {}, hp.get("world") or {}
+    cc = countries[0]
+    ccn = expo_country(cc)
+    s_cc, h_cc = (sc.get("countries") or {}).get(cc) or {}, (hp.get("countries") or {}).get(cc) or {}
+    sdays, sser = sc.get("days") or [], sc.get("series") or {}
+    hdays, hser = hp.get("days") or [], hp.get("series") or {}
+    hist, maps, desc = raw.get("history") or {}, raw.get("maps") or {}, raw.get("desc") or {}
+    rep = reported_counts(data, posts, pages)
+    groups = defaultdict(set)
+    for g, lst in (data.get("group_cves") or {}).items():
+        for c in lst:
+            groups[c["cve"]].add(g)
+    trending = {x["cve"]: x for x in data.get("trending", [])}
+    top = {x["cve"] for x in data.get("top_cves", [])}
+    msrc = {x["cve"]: x for x in MSRC_ROWS}
+    poc = {e["cve"] for e in data.get("exploits", []) if e.get("cve") and not e.get("detection")}
+    nvd_desc = {x["id"]: x.get("description") for x in data.get("cves", []) if x.get("description")}
+    rows = []
+    for c in sorted(set(sw) | set(hw) | set(rep)):
+        k = KEV_ALL.get(c) or {}
+        m = msrc.get(c) or {}
+        tr = trending.get(c) or {}
+        e = EPSS_CACHE.get(c) or (None, None)
+        s_series = sser.get(c) or _from_hist((hist.get(c) or {}).get("scan"))
+        h_series = hser.get(c) or _from_hist((hist.get(c) or {}).get("attack"))
+        reports = sorted(rep.get(c, []), key=lambda r: r.get("date") or "", reverse=True)[:8]
+        for r in reports:  # the same day in Shadowserver's own series, when both measured exposure
+            if r["kind"] == "exposed" and c in sser and r.get("day") in sdays:
+                r["shadowserver_same_day"] = sser[c][sdays.index(r["day"])]
+        exposed, attackers = sw.get(c, 0), hw.get(c, 0)
+        attacked_by = [s for s, ok in (("Shadowserver honeypots", attackers > 0), ("CISA KEV", bool(k)),
+                                       ("Microsoft: exploited", bool(m.get("exploited"))), ("Trending now", bool(tr)))
+                       if ok] + sorted({r["by"] for r in reports if r["kind"] in ("attacking", "compromised")})
+        evidence = sorted(({"Shadowserver scans"} if exposed else set()) | ({"Shadowserver honeypots"} if attackers else set()) | ({"CISA KEV"} if k else set())
+                          | ({"Microsoft MSRC"} if m.get("exploited") else set()) | {r["by"] or r["source"] for r in reports if (r["by"] or r["source"]) != "Shadowserver" or not (exposed or attackers)}
+                          | ({"Ransomware reports"} if groups.get(c) else set()))
+        tier = ("Exposed and exploited" if exposed and attacked_by else "Exposed" if exposed
+                else "Exploited" if attacked_by else "Reported")
+        score = (10 * math.log10(exposed + 1) + 5 * math.log10(attackers + 1) + 30 * bool(attacked_by) + 20 * bool(k.get("ransomware"))
+                 + 10 * bool(groups.get(c)) + 25 * bool(tr) + 15 * bool(s_cc.get(c) or h_cc.get(c)) + 10 * (e[0] or 0))
+        mp = maps.get(c) or {}
+        title = (tr.get("title") or k.get("title") or m.get("title") or "")
+        vendor = " ".join(x for x in (k.get("vendor") or tr.get("vendor") or "", k.get("product") or tr.get("product") or "") if x)
+        rows.append({
+            "cve": c, "title": title, "product": vendor or (m.get("family") or ""),
+            "description": _short(k.get("description") or nvd_desc.get(c) or (desc.get(c) or {}).get("text") or "", 220),
+            "nickname": (tr.get("nicknames") or [""])[0],
+            "exposed": exposed, "exposed_cc": s_cc.get(c, 0), "exposed_7d": _pct_change(s_series), "exposed_series": s_series[-30:],
+            "attackers": attackers, "attackers_cc": h_cc.get(c, 0), "attackers_7d": _pct_change(h_series), "attackers_series": h_series[-30:],
+            "top_countries": list((mp.get("scan") or {}).items())[:8], "attack_countries": list((mp.get("attack") or {}).items())[:8],
+            "has_map": bool(mp.get("scan") or mp.get("attack")),
+            "kev": bool(k), "kev_added": k.get("date"), "kev_ransomware": bool(k.get("ransomware")),
+            "msrc_exploited": bool(m.get("exploited")), "epss": e[0], "epss_pct": e[1], "poc": c in poc,
+            "groups": sorted(groups.get(c, ()))[:8], "trending": bool(tr), "top_cve": c in top,
+            "reported": reports, "attacked_by": attacked_by, "evidence": evidence, "source_count": len(evidence),
+            "tier": tier, "score": round(score, 1),
+            "links": {"scan": dashboard_link(c) if exposed else None, "attack": dashboard_link(c, "attack") if attackers else None,
+                      "nvd": f"https://nvd.nist.gov/vuln/detail/{c}"}})
+    rows.sort(key=lambda r: (-r["score"], -r["exposed"], r["cve"]))
+    for i, r in enumerate(rows, 1):
+        r["rank"] = i
+    sgeo, hgeo = sc.get("geo") or {}, hp.get("geo") or {}
+    def place(geo):
+        order = list(geo)
+        return {"rank": order.index(ccn) + 1 if ccn in geo else None, "count": geo.get(ccn, 0),
+                "share": round(100 * geo.get(ccn, 0) / max(1, sum(geo.values())), 2), "of": len(order)}
+    day = (sdays or hdays or [raw.get("day") or ""])[-1]
+    summary = {"day": day, "fetched": raw.get("fetched"), "country": cc, "country_name": ccn,
+               "cves_exposed": len(sw), "cves_attacked": len(hw), "both": len(set(sw) & set(hw)),
+               "exposed_total_ips": sum(sgeo.values()), "attacking_total_ips": sum(hgeo.values()),
+               "country_exposed": place(sgeo), "country_attacking": place(hgeo),
+               "cc_cves_exposed": sum(1 for v in s_cc.values() if v), "kev_exposed": sum(1 for r in rows if r["exposed"] and r["kev"]),
+               "reported": sum(len(r["reported"]) for r in rows), "multi_source": sum(1 for r in rows if r["source_count"] >= 3),
+               "top": [{k: r[k] for k in ("cve", "title", "product", "nickname", "exposed", "exposed_cc", "attackers", "tier", "kev", "source_count")}
+                       for r in rows[:5]],
+               "source": "The Shadowserver Foundation (dashboard.shadowserver.org)", "url": "https://dashboard.shadowserver.org"}
+    EXPOSURE.clear()
+    EXPOSURE.update(dict(summary, rows=rows, geo={"scan": sgeo, "attack": hgeo},
+                         maps={c: maps[c] for c in maps if maps[c]}, series_days={"scan": sdays[-30:], "attack": hdays[-30:]}))
+    clean_links(EXPOSURE)  # reported figures carry article links from feeds: only http(s) links reach the site
+    print(f"[ok] Exposure: {len(rows)} CVEs ({summary['both']} exposed and attacked, {summary['reported']} reported figures), "
+          f"{ccn}: {summary['cc_cves_exposed']} CVEs exposed, rank {summary['country_exposed']['rank']}", file=sys.stderr)
+    return summary
+
 # ---------- Most used CVEs: the vulnerabilities that the most threat groups and reports point to ----------
 def cve_summary(cid):
     """One-line description from the CVE record (cve.org), for CVEs that are not in KEV."""
@@ -1836,7 +1992,8 @@ def write_exports(data, outdir):
            "advisories": data["advisories"], "patch-first": data["patch_first"], "trends": data["trends"],
            "groups": data["group_stats"], "takedowns": data["takedowns"], "top-cves": data.get("top_cves", []), "trending": data.get("trending", []), "forecast": data.get("forecast") or {},
            "patch-tuesday": dict(data.get("patch_tuesday") or {}, cves=MSRC_ROWS) if data.get("patch_tuesday") else {},
-           "supply-chain": dict(data.get("supply_info") or {}, packages=data.get("supply", []), news=data.get("supplynews", []))}
+           "supply-chain": dict(data.get("supply_info") or {}, packages=data.get("supply", []), news=data.get("supplynews", [])),
+           "exposure": dict(EXPOSURE) if EXPOSURE else {}}
     for k, v in api.items():
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
@@ -2498,6 +2655,13 @@ def main(outpath):
         errors.append(f"Patch Tuesday: {e}")
         print(f"[error] Patch Tuesday: {e}", file=sys.stderr)
         data["patch_tuesday"] = None
+    try:  # Internet exposure (Shadowserver + cross-checks): an extra, never blocks the update
+        raw = exposure_raw(exposure_focus(data), EXPOSURE_COUNTRIES, describe=cve_summary)
+        data["exposure"] = exposure(data, raw, scanner_posts())
+    except Exception as e:
+        errors.append(f"Exposure: {e}")
+        print(f"[error] Exposure: {e}", file=sys.stderr)
+        data["exposure"] = None
     try:  # software supply chain: an extra, never blocks the update
         data["supply"], data["supplynews"], data["supply_info"] = supply_chain(data, malicious_packages(), compromised_packages(), research_feeds())
         data["iocs"] = drop_benign_iocs(data["iocs"])
