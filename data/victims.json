@@ -1,5 +1,291 @@
 [
 {
+"victim": "welspun.com",
+"group": "scarlett",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:15:31.861395Z",
+"domain": "welspun.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 116,
+"users": 42,
+"third_parties": 126,
+"total": 284
+}
+},
+{
+"victim": "atlashp.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:58.619900Z",
+"domain": "atlashp.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "cantexcc.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:57.621956Z",
+"domain": "cantexcc.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "careoptionsforkids.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:56.638309Z",
+"domain": "careoptionsforkids.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "ccsmed.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:55.628570Z",
+"domain": "ccsmed.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 1,
+"total": 3
+}
+},
+{
+"victim": "ceenta.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:54.570853Z",
+"domain": "ceenta.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "ecintl.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:53.593355Z",
+"domain": "ecintl.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 17,
+"third_parties": 25,
+"total": 46
+}
+},
+{
+"victim": "flastergreenberg.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:52.592847Z",
+"domain": "flastergreenberg.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "gocitywide.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:51.591720Z",
+"domain": "gocitywide.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 0,
+"third_parties": 8,
+"total": 13
+}
+},
+{
+"victim": "harrisonllp.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:50.614106Z",
+"domain": "harrisonllp.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "hhfamily.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:49.487857Z",
+"domain": "hhfamily.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "liveops.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:48.449465Z",
+"domain": "liveops.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 414,
+"third_parties": 7,
+"total": 421
+}
+},
+{
+"victim": "meadhunt.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T19:14:47.412156Z",
+"domain": "meadhunt.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
 "victim": "Bickery",
 "group": "payload",
 "country": "",
@@ -192,10 +478,10 @@
 {
 "victim": "Family Medical Center",
 "group": "genesis",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-15T16:15:37.361890Z",
-"domain": "",
+"domain": "familymc.com",
 "description": "",
 "sources": [
 {
@@ -203,15 +489,22 @@
 "url": "https://www.ransomlook.io/group/genesis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 6,
+"total": 6
+}
 },
 {
 "victim": "John Hargreaves LTD (A part of Palm Grouppe)",
 "group": "genesis",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Manufacturing",
 "date": "2026-12-15T16:15:36.316445Z",
-"domain": "",
+"domain": "john-hargreaves.co.uk",
 "description": "",
 "sources": [
 {
@@ -219,15 +512,22 @@
 "url": "https://www.ransomlook.io/group/genesis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Softlogic Life",
 "group": "genesis",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-15T16:15:35.283952Z",
-"domain": "",
+"domain": "intercity-agency.com",
 "description": "",
 "sources": [
 {
@@ -235,23 +535,36 @@
 "url": "https://www.ransomlook.io/group/genesis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ABB interieurs",
 "group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-15T15:15:56.153216Z",
+"country": "France",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T15:10:15.678863Z",
 "domain": "",
-"description": "",
+"description": "ABB interieurs project folders by year with 2,973 quotations, 735 invoices,contracts and acceptance records; a full HR archive (employee register withBSN national numbers and ID document numbers, salary list for 19 people,payslips, sick-leave reports, holiday balances, CVs of applicants);management minutes 2023�2026; budgets 2025�2028; a restored SQL accountingdatabase of sister company FIXX Totaa",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUJCIGludGVyaWV1cnNAcmh5c2lkYQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T15:09:49.762989Z",
+"screenshot": "https://images.ransomware.live/victims/4ecff525c51f41766b08dd36099957f4.png"
 },
 {
 "victim": "PSK Holding Group Co., Ltd",
@@ -735,6 +1048,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru"
