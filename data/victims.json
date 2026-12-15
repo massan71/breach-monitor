@@ -1,16 +1,16 @@
 [
 {
-"victim": "DefineX",
-"group": "qilin",
+"victim": "A la mode",
+"group": "play",
 "country": "",
 "sector": "",
-"date": "2026-12-15T20:15:24.128181Z",
+"date": "2026-12-15T21:15:24.079630Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
+"url": "https://www.ransomlook.io/group/play"
 }
 ],
 "facts": {}
@@ -146,6 +146,29 @@
 "users": 43,
 "third_parties": 29,
 "total": 82
+}
+},
+{
+"victim": "yp.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-15T20:14:49.945764Z",
+"domain": "yp.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 25,
+"users": 368,
+"third_parties": 26,
+"total": 419
 }
 },
 {
@@ -524,44 +547,6 @@
 }
 },
 {
-"victim": "aventon.com",
-"group": "lockbit5",
-"country": "",
-"sector": "",
-"date": "2026-12-15T18:16:00.020890Z",
-"domain": "aventon.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 94,
-"third_parties": 0,
-"total": 94
-}
-},
-{
-"victim": "Town of East Greenwich",
-"group": "incransom",
-"country": "",
-"sector": "",
-"date": "2026-12-15T18:15:42.246030Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {}
-},
-{
 "victim": "MEDXJORDAN",
 "group": "sanguis",
 "country": "",
@@ -657,6 +642,82 @@
 ],
 "country_src": "ransomware.live",
 "facts": {}
+},
+{
+"victim": "DefineX",
+"group": "qilin",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-15T17:13:10.561774Z",
+"domain": "teamdefinex.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVmaW5lWEBxaWxpbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-15T00:00:00Z",
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "aventon.com",
+"group": "lockbit5",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T17:11:12.016716Z",
+"domain": "aventon.com",
+"description": "Aventon Bikes specializes in electric bicycles, offering a diverse range of models including commute...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXZlbnRvbi5jb21AbG9ja2JpdDU="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 94,
+"third_parties": 0,
+"total": 94
+},
+"attack_date": "2026-12-15T16:26:00Z",
+"screenshot": "https://images.ransomware.live/victims/a667af9a4b66860ba0c0f0c6494b864b.png"
+},
+{
+"victim": "Town of East Greenwich",
+"group": "incransom",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-15T17:09:42.697253Z",
+"domain": "",
+"description": "The East Greenwich,  Rhode Island, offering access to town government info, online payments, permits, and community services.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20="
+}
+],
+"facts": {},
+"attack_date": "2026-12-15T16:24:00Z"
 },
 {
 "victim": "Becker & Poliakoff",
@@ -1293,6 +1354,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
@@ -2753,7 +2815,7 @@
 "country": "China",
 "sector": "Manufacturing",
 "date": "2026-12-13T23:32:38.262566Z",
-"domain": "",
+"domain": "midea.com",
 "description": "Midea is a Chinese multinational appliance giant, the world's largest air-conditioner maker, plus fridges, washing machines, kitchen appliances, robotics via KUKA, headquartered in Foshan and publicly traded. FY2025 revenue hit RMB 458.5 billion (~US$66 billion), up 12% year on year, with net profit of RMB 43.9 billion.\n\nWe hold ~2.25M records: Midea's full employee directory (1.1M accounts with r",
 "sources": [
 {
@@ -2763,11 +2825,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWlkZWFAV2hpdGVhcm1vcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40330"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-13T22:31:00Z",
-"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png"
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"infostealer": {
+"employees": 100,
+"users": 1214,
+"third_parties": 36,
+"total": 1350
+}
 },
 {
 "victim": "GAO RFID",
@@ -2804,7 +2876,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-13T22:13:19.282180Z",
 "domain": "vrominc.com",
-"description": "",
+"description": "Manufacturing",
 "sources": [
 {
 "name": "RansomLook",
@@ -2813,6 +2885,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VlJPTSBBdXRvbWF0aW9uQHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40331"
 }
 ],
 "facts": {},
@@ -2939,7 +3015,7 @@
 "country": "United States",
 "sector": "Other",
 "date": "2026-12-13T18:23:14.455592Z",
-"domain": "",
+"domain": "betterpropertieseastside.com",
 "description": "real estate · United States | [NOT PAID — LEAKED: deadline 2026-12-02 09:59 UTC]",
 "sources": [
 {
@@ -2949,10 +3025,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmV0dGVyIFByb3BlcnRpZXMgRWFzdHNpZGVATjBu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40329"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-13T18:23:11.439018Z"
+"attack_date": "2026-12-13T18:23:11.439018Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hadef & Partners",
@@ -3001,6 +3087,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWFzY2hlayBBdXRvbW9iaWxlIEdtYkhAcGxheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40325"
 }
 ],
 "facts": {},
@@ -3029,6 +3119,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2VzdGVybiBTY2FsZUBwbGF5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40326"
 }
 ],
 "facts": {},
@@ -3057,6 +3151,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RSBkb3BwbGVyQHBsYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40327"
 }
 ],
 "facts": {},
@@ -3076,11 +3174,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-13T16:15:17.989957Z",
 "domain": "dynamatics.com",
-"description": "",
+"description": "Dynamatic Technologies Limited designs and builds highly engineered products for Hydraulic, Aeronautic, Metallurgy and Security applications. With futuristic design, engineering and manufacturing facilities in Europe and India, we are able to meet customers’ exacting requirements on 6 continents.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/orova"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40323"
 }
 ],
 "facts": {},
@@ -3108,6 +3210,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Sk1DT0B2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40322"
 }
 ],
 "facts": {},
@@ -3136,6 +3242,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QlRFRSBTQUB2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40328"
 }
 ],
 "facts": {},
@@ -3164,6 +3274,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TXliYXQuY2hAdmVuMG0="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40320"
 }
 ],
 "country_src": "domain",
@@ -3193,6 +3307,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/S2VzdHVib3VhQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40321"
 }
 ],
 "facts": {},
@@ -3221,6 +3339,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGhpbGlwcGluZSBncm9jZXJ5IGJ1c2luZXNzQFNvdWxHcm91cA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40324"
 }
 ],
 "facts": {},
@@ -3243,6 +3365,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cHJvcGhhYy5sdUBtM3J4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40318"
 }
 ],
 "country_src": "domain",
@@ -3263,7 +3389,7 @@
 "sector": "Education",
 "date": "2026-12-13T10:13:54.442337Z",
 "domain": "hsc.edu",
-"description": "",
+"description": "Membership Organizations",
 "sources": [
 {
 "name": "RansomLook",
@@ -3272,6 +3398,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SGFtcGRlbi1TeWRuZXkgQ29sbGVnZUBxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40319"
 }
 ],
 "facts": {},
@@ -3322,11 +3452,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-13T09:14:26.244751Z",
 "domain": "yanfeng.com",
-"description": "",
+"description": "Yanfeng is a global automotive supplier headquartered in Shanghai, China, specializing in vehicle interiors, seating, electronics, and safety systems.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40317"
 }
 ],
 "facts": {},
@@ -3589,11 +3723,15 @@
 "sector": "Other",
 "date": "2026-12-13T08:15:06.436528Z",
 "domain": "wastecostsolutions.com",
-"description": "",
+"description": "Providing all inclusive, sustainable disposal solutions to some of the company's country's leading businesses and industries",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40312"
 }
 ],
 "facts": {},
@@ -3612,11 +3750,15 @@
 "sector": "Healthcare",
 "date": "2026-12-13T08:15:05.482691Z",
 "domain": "southernmedical.com",
-"description": "",
+"description": "Complete mobile cardiovascular ultrasound",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40313"
 }
 ],
 "facts": {},
@@ -3635,11 +3777,15 @@
 "sector": "Healthcare",
 "date": "2026-12-13T08:15:04.504671Z",
 "domain": "pbsheartbeat.com",
-"description": "",
+"description": "Specializes in medical billing services",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/pear"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40314"
 }
 ],
 "facts": {},
@@ -3667,6 +3813,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2Fzb2wuY29tQFNjYXJsZXR0Z3JvdXA="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40316"
 }
 ],
 "facts": {},
@@ -3695,6 +3845,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWlzc2lzc2lwcGkgRGVwYXJ0bWVudCBvZiBUcmFuc3BvcnRhdGlvbkBwZWFy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40315"
 }
 ],
 "facts": {},
@@ -3762,6 +3916,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWFyY2hvZmRpbWVzLm9yZ0BTY2FybGV0dGdyb3Vw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40309"
 }
 ],
 "facts": {},
@@ -3791,6 +3949,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UMO0bGUgw4ljby1jb25jZXB0aW9uQEFsZHVpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40310"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ],
 "facts": {},
@@ -3817,6 +3983,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXJ0aHJleEBJbmNlcHRpb24="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40306"
 }
 ],
 "facts": {},
@@ -3845,6 +4015,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FydmFuYSBDby5ASW5jZXB0aW9u"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40307"
 }
 ],
 "facts": {},
@@ -3873,6 +4047,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/NDYwIFJlYWx0eUBhbnViaXM="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40304"
 }
 ],
 "facts": {},
@@ -3917,6 +4095,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmFsbWV0IE95akBGYWxjb24="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40308"
 }
 ],
 "facts": {},
@@ -3946,6 +4128,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2hhcmxpZSBDcmFuZSBQYXJpc0BBbGR1aW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40305"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
 }
 ],
 "facts": {
@@ -3974,6 +4164,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJvY2VzcyBUZWNobm9sb2d5IFNvbHV0aW9uc0BPcm92YQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40300"
 }
 ],
 "facts": {},
@@ -3994,7 +4188,7 @@
 "sector": "Hospitality",
 "date": "2026-12-12T19:38:53.610638Z",
 "domain": "recreationalgroup.com",
-"description": "",
+"description": "Civil Engineering Construction",
 "sources": [
 {
 "name": "RansomLook",
@@ -4003,6 +4197,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGhlIFJlY3JlYXRpb25hbCBHcm91cEBxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40299"
 }
 ],
 "facts": {},
@@ -4031,6 +4229,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RHJ1Y2tlcmVpIEJsb2NoIEFHQGJyYXZveA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40303"
 }
 ],
 "facts": {},
@@ -4060,6 +4262,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qml6dGVjaCBDYXJlIENhbGxjZW50ZXJzIFNlcnZpY2VAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40293"
 }
 ],
 "facts": {},
@@ -4090,6 +4296,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40294"
 }
 ],
 "country_src": "text",
@@ -4118,6 +4328,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/WFBSRVNTSU9OUyBPZiBNZSBKZXdlbGxlcnkgVHJhZGluZyBMTENAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40296"
 }
 ],
 "facts": {},
@@ -4146,6 +4360,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3Jvd24gR2VtcyBQcml2YXRlIExpbWl0ZWRAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40297"
 }
 ],
 "facts": {},
@@ -4174,6 +4392,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHVyZSBDdWx0dXJlZCBEaWFtb25kcyBMTFBAT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40298"
 }
 ],
 "facts": {},
@@ -4202,6 +4424,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/THVtaW5vdXMgRlpDT0BPcm92YQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40290"
 }
 ],
 "facts": {},
@@ -4230,6 +4456,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGhlIERhenpsZSBJbnRlcm5hdGlvbmFsQE9yb3Zh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40291"
 }
 ],
 "facts": {},
@@ -4258,6 +4488,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHVyZSBHcm93biBEaWFtb25kc0BPcm92YQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40292"
 }
 ],
 "facts": {},
@@ -4287,6 +4521,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGhlIEJyYWRsZXkgTGF3IEZpcm1AT3JvdmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40295"
 }
 ],
 "facts": {},
@@ -4306,7 +4544,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-12T15:14:42.370183Z",
 "domain": "dentaurum.de",
-"description": "",
+"description": "Manufacturing",
 "sources": [
 {
 "name": "RansomLook",
@@ -4315,6 +4553,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVudGF1cnVtQHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40288"
 }
 ],
 "facts": {},
@@ -4330,18 +4572,28 @@
 {
 "victim": "COPAG",
 "group": "thegentlemen",
-"country": "",
+"country": "Marocco",
 "sector": "",
 "date": "2026-12-12T15:13:35.553717Z",
-"domain": "",
-"description": "",
+"domain": "copag.ma",
+"description": "COPAG groups 24,000 farmers into 72 member cooperatives around Taroudant, Morocco, and turned 9.13 billion dirhams of revenue in 2025, up 12.15 percent and 27th in the national ranking.The Jaouda brand covers pasteurised and UHT milk, yogurt, cheese and juice, while Jayda handles red meat and COPAG Delight exports citrus and early produce.Milk collection exceeds 1.2 million litres a day f",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40289"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 36,
+"users": 588,
+"third_parties": 32,
+"total": 656
+}
 },
 {
 "victim": "James W. Fowler",
@@ -4364,6 +4616,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40301"
 }
 ],
 "facts": {},
@@ -4395,6 +4651,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/interlock"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40302"
 }
 ],
 "facts": {},
@@ -4421,6 +4681,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RG9ub3IgQWxsaWFuY2VAcmh5c2lkYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40286"
 }
 ],
 "facts": {},
@@ -4436,10 +4700,10 @@
 {
 "victim": "OCR",
 "group": "rhysida",
-"country": "",
+"country": "Portugal",
 "sector": "Technology",
 "date": "2026-12-12T10:49:36.464159Z",
-"domain": "",
+"domain": "ocr.pt",
 "description": "OCR OCR develops and integrates business applications, ensuring all technical infrastructure, systems, and communications. 360� vision and action. Beyond software, OCR provides integrated solutions and turnkey services covering various areas related to management.    More",
 "sources": [
 {
@@ -4449,11 +4713,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/T0NSQHJoeXNpZGE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40287"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-12T10:48:57.812977Z",
-"screenshot": "https://images.ransomware.live/victims/0438afe21ef719cf99a2aaf719165fd8.png"
+"screenshot": "https://images.ransomware.live/victims/0438afe21ef719cf99a2aaf719165fd8.png",
+"infostealer": {
+"employees": 1,
+"users": 5,
+"third_parties": 1,
+"total": 7
+}
 },
 {
 "victim": "Hunton Andrews Kurth",
@@ -4461,16 +4735,26 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-12T09:14:48.670325Z",
-"domain": "",
-"description": "",
+"domain": "hunton.com",
+"description": "Hunton Andrews Kurth LLP is a global law firm with a legacy of 125 years, known for its collaborative …",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leakeddata"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40285"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "Fallon County Federal Credit Union",
@@ -4478,7 +4762,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-12T08:59:08.387377Z",
-"domain": "",
+"domain": "falloncounty.net",
 "description": "The O'Fallon Historical Museum is dedicated to preserving and showcasing the history, culture, \nand community stories of Baker, Montana, and Fallon County. \n\nWe are going to upload company data soon. You will find financial data (audit, payment details)\n, personal files and customers data.",
 "sources": [
 {
@@ -4488,11 +4772,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RmFsbG9uIENvdW50eSBGZWRlcmFsIENyZWRpdCBVbmlvbkBha2lyYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40280"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
-"attack_date": "2026-12-12T00:00:00Z"
+"attack_date": "2026-12-12T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Bob Rogers Travel, Inc",
@@ -4510,6 +4804,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qm9iIFJvZ2VycyBUcmF2ZWwsIEluY0Bha2lyYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40281"
 }
 ],
 "facts": {},
@@ -4537,6 +4835,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YWFmYXEuYWVAbG9ja2JpdDU="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40284"
 }
 ],
 "country_src": "domain",
@@ -4587,6 +4889,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Rmlyc3QgU3RvcCBIZWFsdGhAUmVkd2lyZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40282"
 }
 ],
 "facts": {},
@@ -4616,6 +4922,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2VsbG5pdGVAUmVkd2lyZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40283"
 }
 ],
 "facts": {},
@@ -4632,50 +4942,80 @@
 {
 "victim": "Green Circle Growers",
 "group": "majinahanashi",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-12T07:15:00.137258Z",
-"domain": "",
-"description": "",
+"domain": "greencirclegrowers.com",
+"description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/majinahanashi"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40276"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Cormeilles-en-Parisis",
 "group": "majinahanashi",
-"country": "",
+"country": "France",
 "sector": "",
 "date": "2026-12-12T07:14:59.187492Z",
-"domain": "",
-"description": "",
+"domain": "ville-cormeilles95.fr",
+"description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/majinahanashi"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40277"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 24,
+"third_parties": 2,
+"total": 26
+}
 },
 {
 "victim": "RW Dienstleistungs Group",
 "group": "majinahanashi",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-12T07:14:58.234999Z",
-"domain": "",
-"description": "",
+"domain": "rwd-group.de",
+"description": "PENDING\nPublication scheduled: 2026-12-14T05:56:00Z\nAttachments: 1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/majinahanashi"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40278"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "WaterFund",
@@ -4689,6 +5029,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20x"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40279"
 }
 ],
 "facts": {},
@@ -4707,11 +5051,15 @@
 "sector": "Government & Defense",
 "date": "2026-12-12T06:15:01.154588Z",
 "domain": "coloradodefenders.us",
-"description": "",
+"description": "The Colorado Office of the State Public Defender is a government agency that provides legal representation to individuals facing criminal charges who cannot afford an attorney.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40273"
 }
 ],
 "facts": {},
@@ -4739,6 +5087,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmVkYnJpZGdlZHRhLmNvbUBTY2FybGV0dGdyb3Vw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40272"
 }
 ],
 "facts": {},
@@ -4767,6 +5119,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGVubnNjb0BXYWxsc3RyZWV0"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40274"
 }
 ],
 "facts": {},
@@ -4794,6 +5150,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YnVzeWtpZC5jb21AS290aWs="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40275"
 }
 ],
 "facts": {},
@@ -4822,6 +5182,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGl6emEgSHV0LCBMTENASW5jZXB0aW9u"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40271"
 }
 ],
 "facts": {},
@@ -5184,6 +5548,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2VnZWRpbS5jb21AU2NhcmxldHRncm91cA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40269"
 }
 ],
 "facts": {},
@@ -5240,6 +5608,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW9ubyBXaW5kIENhc2lub0BicmF2b3g="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40270"
 }
 ],
 "facts": {},
