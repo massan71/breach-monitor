@@ -1,5 +1,91 @@
 [
 {
+"victim": "BirdDog Media",
+"group": "spirals",
+"country": "",
+"sector": "",
+"date": "2026-12-15T22:15:43.029433Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/spirals"
+}
+],
+"facts": {}
+},
+{
+"victim": "Assured Storm Protection",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-15T22:15:39.108384Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Nuso",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-15T22:15:38.121712Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Western Water",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-15T22:15:37.126324Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "megapalacehotel.com",
+"group": "gorgona",
+"country": "",
+"sector": "",
+"date": "2026-12-15T22:15:15.637854Z",
+"domain": "megapalacehotel.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "A la mode",
 "group": "play",
 "country": "",
@@ -261,248 +347,6 @@
 }
 },
 {
-"victim": "welspun.com",
-"group": "scarlett",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:15:31.861395Z",
-"domain": "welspun.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/scarlettgroup"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 116,
-"users": 42,
-"third_parties": 126,
-"total": 284
-}
-},
-{
-"victim": "atlashp.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:58.619900Z",
-"domain": "atlashp.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "cantexcc.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:57.621956Z",
-"domain": "cantexcc.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 2,
-"total": 2
-}
-},
-{
-"victim": "careoptionsforkids.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:56.638309Z",
-"domain": "careoptionsforkids.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "ccsmed.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:55.628570Z",
-"domain": "ccsmed.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 1,
-"third_parties": 1,
-"total": 3
-}
-},
-{
-"victim": "ceenta.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:54.570853Z",
-"domain": "ceenta.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 2,
-"users": 0,
-"third_parties": 0,
-"total": 2
-}
-},
-{
-"victim": "ecintl.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:53.593355Z",
-"domain": "ecintl.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 4,
-"users": 17,
-"third_parties": 25,
-"total": 46
-}
-},
-{
-"victim": "flastergreenberg.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:52.592847Z",
-"domain": "flastergreenberg.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "gocitywide.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:51.591720Z",
-"domain": "gocitywide.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 5,
-"users": 0,
-"third_parties": 8,
-"total": 13
-}
-},
-{
-"victim": "harrisonllp.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:50.614106Z",
-"domain": "harrisonllp.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
-},
-{
-"victim": "hhfamily.com",
-"group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T19:14:49.487857Z",
-"domain": "hhfamily.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 3,
-"total": 3
-}
-},
-{
 "victim": "liveops.com",
 "group": "braincipher",
 "country": "",
@@ -545,6 +389,314 @@
 "third_parties": 1,
 "total": 1
 }
+},
+{
+"victim": "welspun.com",
+"group": "scarlett",
+"country": "India",
+"sector": "Manufacturing",
+"date": "2026-12-15T18:32:56.323484Z",
+"domain": "welspun.com",
+"description": "Welspun World is a multinational conglomerate operating in over 50 countries, with businesses in textiles, steel pipes, infrastructure, flooring, logistics and renewable energy.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/scarlettgroup"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2Vsc3B1bi5jb21AU2NhcmxldHRncm91cA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 116,
+"users": 42,
+"third_parties": 126,
+"total": 284
+},
+"attack_date": "2026-12-15T05:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/2fa4f608b63cf0922321c3e26cbb7ca3.png"
+},
+{
+"victim": "atlashp.com",
+"group": "braincipher",
+"country": "Brazil",
+"sector": "Technology",
+"date": "2026-12-15T18:26:18.814545Z",
+"domain": "atlashp.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXRsYXNocC5jb21AQnJhaW5DaXBoZXI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T18:26:04.937310Z",
+"screenshot": "https://images.ransomware.live/victims/a285a44813875cc5152f412e9fa5a42b.png"
+},
+{
+"victim": "cantexcc.com",
+"group": "braincipher",
+"country": "Mexico",
+"sector": "Manufacturing",
+"date": "2026-12-15T18:25:45.358684Z",
+"domain": "cantexcc.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2FudGV4Y2MuY29tQEJyYWluQ2lwaGVy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+},
+"attack_date": "2026-12-15T18:25:31.550788Z",
+"screenshot": "https://images.ransomware.live/victims/5dc6d78312abebcfb12cc3ac3c9bde52.png"
+},
+{
+"victim": "careoptionsforkids.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-15T18:25:11.494445Z",
+"domain": "careoptionsforkids.com",
+"description": "[AI generated] N/A\n\nI don't have verified, reliable information about a company specifically operating under \"careoptionsforkids.com.\" Rather than speculate or provide potentially inaccurate details about its business activities, industry classification, or country of operation, I'm flagging this as unknown. If you have additional context (e.g., documents, screenshots, or specific details about th",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2FyZW9wdGlvbnNmb3JraWRzLmNvbUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T18:24:48.007749Z",
+"screenshot": "https://images.ransomware.live/victims/b0477588138b491a1789076c9ee88f66.png"
+},
+{
+"victim": "ccsmed.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-15T18:24:28.084272Z",
+"domain": "ccsmed.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2NzbWVkLmNvbUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 1,
+"total": 3
+},
+"attack_date": "2026-12-15T18:24:14.320580Z",
+"screenshot": "https://images.ransomware.live/victims/e5c19f9a7cddefaf015bbb1fec51e581.png"
+},
+{
+"victim": "ceenta.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "",
+"date": "2026-12-15T18:23:54.661929Z",
+"domain": "ceenta.com",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a company specifically operating at \"ceenta.com\" to provide an accurate factual description. Rather than risk providing inaccurate details about its operations, industry classification, or country of origin, I'd recommend verifying this through direct lookup of the website, business registries, or WHOIS/domain information for ac",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2VlbnRhLmNvbUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+},
+"attack_date": "2026-12-15T18:23:39.314993Z",
+"screenshot": "https://images.ransomware.live/victims/5de9fb307059a5d932a98242f8d45c5b.png"
+},
+{
+"victim": "ecintl.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-15T18:23:19.415683Z",
+"domain": "ecintl.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZWNpbnRsLmNvbUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 17,
+"third_parties": 25,
+"total": 46
+},
+"attack_date": "2026-12-15T18:23:02.957917Z",
+"screenshot": "https://images.ransomware.live/victims/bc701da854ee42007cd2b381fcbdcd89.png"
+},
+{
+"victim": "flastergreenberg.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-15T18:22:43.224414Z",
+"domain": "flastergreenberg.com",
+"description": "[AI generated] Flaster Greenberg PC is a United States-based law firm providing legal services across multiple practice areas, including business and corporate law, litigation, intellectual property, real estate, bankruptcy, employment law, and family law. Headquartered in New Jersey with additional offices in Pennsylvania and Delaware, the firm serves businesses, organizations, and individual cli",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Zmxhc3RlcmdyZWVuYmVyZy5jb21AQnJhaW5DaXBoZXI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T18:22:28.173648Z",
+"screenshot": "https://images.ransomware.live/victims/92023234b147636b5bc6b226eefbaef4.png"
+},
+{
+"victim": "gocitywide.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-15T18:22:08.377165Z",
+"domain": "gocitywide.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z29jaXR5d2lkZS5jb21AQnJhaW5DaXBoZXI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 0,
+"third_parties": 8,
+"total": 13
+},
+"attack_date": "2026-12-15T18:21:54.453132Z",
+"screenshot": "https://images.ransomware.live/victims/66d1b538ac8441e4f88ec1e7f72b63a3.png"
+},
+{
+"victim": "harrisonllp.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-15T18:21:35.018888Z",
+"domain": "harrisonllp.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGFycmlzb25sbHAuY29tQEJyYWluQ2lwaGVy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-15T18:21:21.505114Z",
+"screenshot": "https://images.ransomware.live/victims/b94cf73035dff4ab005ff6c2cf675c1e.png"
+},
+{
+"victim": "hhfamily.com",
+"group": "braincipher",
+"country": "",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T18:21:01.325989Z",
+"domain": "hhfamily.com",
+"description": "[AI generated] N/A",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGhmYW1pbHkuY29tQEJyYWluQ2lwaGVy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+},
+"attack_date": "2026-12-15T18:20:42.837368Z",
+"screenshot": "https://images.ransomware.live/victims/1ea0e898ea6ce1d2a2017f4447c596f9.png"
 },
 {
 "victim": "MEDXJORDAN",
@@ -750,6 +902,167 @@
 }
 ],
 "country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "etrann.com",
+"group": "gorgona",
+"country": "Russia",
+"sector": "Not Found",
+"date": "2026-12-15T16:29:52.747520Z",
+"domain": "etrann.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "glaza63.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:51.713378Z",
+"domain": "glaza63.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "railsrv.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:50.681015Z",
+"domain": "railsrv.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tr-gruz.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:49.674834Z",
+"domain": "tr-gruz.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tr-tech.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:48.679680Z",
+"domain": "tr-tech.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "vertex-awp.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:47.705198Z",
+"domain": "vertex-awp.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "raiden.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:46.700787Z",
+"domain": "raiden.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
 "facts": {},
 "infostealer": {
 "employees": 0,
@@ -1354,6 +1667,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
