@@ -1,5 +1,243 @@
 [
 {
+"victim": "DefineX",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:15:24.128181Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "nshealth.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-15T20:14:55.887876Z",
+"domain": "nshealth.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 95,
+"users": 139,
+"third_parties": 46,
+"total": 280
+}
+},
+{
+"victim": "pelotongroup.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:54.900701Z",
+"domain": "pelotongroup.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 2,
+"third_parties": 10,
+"total": 14
+}
+},
+{
+"victim": "railpros.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:53.874248Z",
+"domain": "railpros.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "scentsy.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:52.887402Z",
+"domain": "scentsy.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 1425,
+"third_parties": 1,
+"total": 1427
+}
+},
+{
+"victim": "sperohealth.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:51.906533Z",
+"domain": "sperohealth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "winona.edu",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:50.932381Z",
+"domain": "winona.edu",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 43,
+"third_parties": 29,
+"total": 82
+}
+},
+{
+"victim": "yp.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-15T20:14:49.945764Z",
+"domain": "yp.ca",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 25,
+"users": 368,
+"third_parties": 26,
+"total": 419
+}
+},
+{
+"victim": "montereyfinancial.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:48.902341Z",
+"domain": "montereyfinancial.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 314,
+"third_parties": 1,
+"total": 315
+}
+},
+{
+"victim": "curanahealth.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:47.850434Z",
+"domain": "curanahealth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "uslawshield.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-15T20:14:46.776665Z",
+"domain": "uslawshield.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 381,
+"third_parties": 0,
+"total": 381
+}
+},
+{
 "victim": "welspun.com",
 "group": "scarlett",
 "country": "",
@@ -286,22 +524,6 @@
 }
 },
 {
-"victim": "Bickery",
-"group": "payload",
-"country": "",
-"sector": "",
-"date": "2026-12-15T18:16:03.961512Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {}
-},
-{
 "victim": "aventon.com",
 "group": "lockbit5",
 "country": "",
@@ -543,6 +765,29 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Bickery",
+"group": "payload",
+"country": "Netherlands",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T16:07:51.118059Z",
+"domain": "",
+"description": "Bickery is a leading distributor of international brands in the beverage, snack, and impulse product sectors, catering to both the horeca and retail markets. The company offers a wide range of premium products and has established a strong reputation as a reliable brand builder in the Netherlands. With over 40 years of experience, Bickery operates through various divisions, providing full-service s",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmlja2VyeUBwYXlsb2Fk"
+}
+],
+"facts": {},
+"attack_date": "2026-12-15T16:07:18.458224Z",
+"data_size": "200 GB",
+"country_src": "text"
 },
 {
 "victim": "ABB interieurs",
@@ -1048,6 +1293,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
