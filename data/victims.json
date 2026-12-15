@@ -1,5 +1,124 @@
 [
 {
+"victim": "Becker & Poliakoff",
+"group": "syntax",
+"country": "",
+"sector": "",
+"date": "2026-12-15T16:30:28.918052Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
+}
+],
+"facts": {}
+},
+{
+"victim": "Texas Commission on Environmental Quality",
+"group": "shard",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-15T16:30:24.514009Z",
+"domain": "tceq.texas.gov",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Family Medical Center",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-15T16:15:37.361890Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "John Hargreaves LTD (A part of Palm Grouppe)",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-15T16:15:36.316445Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Softlogic Life",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-15T16:15:35.283952Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "ABB interieurs",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-15T15:15:56.153216Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "PSK Holding Group Co., Ltd",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-15T15:15:53.381572Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "State of Alberta [UPDATE]",
 "group": "azur",
 "country": "",
@@ -18,8 +137,8 @@
 {
 "victim": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-15T12:15:23.349160Z",
 "domain": "",
 "description": "",
@@ -27,6 +146,28 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Mineracao Santa Edwiges Extracao E Britamento Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-15T12:09:25.516171Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-15T12:09:12.419576Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/00a16802d815d9d0ac7ce4b4718037c2.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWluZXJhY2FvIFNhbnRhIEVkd2lnZXMgRXh0cmFjYW8gRSBCcml0YW1lbnRvIEx0ZGFAbWVkdXNhbG9ja2Vy"
 }
 ],
 "facts": {}
@@ -74,36 +215,6 @@
 "facts": {},
 "attack_date": "2026-12-15T09:44:53.838387Z",
 "screenshot": "https://images.ransomware.live/victims/79446a4e3695049d280bfa69cbe0c797.png"
-},
-{
-"victim": "fijisportclub.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "Hospitality",
-"date": "2026-12-15T09:23:43.676450Z",
-"domain": "fijisportclub.ru",
-"description": "Revenue: 4.8m$ · Employees: 20-50 · Data exfiltrated: 1gb financial data",
-"attack_date": "2026-12-15T09:23:42.374165Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
-"sources": [
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/ZmlqaXNwb3J0Y2x1Yi5ydUBHb3Jnb25h"
-}
-],
-"facts": {
-"employees": "20",
-"data": "1 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
 },
 {
 "victim": "Vision Resources of Central Pennsylvania",
@@ -423,14 +534,14 @@
 "facts": {}
 },
 {
-"victim": "fi*********ub.ru",
+"victim": "fijisportclub.ru",
 "group": "gorgona",
-"country": "",
-"sector": "",
+"country": "Russia",
+"sector": "Hospitality",
 "date": "2026-12-14T23:24:38.330710Z",
-"domain": "",
+"domain": "fijisportclub.ru",
 "description": "Revenue: 4.8m$ · Employees: 20-50 · Data exfiltrated: 1gb financial data",
-"attack_date": "2026-12-14T23:24:37.743576Z",
+"attack_date": "2026-12-15T09:23:42.374165Z",
 "data_size": "",
 "ransom": "",
 "screenshot": "",
@@ -438,13 +549,26 @@
 "sources": [
 {
 "name": "ransomware.live",
-"url": "https://www.ransomware.live/id/ZmkqKioqKioqKip1Yi5ydUBHb3Jnb25h"
+"url": "https://www.ransomware.live/id/ZmlqaXNwb3J0Y2x1Yi5ydUBHb3Jnb25h"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
 }
 ],
 "facts": {
 "employees": "20",
 "data": "1 GB"
-}
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"masked_as": [
+"fi*********ub.ru"
+]
 },
 {
 "victim": "mortenson",
@@ -775,6 +899,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmVsc29uIE11bGxpbnMgUmlsZXkgJiBTY2FyYm9yb3VnaEBTeW50YXg="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
 }
 ],
 "facts": {}
@@ -1603,6 +1731,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWVnKioqKioqKioqdGVsLnJ1QEdvcmdvbmE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
 }
 ],
 "facts": {
@@ -1675,6 +1807,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZioqKi5ydUBHb3Jnb25h"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
 }
 ],
 "facts": {
@@ -2031,6 +2167,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SW50ZXJmYWl0aCBDb21tdW5pdHkgU2VydmljZXNAU2hhcmQ="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
 }
 ],
 "facts": {},
@@ -2100,6 +2240,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SGFkZWYgJiBQYXJ0bmVyc0BTeW50YXg="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
 }
 ],
 "facts": {},
@@ -2426,6 +2570,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3VuIENpdHkgSGlsdG9uIEhlYWQgQ29tbXVuaXR5IEFzc29jaWF0aW9uQFNoYXJk"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shard"
 }
 ],
 "facts": {},
