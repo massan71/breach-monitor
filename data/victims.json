@@ -1,5 +1,85 @@
 [
 {
+"victim": "Fannie Mae",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:57:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brunello Cucinelli",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:56:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Loro Piana",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:55:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prada Group",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:54:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Gucci",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:53:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
 "victim": "Fabtek Aero",
 "group": "endzone",
 "country": "",
