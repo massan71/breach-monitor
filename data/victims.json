@@ -3,7 +3,7 @@
 "victim": "mortenson",
 "group": "iah647",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-14T23:14:36.005741Z",
 "domain": "",
 "description": "",
@@ -15,6 +15,33 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "schmieding.com",
+"group": "safepay",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-14T22:59:42.438763Z",
+"domain": "schmieding.com",
+"description": "Established in 1936 by twin brothers Herbert and Hubert Schmieding, the company has developed into an established supplier of fresh …",
+"attack_date": "2026-12-14T21:01:24.087477Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d94f9aeb16d1cf8fda70951027064876.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2NobWllZGluZy5jb21Ac2FmZXBheQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "apollo",
