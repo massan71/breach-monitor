@@ -1,28 +1,5 @@
 [
 {
-"victim": "takaful.ae",
-"group": "lockbit5",
-"country": "UAE",
-"sector": "",
-"date": "2026-12-14T23:14:54.297512Z",
-"domain": "takaful.ae",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 55,
-"third_parties": 2,
-"total": 57
-}
-},
-{
 "victim": "mortenson",
 "group": "iah647",
 "country": "",
@@ -41,8 +18,8 @@
 {
 "victim": "apollo",
 "group": "iah647",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-14T22:14:52.038549Z",
 "domain": "",
 "description": "",
@@ -52,7 +29,8 @@
 "url": "https://www.ransomlook.io/group/iah647"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "TWPD Law",
@@ -82,6 +60,56 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "takaful.ae",
+"group": "lockbit5",
+"country": "UAE",
+"sector": "Financial Services",
+"date": "2026-12-14T20:50:19.612420Z",
+"domain": "takaful.ae",
+"description": "Takaful Insurance, also known as Abu Dhabi National Takaful Company, provides Sharia-compliant insur...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGFrYWZ1bC5hZUBsb2NrYml0NQ=="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 55,
+"third_parties": 2,
+"total": 57
+},
+"attack_date": "2026-12-14T19:55:00Z",
+"screenshot": "https://images.ransomware.live/victims/5c7ea5b28983f0460d1a91f1f61deaea.png"
+},
+{
+"victim": "apollo",
+"group": "iah6477",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-14T20:48:55.437791Z",
+"domain": "",
+"description": "Size: 71.5 GiB",
+"attack_date": "2026-12-14T20:48:38.342252Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3b4e303da80a1eea27f6aa1db9674eaa.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXBvbGxvQGlhaDY0Nzc="
 }
 ],
 "facts": {}
@@ -3420,6 +3448,29 @@
 "users": 64234,
 "third_parties": 35,
 "total": 64270
+}
+},
+{
+"victim": "Nestlé",
+"group": "onslaught",
+"country": "Switzerland",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-12T01:40:29.936934Z",
+"domain": "nestle.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/onslaught"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1595,
+"users": 5730,
+"third_parties": 1509,
+"total": 8834
 }
 },
 {
