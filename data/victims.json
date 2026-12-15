@@ -1,5 +1,59 @@
 [
 {
+"victim": "Bickery",
+"group": "payload",
+"country": "",
+"sector": "",
+"date": "2026-12-15T18:16:03.961512Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {}
+},
+{
+"victim": "aventon.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-12-15T18:16:00.020890Z",
+"domain": "aventon.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 94,
+"third_parties": 0,
+"total": 94
+}
+},
+{
+"victim": "Town of East Greenwich",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-15T18:15:42.246030Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "MEDXJORDAN",
 "group": "sanguis",
 "country": "",
@@ -202,18 +256,30 @@
 {
 "victim": "PSK Holding Group Co., Ltd",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-15T15:15:53.381572Z",
-"domain": "",
+"country": "Thailand",
+"sector": "Other",
+"date": "2026-12-15T14:11:36.778710Z",
+"domain": "pskholding.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-15T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/d641863b87b189ee9c64883cebbb2a8b.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "State of Alberta [UPDATE]",
@@ -670,6 +736,7 @@
 },
 "masked_as": [
 "fi*********ub.ru",
+"fi*********ub.ru",
 "fi*********ub.ru"
 ]
 },
@@ -1029,7 +1096,8 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T18:21:42.129695Z"
+"attack_date": "2026-12-14T18:21:42.129695Z",
+"screenshot": "https://images.ransomware.live/victims/b62212368c483d576003ae6581670916.png"
 },
 {
 "victim": "Derrick Law Firm",
