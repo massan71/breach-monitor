@@ -39,22 +39,6 @@
 "facts": {}
 },
 {
-"victim": "World Freight Company",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-14T22:15:14.270911Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
 "victim": "apollo",
 "group": "iah647",
 "country": "",
@@ -87,86 +71,6 @@
 "facts": {}
 },
 {
-"victim": "Hanssak Co., Ltd.",
-"group": "metaencryptor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T21:16:12.704571Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/metaencryptor"
-}
-],
-"facts": {}
-},
-{
-"victim": "ICOMER Technology Co., Ltd.",
-"group": "metaencryptor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T21:16:11.675621Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/metaencryptor"
-}
-],
-"facts": {}
-},
-{
-"victim": "SHINWOO ENG CO., LTD.",
-"group": "metaencryptor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T21:16:10.639350Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/metaencryptor"
-}
-],
-"facts": {}
-},
-{
-"victim": "Doowon.Co., Ltd.",
-"group": "metaencryptor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T21:16:09.646378Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/metaencryptor"
-}
-],
-"facts": {}
-},
-{
-"victim": "KCC Information & Communication",
-"group": "metaencryptor",
-"country": "",
-"sector": "",
-"date": "2026-12-14T21:16:08.627475Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/metaencryptor"
-}
-],
-"facts": {}
-},
-{
 "victim": "Swanson, Martin & Bell",
 "group": "2027dataleaks",
 "country": "",
@@ -181,6 +85,144 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "World Freight Company",
+"group": "qilin",
+"country": "",
+"sector": "Transportation",
+"date": "2026-12-14T19:51:50.093716Z",
+"domain": "worldfreightcompany.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V29ybGQgRnJlaWdodCBDb21wYW55QHFpbGlu"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/64706b328da41d9c20d89cd08c1cca7b.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Hanssak Co., Ltd.",
+"group": "metaencryptor",
+"country": "South Korea",
+"sector": "Manufacturing",
+"date": "2026-12-14T19:50:35.603800Z",
+"domain": "",
+"description": "First to develop an Infiniband-based solution, ranked No.1 in security performance validation\nAs South Korea’s leading pioneer in inter-network connectivity technology (CDS)\nA company that repays customer trust with industry-leading technology and greater value\n\nRevenue: 20",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFuc3NhayBDby4sIEx0ZC5AbWV0YWVuY3J5cHRvcg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b789d81cd11c420b85c1b9e13af606ad.png"
+},
+{
+"victim": "ICOMER Technology Co., Ltd.",
+"group": "metaencryptor",
+"country": "South Korea",
+"sector": "Technology",
+"date": "2026-12-14T19:50:04.243547Z",
+"domain": "",
+"description": "Revenue: 171",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SUNPTUVSIFRlY2hub2xvZ3kgQ28uLCBMdGQuQG1ldGFlbmNyeXB0b3I="
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/56d65e1f4a06c8be00f0b00e52111086.png"
+},
+{
+"victim": "SHINWOO ENG CO., LTD.",
+"group": "metaencryptor",
+"country": "South Korea",
+"sector": "Manufacturing",
+"date": "2026-12-14T19:49:32.582022Z",
+"domain": "",
+"description": "SHINWOO ENG CO., LTD aims at being the worldwide leading company in railway signaling field and will do its best to develop the technologies for the future with challenger spirit not settling down in the present.\n\nRevenue: 76",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U0hJTldPTyBFTkcgQ08uLCBMVEQuQG1ldGFlbmNyeXB0b3I="
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/5b8a9879bd9fd318f2bfb7c934c1699b.png"
+},
+{
+"victim": "Doowon.Co., Ltd.",
+"group": "metaencryptor",
+"country": "South Korea",
+"sector": "Manufacturing",
+"date": "2026-12-14T19:49:01.074098Z",
+"domain": "",
+"description": "[AI generated] Doowon Co., Ltd. is a South Korean automotive parts manufacturer. The company produces components such as chassis modules, suspension systems, brake parts, and other mechanical parts primarily for automobile manufacturers. Operating within the automotive supply chain industry, Doowon serves as a key supplier to major vehicle makers, with manufacturing operations based in South Korea",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RG9vd29uLkNvLiwgTHRkLkBtZXRhZW5jcnlwdG9y"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/a903e3687b40ff5b0820e7b8f76fa86b.png"
+},
+{
+"victim": "KCC Information & Communication",
+"group": "metaencryptor",
+"country": "South Korea",
+"sector": "Technology",
+"date": "2026-12-14T19:48:27.758248Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have verified, reliable information about a specific company named \"KCC Information & Communication\" that I can confidently confirm details on (such as its exact operations, founding, or corporate structure). There are multiple companies with similar names in South Korea and elsewhere, and providing specific details without certainty would risk inaccuracy. If you have a",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S0NDIEluZm9ybWF0aW9uICYgQ29tbXVuaWNhdGlvbkBtZXRhZW5jcnlwdG9y"
+}
+],
+"facts": {},
+"attack_date": "2026-12-14T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/f3eef4a5829bc18897dfc44d63f6edb4.png"
 },
 {
 "victim": "Nelson Mullins Riley & Scarborough",
@@ -13025,29 +13067,6 @@
 }
 },
 {
-"victim": "Nestle - Partial",
-"group": "thecabal",
-"country": "Switzerland",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-08T00:20:59.284561Z",
-"domain": "nestle.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1595,
-"users": 5730,
-"third_parties": 1509,
-"total": 8834
-}
-},
-{
 "victim": "U****t",
 "group": "payoutsking",
 "country": "",
@@ -15745,8 +15764,8 @@
 "attack_date": "2026-12-06T18:34:01Z"
 },
 {
-"victim": "Nestlé",
-"group": "onslaught",
+"victim": "Nestle - Partial",
+"group": "thecabal",
 "country": "Switzerland",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-06T20:57:00Z",
@@ -15755,7 +15774,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/onslaught"
+"url": "https://www.ransomlook.io/group/the%20cabal"
 },
 {
 "name": "ransomware.live",
