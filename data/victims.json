@@ -1,5 +1,53 @@
 [
 {
+"victim": "Fabtek Aero",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:14:46.127544Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jakacki Bag & Barrel, Inc",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:14:45.163476Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {}
+},
+{
+"victim": "M********** I**",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-15T04:14:44.155988Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {}
+},
+{
 "victim": "360 Behavioral Health",
 "group": "subrosa",
 "country": "United States",
@@ -16,6 +64,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/MzYwIEJlaGF2aW9yYWwgSGVhbHRoQFN1Yi1Sb3Nh"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sub-rosa"
 }
 ],
 "facts": {}
