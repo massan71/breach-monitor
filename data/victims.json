@@ -1,5 +1,202 @@
 [
 {
+"victim": "IPHOST.GR",
+"group": "tempest",
+"country": "Greece",
+"sector": "",
+"date": "2026-12-16T17:15:16.598779Z",
+"domain": "iphost.gr",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 48,
+"users": 100,
+"third_parties": 0,
+"total": 148
+}
+},
+{
+"victim": "FREELANCE.NL",
+"group": "tempest",
+"country": "Netherlands",
+"sector": "",
+"date": "2026-12-16T17:15:15.563498Z",
+"domain": "freelance.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 512,
+"third_parties": 0,
+"total": 512
+}
+},
+{
+"victim": "CYNTEXA / ALL SPECIALTY UNDERWRITING",
+"group": "tempest",
+"country": "Netherlands",
+"sector": "Financial Services",
+"date": "2026-12-16T17:15:14.574677Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "espiredental.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:14:41.687277Z",
+"domain": "espiredental.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "eversheds.fi",
+"group": "2027dataleaks",
+"country": "Finland",
+"sector": "",
+"date": "2026-12-16T17:14:40.646639Z",
+"domain": "eversheds.fi",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "farrer.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-16T17:14:39.605657Z",
+"domain": "farrer.co.uk",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "fi-group.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:14:38.618746Z",
+"domain": "fi-group.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 56,
+"third_parties": 12,
+"total": 68
+}
+},
+{
+"victim": "footanstey.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:14:37.620634Z",
+"domain": "footanstey.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "gallaghersharp.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:14:36.577183Z",
+"domain": "gallaghersharp.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Anderson Capital Partners",
 "group": "genesis",
 "country": "",
@@ -545,8 +742,8 @@
 {
 "victim": "GARGASH GROUP",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Other",
 "date": "2026-12-16T14:15:22.561740Z",
 "domain": "",
 "description": "",
@@ -556,13 +753,14 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "AL SHIRAWI GROUP",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "Kuwait",
+"sector": "Other",
 "date": "2026-12-16T14:15:21.545046Z",
 "domain": "",
 "description": "",
@@ -572,13 +770,14 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "ALI & SONS HOLDING",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Manufacturing",
 "date": "2026-12-16T14:15:20.554769Z",
 "domain": "",
 "description": "",
@@ -588,13 +787,14 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "RAWABI HOLDING",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "Saudi Arabia",
+"sector": "Other",
 "date": "2026-12-16T14:15:19.567245Z",
 "domain": "",
 "description": "",
@@ -604,13 +804,14 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "CHALHOUB GROUP",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T14:15:18.593585Z",
 "domain": "",
 "description": "",
@@ -620,7 +821,8 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "EYEWA RECRUITMENT",
@@ -637,29 +839,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "BIOLAB / PAYFORT",
-"group": "sanguis",
-"country": "Jordan",
-"sector": "Financial Services",
-"date": "2026-12-16T14:15:16.403136Z",
-"domain": "biolab.jo",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/sanguis"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 298,
-"third_parties": 7,
-"total": 306
-}
 },
 {
 "victim": "balderip.com",
@@ -1238,16 +1417,26 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-16T00:15:04.458602Z",
-"domain": "",
-"description": "",
+"domain": "pmpbiz.com",
+"description": "PMP backup = full production copy: 133,822 files, 10,553 folders. Databases: QuickBooks ledger (23 GB, ~60 backups), VMS HOA system (5.1 GB, incl. 1,259 ACH files + lockbox/bank data), MailArchiver email (5.5 GB), client docs (36 GB). Content: 79 personnel files + payroll, 187 W-9s, 453 1099s, 288 tax returns, 146 associations with owner/board PII & collections, legal/insurance/bank data, plus SSH",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40471"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 19,
+"third_parties": 0,
+"total": 19
+}
 },
 {
 "victim": "Avionics Test & Analysis Corporation",
@@ -1255,7 +1444,7 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-15T22:45:46.048032Z",
-"domain": "",
+"domain": "avtest.com",
 "description": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software.",
 "sources": [
 {
@@ -1265,15 +1454,25 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40472"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T21:37:00Z"
+"attack_date": "2026-12-14T21:37:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "BirdDog Media",
 "group": "spirals",
-"country": "",
+"country": "United States",
 "sector": "Technology",
 "date": "2026-12-15T21:25:32.314909Z",
 "domain": "birddogmedia.com",
@@ -1286,6 +1485,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmlyZERvZyBNZWRpYUBTcGlyYWxz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40463"
 }
 ],
 "facts": {},
@@ -1313,6 +1516,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWVnYXBhbGFjZWhvdGVsLmNvbUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40467"
 }
 ],
 "facts": {},
@@ -1340,6 +1547,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXNzdXJlZCBTdG9ybSBQcm90ZWN0aW9uQHBsYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40464"
 }
 ],
 "facts": {},
@@ -1369,6 +1580,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TnVzb0BwbGF5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40465"
 }
 ],
 "facts": {},
@@ -1398,6 +1613,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2VzdGVybiBXYXRlckBwbGF5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40466"
 }
 ],
 "facts": {},
@@ -1427,6 +1646,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QSBsYSBtb2RlQHBsYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40468"
 }
 ],
 "facts": {},
@@ -1479,6 +1702,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bnNoZWFsdGguY2FAQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40440"
 }
 ],
 "country_src": "domain",
@@ -1508,6 +1735,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGVsb3Rvbmdyb3VwLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40441"
 }
 ],
 "facts": {},
@@ -1536,6 +1767,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFpbHByb3MuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40442"
 }
 ],
 "facts": {},
@@ -1564,6 +1799,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2NlbnRzeS5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40443"
 }
 ],
 "facts": {},
@@ -1592,6 +1831,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c3Blcm9oZWFsdGguY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40444"
 }
 ],
 "facts": {},
@@ -1620,6 +1863,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/d2lub25hLmVkdUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40445"
 }
 ],
 "facts": {},
@@ -1648,6 +1895,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/eXAuY2FAQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40446"
 }
 ],
 "country_src": "domain",
@@ -1677,6 +1928,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bW9udGVyZXlmaW5hbmNpYWwuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40447"
 }
 ],
 "facts": {},
@@ -1705,6 +1960,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y3VyYW5haGVhbHRoLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40448"
 }
 ],
 "facts": {},
@@ -1733,6 +1992,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dXNsYXdzaGllbGQuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40449"
 }
 ],
 "facts": {},
@@ -1761,6 +2024,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bGl2ZW9wcy5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40461"
 }
 ],
 "facts": {},
@@ -1789,6 +2056,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWVhZGh1bnQuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40462"
 }
 ],
 "facts": {},
@@ -1817,6 +2088,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/d2Vsc3B1bi5jb21AU2NhcmxldHRncm91cA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40450"
 }
 ],
 "facts": {},
@@ -1845,6 +2120,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YXRsYXNocC5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40451"
 }
 ],
 "facts": {},
@@ -1873,6 +2152,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2FudGV4Y2MuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40452"
 }
 ],
 "facts": {},
@@ -1901,6 +2184,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2FyZW9wdGlvbnNmb3JraWRzLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40453"
 }
 ],
 "facts": {},
@@ -1929,6 +2216,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2NzbWVkLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40454"
 }
 ],
 "facts": {},
@@ -1957,6 +2248,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2VlbnRhLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40455"
 }
 ],
 "facts": {},
@@ -1985,6 +2280,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZWNpbnRsLmNvbUBCcmFpbkNpcGhlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40456"
 }
 ],
 "facts": {},
@@ -2013,6 +2312,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Zmxhc3RlcmdyZWVuYmVyZy5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40457"
 }
 ],
 "facts": {},
@@ -2041,6 +2344,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z29jaXR5d2lkZS5jb21AQnJhaW5DaXBoZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40458"
 }
 ],
 "facts": {},
@@ -2069,6 +2376,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aGFycmlzb25sbHAuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40459"
 }
 ],
 "facts": {},
@@ -2084,7 +2395,7 @@
 {
 "victim": "hhfamily.com",
 "group": "braincipher",
-"country": "",
+"country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T18:21:01.325989Z",
 "domain": "hhfamily.com",
@@ -2097,6 +2408,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aGhmYW1pbHkuY29tQEJyYWluQ2lwaGVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40460"
 }
 ],
 "facts": {},
@@ -2116,11 +2431,15 @@
 "sector": "Healthcare",
 "date": "2026-12-15T17:15:56.970385Z",
 "domain": "medxjordan.com",
-"description": "",
+"description": "CASE-04\nStatus: open\nRecords: 118,479\nSector: Healthcare / E-commerce\nPrice: $75,000",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40431"
 }
 ],
 "facts": {},
@@ -2139,11 +2458,15 @@
 "sector": "Financial Services",
 "date": "2026-12-15T17:15:55.946335Z",
 "domain": "pintu.co.id",
-"description": "",
+"description": "CASE-03\nStatus: open\nRecords: 620,000\nSector: Fintech / Crypto\nPrice: $300,000",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40432"
 }
 ],
 "facts": {},
@@ -2162,11 +2485,15 @@
 "sector": "Healthcare",
 "date": "2026-12-15T17:15:54.932398Z",
 "domain": "bahrainspecialisthospital.com",
-"description": "",
+"description": "CASE-02\nStatus: open\nRecords: 21,642\nSector: Healthcare / Royalty\nPrice: $150,000",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40433"
 }
 ],
 "facts": {},
@@ -2176,6 +2503,33 @@
 "users": 32,
 "third_parties": 0,
 "total": 32
+}
+},
+{
+"victim": "BIOLAB / PAYFORT",
+"group": "sanguis",
+"country": "Jordan",
+"sector": "Financial Services",
+"date": "2026-12-15T17:15:53.912540Z",
+"domain": "biolab.jo",
+"description": "CASE-01\nStatus: open\nRecords: 358,029\nSector: Healthcare + Finance\nPrice: $250,000",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40434"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 298,
+"third_parties": 7,
+"total": 306
 }
 },
 {
@@ -2197,18 +2551,28 @@
 {
 "victim": "RHRS Law Firm",
 "group": "barracuda",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-15T17:15:24.876468Z",
-"domain": "",
-"description": "",
+"domain": "rhrslaw.com",
+"description": "RHRS Law Firm suffered a data breach in which we leaked all client files - court cases, client personal information, and so on.\nThe company claims to care about customer privacy and data, but after our numerous reports about the leak to the email of the chief lawyer, the company blatantly ignores the incident - they do not care about their customers, they do not care about this incident.\n\nFiles tr",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/barracuda"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40435"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "City of South Portland",
@@ -2216,16 +2580,26 @@
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-15T17:15:23.845726Z",
-"domain": "",
-"description": "",
+"domain": "southportland.gov",
+"description": "The South Portland city administration neglected the cybersecurity of its infrastructure. Our audit revealed several critical vulnerabilities, which led to a leak of 2.12 terabytes of internal documents and files belonging to the police department and the city administration.\n\nThe city administration refused to resolve this incident amicably or accept our cybersecurity recommendations, leaving us",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/barracuda"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40436"
 }
 ],
 "country_src": "ransomware.live",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DefineX",
@@ -2234,7 +2608,7 @@
 "sector": "Technology",
 "date": "2026-12-15T17:13:10.561774Z",
 "domain": "teamdefinex.com",
-"description": "",
+"description": "Business Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -2243,6 +2617,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVmaW5lWEBxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40439"
 }
 ],
 "facts": {},
@@ -2270,6 +2648,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YXZlbnRvbi5jb21AbG9ja2JpdDU="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40429"
 }
 ],
 "facts": {},
@@ -2288,7 +2670,7 @@
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-15T17:09:42.697253Z",
-"domain": "",
+"domain": "eastgreenwichri.gov",
 "description": "The East Greenwich,  Rhode Island, offering access to town government info, online payments, permits, and community services.",
 "sources": [
 {
@@ -2298,10 +2680,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VG93biBvZiBFYXN0IEdyZWVud2ljaEBpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40430"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-15T16:24:00Z"
+"attack_date": "2026-12-15T16:24:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Becker & Poliakoff",
@@ -2363,11 +2755,15 @@
 "sector": "Healthcare",
 "date": "2026-12-15T16:15:37.361890Z",
 "domain": "familymc.com",
-"description": "",
+"description": "A healthcare organization.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40423"
 }
 ],
 "facts": {},
@@ -2386,11 +2782,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-15T16:15:36.316445Z",
 "domain": "john-hargreaves.co.uk",
-"description": "",
+"description": "Specializes in custom-designed corrugated cardboard, available in single or double wall configurations.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40424"
 }
 ],
 "facts": {},
@@ -2409,11 +2809,15 @@
 "sector": "Technology",
 "date": "2026-12-15T16:15:35.283952Z",
 "domain": "intercity-agency.com",
-"description": "",
+"description": "Insurance Brokerage & Risk Management",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40425"
 }
 ],
 "facts": {},
@@ -2431,7 +2835,7 @@
 "country": "Netherlands",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T16:07:51.118059Z",
-"domain": "",
+"domain": "bickery.nl",
 "description": "Bickery is a leading distributor of international brands in the beverage, snack, and impulse product sectors, catering to both the horeca and retail markets. The company offers a wide range of premium products and has established a strong reputation as a reliable brand builder in the Netherlands. With over 40 years of experience, Bickery operates through various divisions, providing full-service s",
 "sources": [
 {
@@ -2441,12 +2845,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qmlja2VyeUBwYXlsb2Fk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40428"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T16:07:18.458224Z",
 "data_size": "200 GB",
-"country_src": "text"
+"country_src": "text",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ABB interieurs",
@@ -2454,7 +2868,7 @@
 "country": "France",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T15:10:15.678863Z",
-"domain": "",
+"domain": "abbinterieurs.nl",
 "description": "ABB interieurs project folders by year with 2,973 quotations, 735 invoices,contracts and acceptance records; a full HR archive (employee register withBSN national numbers and ID document numbers, salary list for 19 people,payslips, sick-leave reports, holiday balances, CVs of applicants);management minutes 2023�2026; budgets 2025�2028; a restored SQL accountingdatabase of sister company FIXX Totaa",
 "sources": [
 {
@@ -2464,11 +2878,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QUJCIGludGVyaWV1cnNAcmh5c2lkYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40426"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T15:09:49.762989Z",
-"screenshot": "https://images.ransomware.live/victims/4ecff525c51f41766b08dd36099957f4.png"
+"screenshot": "https://images.ransomware.live/victims/4ecff525c51f41766b08dd36099957f4.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "PSK Holding Group Co., Ltd",
@@ -2477,7 +2901,7 @@
 "sector": "Other",
 "date": "2026-12-15T14:11:36.778710Z",
 "domain": "pskholding.com",
-"description": "",
+"description": "Business Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -2486,6 +2910,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UFNLIEhvbGRpbmcgR3JvdXAgQ28uLCBMdGRAcWlsaW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40427"
 }
 ],
 "facts": {},
@@ -3057,6 +3485,56 @@
 }
 },
 {
+"victim": "HEALTION",
+"group": "akira",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-14T23:31:00Z",
+"domain": "healtiongroup.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40470"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "NaturaSì",
+"group": "akira",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-14T23:29:37Z",
+"domain": "naturasi.it",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40469"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1085,
+"third_parties": 0,
+"total": 1085
+}
+},
+{
 "victim": "fijisportclub.ru",
 "group": "gorgona",
 "country": "Russia",
@@ -3094,6 +3572,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
@@ -8770,10 +9249,10 @@
 {
 "victim": "Builders Corp., Inc.",
 "group": "barracuda",
-"country": "",
+"country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-11T13:50:41.844210Z",
-"domain": "",
+"domain": "builderscorp.com",
 "description": "Failure to comply with cybersecurity measures led to a massive data breach at Builders Corp., Inc.\nDuring the audit, 1.67 terabytes of data were downloaded, including employee data, business strategies, drawings and production information, financial documents and more.\nAvailable for purchase.\n\nTarget website: https://builderscorp.com | Status: selling | $250,000",
 "attack_date": "2026-12-11T13:50:27.015608Z",
 "data_size": "",
@@ -8788,9 +9267,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/barracuda"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40438"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Tcc Group",
@@ -8939,6 +9428,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/barracuda"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40437"
 }
 ],
 "facts": {},
