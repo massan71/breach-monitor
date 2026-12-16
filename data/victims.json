@@ -1,5 +1,21 @@
 [
 {
+"victim": "rt******ie.ru",
+"group": "gorgona",
+"country": "",
+"sector": "",
+"date": "2026-12-16T09:15:10.166682Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"facts": {}
+},
+{
 "victim": "Aereo Leste",
 "group": "rhysida",
 "country": "",
@@ -2240,6 +2256,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
