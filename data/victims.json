@@ -1,5 +1,124 @@
 [
 {
+"victim": "GARGASH GROUP",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:22.561740Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "AL SHIRAWI GROUP",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:21.545046Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "ALI & SONS HOLDING",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:20.554769Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "RAWABI HOLDING",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:19.567245Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "CHALHOUB GROUP",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:18.593585Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "EYEWA RECRUITMENT",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T14:15:17.564260Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "BIOLAB / PAYFORT",
+"group": "sanguis",
+"country": "Jordan",
+"sector": "Financial Services",
+"date": "2026-12-16T14:15:16.403136Z",
+"domain": "biolab.jo",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 298,
+"third_parties": 7,
+"total": 306
+}
+},
+{
 "victim": "Uwharrie Capital",
 "group": "qilin",
 "country": "",
@@ -40,18 +159,24 @@
 {
 "victim": "MUSSAP Mútua d'Assegurances",
 "group": "aurora",
-"country": "",
-"sector": "",
-"date": "2026-12-16T11:15:49.082533Z",
-"domain": "",
-"description": "",
+"country": "AD",
+"sector": "Financial Services",
+"date": "2026-12-16T10:39:31.503525Z",
+"domain": "mussap mútua d'assegurances",
+"description": "[insurance] MUSSAP, Mutua de Seguros y Reaseguros a Prima Fija (MUSSAP Mútua d'Assegurances) is a Spanish fixed-premium mutual insurer founded in Barcelona in 1932 as an agricultural-work-accident mutual (CIF G08171548; Registro Mercantil de Barcelona, tomo 20806, folio 149, hoja B-12.571), supervised by the DGSFP under administrative key M-107. It writes practically all P&C lines — home, motor, p",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/55fdfb8200567ec7e65ba50508fc3fb9.png"
 },
 {
 "victim": "Inspiria, Inc.",
@@ -2410,6 +2535,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
