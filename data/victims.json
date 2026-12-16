@@ -1,5 +1,37 @@
 [
 {
+"victim": "Conrad, Burnett, Norris, & Gordon, LLC",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T01:21:42.768165Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Grupo Prilux",
+"group": "aoqinleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T01:14:57.732573Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "pmp inc",
 "group": "incransom",
 "country": "",
@@ -35,80 +67,22 @@
 "victim": "BirdDog Media",
 "group": "spirals",
 "country": "",
-"sector": "",
-"date": "2026-12-15T22:15:43.029433Z",
-"domain": "",
-"description": "",
+"sector": "Technology",
+"date": "2026-12-15T21:25:32.314909Z",
+"domain": "birddogmedia.com",
+"description": "BirdDog Media is a performance-driven lead generation company that also operates a call center. We partner with brands across home improvement, financial services, education, and military recruitment to generate, qualify, and convert high-intent leads.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/spirals"
-}
-],
-"facts": {}
 },
 {
-"victim": "Assured Storm Protection",
-"group": "play",
-"country": "United States",
-"sector": "Other",
-"date": "2026-12-15T22:15:39.108384Z",
-"domain": "www.assuredstormwindow.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmlyZERvZyBNZWRpYUBTcGlyYWxz"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Nuso",
-"group": "play",
-"country": "Chile",
-"sector": "Not Found",
-"date": "2026-12-15T22:15:38.121712Z",
-"domain": "www.nuso.cloud",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Western Water",
-"group": "play",
-"country": "United Kingdom",
-"sector": "Energy & Utilities",
-"date": "2026-12-15T22:15:37.126324Z",
-"domain": "www.wwwsco.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
+"attack_date": "2026-12-15T21:25:31.173617Z",
 "infostealer": {
 "employees": 0,
 "users": 0,
@@ -119,15 +93,19 @@
 {
 "victim": "megapalacehotel.com",
 "group": "gorgona",
-"country": "",
-"sector": "",
-"date": "2026-12-15T22:15:15.637854Z",
+"country": "Mexico",
+"sector": "Hospitality",
+"date": "2026-12-15T21:21:42.293135Z",
 "domain": "megapalacehotel.com",
-"description": "",
+"description": "Revenue: 10.5m$ · Employees: 150-200 · Data exfiltrated: 1.7gb financial data",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWVnYXBhbGFjZWhvdGVsLmNvbUBHb3Jnb25h"
 }
 ],
 "facts": {},
@@ -136,20 +114,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-15T21:21:40.882025Z"
 },
 {
-"victim": "A la mode",
+"victim": "Assured Storm Protection",
 "group": "play",
 "country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-15T21:15:24.079630Z",
-"domain": "www.alamode.com",
-"description": "",
+"sector": "Other",
+"date": "2026-12-15T20:54:09.027827Z",
+"domain": "assuredstormwindow.com",
+"description": "United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXNzdXJlZCBTdG9ybSBQcm90ZWN0aW9uQHBsYXk="
 }
 ],
 "facts": {},
@@ -159,7 +142,96 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-15T20:53:53.958431Z",
+"screenshot": "https://images.ransomware.live/victims/bbd82a6d48dcfe2e5c799c9bae49d0e7.png"
+},
+{
+"victim": "Nuso",
+"group": "play",
+"country": "Chile",
+"sector": "",
+"date": "2026-12-15T20:53:35.280910Z",
+"domain": "nuso.cloud",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TnVzb0BwbGF5"
 }
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T20:53:20.087208Z",
+"screenshot": "https://images.ransomware.live/victims/76850cc452895f9e99f84fd4bc05c7d9.png"
+},
+{
+"victim": "Western Water",
+"group": "play",
+"country": "United Kingdom",
+"sector": "Energy & Utilities",
+"date": "2026-12-15T20:53:01.434485Z",
+"domain": "wwwsco.com",
+"description": "USA",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2VzdGVybiBXYXRlckBwbGF5"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T20:52:45.726282Z",
+"screenshot": "https://images.ransomware.live/victims/6962c8dc3e514c2f1aba7a8903003165.png"
+},
+{
+"victim": "A la mode",
+"group": "play",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T20:52:26.946141Z",
+"domain": "alamode.com",
+"description": "USA",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QSBsYSBtb2RlQHBsYXk="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-15T20:52:11.062650Z",
+"screenshot": "https://images.ransomware.live/victims/537f8366d76a0737a01925630e5dbc7b.png"
 },
 {
 "victim": "yp.ca",
@@ -1638,6 +1710,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
