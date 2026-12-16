@@ -1,5 +1,21 @@
 [
 {
+"victim": "Braip",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-16T22:15:30.413272Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "Rhode Island Novelty",
 "group": "play",
 "country": "",
@@ -78,248 +94,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Atlantis Management Group",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:30.381064Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #404",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:27.380031Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #403",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:26.253478Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #402",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:25.241767Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #401",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:24.245327Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #400",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:23.224339Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #399",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:22.221130Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #398",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:21.206857Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #397",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:20.157533Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #396",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:19.086753Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #395",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:18.013220Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #394",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:17.018653Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #393",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:15:15.962607Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #392",
-"group": "n0n",
-"country": "Canada",
-"sector": "Not Found",
-"date": "2026-12-16T19:15:14.955675Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #391",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T19:15:13.851525Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 },
 {
 "victim": "geldards.com",
@@ -808,189 +582,54 @@
 }
 },
 {
-"victim": "Company #390",
-"group": "n0n",
+"victim": "Atlantis Management Group",
+"group": "qilin",
 "country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:27.001889Z",
-"domain": "",
+"sector": "Other",
+"date": "2026-12-16T18:26:43.185351Z",
+"domain": "atlantismgmt.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXRsYW50aXMgTWFuYWdlbWVudCBHcm91cEBxaWxpbg=="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #389",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:25.981332Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
+"attack_date": "2026-12-16T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/5695d8f296dd4865d5215a6bd7763088.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
 }
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #388",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:24.862374Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #387",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:23.884514Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #386",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:22.797834Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #385",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T18:16:21.741541Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #384",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-16T18:16:20.631647Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #383",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:19.547838Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #382",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:18.468303Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #381",
-"group": "n0n",
-"country": "United States",
-"sector": "Not Found",
-"date": "2026-12-16T18:16:17.400891Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 },
 {
 "victim": "R&F Property Australia",
 "group": "incransom",
 "country": "Australia",
-"sector": "",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T18:15:58.338228Z",
 "domain": "",
-"description": "",
+"description": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\r\nWe are in possession of over 40GB of company data, which will be published soon.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20="
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T16:57:00Z"
 },
 {
 "victim": "transova.com",
@@ -1191,6 +830,544 @@
 "third_parties": 3,
 "total": 108
 }
+},
+{
+"victim": "Company #404",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:08:12.332163Z",
+"domain": "",
+"description": "equipment financing · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA0QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:07:53.530027Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #403",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-16T18:07:35.013620Z",
+"domain": "",
+"description": "department store retail · Canada | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAzQE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:07:18.143634Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #402",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:06:59.586968Z",
+"domain": "",
+"description": "cloud data platform software · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAyQE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:06:42.528896Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #401",
+"group": "n0n",
+"country": "France",
+"sector": "",
+"date": "2026-12-16T18:06:23.885093Z",
+"domain": "",
+"description": "advertising and media agency (Starcom) · France | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAxQE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:06:05.896081Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #400",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:05:47.310465Z",
+"domain": "",
+"description": "healthcare distribution · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAwQE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:05:29.421813Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #399",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:05:10.813102Z",
+"domain": "",
+"description": "consumer mobility platform · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk5QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:04:39.204643Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #398",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:04:20.662696Z",
+"domain": "",
+"description": "industrial and maintenance supplies distribution · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk4QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:03:49.178370Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #397",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-16T18:03:30.614714Z",
+"domain": "",
+"description": "financial planning · Canada | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk3QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:03:13.951462Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #396",
+"group": "n0n",
+"country": "Portugal",
+"sector": "",
+"date": "2026-12-16T18:02:55.482549Z",
+"domain": "",
+"description": "insurance · Portugal | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk2QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:02:38.793349Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #395",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:02:20.277095Z",
+"domain": "",
+"description": "market research panel and first-party data · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk1QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:02:03.621861Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #394",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:01:45.128230Z",
+"domain": "",
+"description": "food delivery and local commerce platform · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk0QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:01:28.302738Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #393",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T18:01:09.788242Z",
+"domain": "",
+"description": "book manufacturing and publishing production services · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkzQE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:00:48.987037Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #392",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-16T18:00:30.443459Z",
+"domain": "",
+"description": "financial planning · Canada | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkyQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T18:00:12.929292Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #391",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:59:54.276937Z",
+"domain": "",
+"description": "technology and streaming media · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkxQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:59:37.516297Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #390",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:59:18.818113Z",
+"domain": "",
+"description": "digital marketing and media agency · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkwQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:59:02.154928Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #389",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:58:43.599241Z",
+"domain": "",
+"description": "advertising cost data and media research · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg5QE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:58:26.887624Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #388",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:58:08.137124Z",
+"domain": "",
+"description": "consumer content discovery platform · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg4QE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:57:48.743785Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #387",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:57:30.078993Z",
+"domain": "",
+"description": "cybersecurity (bot detection and ad fraud prevention) · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg3QE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:57:13.122401Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #386",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:56:54.539109Z",
+"domain": "",
+"description": "footwear and apparel · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg2QE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:56:38.069628Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #385",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:56:19.518538Z",
+"domain": "",
+"description": "fashion retail · Middle East | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg1QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T17:56:01.935791Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #384",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T17:55:43.292873Z",
+"domain": "",
+"description": "children's products retail · Middle East | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg0QE4wbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T17:55:25.903364Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #383",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:55:07.395260Z",
+"domain": "",
+"description": "specialty pharmaceutical (hospital and cardiovascular produc · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgzQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:54:46.391846Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #382",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:54:27.852867Z",
+"domain": "",
+"description": "automotive sales, service and marketing technology · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgyQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:54:10.554567Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
+},
+{
+"victim": "Company #381",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-16T17:53:51.880461Z",
+"domain": "",
+"description": "specialty pharmaceutical (urology and oncology support progr · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgxQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:53:33.506428Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "aerasmedical.com",
