@@ -1,5 +1,21 @@
 [
 {
+"victim": "R. S. & Associates, CPA-PSC.",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T02:20:51.051146Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
 "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
 "group": "anubis",
 "country": "",
@@ -50,18 +66,23 @@
 {
 "victim": "Avionics Test & Analysis Corporation",
 "group": "incransom",
-"country": "",
-"sector": "",
-"date": "2026-12-15T23:15:06.447069Z",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-15T22:45:46.048032Z",
 "domain": "",
-"description": "",
+"description": "Development of the F-35 and F-16 aircraft, government contracts, and other related matters, including the source code for their software.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXZpb25pY3MgVGVzdCAmIEFuYWx5c2lzIENvcnBvcmF0aW9uQGluY3JhbnNvbQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-14T21:37:00Z"
 },
 {
 "victim": "BirdDog Media",
@@ -1710,6 +1731,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
