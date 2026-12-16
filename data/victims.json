@@ -1,5 +1,527 @@
 [
 {
+"victim": "Biodiff",
+"group": "memoryhole",
+"country": "",
+"sector": "",
+"date": "2026-12-16T19:00:28.437166Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+}
+],
+"facts": {}
+},
+{
+"victim": "acc-columbiajet.com",
+"group": "memoryhole",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:59:49.260442Z",
+"domain": "acc-columbiajet.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "loadxpert",
+"group": "memoryhole",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:58:48.006114Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+}
+],
+"facts": {}
+},
+{
+"victim": "veritycloud.com",
+"group": "memoryhole",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:57:57.071360Z",
+"domain": "veritycloud.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 14,
+"users": 1,
+"third_parties": 0,
+"total": 15
+}
+},
+{
+"victim": "7efficace.be",
+"group": "memoryhole",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-16T18:57:16.903773Z",
+"domain": "7efficace.be",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Company #390",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:27.001889Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #389",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:25.981332Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #388",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:24.862374Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #387",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:23.884514Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #386",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:22.797834Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #385",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:21.741541Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #384",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:20.631647Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #383",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:19.547838Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #382",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:18.468303Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #381",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:16:17.400891Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "R&F Property Australia",
+"group": "incransom",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T18:15:58.338228Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "taylor-rose.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-16T18:15:49.669708Z",
+"domain": "taylor-rose.co.uk",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 101,
+"third_parties": 1,
+"total": 103
+}
+},
+{
+"victim": "thompsons-scotland.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-16T18:15:48.654268Z",
+"domain": "thompsons-scotland.co.uk",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "transova.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:47.634313Z",
+"domain": "transova.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tutera.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:46.654829Z",
+"domain": "tutera.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "upwardhealth.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:45.565459Z",
+"domain": "upwardhealth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "urologyaustin.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:44.543312Z",
+"domain": "urologyaustin.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "vocovision.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:43.534718Z",
+"domain": "vocovision.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 21,
+"third_parties": 3,
+"total": 24
+}
+},
+{
+"victim": "vwv.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-16T18:15:42.554436Z",
+"domain": "vwv.co.uk",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 15,
+"third_parties": 0,
+"total": 15
+}
+},
+{
+"victim": "warrigal.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T18:15:41.434710Z",
+"domain": "warrigal.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 5,
+"third_parties": 2,
+"total": 8
+}
+},
+{
+"victim": "wilhitelawfirm.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:40.357661Z",
+"domain": "wilhitelawfirm.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "wrksolutions.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T18:15:39.249864Z",
+"domain": "wrksolutions.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 105,
+"third_parties": 3,
+"total": 108
+}
+},
+{
 "victim": "IPHOST.GR",
 "group": "tempest",
 "country": "Greece",
@@ -596,42 +1118,10 @@
 }
 },
 {
-"victim": "Waverly Health Center",
-"group": "runsomewares",
-"country": "",
-"sector": "",
-"date": "2026-12-16T15:15:23.944276Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/run%20some%20wares"
-}
-],
-"facts": {}
-},
-{
-"victim": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-16T15:15:22.846462Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
-},
-{
 "victim": "fieldsinsuranceagency.com",
 "group": "incransom",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-16T15:14:58.697357Z",
 "domain": "fieldsinsuranceagency.com",
 "description": "",
@@ -647,7 +1137,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "amanaliving.com.au",
@@ -740,118 +1231,202 @@
 }
 },
 {
+"victim": "Waverly Health Center",
+"group": "runsomewares",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-16T14:26:02.952841Z",
+"domain": "",
+"description": "Waverly Health Center is a critical access hospital committed to person-centered care.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/run%20some%20wares"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2F2ZXJseSBIZWFsdGggQ2VudGVyQFJ1blNvbWVXYXJlcw=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T14:25:41.658497Z",
+"screenshot": "https://images.ransomware.live/victims/d443927be89609a6590dd89fc985b5ad.png"
+},
+{
+"victim": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED",
+"group": "rhysida",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-16T14:12:48.741268Z",
+"domain": "",
+"description": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED - Mail: 78 Outlook archives (.ost/.pst), 223.15 GB, including the firm-wide  archive.pst (37.1 GB). Personal mailboxes of partners and staff.- Case files: 27,724 PDFs of pleadings, depositions, expert reports,  medical records, imaging (1,452 DICOM files), settlement agreements.- Medical data: thousands of patient records, hospital reports, bills, imaging.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R0xFQVNPTiwgRkxZTk4sIEVNSUcgJiBNY0FGRUUsIENIQVJURVJFREByaHlzaWRh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T14:12:20.842818Z",
+"screenshot": "https://images.ransomware.live/victims/860f63ff0baa66e349cd482211d1bb74.png"
+},
+{
 "victim": "GARGASH GROUP",
 "group": "sanguis",
 "country": "UAE",
 "sector": "Other",
-"date": "2026-12-16T14:15:22.561740Z",
+"date": "2026-12-16T13:59:10.273237Z",
 "domain": "",
-"description": "",
+"description": "CASE-10. We hold the Gargash Group Supabase database. 204 resumes, 20 call recordings, 13 call logs, 14 jobs with salary bands, and a leaked service_role JWT giving full admin on Postgres, Storage and Auth. The archive will be sold on Dec 26. Sector: Automotive / HR. Records: 224. Ransom ask: $150,000 (XMR). Status: open. Claimed data: service_role JWT: Supabase admin key (exp 2035) â full RLS b",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/f6b59532a6f83e2656a400fa04b851c8.png"
 },
 {
 "victim": "AL SHIRAWI GROUP",
 "group": "sanguis",
 "country": "Kuwait",
 "sector": "Other",
-"date": "2026-12-16T14:15:21.545046Z",
+"date": "2026-12-16T13:58:32.700142Z",
 "domain": "",
-"description": "",
+"description": "CASE-09. We hold the Al Shirawi Group project and helpdesk databases. 148 employees (39 use default password 123456), 2,813 projects, 20,726 tasks, 73,448 timesheets and 538 helpdesk tickets. The archive will be sold on Dec 26. Sector: Projects / IT. Records: 76,526. Ransom ask: $150,000 (XMR). Status: open. Claimed data: employee table: 148 employees (65 active; 39 use MD5 123456); projects & tim",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/29d2fddccb61beb998e09d7ac5104bba.png"
 },
 {
 "victim": "ALI & SONS HOLDING",
 "group": "sanguis",
 "country": "UAE",
 "sector": "Manufacturing",
-"date": "2026-12-16T14:15:20.554769Z",
+"date": "2026-12-16T13:57:55.196643Z",
 "domain": "",
-"description": "",
+"description": "CASE-08. We hold the Ali & Sons employee and HR system. 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles), an Administrator JWT (zaheer.hussain@ali-sons.com / defaultPassword), chairman/MD tokens, and 57 reward invoices. The archive will be sold on Dec 26. Sector: Diversified / HR. Records: 10,841. Ransom ask: $200,000 (XMR). Status: open. Claimed data: employee master: 9",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/c10fa621a3937dc36b75a43d760f33a8.png"
 },
 {
 "victim": "RAWABI HOLDING",
 "group": "sanguis",
 "country": "Saudi Arabia",
 "sector": "Other",
-"date": "2026-12-16T14:15:19.567245Z",
+"date": "2026-12-16T13:57:17.954797Z",
 "domain": "",
-"description": "",
+"description": "CASE-07. We hold the Rawabi Holding supplier portal database. 140,490 invoice/application rows, 1,456 supplier applicants and 2,146 supplier document URLs, including tax certificates and trade licences. The archive will be sold on Dec 26. Sector: Industrial / Energy. Records: 143,092. Ransom ask: $300,000 (XMR). Status: open. Claimed data: applicant DB: 1,456 supplier applicants: company, contact",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw=="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/329c5b94df8ce18670df021ca1a281a8.png"
 },
 {
 "victim": "CHALHOUB GROUP",
 "group": "sanguis",
 "country": "UAE",
 "sector": "Retail & E-Commerce",
-"date": "2026-12-16T14:15:18.593585Z",
+"date": "2026-12-16T13:56:41.443956Z",
 "domain": "",
-"description": "",
+"description": "CASE-06. We hold the Chalhoub Group onboarding databases. 16,112 rows with names, emails, phones and countries; 1,827 named onboarding users across 8 countries; 5 CMS admin credentials (1 cracked) and a live admin session. The archive will be sold on Dec 26. Sector: Luxury Retail. Records: 17,939. Ransom ask: $200,000 (XMR). Status: open. Claimed data: onboarding DB (MariaDB): 16,112 rows: webhook",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw=="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/4afb58c8926376d4e2d5ad2ddc0c59d9.png"
 },
 {
 "victim": "EYEWA RECRUITMENT",
 "group": "sanguis",
 "country": "",
-"sector": "",
-"date": "2026-12-16T14:15:17.564260Z",
+"sector": "Professional Services",
+"date": "2026-12-16T13:56:03.850520Z",
 "domain": "",
-"description": "",
+"description": "CASE-05. We hold the full Eyewa hiring database. 66,270 candidates, 70,941 applications and 88,069 resumes, plus 22 internal recruiter mailboxes and 64 open roles. The archive will be sold to the highest bidder on Dec 26. Sector: Recruiting / HR. Records: 225,280. Ransom ask: $250,000 (XMR). Status: open. Claimed data: candidates DB: 66,270 candidates: name, email, phone, city, nationality, Linked",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/e496ec1a98b7479cfcdc67c1eda7a2b7.png"
 },
 {
 "victim": "balderip.com",
 "group": "2027dataleaks",
-"country": "",
+"country": "Spain",
 "sector": "",
 "date": "2026-12-16T12:16:06.624826Z",
 "domain": "balderip.com",
-"description": "",
+"description": "BALDER, a Madrid intellectual-property law boutique, left 17k internal files exposed. Two workbooks alone contain 5,368 populated trademark and design matters, including 5,095 client-communication entries, deadlines, responsible staff and completion notes.\nThousands of invoices and country-specific fee schedules expose client pricing and discounts. Shared registry-access credentials, a passport an",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40495"
 }
 ],
 "facts": {},
@@ -869,7 +1444,7 @@
 "sector": "Financial Services",
 "date": "2026-12-16T11:55:11.017639Z",
 "domain": "uwharrie.com",
-"description": "",
+"description": "Banking",
 "sources": [
 {
 "name": "RansomLook",
@@ -878,6 +1453,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VXdoYXJyaWUgQ2FwaXRhbEBxaWxpbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40494"
 }
 ],
 "facts": {},
@@ -915,7 +1494,7 @@
 {
 "victim": "Inspiria, Inc.",
 "group": "aurora",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-16T09:37:41.634071Z",
 "domain": "inspiria",
@@ -928,6 +1507,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SW5zcGlyaWEsIEluYy5AYXVyb3Jh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40492"
 }
 ],
 "facts": {},
@@ -959,7 +1542,7 @@
 {
 "victim": "rt******ie.ru",
 "group": "gorgona",
-"country": "",
+"country": "Russia",
 "sector": "",
 "date": "2026-12-16T08:22:17.723616Z",
 "domain": "",
@@ -972,6 +1555,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cnQqKioqKippZS5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40493"
 }
 ],
 "facts": {},
@@ -993,6 +1580,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2MqKioqKmwuY29tQGV2ZXJzdGFrZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40490"
 }
 ],
 "facts": {},
@@ -1016,6 +1607,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWVyZW8gTGVzdGVAcmh5c2lkYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40489"
 }
 ],
 "facts": {},
@@ -1034,7 +1629,7 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-16T07:01:24.759967Z",
-"domain": "",
+"domain": "crlaurence.com",
 "description": "Deadline: 2026-12-19T05:54:50Z",
 "sources": [
 {
@@ -1044,11 +1639,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qy5SLiBMYXVyZW5jZSBDby4sIEluYy5AVm9ydGV4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40491"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-16T07:01:08.396867Z",
-"screenshot": "https://images.ransomware.live/victims/3c1f7ad0db615ee4de6d010739a1d694.png"
+"screenshot": "https://images.ransomware.live/victims/3c1f7ad0db615ee4de6d010739a1d694.png",
+"infostealer": {
+"employees": 26,
+"users": 336,
+"third_parties": 1,
+"total": 363
+}
 },
 {
 "victim": "BIONIQ HEALTH",
@@ -1057,11 +1662,15 @@
 "sector": "Healthcare",
 "date": "2026-12-16T05:12:34.732538Z",
 "domain": "bioniqhealth.com",
-"description": "",
+"description": "Twenty-nine AWS S3 buckets exfiltrated from their CDN estate. The payload: four Shopify customer exports staged as test fixtures on a public bucket — names, emails, 46,677 cleartext phone numbers, street addresses for 25,469 households, spend history across 39,970 orders, and per-customer marketing consent registers. Also recovered: production partner-API credentials compiled into browser-shipped",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40481"
 }
 ],
 "facts": {},
@@ -1079,16 +1688,26 @@
 "country": "Denmark",
 "sector": "Healthcare",
 "date": "2026-12-16T05:12:00.958589Z",
-"domain": "",
-"description": "",
+"domain": "lundbeck.com",
+"description": "Azure Storage export from a Danish CNS-pharma house: 647 files including 620 SQL Server BACPAC backups that collapse to 23 unique logical databases behind drug-brand sites (Cipralex, Ebixa, Brintellix, Selincro) and lundbeck.com. Inside: ASP.NET membership data with 18 plaintext signup passwords, 71 password-hash rows for Lundbeck/NNIT/Vertic/Jayway identities, 31 Azure site-restricted tokens, and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40482"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 22,
+"users": 12,
+"third_parties": 38,
+"total": 72
+}
 },
 {
 "victim": "VAKILSEARCH",
@@ -1097,11 +1716,15 @@
 "sector": "Professional Services",
 "date": "2026-12-16T05:11:24.836245Z",
 "domain": "vakilsearch.com",
-"description": "",
+"description": "RazorPay payment export: payer emails, unmasked contacts, 62,072 UPI VPAs, service descriptors (Talk to Lawyer ×70,177), company names, director/partner names, and employee IDs. INR 43,830,400 captured. No full card numbers or CVVs.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40483"
 }
 ],
 "facts": {},
@@ -1120,11 +1743,15 @@
 "sector": "Retail & E-Commerce",
 "date": "2026-12-16T05:10:56.452248Z",
 "domain": "sportsbikeshop.co.uk",
-"description": "",
+"description": "Production, dev, and gamma Algolia exports. Production hit exactly the 300,000-object export cap — a lower bound, not the true count. Includes 21,962 eBay marketplace orders flowing through their search index. Dev/gamma environments expose employee accounts.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40484"
 }
 ],
 "facts": {},
@@ -1142,16 +1769,26 @@
 "country": "India",
 "sector": "Education",
 "date": "2026-12-16T05:10:20.306697Z",
-"domain": "",
-"description": "",
+"domain": "happenstance.ai",
+"description": "Two RazorPay tenants: payer emails, raw phone/contact values (zero masked at rest), 97,722 unique UPI VPAs, amounts, statuses, refunds, failure reasons, and order IDs. INR 121,070,708 captured across 105,390 payments. No full card numbers or CVVs.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40485"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 208,
+"third_parties": 0,
+"total": 208
+}
 },
 {
 "victim": "ONTHEHUB / KIVUTO",
@@ -1159,16 +1796,26 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-16T05:09:46.393464Z",
-"domain": "",
-"description": "",
+"domain": "onthehub.com",
+"description": "A 1.05 GB Omnisend export: names, emails, phones, student tags, institution and account metadata, per-person education-software purchase lists, and IBM SPSS trial registrations. Heavily academic — 688,518 .edu rows, US-concentrated (848,080). Marketing data, not transcripts.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40486"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 1,
+"users": 47617,
+"third_parties": 1,
+"total": 47619
+}
 },
 {
 "victim": "ONE.STORE / MORPHEUSONE",
@@ -1176,16 +1823,26 @@
 "country": "South Korea",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-16T05:09:10.282651Z",
-"domain": "",
-"description": "",
+"domain": "one.store",
+"description": "Twenty-four JotForm forms: merchant signup surveys, SMS-access attestations (TCPA), internal employee surveys, and job-applicant submissions with uploaded resumes — plus 15,911 unique submitter IPs. One GitHub personal access token recovered (revoked). The archive references 315 uploads that are not present: the breach is larger than the files.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40487"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
 },
 {
 "victim": "MAYO CLINIC (ROCHESTER)",
@@ -1193,16 +1850,26 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T05:08:29.806213Z",
-"domain": "",
-"description": "",
+"domain": "mayoclinic.org",
+"description": "Current export of Mayo Clinic Rochester's blood-donor management system: 97,019 donor profiles (~96,623 distinct persons) with full names, birth dates, sex, street addresses (81,056 Minnesota), phones, personal emails, blood types for 76,732 donors, and lifetime donation credits. The companion file adds 533,914 procedure-level donation encounters spanning 27.75 years — whole-blood, platelet aphere",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40488"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 381,
+"users": 2878,
+"third_parties": 4,
+"total": 3263
+}
 },
 {
 "victim": "Wi____ L__ F___",
@@ -1241,6 +1908,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGluY29sbiBHdXN0YWZzb24gJiBDZXJjb3NAV2FsbHN0cmVldA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40476"
 }
 ],
 "facts": {},
@@ -1268,6 +1939,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmFuZGEgUGhhcm1hY2V1dGljYWxzQFZvcnRleA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40477"
 }
 ],
 "facts": {},
@@ -1286,7 +1961,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T03:00:37.718423Z",
-"domain": "",
+"domain": "clinchoice.com",
 "description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
@@ -1296,12 +1971,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2xpbkNob2ljZSBJbmNAVm9ydGV4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40478"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T03:00:19.383747Z",
-"screenshot": "https://images.ransomware.live/victims/df097df02a4ffa6e1208337028e9d323.png"
+"screenshot": "https://images.ransomware.live/victims/df097df02a4ffa6e1208337028e9d323.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 16,
+"total": 16
+}
 },
 {
 "victim": "Veracyte, Inc.",
@@ -1309,7 +1994,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T03:00:00.675009Z",
-"domain": "",
+"domain": "veracyte.com",
 "description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
@@ -1319,12 +2004,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmVyYWN5dGUsIEluYy5AVm9ydGV4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40479"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T02:59:44.161412Z",
-"screenshot": "https://images.ransomware.live/victims/6b51710e52f664d1cafad475c97b2c14.png"
+"screenshot": "https://images.ransomware.live/victims/6b51710e52f664d1cafad475c97b2c14.png",
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 0,
+"total": 3
+}
 },
 {
 "victim": "BioMarin",
@@ -1342,6 +2037,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmlvTWFyaW5AVm9ydGV4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40480"
 }
 ],
 "facts": {},
@@ -1352,34 +2051,54 @@
 {
 "victim": "R. S. & Associates, CPA-PSC.",
 "group": "anubis",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-16T02:20:51.051146Z",
-"domain": "",
-"description": "",
+"domain": "rsassociatescpa.com",
+"description": "Weak passwords, serious financial data.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40473"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
 "group": "anubis",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-16T01:21:42.768165Z",
-"domain": "",
-"description": "",
+"domain": "cbngllc.com",
+"description": "Years of financial history exposed.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40474"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Grupo Prilux",
@@ -1397,6 +2116,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40475"
 }
 ],
 "facts": {},
@@ -3572,6 +4295,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
