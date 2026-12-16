@@ -1,5 +1,69 @@
 [
 {
+"victim": "Vanda Pharmaceuticals",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-16T03:15:02.642638Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "ClinChoice Inc",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-16T03:15:01.576717Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "Veracyte, Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-16T03:15:00.532604Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "BioMarin",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-16T03:14:59.286489Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
 "victim": "R. S. & Associates, CPA-PSC.",
 "group": "anubis",
 "country": "",
@@ -50,8 +114,8 @@
 {
 "victim": "pmp inc",
 "group": "incransom",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T00:15:04.458602Z",
 "domain": "",
 "description": "",
@@ -61,7 +125,8 @@
 "url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Avionics Test & Analysis Corporation",
@@ -926,10 +991,10 @@
 {
 "victim": "MEDXJORDAN",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "Jordan",
+"sector": "Healthcare",
 "date": "2026-12-15T17:15:56.970385Z",
-"domain": "",
+"domain": "medxjordan.com",
 "description": "",
 "sources": [
 {
@@ -937,15 +1002,22 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 11,
+"third_parties": 0,
+"total": 11
+}
 },
 {
 "victim": "PINTU FINTECH",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "Indonesia",
+"sector": "Financial Services",
 "date": "2026-12-15T17:15:55.946335Z",
-"domain": "",
+"domain": "pintu.co.id",
 "description": "",
 "sources": [
 {
@@ -953,15 +1025,22 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 466,
+"third_parties": 10,
+"total": 476
+}
 },
 {
 "victim": "BSH BAHRAIN HOSPITAL",
 "group": "sanguis",
-"country": "",
-"sector": "",
+"country": "BH",
+"sector": "Healthcare",
 "date": "2026-12-15T17:15:54.932398Z",
-"domain": "",
+"domain": "bahrainspecialisthospital.com",
 "description": "",
 "sources": [
 {
@@ -969,7 +1048,14 @@
 "url": "https://www.ransomlook.io/group/sanguis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 32,
+"third_parties": 0,
+"total": 32
+}
 },
 {
 "victim": "BIOLAB / PAYFORT MERGED",
@@ -1731,6 +1817,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
