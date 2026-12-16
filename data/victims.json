@@ -1,5 +1,21 @@
 [
 {
+"victim": "C.R. Laurence Co., Inc.",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-16T07:14:42.591060Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
 "victim": "BIONIQ HEALTH",
 "group": "tempest",
 "country": "",
@@ -130,85 +146,126 @@
 {
 "victim": "Lincoln Gustafson & Cercos",
 "group": "wallstreet",
-"country": "",
-"sector": "",
-"date": "2026-12-16T04:15:20.110337Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-16T03:01:35.684066Z",
+"domain": "lgclawoffice.com",
+"description": "\"The Law Offices of Lincoln, Gustafson & Cercos, LLP is a full-service law firm that provides legal representation to clients across California, Arizona, and Nevada. With nearly 200 years of combined legal experience, the firm specializes in various practice areas including civil litigation, business counseling, and insurance coverage. LGC is committed to maintaining high ethical standards and ach",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGluY29sbiBHdXN0YWZzb24gJiBDZXJjb3NAV2FsbHN0cmVldA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T02:22:27Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Vanda Pharmaceuticals",
 "group": "vortex",
-"country": "",
-"sector": "",
-"date": "2026-12-16T03:15:02.642638Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-16T03:01:12.372541Z",
+"domain": "vandapharma.com",
+"description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmFuZGEgUGhhcm1hY2V1dGljYWxzQFZvcnRleA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T03:00:56.239422Z",
+"screenshot": "https://images.ransomware.live/victims/8bbe7fcea11d4de7e804d8fa23dd484c.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ClinChoice Inc",
 "group": "vortex",
 "country": "United States",
 "sector": "Healthcare",
-"date": "2026-12-16T03:15:01.576717Z",
+"date": "2026-12-16T03:00:37.718423Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2xpbkNob2ljZSBJbmNAVm9ydGV4"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T03:00:19.383747Z",
+"screenshot": "https://images.ransomware.live/victims/df097df02a4ffa6e1208337028e9d323.png"
 },
 {
 "victim": "Veracyte, Inc.",
 "group": "vortex",
 "country": "United States",
 "sector": "Healthcare",
-"date": "2026-12-16T03:15:00.532604Z",
+"date": "2026-12-16T03:00:00.675009Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmVyYWN5dGUsIEluYy5AVm9ydGV4"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T02:59:44.161412Z",
+"screenshot": "https://images.ransomware.live/victims/6b51710e52f664d1cafad475c97b2c14.png"
 },
 {
 "victim": "BioMarin",
 "group": "vortex",
 "country": "United States",
 "sector": "Healthcare",
-"date": "2026-12-16T03:14:59.286489Z",
+"date": "2026-12-16T02:59:25.439440Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-18T01:23:01Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmlvTWFyaW5AVm9ydGV4"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T02:59:08.170062Z",
+"screenshot": "https://images.ransomware.live/victims/5c7b827cb93bd2c83f920547b01d5c60.png"
 },
 {
 "victim": "R. S. & Associates, CPA-PSC.",
@@ -1346,18 +1403,28 @@
 {
 "victim": "Becker & Poliakoff",
 "group": "syntax",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-15T16:30:28.918052Z",
-"domain": "",
-"description": "",
+"domain": "beckerlawyers.com",
+"description": "Multi-practice commercial law firm with more than 170 attorneys\nSize: 10GB\nRecords: 20k+",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/syntax"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40405"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "Texas Commission on Environmental Quality",
@@ -1366,11 +1433,15 @@
 "sector": "Government & Defense",
 "date": "2026-12-15T16:30:24.514009Z",
 "domain": "tceq.texas.gov",
-"description": "",
+"description": "Country: United States\n$688 000 000 · 692 GB · 400 096 files",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40409"
 }
 ],
 "country_src": "ransomware.live",
@@ -1625,7 +1696,7 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-15T09:45:11.238713Z",
-"domain": "",
+"domain": "brillio.com",
 "description": "25,685 employees · 13,862 PAN · 13,961 Aadhaar · 4,496 SSN/ITIN · 13,979 bank records · sample public | Publication deadline: 2027-01-04T08:35:07Z",
 "sources": [
 {
@@ -1635,11 +1706,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QnJpbGxpb0B0YWthaGFzaGk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40403"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T09:44:53.838387Z",
-"screenshot": "https://images.ransomware.live/victims/79446a4e3695049d280bfa69cbe0c797.png"
+"screenshot": "https://images.ransomware.live/victims/79446a4e3695049d280bfa69cbe0c797.png",
+"infostealer": {
+"employees": 23,
+"users": 4,
+"third_parties": 123,
+"total": 150
+}
 },
 {
 "victim": "Vision Resources of Central Pennsylvania",
@@ -2120,6 +2201,7 @@
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
+"fi*********ub.ru",
 "fi*********ub.ru"
 ]
 },
@@ -2533,7 +2615,7 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T18:35:32.728135Z",
-"domain": "",
+"domain": "nelsonmullins.com",
 "description": "A full-service U.S. commercial law firm with more than 1,000 legal professionals. (30k+ records)",
 "attack_date": "2026-12-14T18:35:17.138907Z",
 "data_size": "5GB",
@@ -2548,9 +2630,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/syntax"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40406"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "Resnick & Louis",
@@ -4080,6 +4172,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40410"
 }
 ],
 "facts": {},
@@ -4168,6 +4264,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/syntax"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40407"
 }
 ],
 "facts": {},
@@ -4542,6 +4642,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shard"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40408"
 }
 ],
 "facts": {},
