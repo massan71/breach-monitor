@@ -1,5 +1,149 @@
 [
 {
+"victim": "Waverly Health Center",
+"group": "runsomewares",
+"country": "",
+"sector": "",
+"date": "2026-12-16T15:15:23.944276Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/run%20some%20wares"
+}
+],
+"facts": {}
+},
+{
+"victim": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-16T15:15:22.846462Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "fieldsinsuranceagency.com",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-16T15:14:58.697357Z",
+"domain": "fieldsinsuranceagency.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "amanaliving.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T15:14:50.399216Z",
+"domain": "amanaliving.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 2,
+"third_parties": 6,
+"total": 9
+}
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "abeonatherapeutics.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T15:14:48.418714Z",
+"domain": "abeonatherapeutics.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Accountor.fi",
+"group": "2027dataleaks",
+"country": "Finland",
+"sector": "",
+"date": "2026-12-16T15:14:47.400034Z",
+"domain": "accountor.fi",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 7,
+"third_parties": 2,
+"total": 12
+}
+},
+{
 "victim": "GARGASH GROUP",
 "group": "sanguis",
 "country": "",
@@ -119,22 +263,6 @@
 }
 },
 {
-"victim": "Uwharrie Capital",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-16T12:16:35.492931Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
 "victim": "balderip.com",
 "group": "2027dataleaks",
 "country": "",
@@ -154,6 +282,34 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
+}
+},
+{
+"victim": "Uwharrie Capital",
+"group": "qilin",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-16T11:55:11.017639Z",
+"domain": "uwharrie.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VXdoYXJyaWUgQ2FwaXRhbEBxaWxpbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/141fcf283944c730e582a7c5538ac547.png",
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 0,
+"total": 9
 }
 },
 {
@@ -2535,6 +2691,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
