@@ -1,5 +1,43 @@
 [
 {
+"victim": "Uwharrie Capital",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-16T12:16:35.492931Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "balderip.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T12:16:06.624826Z",
+"domain": "balderip.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
 "victim": "Hoglund & Mrozik, P.L.L.C.",
 "group": "aurora",
 "country": "",
@@ -52,16 +90,21 @@
 "group": "gorgona",
 "country": "",
 "sector": "",
-"date": "2026-12-16T09:15:10.166682Z",
+"date": "2026-12-16T08:22:17.723616Z",
 "domain": "",
-"description": "",
+"description": "Revenue: 19.2m$ · Employees: 600-700",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cnQqKioqKippZS5ydUBHb3Jnb25h"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T08:22:16.965377Z"
 },
 {
 "victim": "cc***l.com",
@@ -2355,6 +2398,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
