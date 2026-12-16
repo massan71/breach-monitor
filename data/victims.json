@@ -1,5 +1,404 @@
 [
 {
+"victim": "Anderson Capital Partners",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:15:03.357902Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Twoway Communications",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:15:02.373600Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Stafford-Smith, Inc",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:15:01.375017Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Le Champ",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:15:00.385444Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "StanTech",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:59.370046Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Cooper & Cooper CPA",
+"group": "genesis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:58.341836Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {}
+},
+{
+"victim": "bbgres.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:50.900713Z",
+"domain": "bbgres.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "bondturner.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:49.882627Z",
+"domain": "bondturner.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "careforth.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:48.922712Z",
+"domain": "careforth.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 0,
+"total": 9
+}
+},
+{
+"victim": "centrak.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:47.922236Z",
+"domain": "centrak.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 6,
+"third_parties": 3,
+"total": 11
+}
+},
+{
+"victim": "channelpartners.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:46.945617Z",
+"domain": "channelpartners.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "cheservices.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:45.962280Z",
+"domain": "cheservices.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 12,
+"third_parties": 1,
+"total": 13
+}
+},
+{
+"victim": "clarionsolicitors.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:44.998515Z",
+"domain": "clarionsolicitors.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "CNY Fertility",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:43.986825Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "complete-care.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:43.003556Z",
+"domain": "complete-care.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 6,
+"total": 6
+}
+},
+{
+"victim": "cphcorp.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:41.976062Z",
+"domain": "cphcorp.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 2,
+"total": 4
+}
+},
+{
+"victim": "cybercoders.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:40.964282Z",
+"domain": "cybercoders.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 3259,
+"third_parties": 3,
+"total": 3263
+}
+},
+{
+"victim": "datainnovations.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:39.917362Z",
+"domain": "datainnovations.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 9,
+"third_parties": 0,
+"total": 11
+}
+},
+{
+"victim": "earthsciences.nz",
+"group": "2027dataleaks",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-16T16:14:38.900379Z",
+"domain": "earthsciences.nz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "eip.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T16:14:37.837643Z",
+"domain": "eip.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 2,
+"total": 4
+}
+},
+{
 "victim": "Waverly Health Center",
 "group": "runsomewares",
 "country": "",
@@ -2678,6 +3077,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40411"
 }
 ],
 "facts": {
@@ -2691,6 +3094,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
@@ -4177,6 +4581,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40412"
 }
 ],
 "facts": {
@@ -4267,6 +4675,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40413"
 }
 ],
 "facts": {
