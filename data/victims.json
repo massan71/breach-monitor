@@ -1,5 +1,37 @@
 [
 {
+"victim": "Hoglund & Mrozik, P.L.L.C.",
+"group": "aurora",
+"country": "",
+"sector": "",
+"date": "2026-12-16T11:15:50.097447Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {}
+},
+{
+"victim": "MUSSAP Mútua d'Assegurances",
+"group": "aurora",
+"country": "",
+"sector": "",
+"date": "2026-12-16T11:15:49.082533Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {}
+},
+{
 "victim": "Inspiria, Inc.",
 "group": "aurora",
 "country": "",
@@ -32,60 +64,85 @@
 "facts": {}
 },
 {
-"victim": "Aereo Leste",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-16T08:15:37.490961Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
-},
-{
 "victim": "cc***l.com",
 "group": "everstake",
 "country": "",
 "sector": "",
-"date": "2026-12-16T08:15:12.230994Z",
+"date": "2026-12-16T07:35:27.675094Z",
 "domain": "",
-"description": "",
+"description": "Finance",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everstake"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2MqKioqKmwuY29tQGV2ZXJzdGFrZQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T07:35:11.822335Z",
+"data_size": "349.04 GB",
+"screenshot": "https://images.ransomware.live/victims/a7a39636613365a030fedb0201efeab2.png"
+},
+{
+"victim": "Aereo Leste",
+"group": "rhysida",
+"country": "Brazil",
+"sector": "Transportation",
+"date": "2026-12-16T07:14:23.747108Z",
+"domain": "aereoleste.com.br",
+"description": "Aereo Leste 1,172,362 files, 639.49 GB- 48 employee files: ID card, CPF, driving licence, work card, PIS, address,  phone, bank account, family data, relatives' death certificates.- Medical records: occupational health exams (ASO) with lab results  (glucose, cholesterol), NR-06/NR-22 training certificates.- Payslips, time sheets, PPE issue sheets, income-tax dependant forms.- Contracts with Vale,",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWVyZW8gTGVzdGVAcmh5c2lkYQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T07:14:05.762622Z",
+"screenshot": "https://images.ransomware.live/victims/310bf6e6e58978fd3c86823e55d16e4d.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "C.R. Laurence Co., Inc.",
 "group": "vortex",
-"country": "",
-"sector": "",
-"date": "2026-12-16T07:14:42.591060Z",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-16T07:01:24.759967Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-19T05:54:50Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qy5SLiBMYXVyZW5jZSBDby4sIEluYy5AVm9ydGV4"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T07:01:08.396867Z",
+"screenshot": "https://images.ransomware.live/victims/3c1f7ad0db615ee4de6d010739a1d694.png"
 },
 {
 "victim": "BIONIQ HEALTH",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Healthcare",
 "date": "2026-12-16T05:12:34.732538Z",
-"domain": "",
+"domain": "bioniqhealth.com",
 "description": "",
 "sources": [
 {
@@ -93,13 +150,20 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "LUNDBECK (H. LUNDBECK A/S)",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "Denmark",
+"sector": "Healthcare",
 "date": "2026-12-16T05:12:00.958589Z",
 "domain": "",
 "description": "",
@@ -109,15 +173,16 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "VAKILSEARCH",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Professional Services",
 "date": "2026-12-16T05:11:24.836245Z",
-"domain": "",
+"domain": "vakilsearch.com",
 "description": "",
 "sources": [
 {
@@ -125,15 +190,22 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 31,
+"users": 1477,
+"third_parties": 22,
+"total": 1530
+}
 },
 {
 "victim": "SPORTS BIKE SHOP",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T05:10:56.452248Z",
-"domain": "",
+"domain": "sportsbikeshop.co.uk",
 "description": "",
 "sources": [
 {
@@ -141,13 +213,20 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 536,
+"third_parties": 0,
+"total": 536
+}
 },
 {
 "victim": "HAPPENSTANCE + UNLIMITED EDUCATION",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Education",
 "date": "2026-12-16T05:10:20.306697Z",
 "domain": "",
 "description": "",
@@ -157,13 +236,14 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "ONTHEHUB / KIVUTO",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T05:09:46.393464Z",
 "domain": "",
 "description": "",
@@ -173,13 +253,14 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "ONE.STORE / MORPHEUSONE",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T05:09:10.282651Z",
 "domain": "",
 "description": "",
@@ -189,13 +270,14 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "MAYO CLINIC (ROCHESTER)",
 "group": "tempest",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T05:08:29.806213Z",
 "domain": "",
 "description": "",
@@ -205,7 +287,8 @@
 "url": "https://www.ransomlook.io/group/tempest"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Wi____ L__ F___",
@@ -2272,6 +2355,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
