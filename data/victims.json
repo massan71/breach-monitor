@@ -1,5 +1,21 @@
 [
 {
+"victim": "Inspiria, Inc.",
+"group": "aurora",
+"country": "",
+"sector": "",
+"date": "2026-12-16T10:15:01.697608Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {}
+},
+{
 "victim": "rt******ie.ru",
 "group": "gorgona",
 "country": "",
@@ -2256,6 +2272,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
