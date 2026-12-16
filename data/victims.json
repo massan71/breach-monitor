@@ -1,5 +1,21 @@
 [
 {
+"victim": "Avionics Test & Analysis Corporation",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-15T23:15:06.447069Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "BirdDog Media",
 "group": "spirals",
 "country": "",
@@ -102,17 +118,44 @@
 "facts": {}
 },
 {
-"victim": "nshealth.ca",
+"victim": "yp.ca",
 "group": "braincipher",
 "country": "Canada",
 "sector": "",
-"date": "2026-12-15T20:14:55.887876Z",
-"domain": "nshealth.ca",
+"date": "2026-12-15T20:14:49.945764Z",
+"domain": "yp.ca",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 25,
+"users": 368,
+"third_parties": 26,
+"total": 419
+}
+},
+{
+"victim": "nshealth.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "Healthcare",
+"date": "2026-12-15T19:26:24.247496Z",
+"domain": "nshealth.ca",
+"description": "[AI generated] Nova Scotia Health (nshealth.ca) is the primary public healthcare delivery organization for the province of Nova Scotia, Canada. It operates hospitals, clinics, and community health services, providing medical care, emergency services, mental health support, and public health programs. Part of the healthcare industry, it functions as a government-affiliated health authority serving",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bnNoZWFsdGguY2FAQnJhaW5DaXBoZXI="
 }
 ],
 "country_src": "domain",
@@ -122,20 +165,26 @@
 "users": 139,
 "third_parties": 46,
 "total": 280
-}
+},
+"attack_date": "2026-12-15T19:26:09.248991Z",
+"screenshot": "https://images.ransomware.live/victims/da2672a30d0705474896fdc68f47afe9.png"
 },
 {
 "victim": "pelotongroup.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:54.900701Z",
+"country": "United Kingdom",
+"sector": "Technology",
+"date": "2026-12-15T19:25:49.329631Z",
 "domain": "pelotongroup.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cGVsb3Rvbmdyb3VwLmNvbUBCcmFpbkNpcGhlcg=="
 }
 ],
 "facts": {},
@@ -144,20 +193,26 @@
 "users": 2,
 "third_parties": 10,
 "total": 14
-}
+},
+"attack_date": "2026-12-15T19:25:35.777409Z",
+"screenshot": "https://images.ransomware.live/victims/b582de6e46f27d0a26fa90a8e6a56952.png"
 },
 {
 "victim": "railpros.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:53.874248Z",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-15T19:25:16.032717Z",
 "domain": "railpros.com",
-"description": "",
+"description": "[AI generated] RailPros is a U.S.-based professional services firm specializing in the rail transportation industry. It provides engineering, construction management, program management, signal and communications design, environmental planning, and safety and flagging services for freight, passenger, and transit railroads. The company primarily serves clients across the United States, supporting i",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cmFpbHByb3MuY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -166,20 +221,26 @@
 "users": 0,
 "third_parties": 2,
 "total": 2
-}
+},
+"attack_date": "2026-12-15T19:24:58.158944Z",
+"screenshot": "https://images.ransomware.live/victims/3f484e1cbf00d79a9f388d9b3bf21d65.png"
 },
 {
 "victim": "scentsy.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:52.887402Z",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T19:24:38.367132Z",
 "domain": "scentsy.com",
-"description": "",
+"description": "[AI generated] Scentsy is a direct-selling company based in the United States, headquartered in Meridian, Idaho. It operates in the consumer goods and home fragrance industry, designing and selling scented wax products, warmers, essential oils, diffusers, and related home and personal care items. The company distributes its products through a network of independent consultants rather than traditio",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2NlbnRzeS5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -188,20 +249,26 @@
 "users": 1425,
 "third_parties": 1,
 "total": 1427
-}
+},
+"attack_date": "2026-12-15T19:24:23.313987Z",
+"screenshot": "https://images.ransomware.live/victims/99a18bc5a11c5766175696a64b612428.png"
 },
 {
 "victim": "sperohealth.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:51.906533Z",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-15T19:24:03.549870Z",
 "domain": "sperohealth.com",
-"description": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a specific company operating at \"sperohealth.com.\" Rather than risk providing inaccurate details about its operations, industry specifics, or country of operation, I'm flagging this as unverified. If you have additional context or source material about this company, please share it and I can help analyze it.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3Blcm9oZWFsdGguY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -210,20 +277,26 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-15T19:23:44.858343Z",
+"screenshot": "https://images.ransomware.live/victims/279d2b54c77591fc92a5c4c8fe923073.png"
 },
 {
 "victim": "winona.edu",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:50.932381Z",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-15T19:23:24.656296Z",
 "domain": "winona.edu",
-"description": "",
+"description": "[AI generated] Winona State University (winona.edu) is a public university located in Winona, Minnesota, United States. It operates in the higher education industry, offering undergraduate and graduate degree programs across fields such as business, education, nursing, engineering, and liberal arts. Founded in 1858, it is one of Minnesota's oldest public universities and is part of the Minnesota S",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2lub25hLmVkdUBCcmFpbkNpcGhlcg=="
 }
 ],
 "facts": {},
@@ -232,20 +305,26 @@
 "users": 43,
 "third_parties": 29,
 "total": 82
-}
+},
+"attack_date": "2026-12-15T19:23:09.662918Z",
+"screenshot": "https://images.ransomware.live/victims/59fef7ed28bdf9b6bb9c43dab6224d99.png"
 },
 {
 "victim": "yp.ca",
 "group": "braincipher",
 "country": "Canada",
-"sector": "",
-"date": "2026-12-15T20:14:49.945764Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-15T19:22:49.935164Z",
 "domain": "yp.ca",
-"description": "",
+"description": "[AI generated] YP.ca is the online business directory and search platform for Yellow Pages Canada, operating in the information services and local search/advertising industry. It allows users to search for businesses, services, products, and contact information across Canada, and provides digital advertising and marketing solutions for businesses. The company operates primarily in Canada, serving",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/eXAuY2FAQnJhaW5DaXBoZXI="
 }
 ],
 "country_src": "domain",
@@ -255,43 +334,26 @@
 "users": 368,
 "third_parties": 26,
 "total": 419
-}
 },
-{
-"victim": "yp.ca",
-"group": "braincipher",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-15T20:14:49.945764Z",
-"domain": "yp.ca",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 25,
-"users": 368,
-"third_parties": 26,
-"total": 419
-}
+"attack_date": "2026-12-15T19:22:31.978731Z",
+"screenshot": "https://images.ransomware.live/victims/8a8e79da0fca44e2394feeae81812953.png"
 },
 {
 "victim": "montereyfinancial.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:48.902341Z",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-15T19:22:13.335077Z",
 "domain": "montereyfinancial.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bW9udGVyZXlmaW5hbmNpYWwuY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -300,20 +362,26 @@
 "users": 314,
 "third_parties": 1,
 "total": 315
-}
+},
+"attack_date": "2026-12-15T19:21:59.809716Z",
+"screenshot": "https://images.ransomware.live/victims/452e419712aae5145b1157991cac1909.png"
 },
 {
 "victim": "curanahealth.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:47.850434Z",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-15T19:21:40.058482Z",
 "domain": "curanahealth.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3VyYW5haGVhbHRoLmNvbUBCcmFpbkNpcGhlcg=="
 }
 ],
 "facts": {},
@@ -322,20 +390,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-15T19:21:25.579463Z",
+"screenshot": "https://images.ransomware.live/victims/2e24594d7d047c941683199b3c79fe67.png"
 },
 {
 "victim": "uslawshield.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
-"date": "2026-12-15T20:14:46.776665Z",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-15T19:21:04.982638Z",
 "domain": "uslawshield.com",
-"description": "",
+"description": "[AI generated] N/A\n\nI don't have verified, reliable information about a company at \"uslawshield.com\" that I can confirm with confidence. Providing fabricated details about its operations, industry specifics, or corporate structure would risk inaccuracy. If you have additional context or source material about this company, I'd be glad to help analyze it.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dXNsYXdzaGllbGQuY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -344,20 +418,26 @@
 "users": 381,
 "third_parties": 0,
 "total": 381
-}
+},
+"attack_date": "2026-12-15T19:20:47.646193Z",
+"screenshot": "https://images.ransomware.live/victims/333c7aeb43c407e59d5eac52903804f7.png"
 },
 {
 "victim": "liveops.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-15T19:14:48.449465Z",
 "domain": "liveops.com",
-"description": "",
+"description": "[AI generated] LiveOps is a U.S.-based company providing cloud contact center technology and virtual customer service solutions. It operates in the business process outsourcing and customer experience management industry, connecting businesses with a distributed network of independent, home-based call agents. The company offers platforms for customer support, sales, and interaction management. It",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bGl2ZW9wcy5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -366,20 +446,26 @@
 "users": 414,
 "third_parties": 7,
 "total": 421
-}
+},
+"attack_date": "2026-12-15T19:27:24.343503Z",
+"screenshot": "https://images.ransomware.live/victims/869cd8433f3ee0ce44ae61d5ed59a915.png"
 },
 {
 "victim": "meadhunt.com",
 "group": "braincipher",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-15T19:14:47.412156Z",
 "domain": "meadhunt.com",
-"description": "",
+"description": "[AI generated] N/A",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWVhZGh1bnQuY29tQEJyYWluQ2lwaGVy"
 }
 ],
 "facts": {},
@@ -388,7 +474,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-15T19:26:44.093947Z",
+"screenshot": "https://images.ransomware.live/victims/0e1c0adc9c6ec4b481860230e97dc6cc.png"
 },
 {
 "victim": "welspun.com",
@@ -902,167 +990,6 @@
 }
 ],
 "country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "etrann.com",
-"group": "gorgona",
-"country": "Russia",
-"sector": "Not Found",
-"date": "2026-12-15T16:29:52.747520Z",
-"domain": "etrann.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "glaza63.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:51.713378Z",
-"domain": "glaza63.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "railsrv.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:50.681015Z",
-"domain": "railsrv.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "tr-gruz.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:49.674834Z",
-"domain": "tr-gruz.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "tr-tech.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:48.679680Z",
-"domain": "tr-tech.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "vertex-awp.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:47.705198Z",
-"domain": "vertex-awp.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "raiden.ru",
-"group": "gorgona",
-"country": "Russia",
-"sector": "",
-"date": "2026-12-15T16:29:46.700787Z",
-"domain": "raiden.ru",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
-}
-],
-"country_src": "domain",
 "facts": {},
 "infostealer": {
 "employees": 0,
@@ -1673,6 +1600,7 @@
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
+"fi*********ub.ru",
 "fi*********ub.ru"
 ]
 },
@@ -1727,11 +1655,15 @@
 "sector": "Technology",
 "date": "2026-12-14T22:14:52.038549Z",
 "domain": "",
-"description": "",
+"description": "size: 71.5 GiB | status: soon | hosting: 2d 5h left",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/iah647"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40379"
 }
 ],
 "facts": {},
@@ -1740,10 +1672,10 @@
 {
 "victim": "TWPD Law",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T22:14:43.785049Z",
-"domain": "",
+"domain": "twpdlaw.com",
 "description": "Hundreds of clinical files sit beside case evidence: injury chronologies, imaging, surgery and pharmacy records, treatment-cost projections and psychological examinations. The people identified include injured plaintiffs, children and overseas workers pursuing trauma-related claims.\n\nDeposition notes and intake files expose family histories, home addresses, employment, earnings, medical treatment,",
 "sources": [
 {
@@ -1753,10 +1685,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VFdQRCBMYXdAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40380"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T23:20:08.487878Z"
+"attack_date": "2026-12-14T23:20:08.487878Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "mortenson",
@@ -1853,11 +1795,11 @@
 {
 "victim": "World Freight Company",
 "group": "qilin",
-"country": "",
+"country": "France",
 "sector": "Transportation",
 "date": "2026-12-14T19:51:50.093716Z",
 "domain": "worldfreightcompany.com",
-"description": "",
+"description": "Freight & Logistics Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -1866,6 +1808,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V29ybGQgRnJlaWdodCBDb21wYW55QHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40378"
 }
 ],
 "facts": {},
@@ -1884,7 +1830,7 @@
 "country": "South Korea",
 "sector": "Manufacturing",
 "date": "2026-12-14T19:50:35.603800Z",
-"domain": "",
+"domain": "hanssak.co.kr",
 "description": "First to develop an Infiniband-based solution, ranked No.1 in security performance validation\nAs South Korea’s leading pioneer in inter-network connectivity technology (CDS)\nA company that repays customer trust with industry-leading technology and greater value\n\nRevenue: 20",
 "sources": [
 {
@@ -1894,11 +1840,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SGFuc3NhayBDby4sIEx0ZC5AbWV0YWVuY3J5cHRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40381"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/b789d81cd11c420b85c1b9e13af606ad.png"
+"screenshot": "https://images.ransomware.live/victims/b789d81cd11c420b85c1b9e13af606ad.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "ICOMER Technology Co., Ltd.",
@@ -1906,7 +1862,7 @@
 "country": "South Korea",
 "sector": "Technology",
 "date": "2026-12-14T19:50:04.243547Z",
-"domain": "",
+"domain": "icomer.com",
 "description": "Revenue: 171",
 "sources": [
 {
@@ -1916,11 +1872,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SUNPTUVSIFRlY2hub2xvZ3kgQ28uLCBMdGQuQG1ldGFlbmNyeXB0b3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40382"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/56d65e1f4a06c8be00f0b00e52111086.png"
+"screenshot": "https://images.ransomware.live/victims/56d65e1f4a06c8be00f0b00e52111086.png",
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "SHINWOO ENG CO., LTD.",
@@ -1928,7 +1894,7 @@
 "country": "South Korea",
 "sector": "Manufacturing",
 "date": "2026-12-14T19:49:32.582022Z",
-"domain": "",
+"domain": "shinwooeng.co.kr",
 "description": "SHINWOO ENG CO., LTD aims at being the worldwide leading company in railway signaling field and will do its best to develop the technologies for the future with challenger spirit not settling down in the present.\n\nRevenue: 76",
 "sources": [
 {
@@ -1938,11 +1904,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U0hJTldPTyBFTkcgQ08uLCBMVEQuQG1ldGFlbmNyeXB0b3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40383"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/5b8a9879bd9fd318f2bfb7c934c1699b.png"
+"screenshot": "https://images.ransomware.live/victims/5b8a9879bd9fd318f2bfb7c934c1699b.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Doowon.Co., Ltd.",
@@ -1950,7 +1926,7 @@
 "country": "South Korea",
 "sector": "Manufacturing",
 "date": "2026-12-14T19:49:01.074098Z",
-"domain": "",
+"domain": "doowoncorp.com",
 "description": "[AI generated] Doowon Co., Ltd. is a South Korean automotive parts manufacturer. The company produces components such as chassis modules, suspension systems, brake parts, and other mechanical parts primarily for automobile manufacturers. Operating within the automotive supply chain industry, Doowon serves as a key supplier to major vehicle makers, with manufacturing operations based in South Korea",
 "sources": [
 {
@@ -1960,11 +1936,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RG9vd29uLkNvLiwgTHRkLkBtZXRhZW5jcnlwdG9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40384"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/a903e3687b40ff5b0820e7b8f76fa86b.png"
+"screenshot": "https://images.ransomware.live/victims/a903e3687b40ff5b0820e7b8f76fa86b.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "KCC Information & Communication",
@@ -1972,7 +1958,7 @@
 "country": "South Korea",
 "sector": "Technology",
 "date": "2026-12-14T19:48:27.758248Z",
-"domain": "",
+"domain": "kcc.co.kr",
 "description": "[AI generated] N/A\n\nI don't have verified, reliable information about a specific company named \"KCC Information & Communication\" that I can confidently confirm details on (such as its exact operations, founding, or corporate structure). There are multiple companies with similar names in South Korea and elsewhere, and providing specific details without certainty would risk inaccuracy. If you have a",
 "sources": [
 {
@@ -1982,11 +1968,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/S0NDIEluZm9ybWF0aW9uICYgQ29tbXVuaWNhdGlvbkBtZXRhZW5jcnlwdG9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40385"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/f3eef4a5829bc18897dfc44d63f6edb4.png"
+"screenshot": "https://images.ransomware.live/victims/f3eef4a5829bc18897dfc44d63f6edb4.png",
+"infostealer": {
+"employees": 2,
+"users": 7,
+"third_parties": 17,
+"total": 26
+}
 },
 {
 "victim": "Nelson Mullins Riley & Scarborough",
@@ -2016,10 +2012,10 @@
 {
 "victim": "Resnick & Louis",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T18:21:46.142870Z",
-"domain": "",
+"domain": "rlattorneys.com",
 "description": "Workers’ compensation and clinical records expose full Social Security numbers, diagnoses, radiology findings, surgery, disability histories, medical billing and income-withholding details. A multi-service credential notebook includes court portals and a complete corporate card record.\n\nLitigation files add bodily-injury demands, adjuster strategy, settlement trackers, subcontractor contracts and",
 "sources": [
 {
@@ -2029,19 +2025,29 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVzbmljayAmIExvdWlzQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40373"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T18:21:42.129695Z",
-"screenshot": "https://images.ransomware.live/victims/b62212368c483d576003ae6581670916.png"
+"screenshot": "https://images.ransomware.live/victims/b62212368c483d576003ae6581670916.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Derrick Law Firm",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T18:21:23.409858Z",
-"domain": "",
+"domain": "derricklawfirm.com",
 "description": "Clinical exhibits contain identifiable patient encounters with diagnoses, prescribed medication, insurance details and treatment plans. Other case files include child and pregnancy care, catastrophic injuries, medical-expense summaries and a 61-slide clinical timeline. These are real people’s medical histories attached to litigation, not generic legal templates.\n\nFocus-group material exposes parti",
 "sources": [
 {
@@ -2051,10 +2057,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVycmljayBMYXcgRmlybUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40374"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T18:21:18.478969Z"
+"attack_date": "2026-12-14T18:21:18.478969Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "greatgray.com",
@@ -2072,6 +2088,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z3JlYXRncmF5LmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40375"
 }
 ],
 "facts": {},
@@ -2099,6 +2119,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2d3LmNvbS5hdUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40376"
 }
 ],
 "country_src": "domain",
@@ -2127,6 +2151,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c3lubGFiLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40377"
 }
 ],
 "facts": {},
@@ -2145,7 +2173,7 @@
 "sector": "Other",
 "date": "2026-12-14T18:14:48.816643Z",
 "domain": "grupojrc.pt",
-"description": "",
+"description": "Manufacturing",
 "sources": [
 {
 "name": "RansomLook",
@@ -2154,6 +2182,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3J1cG8gLSBKUkNAcWlsaW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40354"
 }
 ],
 "facts": {},
@@ -2182,6 +2214,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/emFjY28uY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40355"
 }
 ],
 "facts": {},
@@ -2200,7 +2236,7 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T18:14:18.911176Z",
-"domain": "",
+"domain": "lexipol.com",
 "description": "A current and former customer list contains 69,379 populated rows, putting agency relationships and contact data at the centre of the exposure. The files also include a 446-row active staff roster, contractor contact directories, agency member rosters with administrator flags, and 2025 training and policy-acknowledgment records naming employees, managers and completion status.\n\nCommercial material",
 "sources": [
 {
@@ -2210,18 +2246,28 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGV4aXBvbEAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40356"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T18:22:52.815380Z"
+"attack_date": "2026-12-14T18:22:52.815380Z",
+"infostealer": {
+"employees": 2,
+"users": 132,
+"third_parties": 4,
+"total": 138
+}
 },
 {
 "victim": "Lumsden & McCormick",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-14T18:14:17.930212Z",
-"domain": "",
+"domain": "lumsdencpa.com",
 "description": "Client payroll records expose employee Social Security numbers; names, gross and net pay and tax withholding. Completed business tax returns, pension and 403(b) audits, healthcare-client financial statements and payroll-testing workpapers add detailed financial and employment context.\n\nScheduling files connect staff to hundreds of client assignments, while 49 numbered pension-plan rows and additio",
 "sources": [
 {
@@ -2231,10 +2277,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/THVtc2RlbiAmIE1jQ29ybWlja0AyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40357"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T18:22:30.050607Z"
+"attack_date": "2026-12-14T18:22:30.050607Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "rimonlaw.com",
@@ -2252,6 +2308,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmltb25sYXcuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40358"
 }
 ],
 "facts": {},
@@ -2354,11 +2414,15 @@
 "sector": "Technology",
 "date": "2026-12-14T17:49:29.556180Z",
 "domain": "",
-"description": "",
+"description": "Revenue10.5m$\r\nEmployees150-200\r\nData exfiltrated1.7gb financial data\r\nSample sizenone",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gargona"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40359"
 }
 ],
 "country_src": "ransomware.live",
@@ -2388,15 +2452,19 @@
 {
 "victim": "f***.ru",
 "group": "gargona",
-"country": "",
+"country": "Russia",
 "sector": "",
 "date": "2026-12-14T17:49:13.588807Z",
 "domain": "",
-"description": "",
+"description": "Revenue19m$\r\nEmployees80-100\r\nData exfiltratednone\r\nSample sizenone",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gargona"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40360"
 }
 ],
 "facts": {}
@@ -2457,7 +2525,7 @@
 "country": "Germany",
 "sector": "Financial Services",
 "date": "2026-12-14T16:23:15.274445Z",
-"domain": "",
+"domain": "fnz.de",
 "description": "Three investor spreadsheets alone contain 299 account-row entries linking people’s names, birth dates and home addresses to holdings and investment performance. One sample includes 28 birth dates after 2008, putting minors among the exposed clients. Co-holders, representatives, contact histories and authorization notes appear alongside the financial profiles.\n\nThe internal material goes further: a",
 "sources": [
 {
@@ -2467,19 +2535,29 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Rk5aIEJhbmsgU0VAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40369"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-14T16:22:40.767471Z",
-"screenshot": "https://images.ransomware.live/victims/d1b9da0a17cfb77261d4ce2736f7f3c5.png"
+"screenshot": "https://images.ransomware.live/victims/d1b9da0a17cfb77261d4ce2736f7f3c5.png",
+"infostealer": {
+"employees": 0,
+"users": 148,
+"third_parties": 0,
+"total": 148
+}
 },
 {
 "victim": "Larson Gross",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T16:22:22.153264Z",
-"domain": "",
+"domain": "larsongross.com",
 "description": "The accounting files expose client tax returns with Social Security details, household information and financial histories, alongside joint individual returns and tax authorizations. Payroll records include 28 employee summaries, a 49-person payroll totalling $2.49 million, and 2026 wage and direct-deposit records. Personal and business bank statements sit beside them.\n\nClient work also reaches in",
 "sources": [
 {
@@ -2489,18 +2567,28 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGFyc29uIEdyb3NzQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40370"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T16:21:49.769527Z"
+"attack_date": "2026-12-14T16:21:49.769527Z",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "Macpherson Kelley",
 "group": "2027dataleaks",
-"country": "",
+"country": "Australia",
 "sector": "Professional Services",
 "date": "2026-12-14T16:21:31.159350Z",
-"domain": "",
+"domain": "mk.com.au",
 "description": "Employee master contains 1,291 distinct employee identifiers, with names, pay rates, working hours and start or termination dates. A separate expense workbook contains 30,015 rows across five years, recording travel, merchants, purposes, approvers and payment types. Payroll, leave and workplace-activity records put employees’ working lives in unusually detailed view.\n\nClient files expose estates,",
 "sources": [
 {
@@ -2510,10 +2598,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWFjcGhlcnNvbiBLZWxsZXlAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40371"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T16:20:59.172958Z"
+"attack_date": "2026-12-14T16:20:59.172958Z",
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 3,
+"total": 5
+}
 },
 {
 "victim": "thf.cpa",
@@ -2531,6 +2629,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dGhmLmNwYUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40372"
 }
 ],
 "facts": {},
@@ -2574,11 +2676,15 @@
 "sector": "",
 "date": "2026-12-14T15:14:12.130466Z",
 "domain": "rese.fr",
-"description": "",
+"description": "Consumer Goods\nWebsite: rese.fr\nStolen data: 10 GB.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40347"
 }
 ],
 "facts": {},
@@ -2597,7 +2703,7 @@
 "sector": "Technology",
 "date": "2026-12-14T15:01:08.051077Z",
 "domain": "globecast.com",
-"description": "",
+"description": "Broadcasting",
 "sources": [
 {
 "name": "RansomLook",
@@ -2606,6 +2712,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R2xvYmVjYXN0QHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40345"
 }
 ],
 "facts": {},
@@ -2636,6 +2746,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z3ItZ3JvdXBzLnJ1QEdvcmdvbmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40361"
 }
 ],
 "country_src": "domain",
@@ -2664,6 +2778,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TUFTVEVSUEFUSCBJTkNAQm9vYmEgUHJvamVjdA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40346"
 }
 ],
 "facts": {
@@ -2684,24 +2802,34 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T14:14:51.440729Z",
-"domain": "",
-"description": "",
+"domain": "protitleusa.com",
+"description": "US · 100 · 0 · 2026-12-10",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40343"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 4,
+"total": 9
+}
 },
 {
 "victim": "Envoy Source",
 "group": "akira",
-"country": "",
+"country": "United States",
 "sector": "Technology",
 "date": "2026-12-14T13:29:56.278480Z",
-"domain": "",
+"domain": "envoysource.com",
 "description": "Envoy Source specializes in custom-tailored third-party logistics (3PL) solutions, focusing on \nhigh-value electronics packaging and e-commerce logistics.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports).",
 "sources": [
 {
@@ -2711,18 +2839,28 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RW52b3kgU291cmNlQGFraXJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40348"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Construction and Restoration",
 "group": "akira",
-"country": "",
+"country": "Italy",
 "sector": "Manufacturing",
 "date": "2026-12-14T13:29:36.630822Z",
-"domain": "",
+"domain": "guaincostruzioni.it",
 "description": "Guain Costruzioni e Restauri sas is based in San Biagio di Callalta in the province of Treviso.\nOver the course of its more than 50 years of local business as a construction company focused \non residential renovations, it has specialized in the restoration and structural consolidation \nof historic buildings and large residential complexes such as condominiums, ensuring both minor\nand major mainten",
 "sources": [
 {
@@ -2732,18 +2870,28 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29uc3RydWN0aW9uIGFuZCBSZXN0b3JhdGlvbkBha2lyYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40349"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Scorziello Sasa",
 "group": "akira",
-"country": "",
+"country": "Italy",
 "sector": "",
 "date": "2026-12-14T13:29:16.392004Z",
-"domain": "",
+"domain": "scorziellosasa.com",
 "description": "Scorziello SASA has been dedicated to serving fishing enthusiasts for over ninety years, focusi\nng on research and development to meet the needs of discerning anglers.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports), personal files and customers data.",
 "sources": [
 {
@@ -2753,10 +2901,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2NvcnppZWxsbyBTYXNhQGFraXJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40350"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Chamberlain Companies",
@@ -2764,7 +2922,7 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-14T13:28:56.642740Z",
-"domain": "",
+"domain": "chamberlaincompanies.com",
 "description": "Chamberlain Companies, Inc. is a full service millwork firm, with state of the art equipment an\nd facilities.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfinancial reports, invoices), employees and customers information, a bit of personal files and \ncustomers data.",
 "sources": [
 {
@@ -2774,10 +2932,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2hhbWJlcmxhaW4gQ29tcGFuaWVzQGFraXJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40351"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "IPLOCA",
@@ -2785,7 +2953,7 @@
 "country": "United Kingdom",
 "sector": "Technology",
 "date": "2026-12-14T13:28:36.811219Z",
-"domain": "",
+"domain": "iploca.com",
 "description": "During a meeting in Paris, France on 20-21 June 1966, the then leaders of the international Ene\nrgy and Pipeline construction industry established the International Division of the Pipe Line \nContractors Association as a division of the Pipe Line Contractors Association (PLCA) of the Un\nited States.\n\nWe are going to upload company data soon. You will find financial data (audit, payment details,\nfi",
 "sources": [
 {
@@ -2795,10 +2963,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SVBMT0NBQGFraXJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40352"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "NaturaSì, Healtion, la Finestra Dul Cielo",
@@ -2806,7 +2984,7 @@
 "country": "Italy",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-14T13:28:17.182831Z",
-"domain": "",
+"domain": "lafinestrasulcielo.it",
 "description": "We are going to upload about 309.5 GB of essential corporate documents of a bunch of companies.\nYou will find in the archives: financial data (audit, payment details,financial reports, invoi\nces), employees and customers information (passports, Social Security Numbers, emails, phones) \nconfidential informationand other documents with detailed personal information so on.",
 "sources": [
 {
@@ -2816,10 +2994,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmF0dXJhU8OsLCBIZWFsdGlvbiwgbGEgRmluZXN0cmEgRHVsIENpZWxvQGFraXJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40353"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T00:00:00Z"
+"attack_date": "2026-12-14T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "meg*********tel.ru",
@@ -2865,6 +3053,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWxhbWVkYSBDb3VudHkgQ29tbXVuaXR5IEZvb2QgQmFua0BTaGliYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40344"
 }
 ],
 "facts": {},
@@ -2882,7 +3074,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-14T10:44:46.510019Z",
-"domain": "",
+"domain": "relias.com",
 "description": "Status: waiting | Data size: 245GB\nRelias.com / Nurse.com\nOur Twitter : https://x.com/azur1337\n- 40.2M user records: names, DOB, license numbers, gender, ethnicity, demographics, password hashes...\n- 45.5M security Q&A: the answers that reset those accounts\n- 790M login records: IPs, timestamps, access history\n- IdentityServer4: 47 ClientSecrets, 59 clients, password history\n- Write access to 17 A",
 "sources": [
 {
@@ -2892,10 +3084,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVsaWFzLmNvbSAvIE51cnNlLmNvbUBhenVy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40342"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T10:44:45.424005Z"
+"attack_date": "2026-12-14T10:44:45.424005Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "f***.ru",
@@ -2936,6 +3138,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40339"
 }
 ],
 "facts": {},
@@ -2959,6 +3165,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40340"
 }
 ],
 "facts": {},
@@ -2976,16 +3186,26 @@
 "country": "Spain",
 "sector": "Other",
 "date": "2026-12-14T10:14:06.840931Z",
-"domain": "",
+"domain": "casalsreig.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40341"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Globe Telecom",
@@ -3045,6 +3265,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJlZmFjZTogRGF0YSBCcmVhY2hlc0BIWUZMT0NL"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40338"
 }
 ],
 "facts": {},
@@ -3073,6 +3297,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UllCT0EgSEFJTUEgVFJBRElORyBDTyBMTENAc3BhY2ViZWFycw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40337"
 }
 ],
 "facts": {},
@@ -3089,18 +3317,23 @@
 {
 "victim": "Atlantique Caisses Systèmes (ACS) | CRM DATA - 8K",
 "group": "alduin",
-"country": "",
+"country": "France",
 "sector": "",
 "date": "2026-12-14T02:14:25.465016Z",
-"domain": "",
-"description": "",
+"domain": "caissesenregistreuses.fr",
+"description": "Date: 14 December 2026\nAtlantique Caisses Systèmes, a company specialized in the sale and installation of payment solutions for professionals, reportedly had a leaked 8,468 KB JSONL file containing CRM data, including code, legal form, company name, trade name, contact type, telephone, mobile, phone 3, phone 4, email, website, address, address complement, postal code, city, country, customer code,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40336"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Atlantique Caisses Systèmes (ACS)",
@@ -3162,7 +3395,7 @@
 "sector": "Manufacturing",
 "date": "2026-12-13T22:49:30.277915Z",
 "domain": "gaorfid.com",
-"description": "",
+"description": "Software",
 "sources": [
 {
 "name": "RansomLook",
@@ -3171,6 +3404,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R0FPIFJGSURAcWlsaW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40334"
 }
 ],
 "facts": {},
@@ -3222,7 +3459,7 @@
 "sector": "Professional Services",
 "date": "2026-12-13T22:12:19.347573Z",
 "domain": "dsaengineering.com",
-"description": "",
+"description": "Architecture, Engineering & Design",
 "sources": [
 {
 "name": "RansomLook",
@@ -3231,6 +3468,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RG9taW5ndWUgU3phYm8gJiBBc3NvY2lhdGVzQHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40332"
 }
 ],
 "facts": {},
@@ -3250,7 +3491,7 @@
 "sector": "Technology",
 "date": "2026-12-13T22:11:38.290906Z",
 "domain": "mofax.ca",
-"description": "",
+"description": "Construction",
 "sources": [
 {
 "name": "RansomLook",
@@ -3259,6 +3500,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW9mYXhAcWlsaW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40333"
 }
 ],
 "facts": {},
@@ -3308,7 +3553,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-13T19:39:22.957082Z",
-"domain": "",
+"domain": "mecatherapies.com",
 "description": "MECA Therapies is a New Mexico-based provider specializing in maternal health, childhood development services, early intervention, and outpatient therapy. They offer a range of free services including pediatric therapy for infants and toddlers, home visiting programs, and maternal health support for expecting and new mothers.",
 "sources": [
 {
@@ -3318,10 +3563,15 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TUVDQSBUaGVyYXBpZXNAaW5jcmFuc29t"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40335"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-13T19:10:00Z"
+"attack_date": "2026-12-13T19:10:00Z",
+"infostealer": {}
 },
 {
 "victim": "Better Properties Eastside",
@@ -3811,7 +4061,7 @@
 },
 {
 "victim": "etrann.com",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "",
 "date": "2026-12-13T08:25:39.990382Z",
@@ -3820,11 +4070,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZXRyYW5uLmNvbUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40362"
 }
 ],
 "country_src": "ransomware.live",
@@ -3843,7 +4097,7 @@
 },
 {
 "victim": "glaza63.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "Other",
 "date": "2026-12-13T08:25:37.618123Z",
@@ -3852,11 +4106,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z2xhemE2My5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40363"
 }
 ],
 "country_src": "domain",
@@ -3874,7 +4132,7 @@
 },
 {
 "victim": "railsrv.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "Transportation",
 "date": "2026-12-13T08:25:35.421435Z",
@@ -3883,11 +4141,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFpbHNydi5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40364"
 }
 ],
 "country_src": "domain",
@@ -3906,7 +4168,7 @@
 },
 {
 "victim": "tr-gruz.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "Transportation",
 "date": "2026-12-13T08:25:33.110275Z",
@@ -3915,11 +4177,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dHItZ3J1ei5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40365"
 }
 ],
 "country_src": "domain",
@@ -3938,7 +4204,7 @@
 },
 {
 "victim": "tr-tech.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "Technology",
 "date": "2026-12-13T08:25:30.781063Z",
@@ -3947,11 +4213,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dHItdGVjaC5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40366"
 }
 ],
 "country_src": "domain",
@@ -3970,7 +4240,7 @@
 },
 {
 "victim": "vertex-awp.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "",
 "date": "2026-12-13T08:25:28.531604Z",
@@ -3979,11 +4249,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dmVydGV4LWF3cC5ydUBHb3Jnb25h"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40367"
 }
 ],
 "country_src": "domain",
@@ -4002,7 +4276,7 @@
 },
 {
 "victim": "raiden.ru",
-"group": "gargona",
+"group": "gorgona",
 "country": "Russia",
 "sector": "Technology",
 "date": "2026-12-13T08:25:26.268762Z",
@@ -4011,11 +4285,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
+"url": "https://www.ransomlook.io/group/gorgona"
 },
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFpZGVuLnJ1QEdvcmdvbmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40368"
 }
 ],
 "country_src": "domain",
