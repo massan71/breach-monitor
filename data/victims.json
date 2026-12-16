@@ -1,5 +1,21 @@
 [
 {
+"victim": "pmp inc",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-16T00:15:04.458602Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "Avionics Test & Analysis Corporation",
 "group": "incransom",
 "country": "",
@@ -34,10 +50,10 @@
 {
 "victim": "Assured Storm Protection",
 "group": "play",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Other",
 "date": "2026-12-15T22:15:39.108384Z",
-"domain": "",
+"domain": "www.assuredstormwindow.com",
 "description": "",
 "sources": [
 {
@@ -45,15 +61,22 @@
 "url": "https://www.ransomlook.io/group/play"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Nuso",
 "group": "play",
-"country": "",
-"sector": "",
+"country": "Chile",
+"sector": "Not Found",
 "date": "2026-12-15T22:15:38.121712Z",
-"domain": "",
+"domain": "www.nuso.cloud",
 "description": "",
 "sources": [
 {
@@ -61,15 +84,22 @@
 "url": "https://www.ransomlook.io/group/play"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Western Water",
 "group": "play",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Energy & Utilities",
 "date": "2026-12-15T22:15:37.126324Z",
-"domain": "",
+"domain": "www.wwwsco.com",
 "description": "",
 "sources": [
 {
@@ -77,7 +107,14 @@
 "url": "https://www.ransomlook.io/group/play"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "megapalacehotel.com",
@@ -104,10 +141,10 @@
 {
 "victim": "A la mode",
 "group": "play",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-15T21:15:24.079630Z",
-"domain": "",
+"domain": "www.alamode.com",
 "description": "",
 "sources": [
 {
@@ -115,7 +152,14 @@
 "url": "https://www.ransomlook.io/group/play"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "yp.ca",
@@ -1594,6 +1638,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
