@@ -1,5 +1,69 @@
 [
 {
+"victim": "Ardian",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-16T20:15:32.665845Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {}
+},
+{
+"victim": "FreedomSoft 303, LLC",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-16T20:15:28.014262Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
+"victim": "Norlee Group",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-16T20:15:26.892933Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+],
+"facts": {}
+},
+{
+"victim": "IRCCS Ospedale San Raffaele",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-16T20:14:55.560238Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
 "victim": "Atlantis Management Group",
 "group": "qilin",
 "country": "",
@@ -1348,8 +1412,8 @@
 {
 "victim": "espiredental.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Healthcare",
 "date": "2026-12-16T17:14:41.687277Z",
 "domain": "espiredental.com",
 "description": "",
@@ -1365,7 +1429,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "eversheds.fi",
@@ -1416,8 +1481,8 @@
 {
 "victim": "fi-group.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T17:14:38.618746Z",
 "domain": "fi-group.com",
 "description": "",
@@ -1433,13 +1498,14 @@
 "users": 56,
 "third_parties": 12,
 "total": 68
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "footanstey.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T17:14:37.620634Z",
 "domain": "footanstey.com",
 "description": "",
@@ -1455,13 +1521,14 @@
 "users": 0,
 "third_parties": 2,
 "total": 2
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "gallaghersharp.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T17:14:36.577183Z",
 "domain": "gallaghersharp.com",
 "description": "",
@@ -1477,7 +1544,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Anderson Capital Partners",
@@ -1529,7 +1597,7 @@
 "victim": "Stafford-Smith, Inc",
 "group": "genesis",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-16T16:15:01.375017Z",
 "domain": "staffordsmith.com",
 "description": "",
@@ -1620,8 +1688,8 @@
 {
 "victim": "bbgres.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Other",
 "date": "2026-12-16T16:14:50.900713Z",
 "domain": "bbgres.com",
 "description": "",
@@ -1637,13 +1705,14 @@
 "users": 0,
 "third_parties": 2,
 "total": 2
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bondturner.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-16T16:14:49.882627Z",
 "domain": "bondturner.com",
 "description": "",
@@ -1659,13 +1728,14 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "careforth.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Healthcare",
 "date": "2026-12-16T16:14:48.922712Z",
 "domain": "careforth.com",
 "description": "",
@@ -1681,13 +1751,14 @@
 "users": 9,
 "third_parties": 0,
 "total": 9
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "centrak.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Technology",
 "date": "2026-12-16T16:14:47.922236Z",
 "domain": "centrak.com",
 "description": "",
@@ -1703,13 +1774,14 @@
 "users": 6,
 "third_parties": 3,
 "total": 11
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "channelpartners.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T16:14:46.945617Z",
 "domain": "channelpartners.com",
 "description": "",
@@ -1725,13 +1797,14 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "cheservices.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Professional Services",
 "date": "2026-12-16T16:14:45.962280Z",
 "domain": "cheservices.com",
 "description": "",
@@ -1747,13 +1820,14 @@
 "users": 12,
 "third_parties": 1,
 "total": 13
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "clarionsolicitors.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T16:14:44.998515Z",
 "domain": "clarionsolicitors.com",
 "description": "",
@@ -1769,7 +1843,8 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "CNY Fertility",
@@ -1790,8 +1865,8 @@
 {
 "victim": "complete-care.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T16:14:43.003556Z",
 "domain": "complete-care.com",
 "description": "",
@@ -1807,13 +1882,14 @@
 "users": 0,
 "third_parties": 6,
 "total": 6
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "cphcorp.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Denmark",
+"sector": "Other",
 "date": "2026-12-16T16:14:41.976062Z",
 "domain": "cphcorp.com",
 "description": "",
@@ -1829,13 +1905,14 @@
 "users": 0,
 "third_parties": 2,
 "total": 4
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "cybercoders.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T16:14:40.964282Z",
 "domain": "cybercoders.com",
 "description": "",
@@ -1851,13 +1928,14 @@
 "users": 3259,
 "third_parties": 3,
 "total": 3263
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "datainnovations.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T16:14:39.917362Z",
 "domain": "datainnovations.com",
 "description": "",
@@ -1873,7 +1951,8 @@
 "users": 9,
 "third_parties": 0,
 "total": 11
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "earthsciences.nz",
@@ -1901,8 +1980,8 @@
 {
 "victim": "eip.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T16:14:37.837643Z",
 "domain": "eip.com",
 "description": "",
@@ -1918,7 +1997,8 @@
 "users": 2,
 "third_parties": 2,
 "total": 4
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "fieldsinsuranceagency.com",
@@ -1991,8 +2071,8 @@
 {
 "victim": "abeonatherapeutics.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T15:14:48.418714Z",
 "domain": "abeonatherapeutics.com",
 "description": "",
@@ -2008,7 +2088,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Accountor.fi",
@@ -5125,6 +5206,7 @@
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
+"fi*********ub.ru",
 "fi*********ub.ru"
 ]
 },
@@ -7615,26 +7697,34 @@
 "country_src": "ransomware.live"
 },
 {
-"victim": "gr*gro****.ru",
+"victim": "gr-groups.ru",
 "group": "gorgona",
 "country": "Russia",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-13T08:25:40.612041Z",
-"domain": "",
+"domain": "gr-groups.ru",
 "description": "Revenue: 4.8m$ · Employees: 30+",
-"attack_date": "2026-12-13T08:25:40.187429Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z3IqZ3JvKioqKi5ydUBHb3Jnb25h"
 }
 ],
+"masked_as": [
+"gr*gro****.ru"
+],
 "facts": {
 "employees": "30"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
