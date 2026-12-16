@@ -1,5 +1,133 @@
 [
 {
+"victim": "BIONIQ HEALTH",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:12:34.732538Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "LUNDBECK (H. LUNDBECK A/S)",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:12:00.958589Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "VAKILSEARCH",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:11:24.836245Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "SPORTS BIKE SHOP",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:10:56.452248Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "HAPPENSTANCE + UNLIMITED EDUCATION",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:10:20.306697Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "ONTHEHUB / KIVUTO",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:09:46.393464Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "ONE.STORE / MORPHEUSONE",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:09:10.282651Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "MAYO CLINIC (ROCHESTER)",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-16T05:08:29.806213Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
 "victim": "Lincoln Gustafson & Cercos",
 "group": "wallstreet",
 "country": "",
@@ -116,13 +244,17 @@
 "group": "aoqinleaks",
 "country": "Spain",
 "sector": "Manufacturing",
-"date": "2026-12-16T01:14:57.732573Z",
+"date": "2026-12-16T00:20:41.198099Z",
 "domain": "grupoprilux.com",
-"description": "",
+"description": "Grupo Prilux specializes in the development, manufacturing, and application of innovative technological lighting solutions featuring intelligent control systems. Their products cater to clients seeking advanced lighting solutions for various applications. The company emphasizes innovation and technology in their offerings. With a focus on quality and efficiency, Grupo Prilux aims to meet the needs",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu"
 }
 ],
 "facts": {},
@@ -132,34 +264,10 @@
 "users": 29,
 "third_parties": 0,
 "total": 29
-}
 },
-{
-"victim": "Grupo Prilux",
-"group": "aoqin",
-"country": "Spain",
-"sector": "Manufacturing",
-"date": "2026-12-16T00:20:41.198099Z",
-"domain": "grupoprilux.com",
-"description": "Grupo Prilux specializes in the development, manufacturing, and application of innovative technological lighting solutions featuring intelligent control systems. Their products cater to clients seeking advanced lighting solutions for various applications. The company emphasizes innovation and technology in their offerings. With a focus on quality and efficiency, Grupo Prilux aims to meet the needs",
 "attack_date": "2026-12-16T00:20:25.423176Z",
 "data_size": "1.1 TB",
-"ransom": "",
-"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
-"press": [],
-"sources": [
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/R3J1cG8gUHJpbHV4QEFvcWlu"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 29,
-"third_parties": 0,
-"total": 29
-}
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png"
 },
 {
 "victim": "pmp inc",
@@ -1867,6 +1975,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
