@@ -1,5 +1,37 @@
 [
 {
+"victim": "Aereo Leste",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-16T08:15:37.490961Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "cc***l.com",
+"group": "everstake",
+"country": "",
+"sector": "",
+"date": "2026-12-16T08:15:12.230994Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
+}
+],
+"facts": {}
+},
+{
 "victim": "C.R. Laurence Co., Inc.",
 "group": "vortex",
 "country": "",
@@ -139,6 +171,27 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Wi____ L__ F___",
+"group": "subrosa",
+"country": "",
+"sector": "",
+"date": "2026-12-16T04:26:06.676558Z",
+"domain": "",
+"description": "[AI generated] N/A",
+"attack_date": "2026-12-16T04:26:04.905273Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2lfX19fIExfXyBGX19fQFN1Yi1Sb3Nh"
 }
 ],
 "facts": {}
@@ -2187,6 +2240,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
