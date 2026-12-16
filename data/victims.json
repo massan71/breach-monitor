@@ -1,5 +1,21 @@
 [
 {
+"victim": "Rhode Island Novelty",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-16T21:15:10.372662Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
 "victim": "Ardian",
 "group": "whitearmor",
 "country": "",
@@ -274,8 +290,8 @@
 {
 "victim": "Company #392",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Not Found",
 "date": "2026-12-16T19:15:14.955675Z",
 "domain": "",
 "description": "",
@@ -285,13 +301,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #391",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T19:15:13.851525Z",
 "domain": "",
 "description": "",
@@ -301,7 +318,8 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "geldards.com",
@@ -503,32 +521,10 @@
 }
 },
 {
-"victim": "aerasmedical.com",
-"group": "memoryhole",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:10:22.206869Z",
-"domain": "aerasmedical.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 2,
-"third_parties": 0,
-"total": 2
-}
-},
-{
 "victim": "autointel.io",
 "group": "memoryhole",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T19:09:54.552244Z",
 "domain": "autointel.io",
 "description": "",
@@ -544,46 +540,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
 },
-{
-"victim": "thepropertycrew.co.uk",
-"group": "memoryhole",
-"country": "United Kingdom",
-"sector": "",
-"date": "2026-12-16T19:09:23.840718Z",
-"domain": "thepropertycrew.co.uk",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 1,
-"total": 2
-}
-},
-{
-"victim": "The Accounting & Business Coach LLC",
-"group": "memoryhole",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:08:50.578911Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"facts": {}
+"country_src": "ransomware.live"
 },
 {
 "victim": "clinsoftware.com",
@@ -610,8 +568,8 @@
 {
 "victim": "mikadomtl.com",
 "group": "memoryhole",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Other",
 "date": "2026-12-16T19:07:42.478721Z",
 "domain": "mikadomtl.com",
 "description": "",
@@ -627,7 +585,8 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "kptc.com.kw",
@@ -675,44 +634,6 @@
 }
 },
 {
-"victim": "iyelo.com",
-"group": "memoryhole",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:06:00.726287Z",
-"domain": "iyelo.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 8,
-"users": 1787,
-"third_parties": 15,
-"total": 1810
-}
-},
-{
-"victim": "Hospital Santa Teresinha",
-"group": "memoryhole",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:05:19.176001Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"facts": {}
-},
-{
 "victim": "windroseclinic.com",
 "group": "memoryhole",
 "country": "",
@@ -732,29 +653,6 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
-},
-{
-"victim": "fzr.ch",
-"group": "memoryhole",
-"country": "Switzerland",
-"sector": "",
-"date": "2026-12-16T19:04:13.199853Z",
-"domain": "fzr.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 5,
-"third_parties": 0,
-"total": 5
 }
 },
 {
@@ -782,8 +680,8 @@
 {
 "victim": "briochesthomas.com",
 "group": "memoryhole",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T19:02:44.002205Z",
 "domain": "briochesthomas.com",
 "description": "",
@@ -799,7 +697,8 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bom.gov.au",
@@ -823,22 +722,6 @@
 "third_parties": 4,
 "total": 121
 }
-},
-{
-"victim": "Biodiff",
-"group": "memoryhole",
-"country": "",
-"sector": "",
-"date": "2026-12-16T19:00:28.437166Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/memory%20hole"
-}
-],
-"facts": {}
 },
 {
 "victim": "acc-columbiajet.com",
@@ -881,8 +764,8 @@
 {
 "victim": "veritycloud.com",
 "group": "memoryhole",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T18:57:57.071360Z",
 "domain": "veritycloud.com",
 "description": "",
@@ -898,7 +781,8 @@
 "users": 1,
 "third_parties": 0,
 "total": 15
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "7efficace.be",
@@ -926,8 +810,8 @@
 {
 "victim": "Company #390",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:27.001889Z",
 "domain": "",
 "description": "",
@@ -937,13 +821,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #389",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:25.981332Z",
 "domain": "",
 "description": "",
@@ -953,13 +838,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #388",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:24.862374Z",
 "domain": "",
 "description": "",
@@ -969,13 +855,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #387",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:23.884514Z",
 "domain": "",
 "description": "",
@@ -985,13 +872,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #386",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:22.797834Z",
 "domain": "",
 "description": "",
@@ -1001,7 +889,8 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #385",
@@ -1038,8 +927,8 @@
 {
 "victim": "Company #383",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:19.547838Z",
 "domain": "",
 "description": "",
@@ -1049,13 +938,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #382",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:18.468303Z",
 "domain": "",
 "description": "",
@@ -1065,13 +955,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #381",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-16T18:16:17.400891Z",
 "domain": "",
 "description": "",
@@ -1081,7 +972,8 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "R&F Property Australia",
@@ -1099,52 +991,6 @@
 ],
 "country_src": "text",
 "facts": {}
-},
-{
-"victim": "taylor-rose.co.uk",
-"group": "2027dataleaks",
-"country": "United Kingdom",
-"sector": "",
-"date": "2026-12-16T18:15:49.669708Z",
-"domain": "taylor-rose.co.uk",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 101,
-"third_parties": 1,
-"total": 103
-}
-},
-{
-"victim": "thompsons-scotland.co.uk",
-"group": "2027dataleaks",
-"country": "United Kingdom",
-"sector": "",
-"date": "2026-12-16T18:15:48.654268Z",
-"domain": "thompsons-scotland.co.uk",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
 },
 {
 "victim": "transova.com",
@@ -1347,6 +1193,194 @@
 }
 },
 {
+"victim": "aerasmedical.com",
+"group": "memoryhole",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-16T17:37:52.606851Z",
+"domain": "aerasmedical.com",
+"description": "Medical device distribution — importer, registration holder, and wholesaler of medical equipment: anaesthesia and respiratory devices, cardiovascular devices, and precision/scientific equipment (bastionhale.com, scam.sg)\n\nMedTech / IoT and telemedicine — the SmartRx app for telemedicine and remote monitoring of chronic disease patients (diabetes, hypertension), connecting multiple brands of medica",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWVyYXNtZWRpY2FsLmNvbUBNZW1vcnkgSG9sZQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+},
+"attack_date": "2026-12-16T17:37:39.355531Z",
+"data_size": "1.3 GB",
+"screenshot": "https://images.ransomware.live/victims/6d51b82b94b100f6973b590686136ffe.png"
+},
+{
+"victim": "thepropertycrew.co.uk",
+"group": "memoryhole",
+"country": "United Kingdom",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-16T17:36:45.287609Z",
+"domain": "thepropertycrew.co.uk",
+"description": "The Property Crew is a British company specializing in property maintenance, refurbishment, and project management.\nCore activities:\nBuilding maintenance\nProperty refurbishment and renovation\nTurnkey construction and renovation project management\nTags: обслуживание.\nStatus: Pending release on 2026-12-22 12:00 UTC.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGhlcHJvcGVydHljcmV3LmNvLnVrQE1lbW9yeSBIb2xl"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+},
+"attack_date": "2026-12-16T17:36:29.209848Z",
+"screenshot": "https://images.ransomware.live/victims/7a110f585fddfaaf558a654e09d6fba7.png"
+},
+{
+"victim": "The Accounting & Business Coach LLC",
+"group": "memoryhole",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-16T17:36:09.541902Z",
+"domain": "",
+"description": "The domain is owned by The Accounting & Business Coach LLC, which provides specialized consulting and accounting services. Its main areas of activity include:\nBusiness coaching and consulting for small business owners and accounting firms.\nInterim financial management services.\nPayroll services and strategic tax planning.\nTags: accounting.\nStatus: Pending release on 2026-12-18 12:00 UTC.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIEFjY291bnRpbmcgJiBCdXNpbmVzcyBDb2FjaCBMTENATWVtb3J5IEhvbGU="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T17:35:55.388790Z",
+"screenshot": "https://images.ransomware.live/victims/2a447fad86c1f2202983b911f73fb423.png"
+},
+{
+"victim": "iyelo.com",
+"group": "memoryhole",
+"country": "Colombia",
+"sector": "",
+"date": "2026-12-16T17:33:24.357708Z",
+"domain": "iyelo.com",
+"description": "— the website of Yelo, a major car rental chain (formerly Al-Wefaq Rent A Car) operating in Saudi Arabia and the UAE.\n• Owner: A private company founded in 2000. In 2023, Majd Investment (Almajdouie Group) acquired a 25% stake.\n• Revenue and scale: Estimated annual revenue is approximately $42.6 million; the network comprises over 80–90 branches and hundreds of employees.\nTags: car renta",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aXllbG8uY29tQE1lbW9yeSBIb2xl"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 1787,
+"third_parties": 15,
+"total": 1810
+},
+"attack_date": "2026-12-16T17:33:10.451182Z",
+"screenshot": "https://images.ransomware.live/victims/558175e80c17cb0c53320731145e376e.png"
+},
+{
+"victim": "Hospital Santa Teresinha",
+"group": "memoryhole",
+"country": "Brazil",
+"sector": "Healthcare",
+"date": "2026-12-16T17:32:50.657066Z",
+"domain": "hospitalsantateresinha.org.br",
+"description": "The Associação Beneficente Santa Teresinha, operating under the name Hospital Santa Teresinha, is a typical regional charitable (\"philanthropic\") hospital that primarily serves SUS patients (Brazil's Unified Health System). Based on public contracts, its annual revenue is estimated to be in the range of several million reais (approximately R$ 5–6+ million per year from government agreements).\nTags",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SG9zcGl0YWwgU2FudGEgVGVyZXNpbmhhQE1lbW9yeSBIb2xl"
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T17:32:36.972981Z",
+"screenshot": "https://images.ransomware.live/victims/8b7361a88a4e7ec3816f80510e6a4807.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 5,
+"total": 5
+}
+},
+{
+"victim": "fzr.ch",
+"group": "memoryhole",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-16T17:31:44.165812Z",
+"domain": "fzr.ch",
+"description": "FZR (Fahrzeugzubehör Reusszopf AG) is a specialized Swiss supplier of spare parts and accessories for commercial vehicles.\nCore business activities:\nSale of spare parts for trucks, buses, and specialized machinery\nAccessories for commercial vehicles (including pewag servomatik snow chains)\nRetail sales via a dedicated store in Lucerne\nAn online shop with delivery throughout Switzerland\nTags: suppl",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZnpyLmNoQE1lbW9yeSBIb2xl"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+},
+"attack_date": "2026-12-16T17:31:28.290110Z",
+"screenshot": "https://images.ransomware.live/victims/a7438cdddcf1a03599805e0d3a533891.png"
+},
+{
+"victim": "Biodiff",
+"group": "memoryhole",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-16T17:29:21.990896Z",
+"domain": "",
+"description": "Files: 3.\nStatus: Released.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmlvZGlmZkBNZW1vcnkgSG9sZQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T17:29:07.782169Z",
+"data_size": "27.2 GB",
+"screenshot": "https://images.ransomware.live/victims/b1dc742d06212c90fac165a946c5da42.png"
+},
+{
 "victim": "IPHOST.GR",
 "group": "tempest",
 "country": "Greece",
@@ -1414,13 +1448,17 @@
 "group": "2027dataleaks",
 "country": "Brazil",
 "sector": "Healthcare",
-"date": "2026-12-16T17:14:41.687277Z",
+"date": "2026-12-16T16:53:34.336961Z",
 "domain": "espiredental.com",
-"description": "",
+"description": "Espire Dental has 8,474 files exposing the working machinery of a multi-state dental business: patient treatment, payer credentials, fee schedules, bank-payment instructions and practice financials.\n\nClinical notes record a real patient’s periodontal treatment plan, including extractions, root canal work, crowns and follow-up care. This is identifiable dental treatment, not a generic brochure.\n\nA",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZXNwaXJlZGVudGFsLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1430,20 +1468,25 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:53:31.025917Z"
 },
 {
 "victim": "eversheds.fi",
 "group": "2027dataleaks",
 "country": "Finland",
-"sector": "",
-"date": "2026-12-16T17:14:40.646639Z",
+"sector": "Professional Services",
+"date": "2026-12-16T16:53:11.525491Z",
 "domain": "eversheds.fi",
-"description": "",
+"description": "Eversheds Finland has 7,914 files exposing client legal work and negotiated outcomes across corporate, trademark and commercial matters.\n\nA confidential settlement agreement between Mast-Jägermeister and Pahe Partners addresses alleged trademark infringement and unfair business practices, with the parties’ dispute, branding interests and agreed resolution laid out. Other settlement and coexistence",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZXZlcnNoZWRzLmZpQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -1453,20 +1496,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T16:53:08.356549Z"
 },
 {
 "victim": "farrer.co.uk",
 "group": "2027dataleaks",
 "country": "United Kingdom",
-"sector": "",
-"date": "2026-12-16T17:14:39.605657Z",
+"sector": "Professional Services",
+"date": "2026-12-16T16:52:48.689589Z",
 "domain": "farrer.co.uk",
-"description": "",
+"description": "Farrer & Co has 4,610 files exposing family disputes, private health details, financial arrangements and confidential client strategy.\n\nA detailed family affidavit describes four children, including two with health or behavioural concerns, alongside allegations about money, maintenance, insurance and travel documents. It is intimate family and clinical context, not generic legal guidance.\n\nA separ",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmFycmVyLmNvLnVrQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -1476,20 +1524,25 @@
 "users": 1,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-16T16:52:45.963154Z"
 },
 {
 "victim": "fi-group.com",
 "group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Professional Services",
-"date": "2026-12-16T17:14:38.618746Z",
+"date": "2026-12-16T16:52:26.261229Z",
 "domain": "fi-group.com",
-"description": "",
+"description": "FI Group has 8,987 files exposing sensitive European research consortia, technical strategy and participant information rather than ordinary consulting collateral.\n\nZEBAI meeting records are marked SEN—limited under the grant agreement—and record participants, work packages, decisions and next steps for an AI-enabled zero-emission building programme. HEALING BAT material adds battery research, int",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmktZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -1499,20 +1552,25 @@
 "third_parties": 12,
 "total": 68
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:52:23.204126Z"
 },
 {
 "victim": "footanstey.com",
 "group": "2027dataleaks",
 "country": "United States",
 "sector": "Retail & E-Commerce",
-"date": "2026-12-16T17:14:37.620634Z",
+"date": "2026-12-16T16:52:03.562906Z",
 "domain": "footanstey.com",
-"description": "",
+"description": "Foot Anstey has 5,010 files exposing client finances, legal strategy and commercial intelligence across its legal practice.\n\nBilling workbooks record named clients and matters alongside unpaid bills, work in progress, cost estimates, disbursements, proforma requirements and fee-earner notes. A charity property forecast adds team structures, grades and detailed billing processes.\n\nA draft Upper Tri",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Zm9vdGFuc3RleS5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -1522,20 +1580,26 @@
 "third_parties": 2,
 "total": 2
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:51:48.693734Z",
+"screenshot": "https://images.ransomware.live/victims/1239b9a43ed3f81887e4622986158f71.png"
 },
 {
 "victim": "gallaghersharp.com",
 "group": "2027dataleaks",
 "country": "United Kingdom",
 "sector": "Professional Services",
-"date": "2026-12-16T17:14:36.577183Z",
+"date": "2026-12-16T16:51:29.149684Z",
 "domain": "gallaghersharp.com",
-"description": "",
+"description": "Gallagher Sharp’s records expose the operational side of insurance-defence work: client billing rules, litigation guidelines, medical-record retrieval arrangements and confidential case material.\n\nThe collection includes historical court and filing credentials, current staff and personal-address records, insurer-specific instructions and documents about how medical records are obtained and handled",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z2FsbGFnaGVyc2hhcnAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -1545,7 +1609,67 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:51:14.494764Z",
+"screenshot": "https://images.ransomware.live/victims/24d6b22700e8961caa82d911bc9e32dd.png"
+},
+{
+"victim": "taylor-rose.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-16T16:50:54.848876Z",
+"domain": "taylor-rose.co.uk",
+"description": "Taylor Rose, a UK law firm, has 19,758 files exposed, including a staff workbook listing 2,079 rows of employees, consultants and sub-consultants. Names, roles, start dates, departments, offices, supervisors, professional registration details and work email addresses sit alongside a separate summary counting 2,060 personnel, including 617 solicitors.\n\nClient material reaches far beyond contact det",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGF5bG9yLXJvc2UuY28udWtAMjAyNyBEYXRhbGVha3M="
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 101,
+"third_parties": 1,
+"total": 103
+},
+"attack_date": "2026-12-16T16:50:40.468170Z",
+"screenshot": "https://images.ransomware.live/victims/ec4e730978a91b6f67adec08d615ed4f.png"
+},
+{
+"victim": "thompsons-scotland.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-16T16:50:20.345800Z",
+"domain": "thompsons-scotland.co.uk",
+"description": "Thompsons Solicitors Scotland, a UK personal-injury and litigation firm, has 4,101 files exposed, including 912 classified identity and medical files. The material reaches recent GP and hospital records, psychological assessments, employment-loss reports, bank correspondence and detailed case ledgers.\n\nOne GP file runs to 403 pages and contains a patient’s name, address, date of birth, NHS number,",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGhvbXBzb25zLXNjb3RsYW5kLmNvLnVrQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-16T16:50:05.518857Z",
+"screenshot": "https://images.ransomware.live/victims/b5b2b73fdf9e3cf9081a94f05a016505.png"
 },
 {
 "victim": "Anderson Capital Partners",
@@ -1692,11 +1816,15 @@
 "sector": "Other",
 "date": "2026-12-16T16:14:50.900713Z",
 "domain": "bbgres.com",
-"description": "",
+"description": "BBG’s archive does not stop at property valuations: its working job sheet holds 25,442 populated assignment rows, naming clients, locations, service lines, project teams and fees. The firm’s commercial engine is laid out job by job.\n\nA Chicago residential rent roll adds 3,026 rows of resident names, move-in and move-out dates, deposits, rent and property details. Borrower contact lists and apprais",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmJncmVzLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1706,7 +1834,9 @@
 "third_parties": 2,
 "total": 2
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:00:01.987860Z",
+"screenshot": "https://images.ransomware.live/victims/ea390eaa105a9996c99043c1a54017ee.png"
 },
 {
 "victim": "bondturner.com",
@@ -1715,11 +1845,15 @@
 "sector": "Financial Services",
 "date": "2026-12-16T16:14:49.882627Z",
 "domain": "bondturner.com",
-"description": "",
+"description": "Bond Turner’s records put patients’ private medical lives inside a legal case-management archive: NHS numbers, addresses, diagnoses, treatment histories, medication and personal circumstances.\n\nOne medical bundle alone runs to 1,700 pages. It records a woman’s identity and NHS details alongside an electric-scooter injury, depression, hypertension, imaging and treatment planning. A separate 373-pag",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ym9uZHR1cm5lci5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -1729,7 +1863,8 @@
 "third_parties": 1,
 "total": 1
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:59:39.199643Z"
 },
 {
 "victim": "careforth.com",
@@ -1738,11 +1873,15 @@
 "sector": "Healthcare",
 "date": "2026-12-16T16:14:48.922712Z",
 "domain": "careforth.com",
-"description": "",
+"description": "Careforth has 14,971 files exposing the lives behind its care business: people with dementia, their caregivers, addresses, birth dates, care levels and the staff responsible for them.\n\nOne dementia register links consumer names and contact details to birth dates, locations, care levels, dementia flags and named clinical managers. Billing trackers carry consumer and caregiver identities beside acti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2FyZWZvcnRoLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1752,7 +1891,8 @@
 "third_parties": 0,
 "total": 9
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:58:56.676170Z"
 },
 {
 "victim": "centrak.com",
@@ -1761,11 +1901,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:47.922236Z",
 "domain": "centrak.com",
-"description": "",
+"description": "CenTrak’s records expose the inside of hospital security deployments: device identifiers, floors and rooms, firmware versions, installation status and the locations where clinical security technology was meant to operate.\n\nOne hospital audit alone contains thousands of overlapping device and location records, including offline observations and reconciliation notes. These are not patient charts, bu",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2VudHJhay5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -1775,7 +1919,8 @@
 "third_parties": 3,
 "total": 11
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:58:42.942348Z"
 },
 {
 "victim": "channelpartners.com",
@@ -1784,11 +1929,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:46.945617Z",
 "domain": "channelpartners.com",
-"description": "",
+"description": "Channel Partners has 7,916 files exposing the workforce behind its client operations in unusual detail. A recent person-profile report contains 4,131 populated profiles with names, addresses, phone numbers, personal emails and supervisor links. That is a directory of people and reporting relationships, not a generic contact sheet.\n\nPayroll exports add thousands of timecard rows with employee names",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2hhbm5lbHBhcnRuZXJzLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1798,7 +1947,8 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:58:19.873482Z"
 },
 {
 "victim": "cheservices.com",
@@ -1807,11 +1957,15 @@
 "sector": "Professional Services",
 "date": "2026-12-16T16:14:45.962280Z",
 "domain": "cheservices.com",
-"description": "",
+"description": "CHE Behavioral Health Services has 6,918 files exposing full identities and patient-linked mental-health records. The collection reaches beyond ordinary administration into information that can identify healthcare workers and reveal private psychiatric care and billing histories.\n\nA monthly credentialing report contains 4,030 populated Social Security number entries and 3,719 birth-date entries, a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2hlc2VydmljZXMuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -1821,7 +1975,8 @@
 "third_parties": 1,
 "total": 13
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:57:56.269282Z"
 },
 {
 "victim": "clarionsolicitors.com",
@@ -1830,11 +1985,15 @@
 "sector": "Professional Services",
 "date": "2026-12-16T16:14:44.998515Z",
 "domain": "clarionsolicitors.com",
-"description": "",
+"description": "Clarion Solicitors has 11,748 files putting client confidentiality and legal finance at the centre of the exposure. Privileged advice, settlement correspondence, client-account banking instructions and matter-level billing records sit inside the same working archive.\n\nCompetition-law advice assesses infringement risk, financial penalties and strategic responses for a corporate client. Employment c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2xhcmlvbnNvbGljaXRvcnMuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -1844,23 +2003,30 @@
 "third_parties": 1,
 "total": 1
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:57:33.146991Z"
 },
 {
 "victim": "CNY Fertility",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-16T16:14:43.986825Z",
 "domain": "",
-"description": "",
+"description": "CNY Fertility’s records expose patients’ most private reproductive-health decisions in extraordinary detail. A November 2026 surgical scheduling export contains 3,499 populated appointment rows linking patient names and birth dates to procedure types, appointment dates, providers and contact information.\n\nThe procedures include IVF egg retrieval, egg banking, donor retrieval, hysteroscopy and othe",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T16:56:59.070880Z",
+"screenshot": "https://images.ransomware.live/victims/06b793edf276bd65dbd054bcce07103d.png"
 },
 {
 "victim": "complete-care.com",
@@ -1869,11 +2035,15 @@
 "sector": "Healthcare",
 "date": "2026-12-16T16:14:43.003556Z",
 "domain": "complete-care.com",
-"description": "",
+"description": "Complete Care Centers has 11,801 files exposing patient treatment, imaging access and physical-security verification in one outpatient injury-care environment.\n\nA bulk patient export holds 38,174 populated rows tying patient names and identifiers to appointment dates, case types, insurance information and billed charges. Another 34,433 rows link patient details to insurance and attorney-related re",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y29tcGxldGUtY2FyZS5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -1883,7 +2053,9 @@
 "third_parties": 6,
 "total": 6
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:56:23.203898Z",
+"screenshot": "https://images.ransomware.live/victims/9af5544cf7172d845c7e6f5e9073bffb.png"
 },
 {
 "victim": "cphcorp.com",
@@ -1892,11 +2064,15 @@
 "sector": "Other",
 "date": "2026-12-16T16:14:41.976062Z",
 "domain": "cphcorp.com",
-"description": "",
+"description": "CPH, part of Trilon Group, has its commercial machinery laid bare: client agreements, internal project earnings, labor budgets, invoicing and salary job-cost controls across US engineering and professional services.\n\nWalmart’s professional-services agreement includes confidentiality and information-security obligations, while internal spreadsheets reveal project-level revenue, invoices and billing",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3BoY29ycC5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -1906,7 +2082,8 @@
 "third_parties": 2,
 "total": 4
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:56:00.135345Z"
 },
 {
 "victim": "cybercoders.com",
@@ -1915,11 +2092,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:40.964282Z",
 "domain": "cybercoders.com",
-"description": "",
+"description": "CyberCoders’ associated collection holds 5,914 files exposing client commercial records and workforce assignments from a historical shared ASGN/Oxford environment. The material reaches into the relationships, pricing and personnel behind US staffing and consulting engagements.\n\nAssignment records connect named contractors to worker identifiers, managers, work sites and assignment dates. Recruiting",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3liZXJjb2RlcnMuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -1929,7 +2110,8 @@
 "third_parties": 3,
 "total": 3263
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:55:27.814487Z"
 },
 {
 "victim": "datainnovations.com",
@@ -1938,11 +2120,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:39.917362Z",
 "domain": "datainnovations.com",
-"description": "",
+"description": "Data Innovations has 15,657 files exposing sensitive financial planning, client agreements and historical credential material across its clinical laboratory middleware business.\n\nFinancial records include consolidated cash-flow forecasts, receivables, collections assumptions and compensation accruals—internal planning information about expected collections and business obligations. Customer contra",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZGF0YWlubm92YXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1952,20 +2138,26 @@
 "third_parties": 0,
 "total": 11
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:54:53.504092Z",
+"screenshot": "https://images.ransomware.live/victims/1bc13caa5e26c2ec18dad62b252c55a7.png"
 },
 {
 "victim": "earthsciences.nz",
 "group": "2027dataleaks",
 "country": "New Zealand",
-"sector": "",
+"sector": "Education",
 "date": "2026-12-16T16:14:38.900379Z",
 "domain": "earthsciences.nz",
-"description": "",
+"description": "Earth Sciences NZ / NIWA’s collection contains real medical emergencies at sea, not just blank health forms. Vessel incident reports describe named people, symptoms, medication histories, treatment decisions, doctor consultations and ambulance transfers to hospital. These are private medical events tied to identifiable personnel.\n\nThe wider archive includes medical-information forms, contractor li",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZWFydGhzY2llbmNlcy5uekAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "country_src": "domain",
@@ -1975,7 +2167,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T16:54:17.050902Z",
+"screenshot": "https://images.ransomware.live/victims/b6f9d199f97f330b93e23f98974a1d38.png"
 },
 {
 "victim": "eip.com",
@@ -1984,11 +2178,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:37.837643Z",
 "domain": "eip.com",
-"description": "",
+"description": "EIP has 6,485 files exposing the commercial and physical machinery of an intellectual-property law practice: client pricing, named fee earners, financial reporting, engagement terms and office access instructions.\n\nA 2026 hourly-rate workbook lists named partners and fee earners alongside GBP, EUR, USD and SEK rates, plus client-specific schedules. That gives competitors and clients a direct view",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZWlwLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -1998,7 +2196,8 @@
 "third_parties": 2,
 "total": 4
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T16:53:53.920849Z"
 },
 {
 "victim": "fieldsinsuranceagency.com",
@@ -2027,14 +2226,18 @@
 "victim": "amanaliving.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-16T15:14:50.399216Z",
 "domain": "amanaliving.com.au",
-"description": "",
+"description": "Amana Living has 5,443 files exposing vulnerable residents and their families in unusual detail: names, birth dates, phone numbers, next-of-kin contacts, home addresses, health histories and the financial terms of their accommodation.\n\nClinical case material follows dementia, medication refusal, recurrent falls and worsening illness into suspected financial exploitation and family conflict. Police",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YW1hbmFsaXZpbmcuY29tLmF1QDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -2044,20 +2247,26 @@
 "users": 2,
 "third_parties": 6,
 "total": 9
-}
+},
+"attack_date": "2026-12-16T17:02:19.834419Z",
+"screenshot": "https://images.ransomware.live/victims/261964a1ea2ec89a3785e2619b577166.png"
 },
 {
 "victim": "bach.health",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Healthcare",
 "date": "2026-12-16T15:14:49.416487Z",
 "domain": "bach.health",
-"description": "",
+"description": "Bay Area Community Health has 6,866 files exposing patients’ identities, HIV histories, diagnoses, treatment plans, addresses, phone numbers and the staff systems used to manage their care.\n\nAn HIV registry places patient names, birth dates and medical record numbers beside HIV problem dates and visit history. Clinical handovers carry diagnoses and pending follow-ups. Another 74,806 historical out",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjaC5oZWFsdGhAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -2066,7 +2275,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T17:01:46.302946Z",
+"screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
 },
 {
 "victim": "abeonatherapeutics.com",
@@ -2075,11 +2286,15 @@
 "sector": "Healthcare",
 "date": "2026-12-16T15:14:48.418714Z",
 "domain": "abeonatherapeutics.com",
-"description": "",
+"description": "Abeona Therapeutics’ files put coded patients, operating-room mistakes and manufacturing quality failures into the same uncomfortable record.\n\nOne surgical memo describes excessive bleeding, rough handling of fragile cell sheets and air bubbles, followed by mandatory refresher training. Another records two sheets initially placed upside down, corrected during surgery but omitted from the standard",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWJlb25hdGhlcmFwZXV0aWNzLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -2089,20 +2304,26 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-16T17:01:12.413604Z",
+"screenshot": "https://images.ransomware.live/victims/22bb1ae06f36a0d175a583ac4ab39385.png"
 },
 {
 "victim": "Accountor.fi",
 "group": "2027dataleaks",
 "country": "Finland",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-16T15:14:47.400034Z",
 "domain": "accountor.fi",
-"description": "",
+"description": "Accountor has 8,655 files laying open the finances and internal machinery of an accounting, payroll and advisory business. Customer businesses’ financial positions, working methods and commercial relationships are exposed alongside its own.\n\nAged receivables show who owed money and how long balances had been left unpaid. Client workbooks contain balance-sheet and profit-and-loss figures, IFRS adju",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -2112,7 +2333,9 @@
 "users": 7,
 "third_parties": 2,
 "total": 12
-}
+},
+"attack_date": "2026-12-16T17:00:37.699473Z",
+"screenshot": "https://images.ransomware.live/victims/1be360ca531126229151c172e5d13d75.png"
 },
 {
 "victim": "Waverly Health Center",
@@ -2299,7 +2522,7 @@
 "victim": "balderip.com",
 "group": "2027dataleaks",
 "country": "Spain",
-"sector": "",
+"sector": "Other",
 "date": "2026-12-16T12:16:06.624826Z",
 "domain": "balderip.com",
 "description": "BALDER, a Madrid intellectual-property law boutique, left 17k internal files exposed. Two workbooks alone contain 5,368 populated trademark and design matters, including 5,095 client-communication entries, deadlines, responsible staff and completion notes.\nThousands of invoices and country-specific fee schedules expose client pricing and discounts. Shared registry-access credentials, a passport an",
@@ -2311,6 +2534,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40495"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFsZGVyaXAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -2319,7 +2546,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-16T17:02:53.555611Z",
+"screenshot": "https://images.ransomware.live/victims/ff0172d76a3c7bdd67c74ef6a839261a.png"
 },
 {
 "victim": "Uwharrie Capital",
@@ -6371,38 +6600,6 @@
 "screenshot": "https://images.ransomware.live/victims/fb11c94d28ce4806e9e4753a7539bf49.png"
 },
 {
-"victim": "gr-groups.ru",
-"group": "gargona",
-"country": "Russia",
-"sector": "Other",
-"date": "2026-12-14T14:25:41.265306Z",
-"domain": "gr-groups.ru",
-"description": "Revenue: 4.8m$ · Employees: 30+",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gargona"
-},
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/Z3ItZ3JvdXBzLnJ1QEdvcmdvbmE="
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40361"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-},
-"attack_date": "2026-12-14T14:25:40.230765Z"
-},
-{
 "victim": "MASTERPATH INC",
 "group": "booba",
 "country": "United States",
@@ -7698,25 +7895,27 @@
 },
 {
 "victim": "gr-groups.ru",
-"group": "gorgona",
+"group": "gargona",
 "country": "Russia",
-"sector": "Agriculture and Food Production",
+"sector": "Other",
 "date": "2026-12-13T08:25:40.612041Z",
 "domain": "gr-groups.ru",
 "description": "Revenue: 4.8m$ · Employees: 30+",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/gorgona"
+"url": "https://www.ransomlook.io/group/gargona"
 },
 {
 "name": "ransomware.live",
-"url": "https://www.ransomware.live/id/Z3IqZ3JvKioqKi5ydUBHb3Jnb25h"
+"url": "https://www.ransomware.live/id/Z3ItZ3JvdXBzLnJ1QEdvcmdvbmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40361"
 }
 ],
-"masked_as": [
-"gr*gro****.ru"
-],
+"country_src": "domain",
 "facts": {
 "employees": "30"
 },
@@ -7725,7 +7924,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-14T14:25:40.230765Z"
 },
 {
 "victim": "etrann.com",
