@@ -38,22 +38,6 @@
 }
 },
 {
-"victim": "Hoglund & Mrozik, P.L.L.C.",
-"group": "aurora",
-"country": "",
-"sector": "",
-"date": "2026-12-16T11:15:50.097447Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aurora"
-}
-],
-"facts": {}
-},
-{
 "victim": "MUSSAP Mútua d'Assegurances",
 "group": "aurora",
 "country": "",
@@ -74,16 +58,44 @@
 "group": "aurora",
 "country": "",
 "sector": "",
-"date": "2026-12-16T10:15:01.697608Z",
-"domain": "",
-"description": "",
+"date": "2026-12-16T09:37:41.634071Z",
+"domain": "inspiria",
+"description": "[computers] Inspiria, Inc., d/b/a AUDIOVISIONS (audiovisions.com) — a privately held luxury residential smart-home and audio/video integration firm founded in 1989 by CEO Mark Hoffenberg, acquired by Best Buy in 2005 and subsequently divested — operates from headquarters at 140 Technology Drive, Suite 100, Irvine, California, with branches in Westlake Village (Los Angeles), San Rafael (Northern Ca",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW5zcGlyaWEsIEluYy5AYXVyb3Jh"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b325cfeff286b4cdd248fc081dc82920.png"
+},
+{
+"victim": "Hoglund & Mrozik, P.L.L.C.",
+"group": "aurora",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-16T09:37:01.520095Z",
+"domain": "hoglund & mrozik",
+"description": "[law] Hoglund & Mrozik, P.L.L.C. (d/b/a Hoglund Law, hoglundlaw.com) is a private Minnesota consumer-law firm founded in 1990 and headquartered at 550 Main Street, Suite 260, New Brighton, Minnesota, with offices in Minneapolis, St. Paul, Duluth, Forest Lake, Mankato, Rochester, and St. Louis Park (MN) and Milwaukee (WI), attorneys licensed in Minnesota, Wisconsin, Missouri, Michigan, and Kentucky",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/15176f5ac1f115e0305362de582d403c.png"
 },
 {
 "victim": "rt******ie.ru",
@@ -2398,6 +2410,7 @@
 "total": 1
 },
 "masked_as": [
+"fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
