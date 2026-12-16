@@ -162,8 +162,8 @@
 {
 "victim": "ClinChoice Inc",
 "group": "vortex",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T03:15:01.576717Z",
 "domain": "",
 "description": "",
@@ -173,13 +173,14 @@
 "url": "https://www.ransomlook.io/group/vortex"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Veracyte, Inc.",
 "group": "vortex",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T03:15:00.532604Z",
 "domain": "",
 "description": "",
@@ -189,13 +190,14 @@
 "url": "https://www.ransomlook.io/group/vortex"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "BioMarin",
 "group": "vortex",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T03:14:59.286489Z",
 "domain": "",
 "description": "",
@@ -205,7 +207,8 @@
 "url": "https://www.ransomlook.io/group/vortex"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "R. S. & Associates, CPA-PSC.",
@@ -1576,6 +1579,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWluZXJhY2FvIFNhbnRhIEVkd2lnZXMgRXh0cmFjYW8gRSBCcml0YW1lbnRvIEx0ZGFAbWVkdXNhbG9ja2Vy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40401"
 }
 ],
 "facts": {}
@@ -1586,7 +1593,7 @@
 "country": "France",
 "sector": "Manufacturing",
 "date": "2026-12-15T09:45:48.582903Z",
-"domain": "",
+"domain": "fivesgroup.com",
 "description": "9,660 project documents · 2.9 GB · 7,592 marked confidential · 1,893 POs and quotes · EUR 15.78M itemized · sample public | Publication deadline: 2027-01-04T08:35:07Z",
 "sources": [
 {
@@ -1596,11 +1603,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Rml2ZXMgR3JvdXBAdGFrYWhhc2hp"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40402"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T09:45:29.998504Z",
-"screenshot": "https://images.ransomware.live/victims/bb38ef90bd703677ca91cbd1baec505d.png"
+"screenshot": "https://images.ransomware.live/victims/bb38ef90bd703677ca91cbd1baec505d.png",
+"infostealer": {
+"employees": 1,
+"users": 418,
+"third_parties": 60,
+"total": 479
+}
 },
 {
 "victim": "Brillio",
@@ -1630,16 +1647,26 @@
 "country": "United States",
 "sector": "Energy & Utilities",
 "date": "2026-12-15T08:15:11.778868Z",
-"domain": "",
-"description": "",
+"domain": "vrocp.org",
+"description": "Countdown: 6d 08:17:19\nCountry: United States\nViews: 815\nSize: 103.6GB\nDate added: 2026-12-14\nRevenue $3,000,000\nEmployees 51-200",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/osiris2026"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40398"
 }
 ],
 "country_src": "ransomware.live",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Troll Systems",
@@ -1647,16 +1674,26 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-15T08:15:10.791075Z",
-"domain": "",
-"description": "",
+"domain": "trollsystems.com",
+"description": "Countdown: 3d 08:37:33\nCountry: United States\nViews: 1,088\nSize: 1.18TB\nDate added: 2026-12-14\nRevenue $13,700,000\nEmployees 51-200",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/osiris2026"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40399"
 }
 ],
 "country_src": "ransomware.live",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "macefield ventures",
@@ -1664,16 +1701,26 @@
 "country": "RW",
 "sector": "Other",
 "date": "2026-12-15T08:15:09.745923Z",
-"domain": "",
-"description": "",
+"domain": "macefieldventures.com",
+"description": "Countdown: 6d 09:04:34\nCountry: Rwanda\nViews: 3,961\nSize: 33.9GB\nDate added: 2026-12-14\nRevenue $500,000,000\nEmployees 201-500",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/osiris2026"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40400"
 }
 ],
 "country_src": "ransomware.live",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Municipality of Salvador",
@@ -1744,7 +1791,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-15T04:57:00Z",
-"domain": "",
+"domain": "fanniemae.com",
 "description": "Fannie Mae is the US government-sponsored mortgage securitisation enterprise.\n\nWe hold two exports from their Tableau analytics estate: the PII master, 40,967 rows, and the full roster, 41,485 rows with site role and last login - a privilege audit in the second file.\n\n- 4,292 accounts with a mailbox, 887 on @fanniemae.com\n- 1,275 distinct partner and bank domains behind the rest\n- 983 distinct las",
 "sources": [
 {
@@ -1754,12 +1801,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RmFubmllIE1hZUBlbXBlcmFkb3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40393"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T04:57:00Z",
 "data_size": "2.0 MB",
-"screenshot": "https://images.ransomware.live/victims/bd54d8e131d9157fa88711facd8eeaf8.png"
+"screenshot": "https://images.ransomware.live/victims/bd54d8e131d9157fa88711facd8eeaf8.png",
+"infostealer": {
+"employees": 11,
+"users": 529,
+"third_parties": 33,
+"total": 573
+}
 },
 {
 "victim": "Brunello Cucinelli",
@@ -1767,7 +1824,7 @@
 "country": "Italy",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:56:00Z",
-"domain": "",
+"domain": "brunellocucinelli.com",
 "description": "Brunello Cucinelli is the Italian luxury house listed on Borsa Italiana, roughly EUR 1.28bn revenue.\n\nWe hold the applicant database behind their corporate careers portal, 2016 to 2022:\n\n- 83,927 applicant rows, every one carrying first name, last name, date of birth, birthplace code, gender and email\n- 57,122 distinct addresses · 46,361 female / 37,549 male · overwhelmingly Italian\n- 132,793 cons",
 "sources": [
 {
@@ -1777,12 +1834,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QnJ1bmVsbG8gQ3VjaW5lbGxpQGVtcGVyYWRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40394"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T04:56:00Z",
 "data_size": "9.8 MB",
-"screenshot": "https://images.ransomware.live/victims/f39465b9dcd675e1910dd7f5751517a1.png"
+"screenshot": "https://images.ransomware.live/victims/f39465b9dcd675e1910dd7f5751517a1.png",
+"infostealer": {
+"employees": 0,
+"users": 38,
+"third_parties": 1,
+"total": 39
+}
 },
 {
 "victim": "Loro Piana",
@@ -1790,7 +1857,7 @@
 "country": "Italy",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:55:00Z",
-"domain": "",
+"domain": "loropiana.com",
 "description": "Loro Piana is the LVMH-owned Italian cashmere and ready-to-wear house.\n\nWe hold the user export from their digital asset management platform, a Hyphen Group build - staff, not customers, on corporate @loropiana.com mailboxes:\n\n- 5,899 accounts total, every one with a password hash\n- stage damapistage.loropiana.com: 3,543 rows · prod dam.loropiana.com: 2,356 rows\n- 2,349 distinct hashes are byte-id",
 "sources": [
 {
@@ -1800,12 +1867,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TG9ybyBQaWFuYUBlbXBlcmFkb3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40395"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T04:55:00Z",
 "data_size": "307.2 KB",
-"screenshot": "https://images.ransomware.live/victims/89bb67e87f36e64d7b0d230f27d6603b.png"
+"screenshot": "https://images.ransomware.live/victims/89bb67e87f36e64d7b0d230f27d6603b.png",
+"infostealer": {
+"employees": 6,
+"users": 134,
+"third_parties": 8,
+"total": 148
+}
 },
 {
 "victim": "Prada Group",
@@ -1813,7 +1890,7 @@
 "country": "Italy",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:54:00Z",
-"domain": "",
+"domain": "1913group.com",
 "description": "Prada Group is the Milan-listed luxury house behind Prada, Miu Miu, Church's and Car Shoe, roughly EUR 4.7bn revenue.\n\nWe hold two files covering the brand surface on one owner:\n\n- 22,081 event participants: name, email, mobile, company, country, RSVP, check-in\n- 619 stores across Prada 406, MiuMiu 188, Church's 23, CarShoe 2\n- 584 store emails and 589 direct telephone numbers\n- 438 distinct manag",
 "sources": [
 {
@@ -1823,12 +1900,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJhZGEgR3JvdXBAZW1wZXJhZG9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40396"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T04:54:00Z",
 "data_size": "819.2 KB",
-"screenshot": "https://images.ransomware.live/victims/5ec7b6e5f066d4233f39f8c157231240.png"
+"screenshot": "https://images.ransomware.live/victims/5ec7b6e5f066d4233f39f8c157231240.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Gucci",
@@ -1836,7 +1923,7 @@
 "country": "Italy",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T04:53:00Z",
-"domain": "",
+"domain": "gucci.com",
 "description": "Gucci is the flagship house of Kering, roughly EUR 9.9bn revenue, running its own e-commerce on the Kering stack.\n\nWe hold a ten-table export from a Gucci web platform:\n\n- 32,583 accounts, 25,324 carrying a password value\n- 2,016 corporate addresses, 1,819 of them @gucci.com\n- 6,952 stored cards with holder name, card type and expiry\n- 4,952 orders, each with client IP and user agent\n- 5,633 carts",
 "sources": [
 {
@@ -1846,20 +1933,30 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R3VjY2lAZW1wZXJhZG9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40397"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-15T04:53:00Z",
 "data_size": "6.9 MB",
-"screenshot": "https://images.ransomware.live/victims/0bde935c8dd2665e3e809e6e238bb793.png"
+"screenshot": "https://images.ransomware.live/victims/0bde935c8dd2665e3e809e6e238bb793.png",
+"infostealer": {
+"employees": 11,
+"users": 3028,
+"third_parties": 61,
+"total": 3100
+}
 },
 {
 "victim": "Fabtek Aero",
 "group": "endzone",
-"country": "",
+"country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-15T03:21:53.984760Z",
-"domain": "",
+"domain": "fabtekaero.com",
 "description": "Revenue: $5 million\n\nFabtek Aero is an American, family-owned manufacturer based in Sandwich, Illinois, specializing in stainless steel boiler room equipment, condensate return units, boiler feed systems, pumps, and tanks. We have exfiltrated sensitive information and locked systems on the network.",
 "sources": [
 {
@@ -1869,18 +1966,28 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RmFidGVrIEFlcm9ARW5kWm9uZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40390"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-15T03:21:53.140078Z"
+"attack_date": "2026-12-15T03:21:53.140078Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Jakacki Bag & Barrel, Inc",
 "group": "endzone",
-"country": "",
+"country": "United States",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-15T03:21:34.446699Z",
-"domain": "",
+"domain": "jakackibarrels.com",
 "description": "Revenue: $11.4 million\n\nJakacki Bag & Barrel, Inc. is an industrial drum and barrel company based in Chicago, Illinois, founded in 1942 by Frank J. Jakacki. We have exfiltrated a large volume of information from Quickbooks and locked systems on the network.",
 "sources": [
 {
@@ -1890,10 +1997,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SmFrYWNraSBCYWcgJiBCYXJyZWwsIEluY0BFbmRab25l"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40391"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-15T03:21:33.485972Z"
+"attack_date": "2026-12-15T03:21:33.485972Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "M********** I**",
@@ -1911,6 +2028,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TSoqKioqKioqKiogSSoqQEVuZFpvbmU="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40392"
 }
 ],
 "facts": {},
@@ -1922,7 +2043,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-14T23:36:50.461000Z",
-"domain": "",
+"domain": "360behavioralhealth.com",
 "description": "61,268 clients · 142,545 claims · 854 incidents. First batch from the 360 Behavioral Health network. Two systems were fully taken, not one. Everything is released in full below — no samples, no withholdings from these two systems.",
 "attack_date": "2026-12-14T00:00:00Z",
 "data_size": "",
@@ -1937,9 +2058,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sub-rosa"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40389"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "fijisportclub.ru",
@@ -1988,6 +2119,7 @@
 "fi*********ub.ru",
 "fi*********ub.ru",
 "fi*********ub.ru",
+"fi*********ub.ru",
 "fi*********ub.ru"
 ]
 },
@@ -1997,16 +2129,26 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-14T23:14:36.005741Z",
-"domain": "",
-"description": "",
+"domain": "mortenson.com",
+"description": "size: 4.3 TiB | status: soon | hosting: 6d 22h left",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/iah647"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40388"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 6,
+"users": 7,
+"third_parties": 9,
+"total": 22
+}
 },
 {
 "victim": "schmieding.com",
@@ -2111,10 +2253,10 @@
 {
 "victim": "Swanson, Martin & Bell",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-14T21:15:43.012658Z",
-"domain": "",
+"domain": "smbtrials.com",
 "description": "Medical files tie identifiable patients to diagnoses, treatment histories, reproductive and genetic information, and dated provider records. One litigation chronology connects those details to an active asbestos case and the law firm’s own review of the medical evidence.\n\nHundreds of scheduling entries expose case captions, witnesses, represented clients and attorneys. Matter-billing and originati",
 "sources": [
 {
@@ -2124,10 +2266,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3dhbnNvbiwgTWFydGluICYgQmVsbEAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40386"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-14T23:20:31.485685Z"
+"attack_date": "2026-12-14T23:20:31.485685Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "takaful.ae",
@@ -2145,6 +2297,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dGFrYWZ1bC5hZUBsb2NrYml0NQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40387"
 }
 ],
 "country_src": "domain",
