@@ -1,5 +1,53 @@
 [
 {
+"victim": "Marshall Municipal Utilities",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-17T14:15:41.207183Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Vision Products",
+"group": "ailock",
+"country": "",
+"sector": "",
+"date": "2026-12-17T14:15:11.366622Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ailock"
+}
+],
+"facts": {}
+},
+{
+"victim": "LanzaTech",
+"group": "ailock",
+"country": "",
+"sector": "",
+"date": "2026-12-17T14:15:10.330279Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ailock"
+}
+],
+"facts": {}
+},
+{
 "victim": "parishmgt.com",
 "group": "m3rx",
 "country": "",
@@ -1558,7 +1606,7 @@
 "victim": "Gaia",
 "group": "n0n",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-17T10:14:56.604765Z",
 "domain": "",
 "description": "",
@@ -6600,9 +6648,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 368,
+"users": 369,
 "third_parties": 26,
-"total": 419
+"total": 420
 }
 },
 {
