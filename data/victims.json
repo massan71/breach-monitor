@@ -98,28 +98,12 @@
 "facts": {}
 },
 {
-"victim": "PWX Solutions",
-"group": "morpheus",
-"country": "",
-"sector": "",
-"date": "2026-12-17T17:15:47.625873Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/morpheus"
-}
-],
-"facts": {}
-},
-{
 "victim": "Gateway Medical Associates",
 "group": "booba",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-17T17:15:23.279646Z",
-"domain": "",
+"domain": "gatewaydoctors.com",
 "description": "",
 "sources": [
 {
@@ -127,7 +111,70 @@
 "url": "https://www.ransomlook.io/group/booba%20team"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Gateway Medical Associates",
+"group": "boobaproject",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-17T16:50:46.770931Z",
+"domain": "gatewaydoctors.com",
+"description": "Hospitals & Physicians Clinics Stolen data: 31 gb",
+"attack_date": "2026-12-17T15:57:22.332000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R2F0ZXdheSBNZWRpY2FsIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA=="
+}
+],
+"facts": {
+"data": "31 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "PWX Solutions",
+"group": "morpheus",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-17T16:18:09.701849Z",
+"domain": "pwxsolutions.com",
+"description": "**Website**: pwxsolutions.com\n\n**Revenue**: $15.1 Million\n\nPWX Solutions is a digital optimization firm specializing in the redesign and enhancement of online subscription and order management platfor",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/morpheus"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UFdYIFNvbHV0aW9uc0Btb3JwaGV1cw=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T15:39:14.569000Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Prima Assicurazioni",
