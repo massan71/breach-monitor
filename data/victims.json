@@ -1,5 +1,1307 @@
 [
 {
+"victim": "parishmgt.com",
+"group": "m3rx",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:16:00.923717Z",
+"domain": "parishmgt.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "batafav",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:37.061419Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bayaoah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:36.037015Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "badauau",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:34.933413Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "babanau",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:33.880270Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baragat",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:32.810354Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bavajah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:31.305620Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapahat",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:30.220826Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Abdulla Masood Gen Tr",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:29.155720Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawayah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:28.116157Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "batadah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:27.028829Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Superp Comercial De Alimentos Ltda Me",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:25.943673Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "babasaa",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:24.923537Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "aayabaz",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:23.828457Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bagaoab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:22.824093Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacasab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:21.750027Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacarab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:20.695483Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacavab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:19.618941Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxadaa",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:18.526572Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxahaa",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:17.468617Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawafaa",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:16.375187Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawavaa",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:15.238979Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Conectubos Atacado Ltda Epp",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:14.144093Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baranah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:13.135851Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Escala Agro Logistica Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:12.152913Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "aaqabay",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:11.128472Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ati",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:10.033440Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "aarazay",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:09.054929Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "aarayay",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:08.075702Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "aapatay",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:07.031725Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Emporio Rodrigues Comercio De Alimentos Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:06.019086Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "balaqah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:04.949493Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bamalad",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:03.961906Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Damo & Mari Confeccoes",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:02.933308Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxatad",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:01.855206Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bakaqah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:15:00.772304Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapagad",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:59.768337Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapakad",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:58.679530Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bataoai",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:57.655752Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapazab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:56.708028Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Assa Abloy Level",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:55.621953Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "F A Larios E Cia Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:54.629662Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bahaoab",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:53.552391Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bakatac",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:52.514477Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Nitin",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:51.434594Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Carmel Industria E Comercio De Sobremesas Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:50.449385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bahaaag",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:49.457728Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawakaf",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:48.360213Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawaxaf",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:47.272724Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "badauah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:46.239060Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bafajah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:45.225853Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Elica Macedo Rodrigues Me",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:44.189139Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacafah",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:43.082547Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Absteigend Sortiert Nach",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:42.110687Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mineracao Spar Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:41.106359Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bawahae",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:40.034436Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Habitus Fashion",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:38.948596Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bamayae",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:37.867460Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bakanae",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:36.865472Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bakatae",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:35.795319Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Bosi Com De Alimentos Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:34.724220Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapapaf",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:33.687258Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bamaoaf",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:32.582016Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bahasaf",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:31.439571Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxadar",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:30.426787Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Altrocks Tech",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:29.430581Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "babataj",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:28.480924Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baharak",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:27.447065Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "badamak",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:26.456969Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "beuwsjz",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:25.462627Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Eic Software",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:24.388945Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Total",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:23.387108Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Manor Beach Resort",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:22.391462Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxauar",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:21.161583Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:20.159058Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baxaxar",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:19.209999Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baeazar",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:18.130634Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "J V Bright Steels",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:17.106551Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "banaoar",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:16.005623Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Zebu Share And Wealth Managements",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:14.954851Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "baeapag",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T13:14:13.730705Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Steptoe & Johnson PLLC",
 "group": "metaencryptor",
 "country": "",
@@ -51,8 +1353,8 @@
 {
 "victim": "Canadian Tire",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:15:09.158957Z",
 "domain": "",
 "description": "",
@@ -62,13 +1364,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Shopify",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:15:08.112053Z",
 "domain": "",
 "description": "",
@@ -78,13 +1381,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Kinsa, Inc.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-17T10:15:07.072364Z",
 "domain": "",
 "description": "",
@@ -94,13 +1398,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Ford Motor",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-17T10:15:06.048057Z",
 "domain": "",
 "description": "",
@@ -110,13 +1415,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "The Trade Desk",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-17T10:15:05.088755Z",
 "domain": "",
 "description": "",
@@ -126,13 +1432,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "GuidedQuest",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-17T10:15:04.006448Z",
 "domain": "",
 "description": "",
@@ -142,13 +1449,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "SHE Media",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-17T10:15:02.955209Z",
 "domain": "",
 "description": "",
@@ -158,13 +1466,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Amazon",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:15:01.956135Z",
 "domain": "",
 "description": "",
@@ -174,13 +1483,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "CVS Health",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-17T10:15:00.883269Z",
 "domain": "",
 "description": "",
@@ -190,13 +1500,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "CHM Insurance Services",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-17T10:14:59.802012Z",
 "domain": "",
 "description": "",
@@ -206,13 +1517,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "National Dental",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Healthcare",
 "date": "2026-12-17T10:14:58.743593Z",
 "domain": "",
 "description": "",
@@ -222,13 +1534,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Lehigh Valley Center for Independent Living",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-17T10:14:57.712668Z",
 "domain": "",
 "description": "",
@@ -238,13 +1551,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Gaia",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-17T10:14:56.604765Z",
 "domain": "",
 "description": "",
@@ -254,13 +1568,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Home Centre",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:14:55.557088Z",
 "domain": "",
 "description": "",
@@ -270,13 +1585,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Sonepar",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:14:54.557158Z",
 "domain": "",
 "description": "",
@@ -286,13 +1602,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Harman International Industries, Incorporated",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-17T10:14:53.559618Z",
 "domain": "",
 "description": "",
@@ -302,13 +1619,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Puma Biotechnology, Inc.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-17T10:14:52.528702Z",
 "domain": "",
 "description": "",
@@ -318,13 +1636,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Harley Davidson Motor Company",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-17T10:14:51.467315Z",
 "domain": "",
 "description": "",
@@ -334,13 +1653,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Shionogi & Co., Ltd.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Japan",
+"sector": "Healthcare",
 "date": "2026-12-17T10:14:50.390912Z",
 "domain": "",
 "description": "",
@@ -350,13 +1670,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Aspire Lifestyles",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Hospitality",
 "date": "2026-12-17T10:14:49.381838Z",
 "domain": "",
 "description": "",
@@ -366,13 +1687,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Amount Inc.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Other",
 "date": "2026-12-17T10:14:48.370185Z",
 "domain": "",
 "description": "",
@@ -382,13 +1704,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "ALDO Group Inc.",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-17T10:14:47.256297Z",
 "domain": "",
 "description": "",
@@ -398,13 +1721,35 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Weinberg Wheeler Hudgins Gunn & Dial",
+"group": "silentransom",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-17T09:40:21.142905Z",
+"domain": "",
+"description": "Weinberg, Wheeler, Hudgins, Gunn & Dial, LLC is a national litigation firm specializing in constructio…",
+"attack_date": "2026-12-17T09:40:20.017809Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2VpbmJlcmcgV2hlZWxlciBIdWRnaW5zIEd1bm4gJiBEaWFsQFNpbGVudFJhbnNvbUdyb3Vw"
+}
+],
 "facts": {}
 },
 {
 "victim": "Weinberg Wheeler Hudgins Gunn & Dial",
 "group": "leakeddata",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-17T09:14:34.663992Z",
 "domain": "",
 "description": "",
@@ -414,7 +1759,8 @@
 "url": "https://www.ransomlook.io/group/leakeddata"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "FTI · UHNW FIDUCIARY",
