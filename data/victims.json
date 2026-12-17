@@ -1,5 +1,21 @@
 [
 {
+"victim": "E Ink Holdings Inc.",
+"group": "pear",
+"country": "",
+"sector": "",
+"date": "2026-12-17T11:14:59.299045Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {}
+},
+{
 "victim": "Accenture",
 "group": "n0n",
 "country": "United States",
@@ -4028,7 +4044,7 @@
 "country": "UAE",
 "sector": "Other",
 "date": "2026-12-16T13:59:10.273237Z",
-"domain": "",
+"domain": "gargash-group.com",
 "description": "CASE-10. We hold the Gargash Group Supabase database. 204 resumes, 20 call recordings, 13 call logs, 14 jobs with salary bands, and a leaked service_role JWT giving full admin on Postgres, Storage and Auth. The archive will be sold on Dec 26. Sector: Automotive / HR. Records: 224. Ransom ask: $150,000 (XMR). Status: open. Claimed data: service_role JWT: Supabase admin key (exp 2035) â full RLS b",
 "sources": [
 {
@@ -4038,12 +4054,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R0FSR0FTSCBHUk9VUEBTYW5ndWlz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40498"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/f6b59532a6f83e2656a400fa04b851c8.png"
+"screenshot": "https://images.ransomware.live/victims/f6b59532a6f83e2656a400fa04b851c8.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "AL SHIRAWI GROUP",
@@ -4051,7 +4077,7 @@
 "country": "Kuwait",
 "sector": "Other",
 "date": "2026-12-16T13:58:32.700142Z",
-"domain": "",
+"domain": "alshirawi.com",
 "description": "CASE-09. We hold the Al Shirawi Group project and helpdesk databases. 148 employees (39 use default password 123456), 2,813 projects, 20,726 tasks, 73,448 timesheets and 538 helpdesk tickets. The archive will be sold on Dec 26. Sector: Projects / IT. Records: 76,526. Ransom ask: $150,000 (XMR). Status: open. Claimed data: employee table: 148 employees (65 active; 39 use MD5 123456); projects & tim",
 "sources": [
 {
@@ -4061,12 +4087,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QUwgU0hJUkFXSSBHUk9VUEBTYW5ndWlz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40499"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/29d2fddccb61beb998e09d7ac5104bba.png"
+"screenshot": "https://images.ransomware.live/victims/29d2fddccb61beb998e09d7ac5104bba.png",
+"infostealer": {
+"employees": 0,
+"users": 306,
+"third_parties": 0,
+"total": 306
+}
 },
 {
 "victim": "ALI & SONS HOLDING",
@@ -4239,6 +4275,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TVVTU0FQIE3DunR1YSBkJ0Fzc2VndXJhbmNlc0BhdXJvcmE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40497"
 }
 ],
 "facts": {},
@@ -4287,6 +4327,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SG9nbHVuZCAmIE1yb3ppaywgUC5MLkwuQy5AYXVyb3Jh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40496"
 }
 ],
 "facts": {},
