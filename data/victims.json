@@ -1,5 +1,76 @@
 [
 {
+"victim": "Chesterfield Township",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-17T07:14:29.678918Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "rt-pitanie.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-17T07:14:06.895900Z",
+"domain": "rt-pitanie.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Measurement Inc",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-17T07:14:04.666506Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {}
+},
+{
+"victim": "***law.com",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-17T07:14:03.634652Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {}
+},
+{
 "victim": "Catalyst MedTech",
 "group": "vortex",
 "country": "",
@@ -5841,6 +5912,35 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+}
+},
+{
+"victim": "Softlogic Life",
+"group": "genesis",
+"country": "Sri Lanka",
+"sector": "",
+"date": "2026-12-15T16:15:35.283952Z",
+"domain": "softlogiclife.lk",
+"description": "Insurance Brokerage & Risk Management",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40425"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/genesis"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 72,
+"third_parties": 70,
+"total": 143
 }
 },
 {
