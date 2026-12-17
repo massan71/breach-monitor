@@ -1,5 +1,21 @@
 [
 {
+"victim": "Weinberg Wheeler Hudgins Gunn & Dial",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-17T09:14:34.663992Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leakeddata"
+}
+],
+"facts": {}
+},
+{
 "victim": "FTI · UHNW FIDUCIARY",
 "group": "sanguis",
 "country": "",
