@@ -34,10 +34,10 @@
 {
 "victim": "InterCity Agency",
 "group": "genesis",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Transportation",
 "date": "2026-12-17T03:14:25.178933Z",
-"domain": "",
+"domain": "intercity-agency.com",
 "description": "",
 "sources": [
 {
@@ -45,7 +45,14 @@
 "url": "https://www.ransomlook.io/group/genesis"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "https://bottomleyfarms.com/",
