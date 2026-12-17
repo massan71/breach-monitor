@@ -1,5 +1,21 @@
 [
 {
+"victim": "Steptoe & Johnson PLLC",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:15:38.071641Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
 "victim": "E Ink Holdings Inc.",
 "group": "pear",
 "country": "",
