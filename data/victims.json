@@ -1,5 +1,21 @@
 [
 {
+"victim": "https://bottomleyfarms.com/",
+"group": "termite",
+"country": "",
+"sector": "",
+"date": "2026-12-17T02:15:31.130383Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/termite"
+}
+],
+"facts": {}
+},
+{
 "victim": "kmkconsultinginc.com",
 "group": "2027dataleaks",
 "country": "",
