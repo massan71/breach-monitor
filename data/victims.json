@@ -1,5 +1,87 @@
 [
 {
+"victim": "lonsmith.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-12-17T19:13:05.087156Z",
+"domain": "lonsmith.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "mommyhappy.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-12-17T19:13:04.097241Z",
+"domain": "mommyhappy.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "aumund.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2026-12-17T19:13:03.133049Z",
+"domain": "aumund.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Union Gap School District",
+"group": "aoqinleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-17T19:12:38.823110Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "Goods And Services Network Gstn",
 "group": "bavacai",
 "country": "",
@@ -11,22 +93,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
-}
-],
-"facts": {}
-},
-{
-"victim": "Prima Assicurazioni",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-17T17:15:49.705789Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -64,20 +130,53 @@
 "facts": {}
 },
 {
+"victim": "Prima Assicurazioni",
+"group": "n0n",
+"country": "Italy",
+"sector": "Financial Services",
+"date": "2026-12-17T15:56:11.478849Z",
+"domain": "",
+"description": "direct insurance · Italy | [NOT PAID — LEAKED: leaked 1970-01-06 00:00 UTC]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T15:56:07.333346Z"
+},
+{
 "victim": "Signal Craft Technologies",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-17T16:15:17.718324Z",
-"domain": "",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-17T15:15:50.034382Z",
+"domain": "signalcraft.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2lnbmFsIENyYWZ0IFRlY2hub2xvZ2llc0BxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/25fee3effb921f80b2dc89fbfaf68d8b.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Digitec Galaxus",
