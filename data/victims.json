@@ -1,5 +1,53 @@
 [
 {
+"victim": "Prima Assicurazioni",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T17:15:49.705789Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "PWX Solutions",
+"group": "morpheus",
+"country": "",
+"sector": "",
+"date": "2026-12-17T17:15:47.625873Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/morpheus"
+}
+],
+"facts": {}
+},
+{
+"victim": "Gateway Medical Associates",
+"group": "booba",
+"country": "",
+"sector": "",
+"date": "2026-12-17T17:15:23.279646Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {}
+},
+{
 "victim": "Signal Craft Technologies",
 "group": "qilin",
 "country": "",
@@ -32,59 +80,52 @@
 "facts": {}
 },
 {
-"victim": "Marshall Municipal Utilities",
-"group": "qilin",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-12-17T14:15:41.207183Z",
-"domain": "www.mmuonline.net",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Vision Products",
 "group": "ailock",
 "country": "",
-"sector": "",
-"date": "2026-12-17T14:15:11.366622Z",
+"sector": "Technology",
+"date": "2026-12-17T13:20:35.461535Z",
 "domain": "",
-"description": "",
+"description": "Vision Products specializes in the design and development of headworn display systems for military and commercial customers. Their offerings include advanced augmented and virtual reality head-mounted displays and human-machine interfaces.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ailock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmlzaW9uIFByb2R1Y3RzQEFpTG9jaw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T13:20:34.355618Z"
 },
 {
 "victim": "LanzaTech",
 "group": "ailock",
-"country": "",
-"sector": "",
-"date": "2026-12-17T14:15:10.330279Z",
-"domain": "",
-"description": "",
+"country": "New Zealand",
+"sector": "Energy & Utilities",
+"date": "2026-12-17T13:20:15.435028Z",
+"domain": "lanzatech.com",
+"description": "LanzaTech Global, Inc. operates as a nature-based carbon refining company in the United States and internationally. The company transforms waste carbon into the chemical building blocks for consumer goods, such as sustainable fuels, fabrics, and packaging.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ailock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFuemFUZWNoQEFpTG9jaw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T13:20:14.220585Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "batafav",
@@ -1375,6 +1416,161 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Marshall Municipal Utilities",
+"group": "qilin",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-17T12:53:04.849348Z",
+"domain": "mmuonline.net",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-17T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/4f95530edf9079bf6ca58c9be679f9fc.png"
+},
+{
+"victim": "batafav",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:51:15.684621Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:51:03.342844Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a2a1f3a39ebe005002d6a3d694508520.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF0YWZhdkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bayaoah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:50:44.751428Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:50:29.435744Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3fc7af7673b78f7c6bfee83b25285e93.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF5YW9haEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "badauau",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:50:10.902126Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:49:58.570727Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f97897cc0836700b9516d7535ecc2ffe.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFkYXVhdUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "babanau",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:49:39.929848Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:49:27.471554Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/215bb260b3e9e6d9fa72736714d0eb0b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFiYW5hdUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baragat",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:49:08.946280Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:48:56.846919Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/7cb00308f4e239c0fdc6efc06b4d7b94.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFyYWdhdEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bavajah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:48:38.172193Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:48:26.059326Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/750379c13ffdd0adff079e63f8e7edbe.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF2YWphaEBtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
@@ -8544,9 +8740,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 368,
+"users": 369,
 "third_parties": 26,
-"total": 419
+"total": 420
 },
 "attack_date": "2026-12-15T19:22:31.978731Z",
 "screenshot": "https://images.ransomware.live/victims/8a8e79da0fca44e2394feeae81812953.png"
