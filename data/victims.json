@@ -1,5 +1,518 @@
 [
 {
+"victim": "kmkconsultinginc.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:15:05.173942Z",
+"domain": "kmkconsultinginc.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 6,
+"third_parties": 6,
+"total": 13
+}
+},
+{
+"victim": "kolster.fi",
+"group": "2027dataleaks",
+"country": "Finland",
+"sector": "",
+"date": "2026-12-16T23:15:04.177151Z",
+"domain": "kolster.fi",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "legacyhealthllc.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:15:03.071984Z",
+"domain": "legacyhealthllc.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 27,
+"total": 27
+}
+},
+{
+"victim": "legalaid.nsw.gov.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T23:15:01.993785Z",
+"domain": "legalaid.nsw.gov.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "liakaslaw.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:15:00.927701Z",
+"domain": "liakaslaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "lifespacecommunities.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:59.908230Z",
+"domain": "lifespacecommunities.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "majesticcare.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:58.851719Z",
+"domain": "majesticcare.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 4,
+"total": 4
+}
+},
+{
+"victim": "manniksmithgroup.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:57.825435Z",
+"domain": "manniksmithgroup.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "marylandattorneygeneral.gov",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:56.820841Z",
+"domain": "marylandattorneygeneral.gov",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "metrofin.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T23:14:55.808681Z",
+"domain": "metrofin.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 0,
+"total": 8
+}
+},
+{
+"victim": "miorthosurgeons.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:54.732535Z",
+"domain": "miorthosurgeons.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "muh.org.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-16T23:14:53.702475Z",
+"domain": "muh.org.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 2,
+"third_parties": 1,
+"total": 7
+}
+},
+{
+"victim": "nayax.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:52.692470Z",
+"domain": "nayax.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 543,
+"third_parties": 13,
+"total": 564
+}
+},
+{
+"victim": "nshorehc.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:51.630762Z",
+"domain": "nshorehc.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "pageexecutive.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:50.647266Z",
+"domain": "pageexecutive.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 997,
+"third_parties": 0,
+"total": 997
+}
+},
+{
+"victim": "parkhill.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:49.542860Z",
+"domain": "parkhill.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "patria.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:48.449704Z",
+"domain": "patria.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 39,
+"third_parties": 10,
+"total": 49
+}
+},
+{
+"victim": "ramboll.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:47.339278Z",
+"domain": "ramboll.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 17,
+"users": 5,
+"third_parties": 63,
+"total": 85
+}
+},
+{
+"victim": "rouse.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:46.276595Z",
+"domain": "rouse.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 6,
+"total": 8
+}
+},
+{
+"victim": "rwkgoodman.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:45.285040Z",
+"domain": "rwkgoodman.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "schellman.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:44.197525Z",
+"domain": "schellman.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {}
+},
+{
+"victim": "slatergordon.co.uk",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-16T23:14:43.060833Z",
+"domain": "slatergordon.co.uk",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {}
+},
+{
+"victim": "stmarysmaine.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:41.989057Z",
+"domain": "stmarysmaine.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {}
+},
+{
+"victim": "tailoredmanagement.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-16T23:14:40.945346Z",
+"domain": "tailoredmanagement.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {}
+},
+{
 "victim": "Braip",
 "group": "rhysida",
 "country": "",
@@ -32,28 +545,12 @@
 "facts": {}
 },
 {
-"victim": "Ardian",
-"group": "whitearmor",
-"country": "",
-"sector": "",
-"date": "2026-12-16T20:15:32.665845Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-}
-],
-"facts": {}
-},
-{
 "victim": "FreedomSoft 303, LLC",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T20:15:28.014262Z",
-"domain": "",
+"domain": "freedomsoft.com",
 "description": "",
 "sources": [
 {
@@ -61,7 +558,9 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {}
 },
 {
 "victim": "Norlee Group",
@@ -82,31 +581,63 @@
 {
 "victim": "IRCCS Ospedale San Raffaele",
 "group": "anubis",
-"country": "",
-"sector": "",
-"date": "2026-12-16T20:14:55.560238Z",
+"country": "Italy",
+"sector": "Healthcare",
+"date": "2026-12-16T19:37:56.414463Z",
 "domain": "",
-"description": "",
+"description": "A small breach with a big privacy problem.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-16T19:37:24.676656Z",
+"screenshot": "https://images.ransomware.live/victims/7ebf901e557239b7c7b8cdd281f5189a.png"
+},
+{
+"victim": "Ardian",
+"group": "whitearmor",
+"country": "France",
+"sector": "Financial Services",
+"date": "2026-12-16T19:36:43.575941Z",
+"domain": "",
+"description": "Ardian is a French private investment house and world leader in private equity secondaries, managing around $160 billion in assets. Founded in 1996, it invests across private equity, infrastructure, real estate, and private credit for institutional clients.\n\nWe hold Ardian's full Dynamics 365 CRM: 135,934 investor contacts, 232,518 emails, KYC records, fund commitments, co-investment offers, and p",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXJkaWFuQFdoaXRlYXJtb3I="
+}
+],
+"facts": {},
+"attack_date": "2026-12-16T18:27:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png"
 },
 {
 "victim": "geldards.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:44.882672Z",
 "domain": "geldards.com",
-"description": "",
+"description": "Geldards LLP’s 7,150-file archive exposes hundreds of legal matters alongside client-account payment instructions and internal office procedures.\n\nAn aged-exposure ledger has 553 entries naming private individuals, estates, councils and businesses, with property disputes, probate and other matters linked to outstanding balances and work in progress. A separate framework list records 291 clients, n",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z2VsZGFyZHMuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -115,20 +646,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:23:35.031496Z"
 },
 {
 "victim": "hcrlaw.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:43.822862Z",
 "domain": "hcrlaw.com",
-"description": "",
+"description": "HCR Law’s 4,958-file archive contains legal-work pipelines, client financial records and a disaster-recovery playbook describing how the firm operates when systems fail.\n\nA 2026 fee-estimate workbook holds 255 property transaction entries with client names, addresses, proposed fees and referral sources. A separate December pipeline records hundreds of matters with client references, expected billi",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGNybGF3LmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -137,20 +673,25 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-16T19:23:12.181410Z"
 },
 {
 "victim": "hearing.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-16T19:14:42.814883Z",
 "domain": "hearing.com.au",
-"description": "",
+"description": "Hearing Australia’s 6,458-file archive exposes 59,326 appointment rows across 732 exports and 76,970 voucher entries across another 776, alongside children’s clinical reports and stored site-account passwords.\n\nThe appointment material places clients at particular hearing centres and times, with contact and location details. The voucher records connect names to hearing-service funding, contributio",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGVhcmluZy5jb20uYXVAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -160,20 +701,25 @@
 "users": 6,
 "third_parties": 3,
 "total": 10
-}
+},
+"attack_date": "2026-12-16T19:22:49.076978Z"
 },
 {
 "victim": "hglaw.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:41.747396Z",
 "domain": "hglaw.com",
-"description": "",
+"description": "HG Law’s 6,984 files expose confidential client strategy, from transferred patent portfolios to assertion rankings, technical claim mapping and privileged licensing discussions.\nOne transferred-client portfolio export contains 4,783 entries identifying clients, matters, responsible lawyers, transfer dates and destinations. A separate portfolio sheet holds 3,964 entries with technology classificati",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGdsYXcuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -182,20 +728,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:22:26.393202Z"
 },
 {
 "victim": "hilgerslaw.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:40.518420Z",
 "domain": "hilgerslaw.com",
-"description": "",
+"description": "Hilgers Graben’s 4,941 files expose prescription histories, employment disputes and confidential settlement strategy.\n\nOne prescription-review workbook contains 26,089 populated narrative rows. The entries include medication and patient-consultation details, with columns for raw narratives, PHI review, automated redaction, approval decisions and reviewer annotations. Health information and lawyers",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGlsZ2Vyc2xhdy5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -204,20 +755,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:22:03.600851Z"
 },
 {
 "victim": "howardkennedy.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:39.447398Z",
 "domain": "howardkennedy.com",
-"description": "",
+"description": "Howard Kennedy’s 2,345 files expose banking clients’ transaction pipelines, trust balances, litigation budgets and privileged legal strategy across the firm’s work.\n\nA banking pipeline records dozens of live or prospective matters with clients, responsible teams, anticipated fees and monthly billing expectations. A separate residual-balance workbook maps clients and property matters to trust balan",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aG93YXJka2VubmVkeS5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -226,20 +782,25 @@
 "users": 19,
 "third_parties": 0,
 "total": 19
-}
+},
+"attack_date": "2026-12-16T19:21:40.605790Z"
 },
 {
 "victim": "infinityrehab.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "UAE",
+"sector": "Healthcare",
 "date": "2026-12-16T19:14:38.451857Z",
 "domain": "infinityrehab.com",
-"description": "",
+"description": "Infinity Rehab’s patient records expose rehabilitation as a continuing, deeply personal timeline rather than a stack of blank care forms. One workbook carries 412 named entries across 16 weekly clinical worksheets, with hundreds of rows recording treatment progress, mobility, cognition, swallowing, diet, discharge needs or rounds decisions.\n\nPatients reappear across successive reviews as therapist",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW5maW5pdHlyZWhhYi5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -248,20 +809,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:21:16.740320Z"
 },
 {
 "victim": "inspyrsolutions.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T19:14:37.378136Z",
 "domain": "inspyrsolutions.com",
-"description": "",
+"description": "INSPYR Solutions’ 16,714-file exposure turns staffing into a detailed map of workers, pay and client assignments. One payroll register contains 132,828 named line items tied to 1,795 employee IDs, covering earnings, deductions, taxes, benefits, hours and employment status. Another current-assignment export has 3,094 named rows, including 3,022 home addresses, thousands of contact fields, pay rates",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW5zcHlyc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -270,20 +836,25 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-16T19:20:53.869480Z"
 },
 {
 "victim": "intersolutions.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-16T19:14:36.270563Z",
 "domain": "intersolutions.com",
-"description": "",
+"description": "InterSolutions’ 2,909-file exposure turns staffing operations into a ready-made identity-theft and payroll-fraud dataset. One payroll export contains 9,088 named rows with employee IDs, 9,084 populated Social Security number fields and 8,352 primary bank account and routing fields. Another repeated export retains 9,257 rows and 9,253 Social Security number fields.\n\nA separate timesheet export cont",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW50ZXJzb2x1dGlvbnMuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -292,7 +863,8 @@
 "users": 10,
 "third_parties": 5,
 "total": 15
-}
+},
+"attack_date": "2026-12-16T19:20:06.655485Z"
 },
 {
 "victim": "autointel.io",
@@ -634,15 +1206,19 @@
 {
 "victim": "transova.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-16T18:15:47.634313Z",
 "domain": "transova.com",
-"description": "",
+"description": "Transova’s files expose a customer list containing 1,381 rows of producer names, addresses and payment terms, alongside client-by-client billing for genetics, embryo, calf and reproductive services. This is not just a customer directory: it connects agricultural businesses to the services they bought and how they pay.\n\nThe archive also holds subsidiary bank-account listings, historical payroll sch",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dHJhbnNvdmEuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -651,20 +1227,25 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:28:39.978507Z"
 },
 {
 "victim": "tutera.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Mexico",
+"sector": "Education",
 "date": "2026-12-16T18:15:46.654829Z",
 "domain": "tutera.com",
-"description": "",
+"description": "Tutera’s 8,823-file archive exposes the private details of life inside its care facilities: residents’ names, rooms, medications, diagnoses, hospice and code status, hospital transfers, falls, wounds and discharge arrangements. These are populated care records, not just blank clinical forms.\n\nFinancial files tie named residents to Social Security deposits, trust-fund withdrawals, care payments and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -673,20 +1254,26 @@
 "users": 0,
 "third_parties": 3,
 "total": 3
-}
+},
+"attack_date": "2026-12-16T19:28:05.806544Z",
+"screenshot": "https://images.ransomware.live/victims/5ca54d7044de24c03fb65b18ede19d45.png"
 },
 {
 "victim": "upwardhealth.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T18:15:45.565459Z",
 "domain": "upwardhealth.com",
-"description": "",
+"description": "Upward Health’s 13,989-file archive contains large patient and health-plan member datasets. One risk-adjustment outreach workbook has 39,953 data rows; names, birth dates, home addresses, phone numbers and Medicaid identifiers are populated on more than 38,000 of them, alongside diagnoses, risk gaps and provider details.\n\nAnother health-plan dataset has 5,147 member rows with names, birth dates, a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -695,20 +1282,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:27:32.097995Z",
+"screenshot": "https://images.ransomware.live/victims/4e50a3bb0f80863f3f617dcfd0f557e5.png"
 },
 {
 "victim": "urologyaustin.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-16T18:15:44.543312Z",
 "domain": "urologyaustin.com",
-"description": "",
+"description": "Urology Austin’s archive contains 6,569 files, including material from a multi-site urology and radiation-oncology operation in Texas. A radiation near-miss log records three 2024 incidents: imaging was performed under another patient’s chart, a patient was treated while the chart was in QA mode, and a shortened treatment script required an earlier boost.\n\nTreatment-machine instructions retain pla",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -717,20 +1310,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:26:58.696266Z",
+"screenshot": "https://images.ransomware.live/victims/496ef83aeab8e142996d60a72c38579b.png"
 },
 {
 "victim": "vocovision.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Technology",
 "date": "2026-12-16T18:15:43.534718Z",
 "domain": "vocovision.com",
-"description": "",
+"description": "US staffing business VocoVision’s archive contains 8,109 files, including 2,889 in its personnel area. Among résumés, licences and credentialing material are completed records with unusually intrusive detail. One clinician application contains a home address, date of birth, partial Social Security number, contact details, licence numbers, vaccination answers and named referees. Another staffing fo",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -739,7 +1338,9 @@
 "users": 21,
 "third_parties": 3,
 "total": 24
-}
+},
+"attack_date": "2026-12-16T19:26:24.882858Z",
+"screenshot": "https://images.ransomware.live/victims/5413eed74d5b32ec499938f61dd3730b.png"
 },
 {
 "victim": "vwv.co.uk",
@@ -748,11 +1349,15 @@
 "sector": "",
 "date": "2026-12-16T18:15:42.554436Z",
 "domain": "vwv.co.uk",
-"description": "",
+"description": "Veale Wasbrough Vizards’ 456-file archive exposes both client legal affairs and the law firm’s own financial controls. A migration workbook contains 811 distinct matter rows, 186 marked open, and 268 contact rows. Client identities, responsible lawyers, budgets and contact details sit beside matter descriptions involving school employment disputes, parental complaints, reputation management and co",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dnd2LmNvLnVrQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -762,20 +1367,26 @@
 "users": 15,
 "third_parties": 0,
 "total": 15
-}
+},
+"attack_date": "2026-12-16T19:25:50.783903Z",
+"screenshot": "https://images.ransomware.live/victims/847af0efeacdb9fad5b27a74eddc0de5.png"
 },
 {
 "victim": "warrigal.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-16T18:15:41.434710Z",
 "domain": "warrigal.com.au",
-"description": "",
+"description": "Warrigal’s 15,349 files expose aged-care operations down to residents’ names, dates of birth, accommodation histories and village addresses. One register holds 3,851 accommodation rows, while a separate village report adds another 406 rows covering units, garages and personal details across multiple communities.\n\nResident finances are exposed alongside that identity material. Accommodation-bond re",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2FycmlnYWwuY29tLmF1QDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -785,20 +1396,26 @@
 "users": 5,
 "third_parties": 2,
 "total": 8
-}
+},
+"attack_date": "2026-12-16T19:25:16.732553Z",
+"screenshot": "https://images.ransomware.live/victims/618538f7df16d0deeb51e387773eb0d2.png"
 },
 {
 "victim": "wilhitelawfirm.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-16T18:15:40.357661Z",
 "domain": "wilhitelawfirm.com",
-"description": "",
+"description": "The Wilhite Law Firm’s files lay open personal-injury practice at case level. A trust workbook contains 3,550 named matter rows with clients, opposing parties, staff handling assignments, trust balances and case costs. Separate litigation and settlement spreadsheets track clients, disbursements and legal fees rather than merely listing legal forms.\n\nThe exposure extends into individual settlement",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2lsaGl0ZWxhd2Zpcm0uY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -807,20 +1424,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:24:42.301859Z",
+"screenshot": "https://images.ransomware.live/victims/e3836201f227443913cbce9e0be4f1b3.png"
 },
 {
 "victim": "wrksolutions.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-16T18:15:39.249864Z",
 "domain": "wrksolutions.com",
-"description": "",
+"description": "Workforce Solutions’ 19,575 files reach deep into the lives of Texas jobseekers, trainees and the people who employ them. One workforce workbook contains more than 4,100 named credential-history rows with state and application identifiers, training providers and participation dates. Other sheets carry participant names, contact numbers, ages, assigned staff and follow-up notes.\n\nA separate trainin",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d3Jrc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -829,7 +1452,9 @@
 "users": 105,
 "third_parties": 3,
 "total": 108
-}
+},
+"attack_date": "2026-12-16T19:23:57.699455Z",
+"screenshot": "https://images.ransomware.live/victims/c9f1de08d051656a6d08ee97059f56f8.png"
 },
 {
 "victim": "Company #404",
@@ -3342,7 +3967,7 @@
 "victim": "R. S. & Associates, CPA-PSC.",
 "group": "anubis",
 "country": "United States",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-16T02:20:51.051146Z",
 "domain": "rsassociatescpa.com",
 "description": "Weak passwords, serious financial data.",
@@ -3354,6 +3979,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40473"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw=="
 }
 ],
 "facts": {},
@@ -3362,7 +3991,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-16T19:39:09.873601Z",
+"screenshot": "https://images.ransomware.live/victims/c86943a4ab13d6337ed63300e6f64e8a.png"
 },
 {
 "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
@@ -3692,12 +4323,7 @@
 ],
 "country_src": "domain",
 "facts": {},
-"infostealer": {
-"employees": 25,
-"users": 368,
-"third_parties": 26,
-"total": 419
-}
+"infostealer": {}
 },
 {
 "victim": "nshealth.ca",
