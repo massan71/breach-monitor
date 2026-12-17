@@ -1,75 +1,25 @@
 [
 {
-"victim": "lonsmith.com",
-"group": "lockbit5",
+"victim": "U*** F***",
+"group": "netrunner",
 "country": "",
 "sector": "",
-"date": "2026-12-17T19:13:05.087156Z",
-"domain": "lonsmith.com",
+"date": "2026-12-17T21:02:32.503510Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
+"url": "https://www.ransomlook.io/group/netrunner"
 }
 ],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 2,
-"total": 2
-}
-},
-{
-"victim": "mommyhappy.com",
-"group": "lockbit5",
-"country": "",
-"sector": "",
-"date": "2026-12-17T19:13:04.097241Z",
-"domain": "mommyhappy.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 0,
-"total": 1
-}
-},
-{
-"victim": "aumund.com",
-"group": "lockbit5",
-"country": "",
-"sector": "",
-"date": "2026-12-17T19:13:03.133049Z",
-"domain": "aumund.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "Union Gap School District",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Education",
 "date": "2026-12-17T19:12:38.823110Z",
 "domain": "",
 "description": "",
@@ -79,7 +29,8 @@
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Goods And Services Network Gstn",
@@ -98,42 +49,123 @@
 "facts": {}
 },
 {
-"victim": "Gateway Medical Associates",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-17T17:15:23.279646Z",
-"domain": "gatewaydoctors.com",
-"description": "",
+"victim": "lonsmith.com",
+"group": "lockbit5",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-17T17:43:19.286480Z",
+"domain": "lonsmith.com",
+"description": "Lon Smith Roofing is a highly-rated roofing company based in Dallas and Fort Worth, Texas, with over...",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bG9uc21pdGguY29tQGxvY2tiaXQ1"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+},
+"attack_date": "2026-12-17T16:24:00Z",
+"screenshot": "https://images.ransomware.live/victims/9a46bc6e716fe8dbf235e78eba928081.png"
+},
+{
+"victim": "mommyhappy.com",
+"group": "lockbit5",
+"country": "",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-17T17:42:39.210512Z",
+"domain": "mommyhappy.com",
+"description": "MommyHappy (媽咪樂) is a Taiwanese company specializing in professional residential cleaning and househ...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bW9tbXloYXBweS5jb21AbG9ja2JpdDU="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+},
+"attack_date": "2026-12-17T16:25:00Z",
+"screenshot": "https://images.ransomware.live/victims/87df5721662c03bb22df412452f1ce4d.png"
+},
+{
+"victim": "aumund.com",
+"group": "lockbit5",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-17T17:41:16.126977Z",
+"domain": "aumund.com",
+"description": "AUMUND Group specializes in bulk material handling solutions across various industries including cem...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXVtdW5kLmNvbUBsb2NrYml0NQ=="
+}
+],
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-17T16:25:00Z",
+"screenshot": "https://images.ransomware.live/victims/66600e632c4c027186538a5dbb49e8b2.png"
+},
+{
+"victim": "Union Gap School District",
+"group": "aoqin",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-17T17:20:39.235799Z",
+"domain": "",
+"description": "Union Gap School District has been serving the Union Gap community for over 150 years, providing a high-quality education focused on integrity, respect, and compassion. The district offers various programs including athletics for students in grades 6 through 8, after-school childcare, and resources for families and students. Their mission emphasizes creating a welcoming and inclusive community whe",
+"attack_date": "2026-12-17T17:20:21.939798Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5pb24gR2FwIFNjaG9vbCBEaXN0cmljdEBBb3Fpbg=="
 }
+],
+"facts": {}
 },
 {
 "victim": "Gateway Medical Associates",
-"group": "boobaproject",
+"group": "booba",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-17T16:50:46.770931Z",
 "domain": "gatewaydoctors.com",
 "description": "Hospitals & Physicians Clinics Stolen data: 31 gb",
-"attack_date": "2026-12-17T15:57:22.332000Z",
-"data_size": "",
-"ransom": "",
-"screenshot": "",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R2F0ZXdheSBNZWRpY2FsIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA=="
@@ -142,12 +174,14 @@
 "facts": {
 "data": "31 GB"
 },
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-17T15:57:22.332000Z"
 },
 {
 "victim": "PWX Solutions",
