@@ -1,5 +1,21 @@
 [
 {
+"victim": "Digitec Galaxus",
+"group": "syntax",
+"country": "",
+"sector": "",
+"date": "2026-12-17T15:14:35.153003Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
+}
+],
+"facts": {}
+},
+{
 "victim": "Marshall Municipal Utilities",
 "group": "qilin",
 "country": "",
@@ -1366,12 +1382,33 @@
 "facts": {}
 },
 {
+"victim": "Americana (KFC)",
+"group": "takeover",
+"country": "UAE",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-17T11:21:05.779094Z",
+"domain": "",
+"description": "Customer order records from the region's KFC operation. Records: 4M+ customer orders. Region: MENA. Sector: Food service. Demand: 6 BTC / 745 XMR. Status: Awaiting Payment.",
+"attack_date": "2026-12-16T20:38:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/25d682e4762c4cf0bdf0ebca14398c83.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy"
+}
+],
+"facts": {}
+},
+{
 "victim": "E Ink Holdings Inc.",
 "group": "pear",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-17T11:14:59.299045Z",
-"domain": "",
+"domain": "eink.com",
 "description": "",
 "sources": [
 {
@@ -1379,7 +1416,14 @@
 "url": "https://www.ransomlook.io/group/pear"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 4,
+"users": 10,
+"third_parties": 13,
+"total": 27
+}
 },
 {
 "victim": "Accenture",
@@ -6648,9 +6692,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 369,
+"users": 368,
 "third_parties": 26,
-"total": 420
+"total": 419
 }
 },
 {
@@ -6872,9 +6916,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 368,
+"users": 369,
 "third_parties": 26,
-"total": 419
+"total": 420
 },
 "attack_date": "2026-12-15T19:22:31.978731Z",
 "screenshot": "https://images.ransomware.live/victims/8a8e79da0fca44e2394feeae81812953.png"
