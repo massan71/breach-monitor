@@ -1,5 +1,117 @@
 [
 {
+"victim": "Paycheck Advance",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:54.661664Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hallcon",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:53.576242Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "MTW Solutions",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:52.411920Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Tridus",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:51.400892Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "eGain",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:50.333228Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "SLM Facilities",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:49.171651Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "baiayag",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:04:21.962668Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "U*** F***",
 "group": "netrunner",
 "country": "",
@@ -34,9 +146,30 @@
 },
 {
 "victim": "Goods And Services Network Gstn",
+"group": "medusalocker",
+"country": "India",
+"sector": "Other",
+"date": "2026-12-17T18:48:45.736414Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T18:48:29.486506Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e49739be8e7f7817fc0e82391f620c2d.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R29vZHMgQW5kIFNlcnZpY2VzIE5ldHdvcmsgR3N0bkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Goods And Services Network Gstn",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Other",
 "date": "2026-12-17T18:10:55.309887Z",
 "domain": "",
 "description": "",
@@ -46,7 +179,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "lonsmith.com",
