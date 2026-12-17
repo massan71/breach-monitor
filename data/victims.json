@@ -1,5 +1,374 @@
 [
 {
+"victim": "Accenture",
+"group": "n0n",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-17T10:15:10.181220Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "Canadian Tire",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:09.158957Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Shopify",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:08.112053Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kinsa, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:07.072364Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ford Motor",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:06.048057Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Trade Desk",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:05.088755Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "GuidedQuest",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:04.006448Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "SHE Media",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:02.955209Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Amazon",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:01.956135Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "CVS Health",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:15:00.883269Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "CHM Insurance Services",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:59.802012Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "National Dental",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:58.743593Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Lehigh Valley Center for Independent Living",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:57.712668Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Gaia",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:56.604765Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Home Centre",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:55.557088Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sonepar",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:54.557158Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Harman International Industries, Incorporated",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:53.559618Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Puma Biotechnology, Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:52.528702Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Harley Davidson Motor Company",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:51.467315Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Shionogi & Co., Ltd.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:50.390912Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Aspire Lifestyles",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:49.381838Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Amount Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:48.370185Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "ALDO Group Inc.",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-17T10:14:47.256297Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
 "victim": "Weinberg Wheeler Hudgins Gunn & Dial",
 "group": "leakeddata",
 "country": "",
@@ -32,33 +401,21 @@
 "facts": {}
 },
 {
-"victim": "Chesterfield Township",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-17T07:14:29.678918Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
-},
-{
 "victim": "rt-pitanie.ru",
 "group": "gorgona",
 "country": "Russia",
-"sector": "",
-"date": "2026-12-17T07:14:06.895900Z",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T06:22:56.070688Z",
 "domain": "rt-pitanie.ru",
-"description": "",
+"description": "Revenue: 19.2m$ · Employees: 600-700",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gorgona"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cnQtcGl0YW5pZS5ydUBHb3Jnb25h"
 }
 ],
 "country_src": "domain",
@@ -68,39 +425,78 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-17T06:22:54.966537Z"
 },
 {
 "victim": "Measurement Inc",
 "group": "endzone",
 "country": "",
-"sector": "",
-"date": "2026-12-17T07:14:04.666506Z",
+"sector": "Professional Services",
+"date": "2026-12-17T06:21:54.667857Z",
 "domain": "",
-"description": "",
+"description": "Revenue: $126.7 Million\n\nMeasurment Inc is in the education sector and is a mid-size to large company and a leading provider in their core services. We have over 500GB of data and have encrypted systems on the network.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVhc3VyZW1lbnQgSW5jQEVuZFpvbmU="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T06:21:53.723157Z"
 },
 {
 "victim": "***law.com",
 "group": "endzone",
 "country": "",
-"sector": "",
-"date": "2026-12-17T07:14:03.634652Z",
-"domain": "",
-"description": "",
+"sector": "Professional Services",
+"date": "2026-12-17T06:21:34.958104Z",
+"domain": "law.com",
+"description": "Revenue: $27.8 Million\n\n***law.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/KioqbGF3LmNvbUBFbmRab25l"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T06:21:34.310317Z",
+"infostealer": {
+"employees": 0,
+"users": 883,
+"third_parties": 0,
+"total": 883
+}
+},
+{
+"victim": "Chesterfield Township",
+"group": "rhysida",
+"country": "",
+"sector": "Government & Defense",
+"date": "2026-12-17T06:09:09.670948Z",
+"domain": "",
+"description": "Chesterfield Township 19,863 PDFs: letters, applications, permits, court papers, scans3,376 DOCX, 1,161 DOC, 2,471 XLSX, 595 XLS, 116 PPTX - working documents1,794 images: scanned IDs, licences, birth certificates, photos1,166 unique Social Security numbers8 Outlook archives (PST): about 14,000 e-mails, 2005-20265 Exchange databasesOutlook messages, CSV registers (checks, ACH, Positive Pay)    Mor",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T06:08:54.892576Z",
+"screenshot": "https://images.ransomware.live/victims/96828ba843cb093bc0f707b4d46ed5f1.png"
 },
 {
 "victim": "Catalyst MedTech",
