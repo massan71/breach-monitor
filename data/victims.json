@@ -1,5 +1,21 @@
 [
 {
+"victim": "FTI · UHNW FIDUCIARY",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-17T08:14:59.585259Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
 "victim": "Chesterfield Township",
 "group": "rhysida",
 "country": "",
