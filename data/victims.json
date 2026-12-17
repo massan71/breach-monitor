@@ -1,5 +1,21 @@
 [
 {
+"victim": "Signal Craft Technologies",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-17T16:15:17.718324Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Digitec Galaxus",
 "group": "syntax",
 "country": "",
@@ -18,10 +34,10 @@
 {
 "victim": "Marshall Municipal Utilities",
 "group": "qilin",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Energy & Utilities",
 "date": "2026-12-17T14:15:41.207183Z",
-"domain": "",
+"domain": "www.mmuonline.net",
 "description": "",
 "sources": [
 {
@@ -29,7 +45,14 @@
 "url": "https://www.ransomlook.io/group/qilin"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Vision Products",
@@ -62,28 +85,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "parishmgt.com",
-"group": "m3rx",
-"country": "",
-"sector": "",
-"date": "2026-12-17T13:16:00.923717Z",
-"domain": "parishmgt.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/m3rx"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
 },
 {
 "victim": "batafav",
@@ -248,8 +249,8 @@
 {
 "victim": "Superp Comercial De Alimentos Ltda Me",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:15:25.943673Z",
 "domain": "",
 "description": "",
@@ -259,7 +260,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "babasaa",
@@ -424,8 +426,8 @@
 {
 "victim": "Conectubos Atacado Ltda Epp",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:15:14.144093Z",
 "domain": "",
 "description": "",
@@ -435,7 +437,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "baranah",
@@ -456,8 +459,8 @@
 {
 "victim": "Escala Agro Logistica Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:15:12.152913Z",
 "domain": "",
 "description": "",
@@ -467,7 +470,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "aaqabay",
@@ -552,8 +556,8 @@
 {
 "victim": "Emporio Rodrigues Comercio De Alimentos Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:15:06.019086Z",
 "domain": "",
 "description": "",
@@ -563,7 +567,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "balaqah",
@@ -600,8 +605,8 @@
 {
 "victim": "Damo & Mari Confeccoes",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:15:02.933308Z",
 "domain": "",
 "description": "",
@@ -611,7 +616,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "baxatad",
@@ -712,8 +718,8 @@
 {
 "victim": "Assa Abloy Level",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Sweden",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:14:55.621953Z",
 "domain": "",
 "description": "",
@@ -723,13 +729,14 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "F A Larios E Cia Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Colombia",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:14:54.629662Z",
 "domain": "",
 "description": "",
@@ -739,7 +746,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bahaoab",
@@ -792,8 +800,8 @@
 {
 "victim": "Carmel Industria E Comercio De Sobremesas Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:14:50.449385Z",
 "domain": "",
 "description": "",
@@ -803,7 +811,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bahaaag",
@@ -936,8 +945,8 @@
 {
 "victim": "Mineracao Spar Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:14:41.106359Z",
 "domain": "",
 "description": "",
@@ -947,7 +956,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bawahae",
@@ -1032,8 +1042,8 @@
 {
 "victim": "Bosi Com De Alimentos Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-17T13:14:34.724220Z",
 "domain": "",
 "description": "",
@@ -1043,7 +1053,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bapapaf",
@@ -1208,8 +1219,8 @@
 {
 "victim": "Total",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Energy & Utilities",
 "date": "2026-12-17T13:14:23.387108Z",
 "domain": "",
 "description": "",
@@ -1219,7 +1230,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Manor Beach Resort",
@@ -1256,8 +1268,8 @@
 {
 "victim": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:14:20.159058Z",
 "domain": "",
 "description": "",
@@ -1267,7 +1279,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "baxaxar",
@@ -1304,8 +1317,8 @@
 {
 "victim": "J V Bright Steels",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "India",
+"sector": "Manufacturing",
 "date": "2026-12-17T13:14:17.106551Z",
 "domain": "",
 "description": "",
@@ -1315,7 +1328,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "banaoar",
@@ -1366,10 +1380,1312 @@
 "facts": {}
 },
 {
-"victim": "Steptoe & Johnson PLLC",
-"group": "metaencryptor",
+"victim": "bapahat",
+"group": "medusalocker",
 "country": "",
 "sector": "",
+"date": "2026-12-17T12:48:07.471467Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:47:55.261495Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ee1e6882f496cfe64fed0aec218b6557.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFwYWhhdEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Abdulla Masood Gen Tr",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:47:36.647077Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:47:24.318444Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/783cf5c21b0ba94c162a9ab2b00a8e37.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWJkdWxsYSBNYXNvb2QgR2VuIFRyQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawayah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:47:05.712320Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:46:53.324168Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/826e5cb723d4e5a3980a20e2614ed214.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YXlhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "batadah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:46:34.783437Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:46:22.675856Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ca982c2e81fb43f2989d14e5ba0d0e9b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF0YWRhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Superp Comercial De Alimentos Ltda Me",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:46:04.176209Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:45:51.886324Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1d0616e754c76bf7d7c2d17f7283a5f6.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3VwZXJwIENvbWVyY2lhbCBEZSBBbGltZW50b3MgTHRkYSBNZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "babasaa",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:45:33.385515Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:45:20.657150Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6540b9148074a9153c96c2363213f6b7.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFiYXNhYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "aayabaz",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:45:01.932014Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:44:49.612431Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/82ca79a88102d392c577214978a697d2.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWF5YWJhekBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bagaoab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:44:31.036201Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:44:19.141823Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/5574e8b7c9cb2b6bfd13484dac9cdf2a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFnYW9hYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bacasab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:44:00.654560Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:43:48.326512Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/4da6dedf15b4a3240e2df9ff3a88447d.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjYXNhYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bacarab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:43:29.844209Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:43:17.638881Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/238f475e197a873f56e57607e7ac668d.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjYXJhYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bacavab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:42:59.109855Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:42:45.001100Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9ff0ceb0591cf6babf68d10407431b24.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjYXZhYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxadaa",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:42:26.434486Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:42:14.179467Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6035f533f097aedd9414bb16e0c75205.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YWRhYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxahaa",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:41:55.621281Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:41:41.383348Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/7cff2006f16501e41adf120572de01b7.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YWhhYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawafaa",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:41:22.831052Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:41:10.473346Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/09613a0da77ba6f201850a6911be6ce5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YWZhYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawavaa",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:40:51.897533Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:40:38.161953Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/2f0e7c6b071f1fc1b3544ce4aac89ecb.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YXZhYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Conectubos Atacado Ltda Epp",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:40:19.546185Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:40:07.360001Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ec992929394cb3ce1c8278d04474328a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29uZWN0dWJvcyBBdGFjYWRvIEx0ZGEgRXBwQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "baranah",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:39:48.668328Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:39:35.580158Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ad2c0a87e59d8b9e0e81e476eb96b8d7.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFyYW5haEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Escala Agro Logistica Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:39:16.814725Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:39:03.940330Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/269411b1a410c627b8bd718c29a51b1f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXNjYWxhIEFncm8gTG9naXN0aWNhIEx0ZGFAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "aaqabay",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:38:45.252802Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:38:32.986259Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/7e0489537fd61356b12818af3be2f35a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWFxYWJheUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Ati",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:38:14.343273Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:38:02.358559Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/7741b8cdb689fc894017a476aea98377.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXRpQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "aarazay",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:37:43.819041Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:37:31.767237Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c1a1e1e0c61fc3ad032c8d3dbd77cbd0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWFyYXpheUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "aarayay",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:37:13.193876Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:37:00.898681Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/939b8ffa34b64f3d5fa4bdb6f06c5dec.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWFyYXlheUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "aapatay",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:36:42.372528Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:36:30.259148Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d7e00ef71aa1c4df74730f757b9c4b5f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWFwYXRheUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Emporio Rodrigues Comercio De Alimentos Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:36:11.618964Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:35:59.108615Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/92d18f8a3af13aa3e8b054e69793a3ac.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RW1wb3JpbyBSb2RyaWd1ZXMgQ29tZXJjaW8gRGUgQWxpbWVudG9zIEx0ZGFAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "balaqah",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:35:40.550104Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:35:25.315382Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3cce47d6a4ab4bbe756a2245ea77df8e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFsYXFhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bamalad",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:35:06.730325Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:34:54.662019Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/91fd83cc2e869752fdcca464e15105bd.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFtYWxhZEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Damo & Mari Confeccoes",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:34:36.098299Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:34:23.781542Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/976f857befb302050139982c461ca096.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGFtbyAmIE1hcmkgQ29uZmVjY29lc0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxatad",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:34:05.078268Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:33:48.780141Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YXRhZEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bakaqah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:33:30.250447Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:33:15.189929Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b8f57f7666f21a63450a489b872621b5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFrYXFhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bapagad",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:32:56.700377Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:32:44.694490Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e18a85d1c2f71df9a977f471be8d1e76.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFwYWdhZEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bapakad",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:32:26.086067Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:32:13.987655Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/eb69b4221a72c614c74f528e2bd392d1.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFwYWthZEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bataoai",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:31:55.517457Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:31:43.582740Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/880bc4b4053d2ac5023122f4672a21a5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF0YW9haUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bapazab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:31:25.048417Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:31:12.469739Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ca3c7f6d9f159711fd691f42f7dbc21c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFwYXphYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Assa Abloy Level",
+"group": "medusalocker",
+"country": "Sweden",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:30:53.943613Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:30:35.117514Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8176c85d6eff45a5b39d0666c49430ab.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXNzYSBBYmxveSBMZXZlbEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "F A Larios E Cia Ltda",
+"group": "medusalocker",
+"country": "Colombia",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:30:16.619720Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:30:12.485456Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RiBBIExhcmlvcyBFIENpYSBMdGRhQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "bahaoab",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:29:53.797047Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:29:41.498036Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1e57e09a6614e38bd49314232ec7a04e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFoYW9hYkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bakatac",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:29:22.953708Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:29:10.652398Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/74879da66ace87b791f5623a0b6e44b0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFrYXRhY0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Nitin",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:28:52.160684Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:28:39.460334Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f58d4613f9cb1e3f7eb7270e13c67dad.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Tml0aW5AbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Carmel Industria E Comercio De Sobremesas Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:28:20.878613Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:28:08.775625Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/495fbbc4e149f8c7d9971ef6aae2377a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FybWVsIEluZHVzdHJpYSBFIENvbWVyY2lvIERlIFNvYnJlbWVzYXMgTHRkYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bahaaag",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:27:50.210578Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:27:38.141591Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/daef3aab34c34dba00ea6a7534f5733f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFoYWFhZ0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawakaf",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:27:19.597681Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:27:07.403488Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f251ddca29a719537b34482681da82f9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YWthZkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawaxaf",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:26:48.903452Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:26:36.496202Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/0f895db8a9b5e3b82778a53fbe0c4979.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YXhhZkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "badauah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:26:17.915370Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:25:41.288484Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/86daadb872246613b6d07fd26503a32f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFkYXVhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bafajah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:25:22.673156Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:25:10.335792Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6ea4e3adff4de6684b24b35fb9ff4194.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFmYWphaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Elica Macedo Rodrigues Me",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:24:51.733977Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:24:39.448721Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/67567158912576f513d0693c3e6c79eb.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RWxpY2EgTWFjZWRvIFJvZHJpZ3VlcyBNZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bacafah",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:24:20.775119Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:24:08.272448Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c0f4147683e5bb6524bea72508191de3.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjYWZhaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Absteigend Sortiert Nach",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:23:49.685176Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:23:37.249485Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e7ce88e0c1d11b258b727008ca47a416.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWJzdGVpZ2VuZCBTb3J0aWVydCBOYWNoQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Mineracao Spar Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:23:18.656565Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:23:06.355534Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/678f92dbcd25aa264f4717e78c6d477e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWluZXJhY2FvIFNwYXIgTHRkYUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bawahae",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:22:47.761351Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:22:35.625938Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/5e09de9f896290f207e0135c4a01ddfc.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF3YWhhZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Habitus Fashion",
+"group": "medusalocker",
+"country": "",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-17T12:22:16.984512Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:22:04.528732Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/077b8fed2720f2ec9755b7b8aaa0e54b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFiaXR1cyBGYXNoaW9uQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "bamayae",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:21:45.921983Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:21:33.646981Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/02997197216277f937a77ef9de327780.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFtYXlhZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bakanae",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:21:15.055794Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:21:03.117815Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d4029176dbadf95d99cf2e1460709be4.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFrYW5hZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bakatae",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:20:44.617860Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:20:32.279796Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a8def377713599ce309094f0bed3780c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFrYXRhZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Bosi Com De Alimentos Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T12:20:13.653732Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:20:00.301262Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/65ef398e8da0d2a072b4f2dd60d5c8ad.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qm9zaSBDb20gRGUgQWxpbWVudG9zIEx0ZGFAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "bapapaf",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:19:41.638046Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:19:29.219518Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/eacf5d0f8417da2ce01d4ad377cb7061.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFwYXBhZkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bamaoaf",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:19:10.580521Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:18:58.669789Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/5e69f3e513803fff2777cb579ab966c8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFtYW9hZkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bahasaf",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:18:40.136512Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:18:27.809447Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cb243853e81f03b27cdbab2291e690ab.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFoYXNhZkBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxadar",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:18:09.204848Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:17:57.227848Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3b39ff08e07644aa3b2365a40ceb6e77.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YWRhckBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Altrocks Tech",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:17:38.656639Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:17:26.530577Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/95710b46afec23239ed514b688f90230.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWx0cm9ja3MgVGVjaEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "babataj",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:17:07.828392Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:16:55.594145Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b1b70adc32be889bf3020b5ed11f6588.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFiYXRhakBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baharak",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:16:37.005272Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:16:24.885133Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c718b59ceab1348cbb3b4369a49d830f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFoYXJha0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "badamak",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:16:06.348480Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:15:54.080000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6ef6ca35200b7dd679ed56bb9328608a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFkYW1ha0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Steptoe & Johnson PLLC",
+"group": "metaencryptor",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-17T12:15:38.071641Z",
 "domain": "",
 "description": "",
@@ -1379,7 +2695,319 @@
 "url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "beuwsjz",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:15:35.520442Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:15:23.434471Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b2ad4919610c18dcf378e44f3db838d0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmV1d3NqekBtZWR1c2Fsb2NrZXI="
+}
+],
 "facts": {}
+},
+{
+"victim": "Eic Software",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-17T12:15:04.887808Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:14:51.216514Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/adff8d25a725f702b1e709fc03051830.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RWljIFNvZnR3YXJlQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Total",
+"group": "medusalocker",
+"country": "France",
+"sector": "Energy & Utilities",
+"date": "2026-12-17T12:14:32.495513Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:14:20.156408Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/657f195afd0b94b96128a1fcd32da3f9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VG90YWxAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Manor Beach Resort",
+"group": "medusalocker",
+"country": "",
+"sector": "Hospitality",
+"date": "2026-12-17T12:14:01.677346Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:13:49.072758Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/667867b11aabe66032e6f4df80caf219.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFub3IgQmVhY2ggUmVzb3J0QG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxauar",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:13:30.547599Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:13:18.458182Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b50b5a6e5db49149f48a99ab7040d5b0.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YXVhckBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Mebras Metais Do Brasil Ltda Em Recuperação Judicial",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:12:59.813510Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:12:47.348218Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a9b4fb1c80c108f1a14e7b1d87238a52.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVicmFzIE1ldGFpcyBEbyBCcmFzaWwgTHRkYSBFbSBSZWN1cGVyYcOnw6NvIEp1ZGljaWFsQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "baxaxar",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:12:28.722300Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:12:16.208077Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/828a596dd871470aa93fb8c5945dff69.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmF4YXhhckBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "baeazar",
+"group": "medusalocker",
+"country": "",
+"sector": "Other",
+"date": "2026-12-17T12:11:57.666197Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:11:45.501488Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/235209968259daab357ce931140b118a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFlYXphckBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "J V Bright Steels",
+"group": "medusalocker",
+"country": "India",
+"sector": "Manufacturing",
+"date": "2026-12-17T12:11:26.972829Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:11:14.960141Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/79fb232dc2debdc6b27dd80874958a4b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SiBWIEJyaWdodCBTdGVlbHNAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "banaoar",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:10:56.379755Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:10:44.120967Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/db49917d779dd52a50097b492aeb5592.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFuYW9hckBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Zebu Share And Wealth Managements",
+"group": "medusalocker",
+"country": "",
+"sector": "Financial Services",
+"date": "2026-12-17T12:10:25.570830Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:10:13.426650Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f64aa3954bed6db01f40e4859b58fece.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WmVidSBTaGFyZSBBbmQgV2VhbHRoIE1hbmFnZW1lbnRzQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "baeapag",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T12:09:54.785852Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T12:09:37.005422Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9626bc1c61c73f8e09ca0d5c8d050510.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFlYXBhZ0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "parishmgt.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-17T12:09:06.242309Z",
+"domain": "parishmgt.com",
+"description": "+1(914) 355-4690  , Parish Property Management (PPM) specializes in restoration and facilities management, offering services such as real estate transactions, master planning, construction management, and building operations and maintenance. The company primarily serves religious institutions, including churches, chapels, schools, and senior care residences. PPM is dedicated to managing religious",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cGFyaXNobWd0LmNvbUBtM3J4"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-17T12:08:22.283729Z",
+"screenshot": "https://images.ransomware.live/victims/5912684b6017c5405b061e0d30e2cc6e.png"
+},
+{
+"victim": "Stanley Black & Decker",
+"group": "redwire",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-17T11:56:47.289066Z",
+"domain": "stanleyblackanddecker.com",
+"description": "Status: Pending | Leak date: 2026-12-18 14:30 UTC\nStanley Black & Decker is the world's largest tool and outdoor equipment manufacturer (stanleyblackanddecker.com, $15.1B revenue)\nWe hold 972 GB of their data: approximately 7,200,000 support ticket records covering all brands including DEWALT, CRAFTSMAN, and BLACK+DECKER, 9,200,000 customer records with names, emails, phone numbers, home addresses",
+"attack_date": "2026-12-17T11:56:31.083066Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/60e6c55123b1b9a69d268a088b008b30.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "$15.1B",
+"data": "972 GB",
+"deadline": "2026-12-18"
+},
+"infostealer": {
+"employees": 2,
+"users": 58,
+"third_parties": 5,
+"total": 65
+}
 },
 {
 "victim": "Americana (KFC)",
@@ -6692,9 +8320,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 368,
+"users": 369,
 "third_parties": 26,
-"total": 419
+"total": 420
 }
 },
 {
@@ -6916,9 +8544,9 @@
 "facts": {},
 "infostealer": {
 "employees": 25,
-"users": 369,
+"users": 368,
 "third_parties": 26,
-"total": 420
+"total": 419
 },
 "attack_date": "2026-12-15T19:22:31.978731Z",
 "screenshot": "https://images.ransomware.live/victims/8a8e79da0fca44e2394feeae81812953.png"
