@@ -4323,7 +4323,12 @@
 ],
 "country_src": "domain",
 "facts": {},
-"infostealer": {}
+"infostealer": {
+"employees": 25,
+"users": 368,
+"third_parties": 26,
+"total": 419
+}
 },
 {
 "victim": "nshealth.ca",
@@ -5379,6 +5384,29 @@
 }
 ],
 "country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "gr-groups.ru",
+"group": "gorgona",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-15T16:29:53.729487Z",
+"domain": "gr-groups.ru",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gorgona"
+}
+],
+"country_src": "domain",
 "facts": {},
 "infostealer": {
 "employees": 0,
