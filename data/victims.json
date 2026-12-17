@@ -1,5 +1,21 @@
 [
 {
+"victim": "Goods And Services Network Gstn",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-17T18:10:55.309887Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Prima Assicurazioni",
 "group": "n0n",
 "country": "",
@@ -66,18 +82,25 @@
 {
 "victim": "Digitec Galaxus",
 "group": "syntax",
-"country": "",
-"sector": "",
-"date": "2026-12-17T15:14:35.153003Z",
+"country": "Switzerland",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-17T14:28:03.738431Z",
 "domain": "",
-"description": "",
+"description": "a Swiss online store specializing in electronics, computers, and other tech products. (450k+ records)",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/syntax"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGlnaXRlYyBHYWxheHVzQFN5bnRheA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T14:27:50.378004Z",
+"data_size": "34 MB",
+"screenshot": "https://images.ransomware.live/victims/99fefbb899e96ba8773d295effac3f71.png"
 },
 {
 "victim": "Vision Products",
