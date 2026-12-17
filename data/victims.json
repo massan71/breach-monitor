@@ -64,6 +64,146 @@
 "facts": {}
 },
 {
+"victim": "Philippine British Assurance",
+"group": "thegentlemen",
+"country": "Philippines",
+"sector": "Financial Services",
+"date": "2026-12-17T00:41:13.397879Z",
+"domain": "philbritish.com",
+"description": "Philippine British Assurance, registered with the Philippine SEC on 19 April 1960 and controlled since 1987 by the Wong Chu King family, writes non-life insurance from Makati through 31 branches and agencies. Rosario Cuyegkeng chairs the board with an 89.6% stake, and Ian Philippe Cuyegkeng has been president since May 2023. Gross premiums written reached ₱2.82bn in 2025, 19th amon",
+"attack_date": "2026-12-16T19:13:08Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGhpbGlwcGluZSBCcml0aXNoIEFzc3VyYW5jZUB0aGVnZW50bGVtZW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 0,
+"third_parties": 8,
+"total": 12
+}
+},
+{
+"victim": "The Spine and Orthopedic Center",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-17T00:40:52.774403Z",
+"domain": "spineandorthocenter.com",
+"description": "The Spine and Orthopedic Center, founded in 1995 in Santa Barbara by orthopedic spine surgeon Alan Moelleken,operates as OSF Medical Group of California, Inc. and runs clinics in Santa Barbara, Santa Maria, Bakersfield, Oxnard. Moelleken, a Penn medical graduate with a NYU spine fellowship, chairs the Tri-County Spine and Orthopedic Conference and opened the two-room Carril",
+"attack_date": "2026-12-16T19:19:22Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIFNwaW5lIGFuZCBPcnRob3BlZGljIENlbnRlckB0aGVnZW50bGVtZW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Shock Tech",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-17T00:40:32.047608Z",
+"domain": "shocktech.com",
+"description": "Shock Tech, Inc., founded in 1989 and based in Mahwah, New Jersey, designs, moulds and tests shock mounts and vibration isolators for naval, aerospace, space and ground systems. It belongs to Safer World Group, whose managing partner Aldric Seguin chairs the company; Serge Seguin is chairman and CEO, Joseph Fuggini is general manager, and Rovalier Thompson leads sales. The plant hold",
+"attack_date": "2026-12-16T19:27:30Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2hvY2sgVGVjaEB0aGVnZW50bGVtZW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Quadient Neopost",
+"group": "thegentlemen",
+"country": "France",
+"sector": "Professional Services",
+"date": "2026-12-17T00:40:11.168965Z",
+"domain": "quadient.com",
+"description": "Revenue $1.1 Billion Quadient S.A. (Euronext Paris: QDT), the Bagneux automation group formerly Neopost, ended fiscal 2025 with revenue of €1,036m, EBITDA of €230m and a €68m net loss after a €124m Mail goodwill write-down. CEO Geoffrey Godet, since 2018, now runs Digital directly; Laurent du Passage is CFO and Didier Lamouche chairs a nine-member board in which Vesa holds 26.9% and B",
+"attack_date": "2026-12-16T20:37:39Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4="
+}
+],
+"facts": {
+"revenue": "$1.1 Billion"
+},
+"infostealer": {
+"employees": 9,
+"users": 883,
+"third_parties": 46,
+"total": 938
+}
+},
+{
+"victim": "NORR Group",
+"group": "thegentlemen",
+"country": "Sweden",
+"sector": "Professional Services",
+"date": "2026-12-17T00:35:58.184292Z",
+"domain": "norrgroup.com",
+"description": "800 GB NORR Group Consultants International, a Dubai A&E consultancy licensed in 1993 as a mainland branch (DED 125963), works from Festival Tower in Dubai Festival City. It has about 100 staff from 20 countries across Dubai, Abu Dhabi and Manila, with revenue estimated at $13 mln. Yahya Jan, a Princeton-trained architect, joined in 1996 and has been President and Design Director sin",
+"attack_date": "2026-12-16T20:59:45Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Tk9SUiBHcm91cEB0aGVnZW50bGVtZW4="
+}
+],
+"facts": {
+"revenue": "$13 mln",
+"data": "800 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 16,
+"total": 16
+}
+},
+{
 "victim": "kmkconsultinginc.com",
 "group": "2027dataleaks",
 "country": "United States",
@@ -33811,10 +33951,10 @@
 {
 "victim": "Ziebart",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Retail & E-Commerce",
 "date": "2026-11-30T13:24:22.942456Z",
-"domain": "",
+"domain": "ziebart.com",
 "description": "",
 "sources": [
 {
@@ -33822,7 +33962,14 @@
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "The Atlas Group",
