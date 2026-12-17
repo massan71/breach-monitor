@@ -3,56 +3,45 @@
 "victim": "Catalyst MedTech",
 "group": "vortex",
 "country": "",
-"sector": "",
-"date": "2026-12-17T03:14:50.360909Z",
+"sector": "Healthcare",
+"date": "2026-12-17T02:28:36.923779Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-20T02:00:06Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T02:28:21.890594Z",
+"screenshot": "https://images.ransomware.live/victims/ca350dc19b23889f7548d9547b192e73.png"
 },
 {
 "victim": "Grifols",
 "group": "vortex",
-"country": "",
-"sector": "",
-"date": "2026-12-17T03:14:49.267315Z",
+"country": "Spain",
+"sector": "Healthcare",
+"date": "2026-12-17T02:28:03.329510Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-20T02:00:06Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {}
 },
 {
-"victim": "InterCity Agency",
-"group": "genesis",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-17T03:14:25.178933Z",
-"domain": "intercity-agency.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/genesis"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"attack_date": "2026-12-17T02:27:47.427684Z",
+"screenshot": "https://images.ransomware.live/victims/46d43b347f1a0320b69bb2b031bdb5df.png"
 },
 {
 "victim": "https://bottomleyfarms.com/",
@@ -5828,10 +5817,10 @@
 }
 },
 {
-"victim": "Softlogic Life",
+"victim": "InterCity Agency",
 "group": "genesis",
 "country": "United States",
-"sector": "Technology",
+"sector": "Transportation",
 "date": "2026-12-15T16:15:35.283952Z",
 "domain": "intercity-agency.com",
 "description": "Insurance Brokerage & Risk Management",
