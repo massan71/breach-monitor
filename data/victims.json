@@ -1,67 +1,144 @@
 [
 {
-"victim": "Carlsberg Polska - 222K",
-"group": "alduin",
+"victim": "AidKit",
+"group": "rhysida",
 "country": "",
 "sector": "",
-"date": "2026-12-18T20:17:55.134395Z",
+"date": "2026-12-18T21:19:26.421227Z",
 "domain": "",
 "description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Levitt-Safety",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-18T21:19:25.382742Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Carlsberg Polska - 222K",
+"group": "alduin",
+"country": "Poland",
+"sector": "",
+"date": "2026-12-18T20:17:55.134395Z",
+"domain": "carlsbergpolska.pl",
+"description": "Date: 18 December 2026\nCarlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code, tax identification number), company-related information (organization name), and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40876"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
 "group": "ransomhouse",
-"country": "",
+"country": "China",
 "sector": "",
 "date": "2026-12-18T19:18:50.389156Z",
-"domain": "",
+"domain": "sphchina.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40877"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 5,
+"third_parties": 2,
+"total": 9
+}
 },
 {
 "victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
 "group": "ransomhouse",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-18T19:18:49.243044Z",
-"domain": "",
+"domain": "oswald.de",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40878"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "City And County Of Honolulu",
 "group": "shiba",
-"country": "",
-"sector": "",
-"date": "2026-12-18T18:19:26.137605Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-18T17:15:38.086881Z",
+"domain": "honolulu.gov",
+"description": "City & County of Honolulu, Hawaii is the consolidated city and county government for the State of Hawaii’s capital and the island of Oʻahu, including the City of Honolulu and several outlying islands. It operates as a local government agency with a mayor and council, providing public safety, planning, infrastructure, parks, environmental services, and resident programs such as driver licensing and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shiba"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0eSBBbmQgQ291bnR5IE9mIEhvbm9sdWx1QFNoaWJh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40875"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T17:15:37.029648Z",
+"infostealer": {
+"employees": 3,
+"users": 109,
+"third_parties": 3,
+"total": 115
+}
 },
 {
 "victim": "iqvia.com",
@@ -156,6 +233,29 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payoutsking"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40869"
+}
+],
+"facts": {}
+},
+{
+"victim": "VP Lending",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T12:14:34Z",
+"domain": "",
+"description": "A mortgage and real estate lending document archive containing lease agreements, bank statements, tax returns, appraisals, loan applications, and borrower correspondence for various properties and borrowers, primarily in Hawaii.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40870"
 }
 ],
 "facts": {}
@@ -178,6 +278,25 @@
 },
 {
 "victim": "CIA DO MARMORE",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-18T12:14:33Z",
+"domain": "",
+"description": "A Brazilian company document dump containing invoices (boletos), employee records (CTPS annotations, admission exams, vaccination cards, termination notices), commission spreadsheets, CNPJ registrations, and various administrative documents related to a marble and granite business.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40871"
+}
+],
+"facts": {}
+},
+{
+"victim": "CIA DO MARMORE",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -191,6 +310,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Water Resources Management Authority (Zambia)",
+"group": "medusalocker",
+"country": "Zambia",
+"sector": "",
+"date": "2026-12-18T12:14:32Z",
+"domain": "warma.org.zm",
+"description": "A mixed document archive from WARMA (Water Resources Management Authority), Zambia, containing organizational work plans, budgets, HR and procurement documents, VegET hydrological model presentations, NAPSA templates, and various administrative files from Zambian government and institutional operations.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40872"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 42,
+"third_parties": 5,
+"total": 50
+}
 },
 {
 "victim": "Water Resources Management Authority (Zambia)",
@@ -208,6 +352,31 @@
 ],
 "country_src": "text",
 "facts": {}
+},
+{
+"victim": "Iwatani Corporation",
+"group": "medusalocker",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-18T12:14:31Z",
+"domain": "iwatani.co.jp",
+"description": "File server dump from a Japanese company containing internal HR policies, seal application forms, and a large collection of industrial waste collection, transport, and disposal permits across multiple Japanese prefectures for various contracted waste management companies.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40873"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 0,
+"total": 3
+}
 },
 {
 "victim": "Iwatani Corporation",
@@ -268,6 +437,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVzcG9uc2UgcmVnYXJkaW5nIHRoZSByZWNlbnQgQ2xvdWRTRUsgYXJ0aWNsZUBXaGl0ZWFybW9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40867"
 }
 ],
 "facts": {},
@@ -280,7 +453,7 @@
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-18T09:10:27.169697Z",
-"domain": "",
+"domain": "shelbycounty73.us",
 "description": "Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior courts, the Prosecutor's Office, the Sheriff's Department and its jail, the 911 centre, probation and pre-trial services, human resources and the county insurance office.In November 2026 a complete copy o",
 "sources": [
 {
@@ -290,11 +463,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40868"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T09:09:42.295812Z",
-"screenshot": "https://images.ransomware.live/victims/f0c74763f67e508a6d113cf7f32f77df.png"
+"screenshot": "https://images.ransomware.live/victims/f0c74763f67e508a6d113cf7f32f77df.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "kreiskrankenhaus-greiz.de",
@@ -303,11 +486,15 @@
 "sector": "",
 "date": "2026-12-18T09:10:26.048132Z",
 "domain": "kreiskrankenhaus-greiz.de",
-"description": "",
+"description": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns als modernes und leistungsstarkes Gesundheitszentrum im stationären und ambulanten Bereich, auch über die Grenzen des Landkreises Greiz hinaus.\r\n\r\nUnser Leitbild beschreibt, welche Werte uns im Allta",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40863"
 }
 ],
 "country_src": "domain",
@@ -326,11 +513,15 @@
 "sector": "Hospitality",
 "date": "2026-12-18T09:10:19.009808Z",
 "domain": "skihoodoo.com",
-"description": "",
+"description": "Sector: Resort | Website: https://www.skihoodoo.com | 5,925 files · 15.94 GB",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/climax"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40865"
 }
 ],
 "facts": {},
@@ -349,11 +540,15 @@
 "sector": "Technology",
 "date": "2026-12-18T09:10:18.005742Z",
 "domain": "apptech-experts.com",
-"description": "",
+"description": "Sector: IT | Website: https://apptech-experts.com/ | 1,123,508 files · 1.33 TB",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/climax"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40866"
 }
 ],
 "facts": {},
@@ -371,7 +566,7 @@
 "country": "Canada",
 "sector": "Other",
 "date": "2026-12-18T08:33:24.423392Z",
-"domain": "",
+"domain": "theatrefrancais.com",
 "description": "[AI generated] Théâtre français de Toronto is a professional theatre company based in Toronto, Ontario, Canada. It operates in the performing arts and cultural/entertainment industry, producing and presenting French-language theatrical productions, including classic and contemporary plays, as well as educational programming for schools. The organization serves Toronto's Francophone and Francophile",
 "sources": [
 {
@@ -381,10 +576,20 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGjDqcOidHJlIGZyYW7Dp2FpcyBkZSBUb3JvbnRvQFdhbGxzdHJlZXQ="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40874"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-18T08:23:36Z"
+"attack_date": "2026-12-18T08:23:36Z",
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "Nanc Contabilidade",
@@ -402,6 +607,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40862"
 }
 ],
 "facts": {},
@@ -430,6 +639,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40864"
 }
 ],
 "country_src": "domain",
@@ -526,6 +739,25 @@
 },
 {
 "victim": "Rang Tatva LLP",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-18T08:05:20Z",
+"domain": "",
+"description": "Textile processing company managing digital printing and dyeing operations, with energy consumption reports for the Santosh Green Tex facility tracked on a daily and multi-day basis.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40798"
+}
+],
+"facts": {}
+},
+{
+"victim": "Rang Tatva LLP",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -542,6 +774,26 @@
 },
 {
 "victim": "Rumahduit property data export archive",
+"group": "medusalocker",
+"country": "Indonesia",
+"sector": "",
+"date": "2026-12-18T08:05:19Z",
+"domain": "",
+"description": "Archive containing CSV data exports and an OpenNebula context log file associated with the Rumahduit platform, likely related to property listings or real estate data in Indonesia.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40799"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "Rumahduit property data export archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -552,6 +804,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "NPrinting System Logs and Stock Reports",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:18Z",
+"domain": "",
+"description": "Archive containing NPrinting service and task log files alongside stock inventory CSV exports for multiple Southeast Asian markets including Singapore, Indonesia, Malaysia, Philippines, and Vietnam.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40800"
 }
 ],
 "facts": {}
@@ -574,6 +845,31 @@
 },
 {
 "victim": "MCG Impianti Fumari",
+"group": "medusalocker",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-18T08:05:17Z",
+"domain": "mcgimpiantifumari.it",
+"description": "Italian company dealing with chimney and flue systems, handling supplier price lists, vendor payments, operator registration forms, and administrative correspondence.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40801"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "MCG Impianti Fumari",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -584,6 +880,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sales and Shipping Documentation Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:16Z",
+"domain": "",
+"description": "Archive of commercial invoices, delivery notes, goods receipt notes, e-way bills, certificates, and inter-unit transfer challans for industrial or manufacturing shipments, including domestic proforma invoices and bill-to/ship-to cover pages.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40802"
 }
 ],
 "facts": {}
@@ -606,6 +921,25 @@
 },
 {
 "victim": "Brazilian company document dump",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-18T08:05:14Z",
+"domain": "",
+"description": "A file server dump containing a wide variety of Brazilian business documents including invoices (boletos), employee records (CTPS annotations, admission exams, vaccination cards, termination notices), commission spreadsheets, bank statements, CNPJ registrations, marriage and birth certificates, and supplier invoices from companies such as Cosern, Andrade, Granitos, and Magnitos.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40803"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brazilian company document dump",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -622,6 +956,31 @@
 },
 {
 "victim": "Suzhou Minghao Sensing Technology",
+"group": "medusalocker",
+"country": "China",
+"sector": "",
+"date": "2026-12-18T08:05:13Z",
+"domain": "miramems.com",
+"description": "A sensor technology company based in Suzhou, China. The archive contains electronic invoices (fapiao), monthly supplier reconciliation statements, IT equipment ledgers, and regulatory compliance confirmations covering EU-REACH, SVHC, POPs, RoHS, conflict minerals, and PPWR.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40804"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Suzhou Minghao Sensing Technology",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -632,6 +991,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT system and network configuration files",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:12Z",
+"domain": "",
+"description": "A collection of technical files including SSL certificates, test web pages for card reader hardware, and Windows system message files, likely from an IT infrastructure or server management context.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40805"
 }
 ],
 "facts": {}
@@ -654,6 +1032,25 @@
 },
 {
 "victim": "IT configuration and server files",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:11Z",
+"domain": "",
+"description": "A collection of miscellaneous IT-related files including configuration files, SSL certificates, test HTML pages, and message store files, likely from a technical workstation or server environment.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40806"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT configuration and server files",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -664,6 +1061,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT network logs",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:10Z",
+"domain": "",
+"description": "A collection of daily system or network log files spanning May 2026 through November 2026, identified by a numeric prefix and date-stamped filenames.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40807"
 }
 ],
 "facts": {}
@@ -686,6 +1102,25 @@
 },
 {
 "victim": "System logs archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:09Z",
+"domain": "",
+"description": "A collection of daily system or application log files spanning May through November 2026, organized by date with a numeric prefix. The logs appear to originate from an automated monitoring or operational process.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40808"
+}
+],
+"facts": {}
+},
+{
+"victim": "System logs archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -696,6 +1131,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Telecom channel operations archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:08Z",
+"domain": "",
+"description": "Collection of daily system logs, configuration spreadsheets for telecom plans and channel fees, and miscellaneous server configuration files, likely from a telecommunications operator's social channel billing or operations team.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40809"
 }
 ],
 "facts": {}
@@ -718,6 +1172,25 @@
 },
 {
 "victim": "IT system configuration and key files",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:07Z",
+"domain": "",
+"description": "A collection of technical configuration files including server settings, MIME mappings, SSL certificates, encryption key lists, and test HTML pages, likely extracted from a workstation or server system.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40810"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT system configuration and key files",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -728,6 +1201,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "System 33 operational logs and spreadsheets",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:06Z",
+"domain": "",
+"description": "Archive containing daily operational log files and spreadsheet exports associated with system or device number 33, spanning from May 2026 through November 2026. The logs appear to record routine activity on weekdays with occasional gaps.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40811"
 }
 ],
 "facts": {}
@@ -750,6 +1242,25 @@
 },
 {
 "victim": "Jain Electricals",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-18T08:05:05Z",
+"domain": "",
+"description": "Archive containing financial and tax documents for an Indian electricals business, including GST filings, bank challan receipts, customer credit memos, debit notes, Tally accounting exports, and distributor landing sheets related to Panasonic products.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40812"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jain Electricals",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -760,6 +1271,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed corporate document dump",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:04Z",
+"domain": "",
+"description": "A heterogeneous collection of business documents including Brazilian NF-e fiscal XML invoices, food safety and quality management records, chemical safety data sheets, pharmaceutical analytical method validation documents, equipment operation manuals, legal contracts, and pest management programs from multiple organizations.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40813"
 }
 ],
 "facts": {}
@@ -782,6 +1312,25 @@
 },
 {
 "victim": "Zambian organizational mixed document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:03Z",
+"domain": "",
+"description": "A mixed collection of documents from Zambian organizations including WARMA (Water Resources Management Authority), AICTO, and others, covering work plans, budgets, HR forms, procurement/bidding documents, academic assignments, hydrological model presentations, and regulatory filings.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40814"
+}
+],
+"facts": {}
+},
+{
+"victim": "Zambian organizational mixed document archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -792,6 +1341,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Employee HR and payroll records",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:02Z",
+"domain": "",
+"description": "A collection of employee-related documents including payslips, resignation letters, employment acknowledgements, and financial spreadsheets for various staff members.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40815"
 }
 ],
 "facts": {}
@@ -814,6 +1382,25 @@
 },
 {
 "victim": "ERCAR",
+"group": "medusalocker",
+"country": "Argentina",
+"sector": "",
+"date": "2026-12-18T08:05:00Z",
+"domain": "",
+"description": "Archive from a small Argentine business (likely a warehouse or distribution operation in Gualeguaychay/Pilay area) containing electronic invoicing (FCA) documents, accounting database files, daily inventory spreadsheets, and installation notes for electronic equipment. Client and supplier records reference logistics, chemical, engineering, and postal service companies in Argentina.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40816"
+}
+],
+"facts": {}
+},
+{
+"victim": "ERCAR",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -824,6 +1411,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sheraton Photo Express",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:59Z",
+"domain": "",
+"description": "Archive from a photo express business branch called Sheraton, containing daily cash and visa reports, monthly employee targets, paper and ink inventory balances, waste and loss logs, raw materials reports, staff schedules, and purchase orders for cleaning and office supplies.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40817"
 }
 ],
 "facts": {}
@@ -863,6 +1469,25 @@
 },
 {
 "victim": "Mixed IT and fiscal document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:57Z",
+"domain": "",
+"description": "A miscellaneous file dump containing Brazilian fiscal NF-e XML invoices, pfSense firewall configuration backups for multiple network devices, and assorted compressed archives.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40819"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed IT and fiscal document archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -873,6 +1498,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT network inventory and backup archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:56Z",
+"domain": "",
+"description": "A file server dump containing Lansweeper IT asset discovery logs and certificates, a backup archive, and a ransom note, suggesting an IT infrastructure environment that has been affected by a ransomware incident.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40820"
 }
 ],
 "facts": {}
@@ -895,6 +1539,25 @@
 },
 {
 "victim": "Industrial Waste Management Company",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:55Z",
+"domain": "",
+"description": "File server dump containing internal company documents including HR policies, seal/stamp application forms, and a large collection of industrial waste collection, transport, and disposal permits across multiple Japanese prefectures (Fukui, Gifu, Aichi, Mie, Shiga, Kyoto, Osaka) for various licensed contractors.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40821"
+}
+],
+"facts": {}
+},
+{
+"victim": "Industrial Waste Management Company",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -905,6 +1568,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Software project documentation repository",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:54Z",
+"domain": "",
+"description": "A mixed collection of open-source software project documentation, including README files, license texts, changelogs, API references, agent and connector documentation, and spreadsheet data in Vietnamese related to water and industrial zone summaries.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40822"
 }
 ],
 "facts": {}
@@ -927,6 +1609,25 @@
 },
 {
 "victim": "ERP system database export",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:53Z",
+"domain": "",
+"description": "A collection of database table exports (DBF, XLS, ZIP) from an ERP or business management system, covering accounts payable/receivable, billing, purchasing, job tracking, pricing, inventory, and general ledger modules.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40823"
+}
+],
+"facts": {}
+},
+{
+"victim": "ERP system database export",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -937,6 +1638,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed technical documents archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:52Z",
+"domain": "",
+"description": "A collection of miscellaneous files including software documentation, license agreements, configuration files, PDF documents, and spreadsheets from various unrelated sources, likely accumulated on a shared file server or workstation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40824"
 }
 ],
 "facts": {}
@@ -959,6 +1679,25 @@
 },
 {
 "victim": "YZGGZY Server Application Dump",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:51Z",
+"domain": "",
+"description": "A file server dump containing nginx web server logs, SSL certificates, Redis and VisualVM configuration files, smart-admin application logs, and numerous open-source library license and documentation files (e.g. ICU, WebKit, libpng, zlib, Xalan). The content appears to be a mixed collection of server deployment artifacts and third-party software metadata.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40825"
+}
+],
+"facts": {}
+},
+{
+"victim": "YZGGZY Server Application Dump",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -969,6 +1708,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "CTM Plan 8 Document Dump",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:50Z",
+"domain": "",
+"description": "A mixed file dump containing hotel and food-and-beverage operational documents, including daily flash reports, cost reconciliation reports, menu details in XML, and numerous Advisor log files. The content appears related to hospitality management and financial reporting.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40826"
 }
 ],
 "facts": {}
@@ -991,6 +1749,31 @@
 },
 {
 "victim": "Prefeitura de Eldorado do Sul",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-18T08:04:49Z",
+"domain": "eldorado.rs.gov.br",
+"description": "Municipal government document dump from Eldorado do Sul, Brazil, containing public procurement records, employee payroll and payment documents, tax certificates (CND), judicial execution notices, contracts, purchase orders, and administrative correspondence spanning multiple years.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40827"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 43,
+"third_parties": 7,
+"total": 50
+}
+},
+{
+"victim": "Prefeitura de Eldorado do Sul",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1001,6 +1784,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Municipal water and sewerage engineering archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:48Z",
+"domain": "",
+"description": "Collection of AutoCAD drawings, GIS shapefiles, and spreadsheet exports related to municipal water supply, sewerage systems, and infrastructure planning, including elevation plans, utility pole locations, and land-use data for Israeli local authorities.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40828"
 }
 ],
 "facts": {}
@@ -1023,6 +1825,25 @@
 },
 {
 "victim": "PC Manufacturing Operations Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:47Z",
+"domain": "",
+"description": "Collection of operational documents from a PC and hardware manufacturing company, including production planning, warehouse management system (WMS) reports, quality control sampling certificates, material pricing sheets, order dispatch records, and application configuration files for multiple deployment environments.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40829"
+}
+],
+"facts": {}
+},
+{
+"victim": "PC Manufacturing Operations Archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1033,6 +1854,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Health and Rehabilitation Center Document Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:46Z",
+"domain": "",
+"description": "Archive containing operational documents from a health and rehabilitation facility, including quarterly activity reports, treatment plans for occupational therapy, aquatic activities, yoga, and gametherapy, patient service comparisons, procurement lists, construction project documents, and fiscal inspection records related to healthcare institutions.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40830"
 }
 ],
 "facts": {}
@@ -1055,6 +1895,25 @@
 },
 {
 "victim": "Personal Document Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:45Z",
+"domain": "",
+"description": "A collection of individually named PDF documents, likely personnel or client records, stored on a file server. Files are prefixed with a common identifier and include personal names and dates, suggesting HR, legal, or administrative documentation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40831"
+}
+],
+"facts": {}
+},
+{
+"victim": "Personal Document Archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1065,6 +1924,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Smart migration batch archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:44Z",
+"domain": "",
+"description": "Archive of migration batch files including XML data exports, log files, and configuration files related to vehicle sales operations, call center management, invoicing, payroll, collections, and fleet logistics in a Spanish-speaking market.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40832"
 }
 ],
 "facts": {}
@@ -1087,6 +1965,25 @@
 },
 {
 "victim": "Student engineering coursework archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:43Z",
+"domain": "",
+"description": "Collection of student academic and engineering project files including Wipro semester simulation documents, SolidWorks 3D CAD models and assemblies, industrial IoT coursework spreadsheets, and Dassault Systemes 3DEXPERIENCE platform configuration and API documentation files.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40833"
+}
+],
+"facts": {}
+},
+{
+"victim": "Student engineering coursework archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1097,6 +1994,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Accounting documents archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:42Z",
+"domain": "",
+"description": "Collection of Lithuanian accounting and financial documents including fiscal XML/CSV reports, bank statements, invoices (KSN/MED series), account turnover reports, cross-check reports, and monthly deliverables for multiple entities or projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40834"
 }
 ],
 "facts": {}
@@ -1119,6 +2035,25 @@
 },
 {
 "victim": "Mixed software project dump",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:41Z",
+"domain": "",
+"description": "A heterogeneous collection of software development artifacts including .NET library XML documentation files, license and third-party notice files, installation logs, setup configuration files, and project build lists from various open-source and commercial software projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40835"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed software project dump",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1129,6 +2064,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Production Execution Server Software Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:40Z",
+"domain": "",
+"description": "Collection of software release packages, configuration files, and documentation for a Production Execution Server product, including multiple versioned update ZIP archives, deployment guides, license files, and release notes.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40836"
 }
 ],
 "facts": {}
@@ -1151,6 +2105,25 @@
 },
 {
 "victim": "Infor OS server documentation archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:38Z",
+"domain": "",
+"description": "Collection of technical documentation, configuration files, certificates, and API references for Infor OS (Operating System) server components, including IDM workflows, MES services, and microservices related to the Infor enterprise software platform.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40837"
+}
+],
+"facts": {}
+},
+{
+"victim": "Infor OS server documentation archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1161,6 +2134,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Arabic Periodicals Articles Index",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:37Z",
+"domain": "",
+"description": "A compilation of article URL listings from numerous Arabic-language periodicals and academic journals, organized by publication name in spreadsheet format. The archive appears to be a bibliographic or editorial index tracking published articles across titles such as Al-Baetha, Al-Moqtabs, Adab, and others.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40838"
 }
 ],
 "facts": {}
@@ -1183,6 +2175,25 @@
 },
 {
 "victim": "Turkish insurance and financial operations archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:36Z",
+"domain": "",
+"description": "A mixed business document dump containing insurance application and collection upload templates for multiple Turkish insurers (AXA, Allianz, Anadolu, Avivas, Cigna Finans), bank-related PDFs, inventory and stock spreadsheets in Turkish, fiscal XML files, and SQL scripts, likely from a Turkish financial services or insurance brokerage operation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40839"
+}
+],
+"facts": {}
+},
+{
+"victim": "Turkish insurance and financial operations archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1193,6 +2204,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "VAT and Branch Purchase Records Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:35Z",
+"domain": "",
+"description": "A collection of Excel spreadsheets related to VAT return preparation, including local purchase, import purchase, VDS upload samples, and branch-level transaction files. The archive contains purchase notes, upload error reports, and branch data files organized by note numbers and branch codes.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40840"
 }
 ],
 "facts": {}
@@ -1215,6 +2245,25 @@
 },
 {
 "victim": "Construction project document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:34Z",
+"domain": "",
+"description": "A collection of construction project documents including architectural and engineering specifications, submittals, equipment schedules, shop drawings, and contract specifications for various commercial and institutional building projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40841"
+}
+],
+"facts": {}
+},
+{
+"victim": "Construction project document archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1225,6 +2274,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Product documentation archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:33Z",
+"domain": "",
+"description": "Collection of HTML help pages, configuration files, and CSV reports related to a software or hardware product, including camera reports, hardware acceleration guides, and player feature documentation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40842"
 }
 ],
 "facts": {}
@@ -1247,6 +2315,25 @@
 },
 {
 "victim": "Financial market data and accounting project archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:32Z",
+"domain": "",
+"description": "A development project archive containing C# project files, SQL scripts, and spreadsheet exports related to financial market data processing. Includes commodity and currency rate data files (MCX, NCDEX), derivative trading data, accounting status reports, and .NET library dependencies.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40843"
+}
+],
+"facts": {}
+},
+{
+"victim": "Financial market data and accounting project archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1257,6 +2344,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Indian client tax and financial documents archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:31Z",
+"domain": "",
+"description": "A file server dump containing personal and business financial documents for Indian clients, including income tax return filings (ITR), PAN cards, passports, OCI cards, bank passbooks, challan receipts, KYC forms, ROC compliance documents, and accounting spreadsheets spanning multiple fiscal years.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40844"
 }
 ],
 "facts": {}
@@ -1279,6 +2385,25 @@
 },
 {
 "victim": "D. Rojas personal document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:30Z",
+"domain": "",
+"description": "A collection of scanned PDF documents associated with an individual identified as D. Rojas, organized by sequential reference numbers and version identifiers. The archive contains a large volume of personal or professional correspondence and records.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40845"
+}
+],
+"facts": {}
+},
+{
+"victim": "D. Rojas personal document archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1289,6 +2414,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "SNK Home (Japanese food manufacturer)",
+"group": "medusalocker",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-18T08:04:29Z",
+"domain": "",
+"description": "File server dump from a Japanese food manufacturing company specializing in herring roe (kazunoko) products, pickled seafood items, and wasabi-flavored specialties. Contains production scheduling, quality inspection worksheets, shipment records, supplier invoices, product labeling documents, and sales quotations.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40846"
 }
 ],
 "facts": {}
@@ -1311,6 +2455,25 @@
 },
 {
 "victim": "Dental laboratory archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:28Z",
+"domain": "",
+"description": "Collection of dental laboratory documents including patient records, orthodontic and prosthetic prescriptions, conformity certificates for crowns and dental work, patient consents, invoices, and clinical documentation for various dental patients.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40847"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dental laboratory archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1327,6 +2490,31 @@
 },
 {
 "victim": "Altrades",
+"group": "medusalocker",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-18T08:04:27Z",
+"domain": "altrades.co.uk",
+"description": "Packaging supplies company handling carton drawings, artwork approvals, purchase orders, invoices, aged debtors/creditors analysis, and product catalogues. The archive contains financial records, supplier correspondence, and packaging product documentation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40848"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Altrades",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1337,6 +2525,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Architecture and construction project document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:26Z",
+"domain": "",
+"description": "A collection of architectural drawings, CAD files, planning documents, snagging lists, consultant reports, and construction project correspondence for multiple residential and commercial building projects, including floor plans, elevations, structural calculations, and site inspection records.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40849"
 }
 ],
 "facts": {}
@@ -1359,6 +2566,25 @@
 },
 {
 "victim": "Mixed corporate document archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:25Z",
+"domain": "",
+"description": "A heterogeneous file server dump containing energy regulatory filings and simulation spreadsheets (ERC, MF3MLTRBENG01 CSV exports), job descriptions, legal and regulatory correspondence, open-source software license files, and Java/JSP source code samples.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40850"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed corporate document archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1369,6 +2595,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "tasikjuang-vps project documentation archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:24Z",
+"domain": "",
+"description": "A collection of open-source project documentation files, primarily covering a Next.js-based VPS configuration project with guides on installation, routing, deployment, caching, and runtime integration. Includes standard repository files such as changelogs, contribution guides, and license documents.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40851"
 }
 ],
 "facts": {}
@@ -1391,6 +2636,25 @@
 },
 {
 "victim": "Chem's Prim",
+"group": "medusalocker",
+"country": "Marocco",
+"sector": "",
+"date": "2026-12-18T08:04:23Z",
+"domain": "",
+"description": "Accounting and financial archive containing balance sheets, general ledgers, grand livre reports, invoices, tax filings, and client records for multiple entities including Chem's Prim, Cap Agro, Labomag, and related companies. Files span fiscal years 2023-2026 and include EDI submissions and export data.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40852"
+}
+],
+"facts": {}
+},
+{
+"victim": "Chem's Prim",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1404,6 +2668,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Chrome Valley Lodge",
+"group": "medusalocker",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-18T08:04:22Z",
+"domain": "chromevalleylodge.co.za",
+"description": "Hospitality and lodge operations archive containing supplier invoices (ABSA, Bidfood, Checkers, BP, Cashbuild), daily cash-up sheets, uninvoiced transaction reports, arrivals and departures logs, inspection reports, staff contracts, and menu items such as BBQ pork ribs and chicken sosaties.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40853"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Chrome Valley Lodge",
@@ -1423,6 +2712,31 @@
 },
 {
 "victim": "OptimallSFA software project archive",
+"group": "medusalocker",
+"country": "Romania",
+"sector": "",
+"date": "2026-12-18T08:04:21Z",
+"domain": "optimallsfa.ro",
+"description": "A software project dump containing application logs, configuration files, .NET library documentation XMLs (EntityFramework, Newtonsoft.Json, SQLite, SSH.NET, protobuf-net), RTF documents, HTML pages, and a zip archive named OptimallSFA.zip, likely related to a sales force automation application.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40854"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
+},
+{
+"victim": "OptimallSFA software project archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1433,6 +2747,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prince",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:19Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40855"
 }
 ],
 "facts": {}
@@ -1455,6 +2788,25 @@
 },
 {
 "victim": "System log archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:18Z",
+"domain": "",
+"description": "A collection of daily system or application log files spanning May 2026 through December 2026, organized by date with a numeric prefix identifier.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40856"
+}
+],
+"facts": {}
+},
+{
+"victim": "System log archive",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1465,6 +2817,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Fee Receipt Print Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:17Z",
+"domain": "",
+"description": "A collection of fee receipt print documents, likely from a financial or payment processing system, organized by transaction or account identifiers.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40857"
 }
 ],
 "facts": {}
@@ -1504,6 +2875,25 @@
 },
 {
 "victim": "Visibit",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:15Z",
+"domain": "",
+"description": "Company document dump containing a mix of PDF, DOCX, and Markdown files. Includes internal development standards and pipeline documentation covering CRUD patterns, database procedures, JavaScript standards, and design and styling guidelines, alongside numerous timestamped documents.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40859"
+}
+],
+"facts": {}
+},
+{
+"victim": "Visibit",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1535,6 +2925,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/THBvIEplYW4gTW91bGluIEJlemllcnNAbWVkdXNhbG9ja2Vy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40793"
 }
 ],
 "facts": {}
@@ -1556,6 +2950,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SGF3YWlpIFJlYWwgRXN0YXRlIExvYW4gRG9jdW1lbnQgQXJjaGl2ZUBtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40794"
 }
 ],
 "facts": {}
@@ -1577,6 +2975,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QlNQIEVxdWl0eSBUcmFkZSBEb2N1bWVudHNAbWVkdXNhbG9ja2Vy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40795"
 }
 ],
 "facts": {}
@@ -1598,6 +3000,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SVQgSW5mcmFzdHJ1Y3R1cmUgTW9uaXRvcmluZyBBcmNoaXZlQG1lZHVzYWxvY2tlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40796"
 }
 ],
 "facts": {}
@@ -1619,6 +3025,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RmlsZSBzZXJ2ZXIgZG9jdW1lbnQgZHVtcEBtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40797"
 }
 ],
 "facts": {}
@@ -1629,7 +3039,7 @@
 "country": "Spain",
 "sector": "Financial Services",
 "date": "2026-12-18T07:30:47.745507Z",
-"domain": "",
+"domain": "ibercaja.es",
 "description": "Spanish banking group providing retail banking services including account management, lending, and financial services for individual customers and small businesses. The archive contains documents from May 2017 including bank transfers, financial statements, and administrative communications.",
 "attack_date": "2026-12-18T07:30:31.979232Z",
 "data_size": "",
@@ -1640,17 +3050,27 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40818"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 40,
+"users": 4367,
+"third_parties": 27,
+"total": 4434
+}
 },
 {
 "victim": "TeamInc",
 "group": "vortex",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-18T06:25:36.230524Z",
-"domain": "",
+"domain": "teaminc.com",
 "description": "Deadline: 2026-12-20T05:31:17Z",
 "sources": [
 {
@@ -1660,11 +3080,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGVhbUluY0BWb3J0ZXg="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40860"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T06:25:20.062478Z",
-"screenshot": "https://images.ransomware.live/victims/74b892dad0d85eb184e91c0d929ebaed.png"
+"screenshot": "https://images.ransomware.live/victims/74b892dad0d85eb184e91c0d929ebaed.png",
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 19,
+"total": 23
+}
 },
 {
 "victim": "Caliburn",
@@ -1682,6 +3112,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FsaWJ1cm5AVm9ydGV4"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40861"
 }
 ],
 "facts": {},
@@ -1694,7 +3128,7 @@
 "country": "Brazil",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-18T06:12:03.751583Z",
-"domain": "",
+"domain": "lojascombate.com.br",
 "description": "Data is being prepared for publication.",
 "attack_date": "2026-12-18T06:11:50.102934Z",
 "data_size": "",
@@ -1705,9 +3139,19 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SiBHIENvbWJhdGUgQ29tZXJjaW8gVmFyZWppc3RhIERlIE1vdmVpc0BtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40858"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "bajagac",
@@ -1742,6 +3186,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YmFqYWdhY0BtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40791"
 }
 ],
 "facts": {}
@@ -1762,6 +3210,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40792"
 }
 ],
 "facts": {},
@@ -1780,16 +3232,26 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-18T02:12:39.075591Z",
-"domain": "",
+"domain": "runergyusa.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40782"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "I&M Machine & Fabrication Corp",
@@ -1803,6 +3265,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40783"
 }
 ],
 "facts": {},
@@ -1820,16 +3286,26 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-18T02:12:37.124613Z",
-"domain": "",
+"domain": "emg3.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40784"
 }
 ],
 "facts": {},
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "MGRM Pinnacle, Inc",
@@ -1843,6 +3319,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40785"
 }
 ],
 "facts": {},
@@ -1857,18 +3337,28 @@
 {
 "victim": "Heller, maas, Moro & Magill Co., LPA",
 "group": "nightspire",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-18T02:12:34.987430Z",
-"domain": "",
+"domain": "ohiodisabilitylaw.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40786"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hom Master Equipamentos De Seguranca Ltda",
@@ -1940,6 +3430,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40790"
 }
 ],
 "country_src": "text",
@@ -1970,6 +3464,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SG9tIE1hc3RlciBFcXVpcGFtZW50b3MgRGUgU2VndXJhbmNhIEx0ZGFAbWVkdXNhbG9ja2Vy"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40787"
 }
 ],
 "facts": {}
@@ -1991,6 +3489,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SXRpQG1lZHVzYWxvY2tlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40788"
 }
 ],
 "facts": {}
@@ -2007,6 +3509,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/nightspire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40789"
 }
 ],
 "facts": {},
@@ -2105,6 +3611,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YmFrYXphY0BtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40775"
 }
 ],
 "facts": {}
@@ -2126,6 +3636,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QnJhc2JvbCBBbHRvIERhIEdsb3JpYUBtZWR1c2Fsb2NrZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40776"
 }
 ],
 "facts": {}
@@ -5882,7 +7396,7 @@
 "country": "UAE",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-17T11:21:05.779094Z",
-"domain": "",
+"domain": "americanarestaurants.com",
 "description": "Customer order records from the region's KFC operation. Records: 4M+ customer orders. Region: MENA. Sector: Food service. Demand: 6 BTC / 745 XMR. Status: Awaiting Payment.",
 "attack_date": "2026-12-16T20:38:00Z",
 "data_size": "",
@@ -5897,9 +7411,14 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/takeover"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40774"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "E Ink Holdings Inc.",
@@ -11839,12 +13358,7 @@
 ],
 "country_src": "domain",
 "facts": {},
-"infostealer": {
-"employees": 25,
-"users": 369,
-"third_parties": 26,
-"total": 420
-}
+"infostealer": {}
 },
 {
 "victim": "nshealth.ca",
