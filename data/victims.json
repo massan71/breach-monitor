@@ -1,5 +1,21 @@
 [
 {
+"victim": "Théâtre français de Toronto",
+"group": "wallstreet",
+"country": "",
+"sector": "",
+"date": "2026-12-18T11:05:28.438517Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+}
+],
+"facts": {}
+},
+{
 "victim": "Nanc Contabilidade",
 "group": "rhysida",
 "country": "",
@@ -96,8 +112,8 @@
 {
 "victim": "Lpo Jean Moulin Beziers",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "France",
+"sector": "Education",
 "date": "2026-12-18T08:05:26.078226Z",
 "domain": "",
 "description": "",
@@ -107,13 +123,14 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Hawaii Real Estate Loan Document Archive",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-18T08:05:25.068250Z",
 "domain": "",
 "description": "",
@@ -123,7 +140,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "BSP Equity Trade Documents",
@@ -496,8 +514,8 @@
 {
 "victim": "Ibercaja Banco S.A",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Spain",
+"sector": "Financial Services",
 "date": "2026-12-18T08:04:58.889644Z",
 "domain": "",
 "description": "",
@@ -507,7 +525,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Mixed IT and fiscal document archive",
@@ -1162,6 +1181,132 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Lpo Jean Moulin Beziers",
+"group": "medusalocker",
+"country": "France",
+"sector": "Education",
+"date": "2026-12-18T07:44:50.255524Z",
+"domain": "",
+"description": "A teaching and administrative document archive from a French vocational high school (lycée), containing pedagogical materials, student assessments, technical design projects (SolidWorks), safety and risk management training documents, and administrative reports related to industrial engineering and technology programs. | Béziers, Occitanie, France",
+"attack_date": "2026-12-18T07:44:28.527903Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a7ec036f90bf83aa700860d33b3975a5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THBvIEplYW4gTW91bGluIEJlemllcnNAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hawaii Real Estate Loan Document Archive",
+"group": "medusalocker",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-18T07:43:14.008451Z",
+"domain": "",
+"description": "A collection of real estate lending and mortgage documents including lease agreements, bank statements, tax returns, appraisals, and loan-related correspondence, primarily for properties and borrowers in Hawaii.",
+"attack_date": "2026-12-18T07:42:59.008226Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/90d3260960eeda602cf17447231b1221.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGF3YWlpIFJlYWwgRXN0YXRlIExvYW4gRG9jdW1lbnQgQXJjaGl2ZUBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "BSP Equity Trade Documents",
+"group": "medusalocker",
+"country": "",
+"sector": "Financial Services",
+"date": "2026-12-18T07:42:39.709154Z",
+"domain": "",
+"description": "Archive of equity trading documents including BSP settlement account statements, BhavCopy NSE cash market files, approved securities lists, deal histories, and interest rate records, organized by client names and date ranges.",
+"attack_date": "2026-12-18T07:42:27.678696Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a2a1f3a39ebe005002d6a3d694508520.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QlNQIEVxdWl0eSBUcmFkZSBEb2N1bWVudHNAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT Infrastructure Monitoring Archive",
+"group": "medusalocker",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-18T07:42:09.074746Z",
+"domain": "",
+"description": "Archive containing technical configuration and metadata XML files, system status reports, and periodic quality and scoring statistics (ZIP archives) for an IT infrastructure or network management system identified by the prefix 152.",
+"attack_date": "2026-12-18T07:41:53.807763Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3fc7af7673b78f7c6bfee83b25285e93.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVQgSW5mcmFzdHJ1Y3R1cmUgTW9uaXRvcmluZyBBcmNoaXZlQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "File server document dump",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T07:41:35.221074Z",
+"domain": "",
+"description": "A mixed collection of business documents stored on a file server, including PDFs, spreadsheets, XML fiscal documents, and email messages. Filenames suggest invoices, orders, and financial records from multiple sources.",
+"attack_date": "2026-12-18T07:41:22.885198Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f97897cc0836700b9516d7535ecc2ffe.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RmlsZSBzZXJ2ZXIgZG9jdW1lbnQgZHVtcEBtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Ibercaja Banco S.A",
+"group": "medusalocker",
+"country": "Spain",
+"sector": "Financial Services",
+"date": "2026-12-18T07:30:47.745507Z",
+"domain": "",
+"description": "Spanish banking group providing retail banking services including account management, lending, and financial services for individual customers and small businesses. The archive contains documents from May 2017 including bank transfers, financial statements, and administrative communications.",
+"attack_date": "2026-12-18T07:30:31.979232Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/3cce47d6a4ab4bbe756a2245ea77df8e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SWJlcmNhamEgQmFuY28gUy5BQG1lZHVzYWxvY2tlcg=="
 }
 ],
 "facts": {}
