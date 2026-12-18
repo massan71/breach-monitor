@@ -1,5 +1,21 @@
 [
 {
+"victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-18T01:07:08.852117Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
 "victim": "bakazac",
 "group": "bavacai",
 "country": "",
@@ -43,102 +59,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
-}
-],
-"facts": {}
-},
-{
-"victim": "Paycheck Advance",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:54.661664Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "Hallcon",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:53.576242Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "MTW Solutions",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:52.411920Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
-},
-{
-"victim": "Tridus",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:51.400892Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
-},
-{
-"victim": "eGain",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:50.333228Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
-},
-{
-"victim": "SLM Facilities",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-17T22:04:49.171651Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
 }
 ],
 "facts": {}
@@ -224,17 +144,218 @@
 "facts": {}
 },
 {
+"victim": "Paycheck Advance",
+"group": "qilin",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-17T20:50:41.596303Z",
+"domain": "paycheckadv.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGF5Y2hlY2sgQWR2YW5jZUBxaWxpbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ae5e47d2f505f2c0881d055d9009e1d4.png",
+"infostealer": {
+"employees": 0,
+"users": 34,
+"third_parties": 0,
+"total": 34
+}
+},
+{
+"victim": "Hallcon",
+"group": "qilin",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-17T20:50:04.297587Z",
+"domain": "hallcon.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFsbGNvbkBxaWxpbg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/7be2ee666b3ed06695b8f6fbf0340e22.png",
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 4,
+"total": 13
+}
+},
+{
+"victim": "MTW Solutions",
+"group": "play",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-17T20:49:25.503485Z",
+"domain": "mtwsolutions.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TVRXIFNvbHV0aW9uc0BwbGF5"
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T20:49:10.734219Z",
+"screenshot": "https://images.ransomware.live/victims/30ca640ea0d0c0ebbfa5a87004a238bd.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Tridus",
+"group": "play",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-17T20:48:52.072639Z",
+"domain": "tridus.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJpZHVzQHBsYXk="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T20:48:36.881066Z",
+"screenshot": "https://images.ransomware.live/victims/5d70e6964ca0869f12c67e4e4664db3b.png",
+"country_src": "text",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "eGain",
+"group": "play",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-17T20:48:18.248050Z",
+"domain": "egain.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZUdhaW5AcGxheQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T20:48:03.137514Z",
+"screenshot": "https://images.ransomware.live/victims/5ad71f7ec2927121075cc7aa960fe769.png",
+"infostealer": {
+"employees": 6,
+"users": 21,
+"third_parties": 12,
+"total": 39
+}
+},
+{
+"victim": "SLM Facilities",
+"group": "play",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-17T20:47:44.452889Z",
+"domain": "slmfacilities.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T20:47:28.939848Z",
+"screenshot": "https://images.ransomware.live/victims/d64491327afffcfe3b4c5850b32129e4.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "U*** F***",
 "group": "netrunner",
-"country": "",
+"country": "India",
 "sector": "",
-"date": "2026-12-17T21:02:32.503510Z",
-"domain": "",
+"date": "2026-12-17T20:46:52.887714Z",
+"domain": "u*******.c**",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VSoqKiBGKioqQG5ldHJ1bm5lcg=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-17T20:46:52.444346Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "baiayag",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T20:46:13.686423Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T20:46:02.162226Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFpYXlhZ0BtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
