@@ -1136,8 +1136,8 @@
 {
 "victim": "J G Combate Comercio Varejista De Moveis",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-18T08:04:17.018938Z",
 "domain": "",
 "description": "",
@@ -1147,7 +1147,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Visibit",
@@ -1170,29 +1171,62 @@
 "group": "vortex",
 "country": "",
 "sector": "",
-"date": "2026-12-18T07:11:54.269023Z",
+"date": "2026-12-18T06:25:36.230524Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-20T05:31:17Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGVhbUluY0BWb3J0ZXg="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T06:25:20.062478Z",
+"screenshot": "https://images.ransomware.live/victims/74b892dad0d85eb184e91c0d929ebaed.png"
 },
 {
 "victim": "Caliburn",
 "group": "vortex",
 "country": "",
-"sector": "",
-"date": "2026-12-18T07:11:53.171393Z",
+"sector": "Government & Defense",
+"date": "2026-12-18T06:25:01.290312Z",
 "domain": "",
-"description": "",
+"description": "Deadline: 2026-12-20T05:31:17Z",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vortex"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FsaWJ1cm5AVm9ydGV4"
+}
+],
+"facts": {},
+"attack_date": "2026-12-18T06:24:45.555236Z",
+"screenshot": "https://images.ransomware.live/victims/dbadd230961185d401483e5afb22933f.png"
+},
+{
+"victim": "J G Combate Comercio Varejista De Moveis",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-18T06:12:03.751583Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-18T06:11:50.102934Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6c66bb3092b8d85c81ac03fce5a4c68b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SiBHIENvbWJhdGUgQ29tZXJjaW8gVmFyZWppc3RhIERlIE1vdmVpc0BtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
