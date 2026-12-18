@@ -1,22 +1,5 @@
 [
 {
-"victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
-"group": "soul",
-"country": "Philippines",
-"sector": "",
-"date": "2026-12-18T04:12:16.579979Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/soul"
-}
-],
-"country_src": "text",
-"facts": {}
-},
-{
 "victim": "bajagac",
 "group": "bavacai",
 "country": "",
@@ -68,10 +51,10 @@
 {
 "victim": "I&M Machine & Fabrication Corp",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-18T02:12:38.095433Z",
-"domain": "",
+"domain": "imfab.com",
 "description": "",
 "sources": [
 {
@@ -79,13 +62,20 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "EMG3 LLC",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Not Found",
 "date": "2026-12-18T02:12:37.124613Z",
 "domain": "",
 "description": "",
@@ -95,15 +85,16 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "MGRM Pinnacle, Inc",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-18T02:12:36.065076Z",
-"domain": "",
+"domain": "mgrmpinnacle.com",
 "description": "",
 "sources": [
 {
@@ -111,7 +102,14 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Heller, maas, Moro & Magill Co., LPA",
@@ -132,8 +130,8 @@
 {
 "victim": "Hom Master Equipamentos De Seguranca Ltda",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Manufacturing",
 "date": "2026-12-18T02:12:09.481783Z",
 "domain": "",
 "description": "",
@@ -143,7 +141,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Iti",
@@ -162,12 +161,104 @@
 "facts": {}
 },
 {
+"victim": "Wi_____ Law Firm",
+"group": "subrosa",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-18T01:27:22.843416Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company named \"Wi_____ Law Firm\" since the name is partially redacted/incomplete. If you can provide the full company name, I can attempt to give a factual description, though I'd still only be able to share information I can verify with confidence rather than speculate on an organization's identity.",
+"attack_date": "2026-12-18T01:27:20.129822Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2lfX19fXyBMYXcgRmlybUBTdWItUm9zYQ=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+"group": "soul",
+"country": "Philippines",
+"sector": "Manufacturing",
+"date": "2026-12-18T01:26:59.677575Z",
+"domain": "pepsiphilippines.com",
+"description": "A Philippine-based Pepsi-Cola Manufacturing and Distribution Company. Sector: Pepsi-Cola Manufacturing and Distribution Company. Location: Muntinlupa City. Revenue: $ 800 Million. Employees: 5000. Deadline: 2026-12-15 14:05 UTC.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA=="
+}
+],
+"country_src": "text",
+"facts": {},
+"attack_date": "2026-12-18T01:26:34.865834Z",
+"screenshot": "https://images.ransomware.live/victims/fd4b6ee5168b4456a649d0cb8188310a.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Hom Master Equipamentos De Seguranca Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Manufacturing",
+"date": "2026-12-18T01:10:47.081561Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-18T01:10:35.008063Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8d2429ea60668fe5014cc60a5be71a56.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SG9tIE1hc3RlciBFcXVpcGFtZW50b3MgRGUgU2VndXJhbmNhIEx0ZGFAbWVkdXNhbG9ja2Vy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Iti",
+"group": "medusalocker",
+"country": "",
+"sector": "Government & Defense",
+"date": "2026-12-18T01:10:16.157451Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-18T01:10:02.391219Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/91c60f0a7b4c33f27fe5c6bbc0826320.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SXRpQG1lZHVzYWxvY2tlcg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
 "group": "nightspire",
-"country": "",
-"sector": "",
+"country": "Turkey",
+"sector": "Manufacturing",
 "date": "2026-12-18T01:07:08.852117Z",
-"domain": "",
+"domain": "tectone.com.tr",
 "description": "",
 "sources": [
 {
@@ -175,7 +266,14 @@
 "url": "https://www.ransomlook.io/group/nightspire"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 23,
+"third_parties": 11,
+"total": 34
+}
 },
 {
 "victim": "bakazac",
