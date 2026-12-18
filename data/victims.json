@@ -1,32 +1,113 @@
 [
 {
-"victim": "Théâtre français de Toronto",
-"group": "wallstreet",
+"victim": "Response regarding the recent CloudSEK article",
+"group": "whitearmor",
 "country": "",
 "sector": "",
-"date": "2026-12-18T11:05:28.438517Z",
+"date": "2026-12-18T12:15:07.389727Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
+"url": "https://www.ransomlook.io/group/whitearmor"
 }
 ],
 "facts": {}
 },
 {
-"victim": "Nanc Contabilidade",
+"victim": "Shelby County, Indiana",
 "group": "rhysida",
 "country": "",
 "sector": "",
-"date": "2026-12-18T09:10:49.760955Z",
+"date": "2026-12-18T12:15:04.927212Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "I****p",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-18T12:15:01.445297Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+],
+"facts": {}
+},
+{
+"victim": "VP Lending",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T12:14:34.920233Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "CIA DO MARMORE",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T12:14:33.849844Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Water Resources Management Authority (Zambia)",
+"group": "bavacai",
+"country": "Zambia",
+"sector": "",
+"date": "2026-12-18T12:14:32.724564Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "Iwatani Corporation",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T12:14:31.722046Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
 "facts": {}
@@ -55,17 +136,110 @@
 }
 },
 {
-"victim": "www.issep.be",
-"group": "incransom",
-"country": "Belgium",
-"sector": "",
-"date": "2026-12-18T09:10:24.917260Z",
-"domain": "issep.be",
+"victim": "Hoodoo Ski Area",
+"group": "climax",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-18T09:10:19.009808Z",
+"domain": "skihoodoo.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "APPTechnology Experts, Inc.",
+"group": "climax",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-18T09:10:18.005742Z",
+"domain": "apptech-experts.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 2,
+"users": 5,
+"third_parties": 0,
+"total": 7
+}
+},
+{
+"victim": "Théâtre français de Toronto",
+"group": "wallstreet",
+"country": "Canada",
+"sector": "Other",
+"date": "2026-12-18T08:33:24.423392Z",
+"domain": "",
+"description": "[AI generated] Théâtre français de Toronto is a professional theatre company based in Toronto, Ontario, Canada. It operates in the performing arts and cultural/entertainment industry, producing and presenting French-language theatrical productions, including classic and contemporary plays, as well as educational programming for schools. The organization serves Toronto's Francophone and Francophile",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGjDqcOidHJlIGZyYW7Dp2FpcyBkZSBUb3JvbnRvQFdhbGxzdHJlZXQ="
+}
+],
+"facts": {},
+"attack_date": "2026-12-18T08:23:36Z"
+},
+{
+"victim": "Nanc Contabilidade",
+"group": "rhysida",
+"country": "Brazil",
+"sector": "Professional Services",
+"date": "2026-12-18T08:14:04.363648Z",
+"domain": "",
+"description": "Nanc Contabilidade 3,438,660 files, 613.9 GB.78 Outlook archives (.pst) - 199.0 GB; tens of thousands of e-mails with allclients and staff (rh@nanc.com.br alone: 45,566 messages);148,259 PDF files (90.3 GB): RG/ID cards, driver licences, articles ofassociation, powers of attorney, income-tax returns (IRPF), tax receipts,FGTS/INSS instalment plans;203 A1 digital certificates (.pfx) of clients and o",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmFuYyBDb250YWJpbGlkYWRlQHJoeXNpZGE="
+}
+],
+"facts": {},
+"attack_date": "2026-12-18T08:13:35.549086Z",
+"screenshot": "https://images.ransomware.live/victims/fe23c37453d6753d2484f6d08c66f31d.png"
+},
+{
+"victim": "www.issep.be",
+"group": "incransom",
+"country": "Belgium",
+"sector": "Education",
+"date": "2026-12-18T08:11:06.002049Z",
+"domain": "issep.be",
+"description": "About ISSeP\r\n\r\nISSeP (Scientific Institute of Public Service) is a public scientific and technical research institute based in Liège, Wallonia, Belgium.\r\n\r\nEstablished in 1990, ISSeP is a leading regional reference laboratory specialising in environmental monitoring, scientific research, risk assessment and prevention.\r\n\r\nThe institute provides scientific and technical expertise to the Walloon Reg",
+"sources": [
+{
+"name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t"
 }
 ],
 "country_src": "domain",
@@ -75,39 +249,8 @@
 "users": 4,
 "third_parties": 1,
 "total": 5
-}
 },
-{
-"victim": "Hoodoo Ski Area",
-"group": "climax",
-"country": "",
-"sector": "",
-"date": "2026-12-18T09:10:19.009808Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/climax"
-}
-],
-"facts": {}
-},
-{
-"victim": "APPTechnology Experts, Inc.",
-"group": "climax",
-"country": "",
-"sector": "",
-"date": "2026-12-18T09:10:18.005742Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/climax"
-}
-],
-"facts": {}
+"attack_date": "2026-12-18T06:59:00Z"
 },
 {
 "victim": "Lpo Jean Moulin Beziers",
