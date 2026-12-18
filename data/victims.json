@@ -18,18 +18,30 @@
 {
 "victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
 "group": "hyflock",
-"country": "",
-"sector": "",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "",
-"description": "",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T02:22:01.172692Z",
+"domain": "aecid.es",
+"description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/hyflock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUVDSUQgPSBTcGFuaXNoIEFnZW5jeSBmb3IgSW50ZXJuYXRpb25hbCBEZXZlbG9wbWVudCBDb29wZXJhdGlvbiAoQUVDSUQpIEVsIFNhbHZhZG9yIE9mZmljLi4uQEhZRkxPQ0s="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T01:56:20Z",
+"screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png",
+"infostealer": {
+"employees": 53,
+"users": 1040,
+"third_parties": 16,
+"total": 1109
+}
 },
 {
 "victim": "Runergy USA Inc.",
@@ -75,7 +87,7 @@
 "victim": "EMG3 LLC",
 "group": "nightspire",
 "country": "United States",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-18T02:12:37.124613Z",
 "domain": "",
 "description": "",
