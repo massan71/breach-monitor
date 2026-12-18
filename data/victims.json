@@ -1,5 +1,38 @@
 [
 {
+"victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+"group": "soul",
+"country": "Philippines",
+"sector": "",
+"date": "2026-12-18T04:12:16.579979Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/soul"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "bajagac",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T04:11:46.554657Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
 "group": "hyflock",
 "country": "",
