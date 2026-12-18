@@ -1,5 +1,118 @@
 [
 {
+"victim": "Runergy USA Inc.",
+"group": "nightspire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-18T02:12:39.075591Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "I&M Machine & Fabrication Corp",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:38.095433Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "EMG3 LLC",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:37.124613Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "MGRM Pinnacle, Inc",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:36.065076Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "Heller, maas, Moro & Magill Co., LPA",
+"group": "nightspire",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:34.987430Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nightspire"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hom Master Equipamentos De Seguranca Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:09.481783Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Iti",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T02:12:08.428483Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Tectone Global İthalat İhracat ve Pazarlama A.Ş.",
 "group": "nightspire",
 "country": "",
@@ -34,8 +147,8 @@
 {
 "victim": "Brasbol Alto Da Gloria",
 "group": "bavacai",
-"country": "",
-"sector": "",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-18T00:13:17.046039Z",
 "domain": "",
 "description": "",
@@ -45,7 +158,8 @@
 "url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bacamak",
@@ -59,6 +173,69 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacamak",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:44:17.388174Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T22:44:05.045261Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c090d55d032f2f2c70fbb6a71d2d965e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFjYW1ha0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "bakazac",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-17T22:14:08.107892Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T22:13:55.851204Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8a7751ce0fac990a019d30c791a9fb4c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFrYXphY0BtZWR1c2Fsb2NrZXI="
+}
+],
+"facts": {}
+},
+{
+"victim": "Brasbol Alto Da Gloria",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-17T22:13:37.104922Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-17T22:13:22.375412Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6b96f5ab47b78b831e677d609a7d658f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnJhc2JvbCBBbHRvIERhIEdsb3JpYUBtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
@@ -82,66 +259,94 @@
 {
 "victim": "Bain Capital",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-17T21:13:00Z",
 "domain": "",
-"description": "",
+"description": "---\nBain Capital is the Boston private-markets firm, roughly $185bn AUM across buyout, credit, ventures and real estate.\n\nWe hold their CRM estate - nine files, four contact and email tables across two separate CRMs, plus a WordPress community user base and a D9 user table:\n\n- 4,435 contacts in the BDC (small-business lending) CRM, 543 of them with a direct phone\n- 6,596 contacts in the SPAC CRM\n-",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T21:13:00Z",
+"data_size": "768.0 KB",
+"screenshot": "https://images.ransomware.live/victims/725b7af410a9b57548e61760af7b74de.png"
 },
 {
 "victim": "Chainstack",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Singapore",
+"sector": "Technology",
 "date": "2026-12-17T21:13:00Z",
 "domain": "",
-"description": "",
+"description": "---\nChainstack is the managed blockchain node provider.\n\nIMPORTANT: the API keys in this set no longer work. All 14 were tested against core.chainstack.com - the .dev host has been retired to .com - and every one returns \"access token missing or invalid\". Basic auth with the stored credentials fails too. So this is not live access. It is an estate map.\n\nWhat it does contain: 42 nodes with protocol",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T21:13:00Z",
+"data_size": "20.5 KB",
+"screenshot": "https://images.ransomware.live/victims/2d37abde95b007a50ee405944da3331d.png"
 },
 {
 "victim": "eToro",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "Cyprus",
+"sector": "Financial Services",
 "date": "2026-12-17T21:13:00Z",
 "domain": "",
-"description": "",
+"description": "---\neToro is the Israeli retail trading platform, roughly 3 million funded accounts globally.\n\nWe hold 486,064 named accounts: username, first name, last name, country, verification state, verification level, account status and account type. 115,800 are verified.\n\nLimits, stated before you find them: no email, no phone, no password, no KYC. Only 2% of rows carry a real first name, so most are user",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T21:13:00Z",
+"data_size": "8.0 MB",
+"screenshot": "https://images.ransomware.live/victims/fe74462d998acc9ffff88e43e52167a1.png"
 },
 {
 "victim": "Blackstone",
 "group": "emperador",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-17T21:12:00Z",
 "domain": "",
-"description": "",
+"description": "---\nBlackstone is the largest alternative asset manager in the world, roughly $1.1tn AUM.\n\nWe hold 1,156 submissions pulled from behind their document gate: post ID, dates, slug, title, status, type, author, and the originating distributor for each item across 13 distinct distributors.\n\nThis is not a records file - there is no personal PII in it. What it is: the shape of the gated document library",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T21:12:00Z",
+"data_size": "41.0 KB",
+"screenshot": "https://images.ransomware.live/victims/560cd20263d1d211dd90593ae46c220c.png"
 },
 {
 "victim": "Paycheck Advance",
