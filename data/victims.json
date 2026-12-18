@@ -1,5 +1,37 @@
 [
 {
+"victim": "TeamInc",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-18T07:11:54.269023Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
+"victim": "Caliburn",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-18T07:11:53.171393Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
+}
+],
+"facts": {}
+},
+{
 "victim": "bajagac",
 "group": "bavacai",
 "country": "",
@@ -11,6 +43,27 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bajagac",
+"group": "medusalocker",
+"country": "",
+"sector": "",
+"date": "2026-12-18T03:13:04.333199Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"attack_date": "2026-12-18T03:12:43.288975Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d42ecde6401211f1b2d9af62038a1dc3.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmFqYWdhY0BtZWR1c2Fsb2NrZXI="
 }
 ],
 "facts": {}
@@ -714,7 +767,7 @@
 "attack_date": "2026-12-17T20:46:02.162226Z",
 "data_size": "",
 "ransom": "",
-"screenshot": "",
+"screenshot": "https://images.ransomware.live/victims/f810a81bd8bb59c45966760993710eb6.png",
 "press": [],
 "sources": [
 {
