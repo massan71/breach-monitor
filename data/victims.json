@@ -1,5 +1,1077 @@
 [
 {
+"victim": "Lpo Jean Moulin Beziers",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:26.078226Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hawaii Real Estate Loan Document Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:25.068250Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "BSP Equity Trade Documents",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:24.078818Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT Infrastructure Monitoring Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:23.088863Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "File server document dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:21.994769Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Rang Tatva LLP",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:20.911013Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Rumahduit property data export archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:19.875094Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "NPrinting System Logs and Stock Reports",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:18.717133Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "MCG Impianti Fumari",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:17.619112Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sales and Shipping Documentation Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:16.543777Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brazilian company document dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:14.722774Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Suzhou Minghao Sensing Technology",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:13.751469Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT system and network configuration files",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:12.777597Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT configuration and server files",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:11.779258Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT network logs",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:10.719861Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "System logs archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:09.698757Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Telecom channel operations archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:08.569778Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT system configuration and key files",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:07.522647Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "System 33 operational logs and spreadsheets",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:06.465020Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jain Electricals",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:05.422420Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed corporate document dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:04.369578Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Zambian organizational mixed document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:03.250149Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Employee HR and payroll records",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:02.055784Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "ERCAR",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:05:00.986639Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Sheraton Photo Express",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:59.927635Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Ibercaja Banco S.A",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:58.889644Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed IT and fiscal document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:57.888285Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "IT network inventory and backup archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:56.895367Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Industrial Waste Management Company",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:55.917263Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Software project documentation repository",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:54.931475Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "ERP system database export",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:53.932936Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed technical documents archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:52.892599Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "YZGGZY Server Application Dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:51.872178Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "CTM Plan 8 Document Dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:50.894248Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prefeitura de Eldorado do Sul",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:49.836815Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Municipal water and sewerage engineering archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:48.754990Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "PC Manufacturing Operations Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:47.729518Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Health and Rehabilitation Center Document Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:46.762031Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Personal Document Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:45.649986Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Smart migration batch archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:44.174909Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Student engineering coursework archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:43.122032Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Accounting documents archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:42.117060Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed software project dump",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:41.135586Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Production Execution Server Software Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:40.001152Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Infor OS server documentation archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:38.925401Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Arabic Periodicals Articles Index",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:37.925257Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Turkish insurance and financial operations archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:36.843024Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "VAT and Branch Purchase Records Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:35.750998Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Construction project document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:34.726564Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Product documentation archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:33.667465Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Financial market data and accounting project archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:32.654866Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Indian client tax and financial documents archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:31.584157Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "D. Rojas personal document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:30.545539Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "SNK Home (Japanese food manufacturer)",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:29.544598Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dental laboratory archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:28.457900Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Altrades",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:27.410129Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Architecture and construction project document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:26.347654Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Mixed corporate document archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:25.298138Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "tasikjuang-vps project documentation archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:24.194418Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Chem's Prim",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:23.183771Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Chrome Valley Lodge",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:22.087155Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "OptimallSFA software project archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:21.079037Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prince",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:19.982940Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "System log archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:18.988473Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Fee Receipt Print Archive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:17.982758Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "J G Combate Comercio Varejista De Moveis",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:17.018938Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Visibit",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T08:04:15.965041Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "TeamInc",
 "group": "vortex",
 "country": "",
