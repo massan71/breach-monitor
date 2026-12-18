@@ -16,22 +16,6 @@
 "facts": {}
 },
 {
-"victim": "Shelby County, Indiana",
-"group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-18T12:15:04.927212Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
-},
-{
 "victim": "I****p",
 "group": "payoutsking",
 "country": "",
@@ -111,6 +95,28 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Shelby County, Indiana",
+"group": "rhysida",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-18T09:10:27.169697Z",
+"domain": "",
+"description": "Shelby County, Indiana 837,489 files. 978 GB.Shelby County sits in central Indiana; its county seat is Shelbyville. The archive comes from the county's own servers: the Circuit Court and Superior courts, the Prosecutor's Office, the Sheriff's Department and its jail, the 911 centre, probation and pre-trial services, human resources and the county insurance office.In November 2026 a complete copy o",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh"
+}
+],
+"facts": {},
+"attack_date": "2026-12-18T09:09:42.295812Z",
+"screenshot": "https://images.ransomware.live/victims/f0c74763f67e508a6d113cf7f32f77df.png"
 },
 {
 "victim": "kreiskrankenhaus-greiz.de",
@@ -7684,15 +7690,19 @@
 {
 "victim": "acc-columbiajet.com",
 "group": "memoryhole",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-16T18:59:49.260442Z",
 "domain": "acc-columbiajet.com",
-"description": "",
+"description": "ACC Columbia Jet is a leading global provider of maintenance, repair, and overhaul (MRO) services for business aviation, established in 1975. The company specializes in comprehensive aircraft maintenance, modifications, and support solutions, serving clients with a focus on precision and performance. With EASA Part 145 certification and multiple strategically located facilities across Europe, they",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40532"
 }
 ],
 "facts": {},
@@ -7706,18 +7716,28 @@
 {
 "victim": "loadxpert",
 "group": "memoryhole",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-16T18:58:48.006114Z",
-"domain": "",
-"description": "",
+"domain": "loadxpert.com",
+"description": "Load Xpert (loadxpert.com) — briefly: A company that develops software for load planning and weight distribution in freight transport. Two main products: Axle Load Calculation — weight distribution and center of gravity calculations for trucks, tractors, trailers, tankers, and heavy haul equipment with any number of axles (single, tandem, tridem, lift, tag, pusher axles, etc.), with verification a",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40533"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "veritycloud.com",
@@ -7726,11 +7746,15 @@
 "sector": "Technology",
 "date": "2026-12-16T18:57:57.071360Z",
 "domain": "veritycloud.com",
-"description": "",
+"description": "Verity (VCloud) is a Hyderabad-based group with an estimated revenue of $50M–$75M, combining IT services (SAP Business One consulting via Verity Information Solutions) and financial research outsourcing (Verity Knowledge Solutions, a KPO supporting investment banking and corporate finance teams worldwide).",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40534"
 }
 ],
 "facts": {},
@@ -7749,11 +7773,15 @@
 "sector": "",
 "date": "2026-12-16T18:57:16.903773Z",
 "domain": "7efficace.be",
-"description": "",
+"description": "7Efficace srl — a small accounting firm (*fiduciaire*) in Soignies, Belgium. Essentially, an outsourced accounting service for SMEs and the self-employed. • Full-cycle accounting — Kluwer Accompta/Admissions, Horus, AdminPulse, Falco (client file management) • Tax reporting — Twinntax/taxwin, VAT (TVA) returns, Belcotax (salaries/ONSS social security contributions), tax certificates (*attestations",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40535"
 }
 ],
 "country_src": "domain",
@@ -7799,7 +7827,7 @@
 "country": "Australia",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-16T18:15:58.338228Z",
-"domain": "",
+"domain": "rfpropertyaustralia.com.au",
 "description": "R&F Property Australia is an international developer of residential and commercial real estate operating in the Australian market.\r\nWe are in possession of over 40GB of company data, which will be published soon.",
 "sources": [
 {
@@ -7809,11 +7837,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40546"
 }
 ],
 "country_src": "text",
 "facts": {},
-"attack_date": "2026-12-16T16:57:00Z"
+"attack_date": "2026-12-16T16:57:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "transova.com",
@@ -8394,6 +8432,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkwQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40536"
 }
 ],
 "facts": {},
@@ -8417,6 +8459,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg5QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40537"
 }
 ],
 "facts": {},
@@ -8440,6 +8486,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg4QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40538"
 }
 ],
 "facts": {},
@@ -8463,6 +8513,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg3QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40539"
 }
 ],
 "facts": {},
@@ -8486,6 +8540,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg2QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40540"
 }
 ],
 "facts": {},
@@ -8496,7 +8554,7 @@
 {
 "victim": "Company #385",
 "group": "n0n",
-"country": "",
+"country": "Iran",
 "sector": "",
 "date": "2026-12-16T17:56:19.518538Z",
 "domain": "",
@@ -8509,6 +8567,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg1QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40541"
 }
 ],
 "facts": {},
@@ -8518,7 +8580,7 @@
 {
 "victim": "Company #384",
 "group": "n0n",
-"country": "",
+"country": "Iran",
 "sector": "",
 "date": "2026-12-16T17:55:43.292873Z",
 "domain": "",
@@ -8531,6 +8593,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzg0QE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40542"
 }
 ],
 "facts": {},
@@ -8553,6 +8619,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgzQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40543"
 }
 ],
 "facts": {},
@@ -8576,6 +8646,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgyQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40544"
 }
 ],
 "facts": {},
@@ -8599,6 +8673,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzgxQE4wbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40545"
 }
 ],
 "facts": {},
@@ -9043,6 +9121,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dGF5bG9yLXJvc2UuY28udWtAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40547"
 }
 ],
 "country_src": "domain",
@@ -9072,6 +9154,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dGhvbXBzb25zLXNjb3RsYW5kLmNvLnVrQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40548"
 }
 ],
 "country_src": "domain",
@@ -9092,11 +9178,15 @@
 "sector": "Financial Services",
 "date": "2026-12-16T16:15:03.357902Z",
 "domain": "andersoncapitalpartners.com",
-"description": "",
+"description": "An investment holding company.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40505"
 }
 ],
 "facts": {},
@@ -9115,11 +9205,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:15:02.373600Z",
 "domain": "twoway.com.tw",
-"description": "",
+"description": "The largest manufacturer of broadband amplifiers and optical workstation equipment in Taiwan.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40506"
 }
 ],
 "facts": {},
@@ -9138,11 +9232,15 @@
 "sector": "",
 "date": "2026-12-16T16:15:01.375017Z",
 "domain": "staffordsmith.com",
-"description": "",
+"description": "A nationally operating commercial foodservice equipment distributor",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40507"
 }
 ],
 "facts": {},
@@ -9161,11 +9259,15 @@
 "sector": "Hospitality",
 "date": "2026-12-16T16:15:00.385444Z",
 "domain": "lechamp.com.sg",
-"description": "",
+"description": "Specializes in supplying high-quality electronic components and factory automation machines.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40508"
 }
 ],
 "facts": {},
@@ -9184,11 +9286,15 @@
 "sector": "Technology",
 "date": "2026-12-16T16:14:59.370046Z",
 "domain": "stantechservices.com",
-"description": "",
+"description": "A trade association.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40509"
 }
 ],
 "facts": {},
@@ -9207,11 +9313,15 @@
 "sector": "Professional Services",
 "date": "2026-12-16T16:14:58.341836Z",
 "domain": ".",
-"description": "",
+"description": "A full service CPA firm.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/genesis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40510"
 }
 ],
 "facts": {},
@@ -9239,6 +9349,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YmJncmVzLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40511"
 }
 ],
 "facts": {},
@@ -9268,6 +9382,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Ym9uZHR1cm5lci5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40512"
 }
 ],
 "facts": {},
@@ -9296,6 +9414,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2FyZWZvcnRoLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40513"
 }
 ],
 "facts": {},
@@ -9324,6 +9446,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2VudHJhay5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40514"
 }
 ],
 "facts": {},
@@ -9352,6 +9478,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2hhbm5lbHBhcnRuZXJzLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40515"
 }
 ],
 "facts": {},
@@ -9380,6 +9510,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2hlc2VydmljZXMuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40516"
 }
 ],
 "facts": {},
@@ -9408,6 +9542,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2xhcmlvbnNvbGljaXRvcnMuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40517"
 }
 ],
 "facts": {},
@@ -9423,10 +9561,10 @@
 {
 "victim": "CNY Fertility",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T16:14:43.986825Z",
-"domain": "",
+"domain": "cnyfertility.com",
 "description": "CNY Fertility’s records expose patients’ most private reproductive-health decisions in extraordinary detail. A November 2026 surgical scheduling export contains 3,499 populated appointment rows linking patient names and birth dates to procedure types, appointment dates, providers and contact information.\n\nThe procedures include IVF egg retrieval, egg banking, donor retrieval, hysteroscopy and othe",
 "sources": [
 {
@@ -9436,11 +9574,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40518"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-16T16:56:59.070880Z",
-"screenshot": "https://images.ransomware.live/victims/06b793edf276bd65dbd054bcce07103d.png"
+"screenshot": "https://images.ransomware.live/victims/06b793edf276bd65dbd054bcce07103d.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "complete-care.com",
@@ -9458,6 +9606,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y29tcGxldGUtY2FyZS5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40519"
 }
 ],
 "facts": {},
@@ -9487,6 +9639,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y3BoY29ycC5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40520"
 }
 ],
 "facts": {},
@@ -9515,6 +9671,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y3liZXJjb2RlcnMuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40521"
 }
 ],
 "facts": {},
@@ -9543,6 +9703,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZGF0YWlubm92YXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40522"
 }
 ],
 "facts": {},
@@ -9572,6 +9736,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZWFydGhzY2llbmNlcy5uekAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40523"
 }
 ],
 "country_src": "domain",
@@ -9601,6 +9769,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZWlwLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40524"
 }
 ],
 "facts": {},
@@ -9620,11 +9792,15 @@
 "sector": "Financial Services",
 "date": "2026-12-16T15:14:58.697357Z",
 "domain": "fieldsinsuranceagency.com",
-"description": "",
+"description": "50gb 100k file",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40527"
 }
 ],
 "facts": {},
@@ -9652,6 +9828,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YW1hbmFsaXZpbmcuY29tLmF1QDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40528"
 }
 ],
 "country_src": "domain",
@@ -9681,6 +9861,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YmFjaC5oZWFsdGhAMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40529"
 }
 ],
 "facts": {},
@@ -9709,6 +9893,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YWJlb25hdGhlcmFwZXV0aWNzLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40530"
 }
 ],
 "facts": {},
@@ -9738,6 +9926,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWNjb3VudG9yLmZpQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40531"
 }
 ],
 "country_src": "domain",
@@ -9757,7 +9949,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T14:26:02.952841Z",
-"domain": "",
+"domain": "waverlyhealthcenter.org",
 "description": "Waverly Health Center is a critical access hospital committed to person-centered care.",
 "sources": [
 {
@@ -9767,19 +9959,29 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2F2ZXJseSBIZWFsdGggQ2VudGVyQFJ1blNvbWVXYXJlcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40525"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-16T14:25:41.658497Z",
-"screenshot": "https://images.ransomware.live/victims/d443927be89609a6590dd89fc985b5ad.png"
+"screenshot": "https://images.ransomware.live/victims/d443927be89609a6590dd89fc985b5ad.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED",
 "group": "rhysida",
-"country": "",
+"country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-16T14:12:48.741268Z",
-"domain": "",
+"domain": "gfemlaw.com",
 "description": "GLEASON, FLYNN, EMIG & McAFEE, CHARTERED - Mail: 78 Outlook archives (.ost/.pst), 223.15 GB, including the firm-wide  archive.pst (37.1 GB). Personal mailboxes of partners and staff.- Case files: 27,724 PDFs of pleadings, depositions, expert reports,  medical records, imaging (1,452 DICOM files), settlement agreements.- Medical data: thousands of patient records, hospital reports, bills, imaging.",
 "sources": [
 {
@@ -9789,11 +9991,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R0xFQVNPTiwgRkxZTk4sIEVNSUcgJiBNY0FGRUUsIENIQVJURVJFREByaHlzaWRh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40526"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-16T14:12:20.842818Z",
-"screenshot": "https://images.ransomware.live/victims/860f63ff0baa66e349cd482211d1bb74.png"
+"screenshot": "https://images.ransomware.live/victims/860f63ff0baa66e349cd482211d1bb74.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "GARGASH GROUP",
@@ -9867,7 +10079,7 @@
 "country": "UAE",
 "sector": "Manufacturing",
 "date": "2026-12-16T13:57:55.196643Z",
-"domain": "",
+"domain": "ali-sons.com",
 "description": "CASE-08. We hold the Ali & Sons employee and HR system. 9,157 active employees (3,598 emails, 1,365 mobiles, 418 leadership titles), an Administrator JWT (zaheer.hussain@ali-sons.com / defaultPassword), chairman/MD tokens, and 57 reward invoices. The archive will be sold on Dec 26. Sector: Diversified / HR. Records: 10,841. Ransom ask: $200,000 (XMR). Status: open. Claimed data: employee master: 9",
 "sources": [
 {
@@ -9877,12 +10089,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QUxJICYgU09OUyBIT0xESU5HQFNhbmd1aXM="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40500"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/c10fa621a3937dc36b75a43d760f33a8.png"
+"screenshot": "https://images.ransomware.live/victims/c10fa621a3937dc36b75a43d760f33a8.png",
+"infostealer": {
+"employees": 7,
+"users": 1,
+"third_parties": 29,
+"total": 37
+}
 },
 {
 "victim": "RAWABI HOLDING",
@@ -9890,7 +10112,7 @@
 "country": "Saudi Arabia",
 "sector": "Other",
 "date": "2026-12-16T13:57:17.954797Z",
-"domain": "",
+"domain": "rawabi.com",
 "description": "CASE-07. We hold the Rawabi Holding supplier portal database. 140,490 invoice/application rows, 1,456 supplier applicants and 2,146 supplier document URLs, including tax certificates and trade licences. The archive will be sold on Dec 26. Sector: Industrial / Energy. Records: 143,092. Ransom ask: $300,000 (XMR). Status: open. Claimed data: applicant DB: 1,456 supplier applicants: company, contact",
 "sources": [
 {
@@ -9900,12 +10122,22 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UkFXQUJJIEhPTERJTkdAU2FuZ3Vpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40501"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/329c5b94df8ce18670df021ca1a281a8.png"
+"screenshot": "https://images.ransomware.live/victims/329c5b94df8ce18670df021ca1a281a8.png",
+"infostealer": {
+"employees": 0,
+"users": 340,
+"third_parties": 4,
+"total": 344
+}
 },
 {
 "victim": "CHALHOUB GROUP",
@@ -9913,7 +10145,7 @@
 "country": "UAE",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-16T13:56:41.443956Z",
-"domain": "",
+"domain": "chalhoubgroup.com",
 "description": "CASE-06. We hold the Chalhoub Group onboarding databases. 16,112 rows with names, emails, phones and countries; 1,827 named onboarding users across 8 countries; 5 CMS admin credentials (1 cracked) and a live admin session. The archive will be sold on Dec 26. Sector: Luxury Retail. Records: 17,939. Ransom ask: $200,000 (XMR). Status: open. Claimed data: onboarding DB (MariaDB): 16,112 rows: webhook",
 "sources": [
 {
@@ -9923,20 +10155,30 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q0hBTEhPVUIgR1JPVVBAU2FuZ3Vpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40502"
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/4afb58c8926376d4e2d5ad2ddc0c59d9.png"
+"screenshot": "https://images.ransomware.live/victims/4afb58c8926376d4e2d5ad2ddc0c59d9.png",
+"infostealer": {
+"employees": 0,
+"users": 13,
+"third_parties": 0,
+"total": 13
+}
 },
 {
 "victim": "EYEWA RECRUITMENT",
 "group": "sanguis",
-"country": "",
+"country": "UAE",
 "sector": "Professional Services",
 "date": "2026-12-16T13:56:03.850520Z",
-"domain": "",
+"domain": "eyewa.com",
 "description": "CASE-05. We hold the full Eyewa hiring database. 66,270 candidates, 70,941 applications and 88,069 resumes, plus 22 internal recruiter mailboxes and 64 open roles. The archive will be sold to the highest bidder on Dec 26. Sector: Recruiting / HR. Records: 225,280. Ransom ask: $250,000 (XMR). Status: open. Claimed data: candidates DB: 66,270 candidates: name, email, phone, city, nationality, Linked",
 "sources": [
 {
@@ -9946,11 +10188,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RVlFV0EgUkVDUlVJVE1FTlRAU2FuZ3Vpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40503"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-16T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/e496ec1a98b7479cfcdc67c1eda7a2b7.png"
+"screenshot": "https://images.ransomware.live/victims/e496ec1a98b7479cfcdc67c1eda7a2b7.png",
+"infostealer": {
+"employees": 9,
+"users": 204,
+"third_parties": 12,
+"total": 225
+}
 },
 {
 "victim": "balderip.com",
