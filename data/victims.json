@@ -1,5 +1,37 @@
 [
 {
+"victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
+"group": "ransomhouse",
+"country": "",
+"sector": "",
+"date": "2026-12-18T19:18:50.389156Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+],
+"facts": {}
+},
+{
+"victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
+"group": "ransomhouse",
+"country": "",
+"sector": "",
+"date": "2026-12-18T19:18:49.243044Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+],
+"facts": {}
+},
+{
 "victim": "City And County Of Honolulu",
 "group": "shiba",
 "country": "",
