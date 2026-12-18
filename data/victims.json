@@ -81,6 +81,33 @@
 "facts": {}
 },
 {
+"victim": "Wilshire Law Firm",
+"group": "subrosa",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-18T11:25:18.267781Z",
+"domain": "wilshirelawfirm.com",
+"description": "[AI generated] Wilshire Law Firm is a United States-based personal injury law firm headquartered in Los Angeles, California. It operates within the legal services industry, representing clients in cases involving car accidents, workplace injuries, employment disputes, and other personal injury claims. The firm provides legal representation and consultation services, operating primarily across Cali",
+"attack_date": "2026-12-18T11:25:15.663918Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 3,
+"total": 7
+}
+},
+{
 "victim": "Response regarding the recent CloudSEK article",
 "group": "whitearmor",
 "country": "",
@@ -220,7 +247,7 @@
 "country": "Brazil",
 "sector": "Professional Services",
 "date": "2026-12-18T08:14:04.363648Z",
-"domain": "",
+"domain": "nanc.com.br",
 "description": "Nanc Contabilidade 3,438,660 files, 613.9 GB.78 Outlook archives (.pst) - 199.0 GB; tens of thousands of e-mails with allclients and staff (rh@nanc.com.br alone: 45,566 messages);148,259 PDF files (90.3 GB): RG/ID cards, driver licences, articles ofassociation, powers of attorney, income-tax returns (IRPF), tax receipts,FGTS/INSS instalment plans;203 A1 digital certificates (.pfx) of clients and o",
 "sources": [
 {
@@ -234,7 +261,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-18T08:13:35.549086Z",
-"screenshot": "https://images.ransomware.live/victims/fe23c37453d6753d2484f6d08c66f31d.png"
+"screenshot": "https://images.ransomware.live/victims/fe23c37453d6753d2484f6d08c66f31d.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "www.issep.be",
@@ -2020,7 +2053,7 @@
 "country": "Cyprus",
 "sector": "Financial Services",
 "date": "2026-12-17T21:13:00Z",
-"domain": "",
+"domain": "etoro.com",
 "description": "---\neToro is the Israeli retail trading platform, roughly 3 million funded accounts globally.\n\nWe hold 486,064 named accounts: username, first name, last name, country, verification state, verification level, account status and account type. 115,800 are verified.\n\nLimits, stated before you find them: no email, no phone, no password, no KYC. Only 2% of rows carry a real first name, so most are user",
 "sources": [
 {
@@ -2035,7 +2068,13 @@
 "facts": {},
 "attack_date": "2026-12-17T21:13:00Z",
 "data_size": "8.0 MB",
-"screenshot": "https://images.ransomware.live/victims/fe74462d998acc9ffff88e43e52167a1.png"
+"screenshot": "https://images.ransomware.live/victims/fe74462d998acc9ffff88e43e52167a1.png",
+"infostealer": {
+"employees": 10,
+"users": 228528,
+"third_parties": 28,
+"total": 228566
+}
 },
 {
 "victim": "Blackstone",
