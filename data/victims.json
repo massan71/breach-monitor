@@ -1,5 +1,21 @@
 [
 {
+"victim": "Carlsberg Polska - 222K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-18T20:17:55.134395Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
 "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
 "group": "ransomhouse",
 "country": "",
@@ -6498,18 +6514,28 @@
 {
 "victim": "https://bottomleyfarms.com/",
 "group": "termite",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-17T02:15:31.130383Z",
-"domain": "",
-"description": "",
+"domain": "bottomleyfarms.com",
+"description": "Bottomley Evergreens and Farms",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/termite"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40638"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Philippine British Assurance",
@@ -6730,6 +6756,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bGVnYWN5aGVhbHRobGxjLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40616"
 }
 ],
 "facts": {},
@@ -6757,6 +6787,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bGVnYWxhaWQubnN3Lmdvdi5hdUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40617"
 }
 ],
 "country_src": "domain",
@@ -6785,6 +6819,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bGlha2FzbGF3LmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40618"
 }
 ],
 "facts": {},
@@ -6812,6 +6850,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bGlmZXNwYWNlY29tbXVuaXRpZXMuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40619"
 }
 ],
 "facts": {},
@@ -6839,6 +6881,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWFqZXN0aWNjYXJlLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40620"
 }
 ],
 "facts": {},
@@ -6866,6 +6912,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40621"
 }
 ],
 "facts": {},
@@ -6893,6 +6943,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWFyeWxhbmRhdHRvcm5leWdlbmVyYWwuZ292QDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40622"
 }
 ],
 "facts": {},
@@ -6920,6 +6974,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWV0cm9maW4uY29tLmF1QDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40623"
 }
 ],
 "country_src": "domain",
@@ -6935,7 +6993,7 @@
 {
 "victim": "miorthosurgeons.com",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T23:14:54.732535Z",
 "domain": "miorthosurgeons.com",
@@ -6948,6 +7006,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40624"
 }
 ],
 "facts": {},
@@ -6975,6 +7037,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bXVoLm9yZy5hdUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40625"
 }
 ],
 "country_src": "domain",
@@ -7003,6 +7069,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40626"
 }
 ],
 "facts": {},
@@ -7030,6 +7100,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40627"
 }
 ],
 "facts": {},
@@ -7057,6 +7131,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40628"
 }
 ],
 "facts": {},
@@ -7084,6 +7162,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40629"
 }
 ],
 "facts": {},
@@ -7111,6 +7193,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40630"
 }
 ],
 "facts": {},
@@ -7138,6 +7224,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40631"
 }
 ],
 "facts": {},
@@ -7165,6 +7255,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cm91c2UuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40632"
 }
 ],
 "facts": {},
@@ -7192,6 +7286,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cndrZ29vZG1hbi5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40633"
 }
 ],
 "facts": {},
@@ -7219,6 +7317,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2NoZWxsbWFuLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40634"
 }
 ],
 "facts": {},
@@ -7241,6 +7343,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2xhdGVyZ29yZG9uLmNvLnVrQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40635"
 }
 ],
 "country_src": "domain",
@@ -7265,6 +7371,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c3RtYXJ5c21haW5lLmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40636"
 }
 ],
 "facts": {},
@@ -7288,6 +7398,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40637"
 }
 ],
 "facts": {},
