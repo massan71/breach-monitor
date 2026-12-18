@@ -1,5 +1,99 @@
 [
 {
+"victim": "Nanc Contabilidade",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-18T09:10:49.760955Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "kreiskrankenhaus-greiz.de",
+"group": "incransom",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-18T09:10:26.048132Z",
+"domain": "kreiskrankenhaus-greiz.de",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "www.issep.be",
+"group": "incransom",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-18T09:10:24.917260Z",
+"domain": "issep.be",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 1,
+"total": 5
+}
+},
+{
+"victim": "Hoodoo Ski Area",
+"group": "climax",
+"country": "",
+"sector": "",
+"date": "2026-12-18T09:10:19.009808Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {}
+},
+{
+"victim": "APPTechnology Experts, Inc.",
+"group": "climax",
+"country": "",
+"sector": "",
+"date": "2026-12-18T09:10:18.005742Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {}
+},
+{
 "victim": "Lpo Jean Moulin Beziers",
 "group": "bavacai",
 "country": "",
