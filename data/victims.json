@@ -1,5 +1,48 @@
 [
 {
+"victim": "City And County Of Honolulu",
+"group": "shiba",
+"country": "",
+"sector": "",
+"date": "2026-12-18T18:19:26.137605Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shiba"
+}
+],
+"facts": {}
+},
+{
+"victim": "iqvia.com",
+"group": "2027dataleaks",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-18T14:20:26.766491Z",
+"domain": "iqvia.com",
+"description": "IQVIA’s archive exposes global workforce, clinical and commercial operations at scale. One employee-migration export contains 56,934 populated personnel rows, with more than 55,000 distinct employee IDs and work-email strings, linking staff to managers, business units, offices and roles.\n\nFinancial records expose the machinery behind clinical and corporate work: one expense ledger contains 470,126",
+"attack_date": "2026-12-18T14:20:11.261206Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/fc1831f95d785c55de173a2de912014e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 27,
+"users": 1973,
+"third_parties": 210,
+"total": 2210
+}
+},
+{
 "victim": "VAST Data",
 "group": "handsomeboyhackingclub",
 "country": "Israel",
