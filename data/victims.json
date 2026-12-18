@@ -1,5 +1,53 @@
 [
 {
+"victim": "bakazac",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T00:13:18.100183Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Brasbol Alto Da Gloria",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T00:13:17.046039Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "bacamak",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T00:13:15.923234Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Paycheck Advance",
 "group": "qilin",
 "country": "",
@@ -3623,6 +3671,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takeover"
 }
 ],
 "facts": {}
