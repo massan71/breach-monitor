@@ -1,5 +1,59 @@
 [
 {
+"victim": "VAST Data",
+"group": "handsomeboyhackingclub",
+"country": "Israel",
+"sector": "Technology",
+"date": "2026-12-18T13:23:16.475588Z",
+"domain": "vastdata.com",
+"description": "VAST Data is an American technology company specializing in data storage, data management, and computing infrastructure for artificial intelligence and large-scale analytics. - 316,916 lines of PII, small leak.\nIndustry: AI Infrastructure\nStatus: Leaked",
+"attack_date": "2026-12-18T13:22:56.117248Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/884dbcda5790f144dc91ee201c33e3da.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 3,
+"total": 7
+}
+},
+{
+"victim": "knightsplc.com",
+"group": "2027dataleaks",
+"country": "United Kingdom",
+"sector": "Financial Services",
+"date": "2026-12-18T13:20:26.409580Z",
+"domain": "knightsplc.com",
+"description": "Knights’ archive exposes the firm’s own operations alongside private-client affairs, historical practice records and confidential client work. A health-linked divorce matter asks a nursing home for a capacity report ahead of a court hearing, connecting a named client, family participants and sensitive legal questions to Knights Professional Services Limited.\n\nPrivate-client registers cover probate",
+"attack_date": "2026-12-18T13:20:11.200189Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6f06302b7d6d592dac5c32bd1193da02.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 1,
+"total": 3
+}
+},
+{
 "victim": "I****p",
 "group": "payoutsking",
 "country": "",
