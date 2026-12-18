@@ -112,6 +112,70 @@
 "facts": {}
 },
 {
+"victim": "Bain Capital",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-17T21:13:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Chainstack",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-17T21:13:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "eToro",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-17T21:13:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Blackstone",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-17T21:12:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
 "victim": "U*** F***",
 "group": "netrunner",
 "country": "",
