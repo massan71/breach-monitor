@@ -1,5 +1,21 @@
 [
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {}
+},
+{
 "victim": "Runergy USA Inc.",
 "group": "nightspire",
 "country": "United States",
