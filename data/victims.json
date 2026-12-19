@@ -1,5 +1,50 @@
 [
 {
+"victim": "Banlaw.com",
+"group": "endzone",
+"country": "",
+"sector": "",
+"date": "2026-12-19T03:17:44.931884Z",
+"domain": "banlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 1,
+"total": 5
+}
+},
+{
+"victim": "UCA General Insurance Services, Inc.",
+"group": "endzone",
+"country": "Philippines",
+"sector": "Financial Services",
+"date": "2026-12-19T03:17:43.807863Z",
+"domain": "ucageneral.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/endzone"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Dexplo",
 "group": "bavacai",
 "country": "",
