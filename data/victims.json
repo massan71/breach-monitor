@@ -1,21 +1,5 @@
 [
 {
-"victim": "Cens",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-19T16:20:33.499870Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
 "victim": "[DISCLOSED]Southwest Recovery Services",
 "group": "ransomhouse",
 "country": "",
@@ -30,6 +14,34 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Cens",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-19T15:13:53.268569Z",
+"domain": "cense.com",
+"description": "Sector: Cantonal Site | Status: FULL | Data size: 1 GB\nMore details about this listing will be provided shortly.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T15:13:52.708984Z",
+"data_size": "1 GB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Industrial Louvers, Inc.",
@@ -310,6 +322,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Alvarez Asesoría",
+"group": "medusalocker",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-19T11:18:35Z",
+"domain": "alvarez-asesoria.com",
+"description": "Organization with 198 emails extracted. Domain: juntadeandalucia.es",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40963"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Alvarez Asesoría",
@@ -920,6 +957,25 @@
 },
 {
 "victim": "Hathcock",
+"group": "medusalocker",
+"country": "United States",
+"sector": "",
+"date": "2026-12-18T22:19:07Z",
+"domain": "",
+"description": "Personal comprehensive reports. Individuals: Noel Ray Hathcock, Trinity John Hathcock.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40879"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hathcock",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -933,6 +989,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "bahakai",
+"group": "medusalocker",
+"country": "Israel",
+"sector": "",
+"date": "2026-12-18T22:19:06Z",
+"domain": "buyme.co.il",
+"description": "Israeli jewelry company. Silver & accessories, participates in Vicenza jewelry fair (2025/2026). Sells via buyme.co.il gift cards. ~38k files, invoices in Hebrew (SI/IN/OV prefix).",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40880"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 112,
+"users": 2291,
+"third_parties": 1,
+"total": 2404
+}
 },
 {
 "victim": "bahakai",
@@ -952,6 +1033,31 @@
 },
 {
 "victim": "balagai",
+"group": "medusalocker",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-18T22:19:05Z",
+"domain": "tacosa.org.za",
+"description": "NGO sector. Domains: actionaid.org, tacosa.org.za, immigration.go.tz.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40881"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "balagai",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -965,6 +1071,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Gerrard Inc",
+"group": "medusalocker",
+"country": "United States",
+"sector": "",
+"date": "2026-12-18T22:19:04Z",
+"domain": "gerrardcompanies.com",
+"description": "Technology company Trimble (trimble.com) and Gerrard Inc (gerrardinc.com). ~18 Trimble email addresses.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40882"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Gerrard Inc",
@@ -1157,6 +1288,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Remont",
+"group": "medusalocker",
+"country": "Czech Republic",
+"sector": "",
+"date": "2026-12-18T22:18:51Z",
+"domain": "obchod.remont-cerpadla.cz",
+"description": "Czech dealer of pumps, irrigation and garden equipment: catalogs and Czech-language manuals for Pedrollo, Gardena, WEDA, EASYPUMP, RHINO and other brands, 2026 price lists, branch and stock-section sheets, inventory valuation lists, VAT documents and GoPay payment receipts.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40893"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Remont",
