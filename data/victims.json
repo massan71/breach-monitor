@@ -1,5 +1,21 @@
 [
 {
+"victim": "USPS — Sample Pack (10 datasets)",
+"group": "thecabal",
+"country": "",
+"sector": "",
+"date": "2026-12-19T04:18:52.601328Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"facts": {}
+},
+{
 "victim": "Banlaw.com",
 "group": "endzone",
 "country": "",
@@ -43,6 +59,27 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Redacted",
+"group": "handsomeboyhackingclub",
+"country": "",
+"sector": "",
+"date": "2026-12-19T00:24:18.189063Z",
+"domain": "",
+"description": "Redacted\nIndustry: Redacted\nStatus: Leaked",
+"attack_date": "2026-12-19T00:23:59.168397Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/260198f62f4cd3e9bee826d0ff0bee1e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
+}
+],
+"facts": {}
 },
 {
 "victim": "Dexplo",
