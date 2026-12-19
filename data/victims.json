@@ -1,5 +1,278 @@
 [
 {
+"victim": "Revenue",
+"group": "blacknevas",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:42.716734Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20nevas"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prima Hak d.o.o.",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:41.477729Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kailash Trader and Broker",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:40.501512Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Modern Beauty Supplies",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:39.527369Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Equity Chartered Accountants Ltd",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:38.440316Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Save Direct (UK) Limited",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:37.303765Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Thermo Group, C.A.",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:36.196994Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Alvarez Asesoría",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:35.160504Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Domcor Health, Safety & Security Inc.",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:34.071298Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dika Account EOOD",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:33.115620Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "EuSiB gAG Europäische Stiftung für innovative Bildung",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:32.064755Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "1 Point Interactive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:30.893460Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "FAS Automotive",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:29.909902Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Fitas Elasticas Estrela Do Nordeste Ltda",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:28.919462Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Robusta OOD",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:27.793648Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
+"victim": "Tanzania Immigration Services Department",
+"group": "bavacai",
+"country": "Tanzania",
+"sector": "",
+"date": "2026-12-19T11:18:26.693090Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "Magnolia Silver Jewellery Group Ltd",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-19T11:18:25.600704Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Hilcorp Energy Company",
 "group": "falcon",
 "country": "",
