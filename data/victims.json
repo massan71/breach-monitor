@@ -835,33 +835,45 @@
 "victim": "AidKit",
 "group": "rhysida",
 "country": "",
-"sector": "",
-"date": "2026-12-18T21:19:26.421227Z",
+"sector": "Healthcare",
+"date": "2026-12-18T21:17:30.423141Z",
 "domain": "",
-"description": "",
+"description": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, up to 1,552 keys per person.USD 105,349,472 paid out in 87,496 grants across 33 programmes.Medical documents of pregnant applicants: 1,949 S3 links (ultrasounds, physiciannotes)96,490 US Bank card eve",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T21:17:16.636525Z",
+"screenshot": "https://images.ransomware.live/victims/62f26af6c2ff6edc952fb016e66c4be1.png"
 },
 {
 "victim": "Levitt-Safety",
 "group": "rhysida",
-"country": "",
-"sector": "",
-"date": "2026-12-18T21:19:25.382742Z",
+"country": "Canada",
+"sector": "Manufacturing",
+"date": "2026-12-18T21:16:57.678532Z",
 "domain": "",
-"description": "",
+"description": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, policies, drivers;~500 employee files: SIN, date of birth, home address, banking details,salary, disciplinary records.Separate folder 'Employee Files - Medical (Restricted)': medical notes,surgeries, restr",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T21:16:30.513053Z",
+"screenshot": "https://images.ransomware.live/victims/38abe81d0ef2b4a0334bbf100d5f1715.png"
 },
 {
 "victim": "Carlsberg Polska",
