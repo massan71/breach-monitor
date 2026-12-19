@@ -1,5 +1,37 @@
 [
 {
+"victim": "MERCURY DRUG CORPORATION",
+"group": "tempest",
+"country": "",
+"sector": "",
+"date": "2026-12-18T23:18:10.838276Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dexplo",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-18T23:17:41.112374Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Hathcock",
 "group": "bavacai",
 "country": "",
