@@ -1,19 +1,41 @@
 [
 {
-"victim": "USPS — Sample Pack (10 datasets)",
-"group": "thecabal",
+"victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
+"group": "bavacai",
 "country": "",
 "sector": "",
-"date": "2026-12-19T04:18:52.601328Z",
+"date": "2026-12-19T08:18:39.849253Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
+"url": "https://www.ransomlook.io/group/bavacai"
 }
 ],
 "facts": {}
+},
+{
+"victim": "USPS — Sample Pack (10 datasets)",
+"group": "thecabal",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-19T04:02:11.375310Z",
+"domain": "",
+"description": "Status: Pending | Data size: 7.7 MB",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/63a20aa08d5334180be94f32cebb11fc.png"
 },
 {
 "victim": "Banlaw.com",
