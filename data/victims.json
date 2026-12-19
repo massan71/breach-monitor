@@ -18,15 +18,19 @@
 {
 "victim": "Banlaw.com",
 "group": "endzone",
-"country": "",
-"sector": "",
-"date": "2026-12-19T03:17:44.931884Z",
+"country": "Australia",
+"sector": "Professional Services",
+"date": "2026-12-19T02:52:18.566684Z",
 "domain": "banlaw.com",
-"description": "",
+"description": "Revenue: $27.8 Million\n\nBanlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l"
 }
 ],
 "facts": {},
@@ -35,20 +39,25 @@
 "users": 4,
 "third_parties": 1,
 "total": 5
-}
+},
+"attack_date": "2026-12-19T02:52:17.706831Z"
 },
 {
 "victim": "UCA General Insurance Services, Inc.",
 "group": "endzone",
 "country": "Philippines",
 "sector": "Financial Services",
-"date": "2026-12-19T03:17:43.807863Z",
+"date": "2026-12-19T02:51:58.334828Z",
 "domain": "ucageneral.com",
-"description": "",
+"description": "Revenue: $30M\n\nUCA General Insurance Services, Inc. is a privately held regional insurance program manager and managing general agency (MGA), specializing in commercial property and casualty insurance. We have exfiltrated over 250GB of very sensitive information and have encrypted files on the network.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/endzone"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU="
 }
 ],
 "country_src": "ransomware.live",
@@ -58,7 +67,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-19T02:51:57.366085Z"
 },
 {
 "victim": "Redacted",
