@@ -32,36 +32,26 @@
 "facts": {}
 },
 {
-"victim": "ExteNet Systems",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-19T16:20:28.214101Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
 "victim": "Industrial Louvers, Inc.",
 "group": "barracuda",
-"country": "",
-"sector": "",
-"date": "2026-12-19T14:18:52.883432Z",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-19T13:20:46.434247Z",
 "domain": "",
-"description": "",
+"description": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactu",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/barracuda"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-19T13:20:32.238516Z",
+"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png"
 },
 {
 "victim": "Welgen One of Kentucky,  LLC",
@@ -107,6 +97,33 @@
 "users": 1367,
 "third_parties": 17,
 "total": 1392
+}
+},
+{
+"victim": "ExteNet Systems",
+"group": "qilin",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-19T13:14:48.212016Z",
+"domain": "extenet.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu"
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
