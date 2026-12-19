@@ -864,6 +864,48 @@
 "facts": {}
 },
 {
+"victim": "Carlsberg Polska",
+"group": "alduin",
+"country": "Poland",
+"sector": "Hospitality",
+"date": "2026-12-18T20:50:45.703168Z",
+"domain": "",
+"description": "Carlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code, tax identification number), company-related information (organization name), and postal addresses (stree",
+"attack_date": "2026-12-18T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4="
+}
+],
+"facts": {}
+},
+{
+"victim": "Chiomenti",
+"group": "2027dataleaks",
+"country": "Italy",
+"sector": "Professional Services",
+"date": "2026-12-18T20:50:22.105498Z",
+"domain": "",
+"description": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial workstreams into December 2026.\n\nThe deal papers show how ownership and operations would change hands. Drafts cover business and property leases, financing security, closing conditions and a transitiona",
+"attack_date": "2026-12-18T20:50:07.492989Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/93e6c74cf6f949e904e734a56423e546.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {}
+},
+{
 "victim": "Carlsberg Polska - 222K",
 "group": "alduin",
 "country": "Poland",
@@ -8208,6 +8250,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
