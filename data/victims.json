@@ -511,6 +511,25 @@
 },
 {
 "victim": "J. & G. Twist (Retail) Limited",
+"group": "medusalocker",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-19T10:19:22Z",
+"domain": "",
+"description": "G.Twist (Wholesale) Ltd. wholesales goods, including licensed merchandise such as Harry Potter and Christmas items. The company also tracks orders, inventory, and online sales through payment systems.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40938"
+}
+],
+"facts": {}
+},
+{
+"victim": "J. & G. Twist (Retail) Limited",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -524,6 +543,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "AROBS Transilvania Software",
+"group": "medusalocker",
+"country": "Romania",
+"sector": "",
+"date": "2026-12-19T10:19:21Z",
+"domain": "arobs.com",
+"description": "A software project dump containing application logs, configuration files, .NET library documentation XMLs (EntityFramework, Newtonsoft.Json, SQLite, SSH.NET, protobuf-net), RTF documents, HTML pages, and a zip archive named OptimallSFA.zip, likely related to a sales force automation application.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40939"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 7,
+"users": 4,
+"third_parties": 14,
+"total": 25
+}
 },
 {
 "victim": "AROBS Transilvania Software",
@@ -543,6 +587,31 @@
 },
 {
 "victim": "Volkswagen Konzernlogistik GmbH & Co. OHG",
+"group": "medusalocker",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-19T10:19:20Z",
+"domain": "volkswagen-group.com",
+"description": "A mixed collection of business documents stored on a file server, including PDFs, spreadsheets, XML fiscal documents, and email messages. Filenames suggest invoices, orders, and financial records from multiple sources.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40940"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Volkswagen Konzernlogistik GmbH & Co. OHG",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -556,6 +625,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Rumahduit",
+"group": "medusalocker",
+"country": "Indonesia",
+"sector": "",
+"date": "2026-12-19T10:19:19Z",
+"domain": "rumahduit.id",
+"description": "Archive containing CSV data exports and an OpenNebula context log file associated with the Rumahduit platform, likely related to property listings or real estate data in Indonesia.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40941"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 0,
+"total": 4
+}
 },
 {
 "victim": "Rumahduit",
@@ -575,6 +669,31 @@
 },
 {
 "victim": "Jai Industries",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-19T10:19:18Z",
+"domain": "jaiindustries.com",
+"description": "Archive of commercial invoices, delivery notes, goods receipt notes, e-way bills, certificates, and inter-unit transfer challans for industrial or manufacturing shipments, including domestic proforma invoices and bill-to/ship-to cover pages.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40942"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "Jai Industries",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -588,6 +707,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Hebei Zhongye Communication Technology Service Co., Ltd.",
+"group": "medusalocker",
+"country": "China",
+"sector": "",
+"date": "2026-12-19T10:19:17Z",
+"domain": "zcemotor.com",
+"description": "Collection of daily system logs, configuration spreadsheets for telecom plans and channel fees, and miscellaneous server configuration files, likely from a telecommunications operator's social channel billing or operations team.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40943"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hebei Zhongye Communication Technology Service Co., Ltd.",
@@ -607,6 +751,31 @@
 },
 {
 "victim": "Rosado 13 - Comercial De Combustiveis Ltda",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-19T10:19:16Z",
+"domain": "empresas.serasaexperian.com.br",
+"description": "A miscellaneous file dump containing Brazilian fiscal NF-e XML invoices, pfSense firewall configuration backups for multiple network devices, and assorted compressed archives.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40944"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Rosado 13 - Comercial De Combustiveis Ltda",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -620,6 +789,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Azienda Ospedaliero-Universitaria Pisana",
+"group": "medusalocker",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-19T10:19:15Z",
+"domain": "ao-pisa.toscana.it",
+"description": "A collection of miscellaneous files including software documentation, license agreements, configuration files, PDF documents, and spreadsheets from various unrelated sources, likely accumulated on a shared file server or workstation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40945"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 144,
+"third_parties": 17,
+"total": 165
+}
 },
 {
 "victim": "Azienda Ospedaliero-Universitaria Pisana",
@@ -639,6 +833,31 @@
 },
 {
 "victim": "One Budget Hotel",
+"group": "medusalocker",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-19T10:19:14Z",
+"domain": "onebudgethotel.net",
+"description": "A mixed file dump containing hotel and food-and-beverage operational documents, including daily flash reports, cost reconciliation reports, menu details in XML, and numerous Advisor log files. The content appears related to hospitality management and financial reporting.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40946"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "One Budget Hotel",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -652,6 +871,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Medva GIS Ltd",
+"group": "medusalocker",
+"country": "Israel",
+"sector": "",
+"date": "2026-12-19T10:19:12Z",
+"domain": "medva-gis.com",
+"description": "Collection of AutoCAD drawings, GIS shapefiles, and spreadsheet exports related to municipal water supply, sewerage systems, and infrastructure planning, including elevation plans, utility pole locations, and land-use layers.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40947"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Medva GIS Ltd",
@@ -671,6 +915,31 @@
 },
 {
 "victim": "Casa de David Tabernáculo Espírita para Excepcionais",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-19T10:19:11Z",
+"domain": "casadedavid.org.br",
+"description": "Archive containing operational documents from a health and rehabilitation facility, including quarterly activity reports, treatment plans for occupational therapy, aquatic activities, yoga, and game therapy, service contracts, procurement lists, inspection routes, and comparative service delivery reports spanning multiple years.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40948"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Casa de David Tabernáculo Espírita para Excepcionais",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -684,6 +953,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Hospital de Caridade Santa Rita",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-19T10:19:10Z",
+"domain": "hospitalsantaritatriunfo.com.br",
+"description": "A collection of individually named PDF documents, likely personnel or client records, stored on a file server. Files are prefixed with a common identifier and include personal names and dates, suggesting HR, legal, or administrative documentation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40949"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hospital de Caridade Santa Rita",
@@ -703,6 +997,31 @@
 },
 {
 "victim": "Emmbros Autocomp Ltd",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-19T10:19:09Z",
+"domain": "emmbros.com",
+"description": "Collection of technical documentation, configuration files, certificates, and API references for Infor OS (Operating System) server components, including IDM workflows, MES services, and microservices related to the Infor enterprise software platform.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40950"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "Emmbros Autocomp Ltd",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -719,6 +1038,31 @@
 },
 {
 "victim": "Apex Footwear Limited",
+"group": "medusalocker",
+"country": "Bangladesh",
+"sector": "",
+"date": "2026-12-19T10:19:08Z",
+"domain": "apexfootwearltd.com",
+"description": "A collection of Excel spreadsheets related to VAT return preparation, including local purchase, import purchase, VDS upload samples, and branch-level transaction files. The archive contains purchase notes, upload error reports, and branch data files organized by note numbers and branch codes.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40951"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 7,
+"users": 2,
+"third_parties": 17,
+"total": 26
+}
+},
+{
+"victim": "Apex Footwear Limited",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -732,6 +1076,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Woodlane Cabinet Company",
+"group": "medusalocker",
+"country": "United States",
+"sector": "",
+"date": "2026-12-19T10:19:07Z",
+"domain": "woodlane.co",
+"description": "A collection of construction project documents including architectural and engineering specifications, submittals, equipment schedules, shop drawings, and contract specifications for various commercial and institutional building projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40952"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Woodlane Cabinet Company",
@@ -10086,6 +10455,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com"
 ]
