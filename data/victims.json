@@ -1,5 +1,21 @@
 [
 {
+"victim": "Transocean Ltd",
+"group": "falcon",
+"country": "",
+"sector": "",
+"date": "2026-12-19T12:18:13.596323Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+}
+],
+"facts": {}
+},
+{
 "victim": "Revenue",
 "group": "blacknevas",
 "country": "",
