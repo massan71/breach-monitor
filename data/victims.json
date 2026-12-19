@@ -1,16 +1,80 @@
 [
 {
-"victim": "Transocean Ltd",
-"group": "falcon",
+"victim": "Welgen One of Kentucky,  LLC",
+"group": "metaencryptor",
 "country": "",
 "sector": "",
-"date": "2026-12-19T12:18:13.596323Z",
+"date": "2026-12-19T13:19:10.935959Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/falcon"
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "SolidCAM",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-19T13:19:09.980569Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Savills PLC",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-19T13:19:08.902091Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "MSU Billings Foundation",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-19T13:19:07.913936Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Beetmann",
+"group": "metaencryptor",
+"country": "",
+"sector": "",
+"date": "2026-12-19T13:19:06.812906Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
 }
 ],
 "facts": {}
@@ -289,22 +353,6 @@
 "facts": {}
 },
 {
-"victim": "Hilcorp Energy Company",
-"group": "falcon",
-"country": "",
-"sector": "",
-"date": "2026-12-19T10:19:28.183764Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/falcon"
-}
-],
-"facts": {}
-},
-{
 "victim": "J. & G. Twist (Retail) Limited",
 "group": "bavacai",
 "country": "",
@@ -575,6 +623,50 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Hilcorp Energy Company",
+"group": "falcon",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-19T09:24:47.005951Z",
+"domain": "",
+"description": "Energy",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24="
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T09:24:14.957885Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
+},
+{
+"victim": "Transocean Ltd",
+"group": "falcon",
+"country": "Switzerland",
+"sector": "Energy & Utilities",
+"date": "2026-12-19T09:23:55.975138Z",
+"domain": "",
+"description": "Energy - (NYSE: RIG)",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u"
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T09:23:23.880553Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
 },
 {
 "victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
