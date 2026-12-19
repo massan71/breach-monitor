@@ -1,5 +1,21 @@
 [
 {
+"victim": "Industrial Louvers, Inc.",
+"group": "barracuda",
+"country": "",
+"sector": "",
+"date": "2026-12-19T14:18:52.883432Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/barracuda"
+}
+],
+"facts": {}
+},
+{
 "victim": "Welgen One of Kentucky,  LLC",
 "group": "metaencryptor",
 "country": "",
