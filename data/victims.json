@@ -1,21 +1,5 @@
 [
 {
-"victim": "MERCURY DRUG CORPORATION",
-"group": "tempest",
-"country": "",
-"sector": "",
-"date": "2026-12-18T23:18:10.838276Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/tempest"
-}
-],
-"facts": {}
-},
-{
 "victim": "Dexplo",
 "group": "bavacai",
 "country": "",
@@ -830,6 +814,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "MERCURY DRUG CORPORATION",
+"group": "tempest",
+"country": "Philippines",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-18T22:04:28.164690Z",
+"domain": "",
+"description": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil status, salary rates, and all four Philippine government identifiers (SSS, Pag-IBIG, TIN, PhilHealth) at 97–",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/tempest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q="
+}
+],
+"facts": {},
+"attack_date": "2026-12-18T22:04:02.316090Z",
+"data_size": "69.4 MB",
+"screenshot": "https://images.ransomware.live/victims/14ebdc2c047e946526b16a897ec97703.png"
 },
 {
 "victim": "AidKit",
