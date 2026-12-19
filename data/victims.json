@@ -787,7 +787,7 @@
 "country": "United States",
 "sector": "Energy & Utilities",
 "date": "2026-12-19T09:24:47.005951Z",
-"domain": "",
+"domain": "hilcorp.com",
 "description": "Energy",
 "sources": [
 {
@@ -797,11 +797,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SGlsY29ycCBFbmVyZ3kgQ29tcGFueUBGYWxjb24="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40937"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-19T09:24:14.957885Z",
-"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+"infostealer": {
+"employees": 1,
+"users": 2,
+"third_parties": 6,
+"total": 9
+}
 },
 {
 "victim": "Transocean Ltd",
@@ -827,6 +837,31 @@
 },
 {
 "victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
+"group": "medusalocker",
+"country": "Turkey",
+"sector": "",
+"date": "2026-12-19T08:18:39Z",
+"domain": "otteturk.com.tr",
+"description": "A mixed business document dump containing insurance application and collection upload templates for multiple Turkish insurers (AXA, Allianz, Anadolu, Avivas, Cigna Finans), bank-related PDFs, inventory and stock spreadsheets, fiscal XML files, and SQL scripts.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40936"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -847,7 +882,7 @@
 "country": "United States",
 "sector": "Government & Defense",
 "date": "2026-12-19T04:02:11.375310Z",
-"domain": "",
+"domain": "usps.com",
 "description": "Status: Pending | Data size: 7.7 MB",
 "sources": [
 {
@@ -857,38 +892,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40933"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-19T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/63a20aa08d5334180be94f32cebb11fc.png"
-},
-{
-"victim": "Banlaw.com",
-"group": "endzone",
-"country": "Australia",
-"sector": "Professional Services",
-"date": "2026-12-19T02:52:18.566684Z",
-"domain": "banlaw.com",
-"description": "Revenue: $27.8 Million\n\nBanlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle c",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/endzone"
-},
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l"
-}
-],
-"facts": {},
+"screenshot": "https://images.ransomware.live/victims/63a20aa08d5334180be94f32cebb11fc.png",
 "infostealer": {
-"employees": 0,
-"users": 4,
-"third_parties": 1,
-"total": 5
-},
-"attack_date": "2026-12-19T02:52:17.706831Z"
+"employees": 5,
+"users": 134913,
+"third_parties": 2,
+"total": 134920
+}
 },
 {
 "victim": "UCA General Insurance Services, Inc.",
@@ -938,6 +956,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Dexplo",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-18T23:17:41Z",
+"domain": "dexplo.org",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40932"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Dexplo",
@@ -1604,6 +1647,31 @@
 },
 {
 "victim": "Radiologie Mailloux",
+"group": "medusalocker",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-18T22:18:32Z",
+"domain": "radiologiemailloux.com",
+"description": "The company is engaged in radiology and medical services, as confirmed by its name and mentions of a radiologists' association in the archive documents.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40910"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Radiologie Mailloux",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1681,6 +1749,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Agropecuaria Punta Larga",
+"group": "medusalocker",
+"country": "Venezuela",
+"sector": "",
+"date": "2026-12-18T22:18:27Z",
+"domain": "puntalarga.net",
+"description": "Organization with 16 emails extracted. Domain: o.j..ut",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40915"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Agropecuaria Punta Larga",
@@ -1828,6 +1921,31 @@
 },
 {
 "victim": "FALCO SISTEMAS",
+"group": "medusalocker",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-18T22:18:17Z",
+"domain": "falcosistemas.com.br",
+"description": "Data is being prepared for publication.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40925"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "FALCO SISTEMAS",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1880,7 +1998,7 @@
 "country": "Philippines",
 "sector": "Retail & E-Commerce",
 "date": "2026-12-18T22:04:28.164690Z",
-"domain": "",
+"domain": "mercurydrug.com",
 "description": "TMPST-012. Philippine pharmacy giant's workforce dossier held — 14.7k employees, government IDs, and payroll. Complete export of the ePortal employee database of the Philippines' dominant drugstore chain: 14,675 fully-populated HR records with legal names, home addresses, birth dates, civil status, salary rates, and all four Philippine government identifiers (SSS, Pag-IBIG, TIN, PhilHealth) at 97–",
 "sources": [
 {
@@ -1890,20 +2008,30 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40931"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T22:04:02.316090Z",
 "data_size": "69.4 MB",
-"screenshot": "https://images.ransomware.live/victims/14ebdc2c047e946526b16a897ec97703.png"
+"screenshot": "https://images.ransomware.live/victims/14ebdc2c047e946526b16a897ec97703.png",
+"infostealer": {
+"employees": 0,
+"users": 66,
+"third_parties": 3,
+"total": 69
+}
 },
 {
 "victim": "AidKit",
 "group": "rhysida",
-"country": "",
+"country": "Macedonia",
 "sector": "Healthcare",
 "date": "2026-12-18T21:17:30.423141Z",
-"domain": "",
+"domain": "aidkit.com",
 "description": "AidKit Profiles of 38,704 applicants: name, date of birth, full address, phone, e-mail,income band, race, ethnicity, pregnancy status and due date. applicantinfo holdsabout 80 million key-value rows, up to 1,552 keys per person.USD 105,349,472 paid out in 87,496 grants across 33 programmes.Medical documents of pregnant applicants: 1,949 S3 links (ultrasounds, physiciannotes)96,490 US Bank card eve",
 "sources": [
 {
@@ -1913,11 +2041,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40928"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T21:17:16.636525Z",
-"screenshot": "https://images.ransomware.live/victims/62f26af6c2ff6edc952fb016e66c4be1.png"
+"screenshot": "https://images.ransomware.live/victims/62f26af6c2ff6edc952fb016e66c4be1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Levitt-Safety",
@@ -1925,7 +2063,7 @@
 "country": "Canada",
 "sector": "Manufacturing",
 "date": "2026-12-18T21:16:57.678532Z",
-"domain": "",
+"domain": "levitt-safety.com",
 "description": "Levitt-Safety 218,954 files, 1,030.8 GB63 department shares (HR, Accounting, Audit, Bids & Tenders,Quality Assurance, Service Record Keeping, Fort McMurray, etc.);IT_Folder: passwords, licences, policies, drivers;~500 employee files: SIN, date of birth, home address, banking details,salary, disciplinary records.Separate folder 'Employee Files - Medical (Restricted)': medical notes,surgeries, restr",
 "sources": [
 {
@@ -1935,11 +2073,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40929"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T21:16:30.513053Z",
-"screenshot": "https://images.ransomware.live/victims/38abe81d0ef2b4a0334bbf100d5f1715.png"
+"screenshot": "https://images.ransomware.live/victims/38abe81d0ef2b4a0334bbf100d5f1715.png",
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 1,
+"total": 3
+}
 },
 {
 "victim": "Carlsberg Polska",
@@ -8114,10 +8262,10 @@
 {
 "victim": "Ati",
 "group": "medusalocker",
-"country": "",
+"country": "United States",
 "sector": "Technology",
 "date": "2026-12-17T12:38:14.343273Z",
-"domain": "",
+"domain": "atilimited.net",
 "description": "Data is being prepared for publication.",
 "attack_date": "2026-12-17T12:38:02.358559Z",
 "data_size": "",
@@ -8128,9 +8276,19 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXRpQG1lZHVzYWxvY2tlcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40923"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 28,
+"users": 2,
+"third_parties": 28,
+"total": 58
+}
 },
 {
 "victim": "aarazay",
@@ -9332,6 +9490,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40930"
 }
 ],
 "facts": {
@@ -9894,13 +10056,13 @@
 "attack_date": "2026-12-17T06:21:53.723157Z"
 },
 {
-"victim": "***law.com",
+"victim": "Banlaw.com",
 "group": "endzone",
-"country": "",
+"country": "Australia",
 "sector": "Professional Services",
 "date": "2026-12-17T06:21:34.958104Z",
-"domain": "law.com",
-"description": "Revenue: $27.8 Million\n\n***law.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle c",
+"domain": "banlaw.com",
+"description": "Revenue: $27.8 Million\n\nBanlaw.com is an Australian headquartered industrial technology and manufacturing company specializing in fluid management and liquid asset intelligence. They design hardware, software, and site infrastructure to help heavy industries safely transfer, store, monitor, and track high-value fluids—primarily diesel fuel, lubricants, and chemicals—from bulk delivery to vehicle c",
 "sources": [
 {
 "name": "RansomLook",
@@ -9908,17 +10070,24 @@
 },
 {
 "name": "ransomware.live",
-"url": "https://www.ransomware.live/id/KioqbGF3LmNvbUBFbmRab25l"
+"url": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40934"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-17T06:21:34.310317Z",
 "infostealer": {
 "employees": 0,
-"users": 883,
-"third_parties": 0,
-"total": 883
-}
+"users": 4,
+"third_parties": 1,
+"total": 5
+},
+"attack_date": "2026-12-19T02:52:17.706831Z",
+"masked_as": [
+"***law.com"
+]
 },
 {
 "victim": "Chesterfield Township",
