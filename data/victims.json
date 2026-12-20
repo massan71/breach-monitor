@@ -4,64 +4,93 @@
 "group": "sanguis",
 "country": "",
 "sector": "",
-"date": "2026-12-20T00:11:22.555751Z",
+"date": "2026-12-19T23:31:46.184846Z",
 "domain": "",
-"description": "",
+"description": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector: Contracting / Maintenance. Records: 2,034. Ransom ask: $150,000 (XMR). Status: open. Claimed data: portal user",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-19T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/154f0d96fe45d3bcc5a733e3400aed8f.png"
 },
 {
 "victim": "NAZIH GROUP",
 "group": "sanguis",
 "country": "",
-"sector": "",
-"date": "2026-12-20T00:11:21.447555Z",
+"sector": "Other",
+"date": "2026-12-19T23:31:10.180251Z",
 "domain": "",
-"description": "",
+"description": "CASE-13. An Odoo 8 estate with six production databases fell to a NUL-byte authentication bypass. The result is uid 1 â superuser â across HR, ecommerce, the IT ERP, the live service centre and fleet, with the domain Administrator bind and the SMTP credentials alongside it. The estate is down and has stayed down. Sector: Trading / Service. Records: 32,274. Ransom ask: $450,000 (XMR). Status: o",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-18T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/c3473da87484f69288c159bc9c9ec7c9.png"
 },
 {
 "victim": "CIRSA",
 "group": "sanguis",
-"country": "",
-"sector": "",
-"date": "2026-12-20T00:11:20.348126Z",
+"country": "Spain",
+"sector": "Hospitality",
+"date": "2026-12-19T23:30:23.789973Z",
 "domain": "",
-"description": "",
+"description": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops. Records: 4,790. Status: open. Claimed data: employee master: 4,790 team_admin records, 323 approvers; con",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-17T08:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/9ee617cf05173fd594e795a0536a6d5e.png"
 },
 {
 "victim": "Office Public de l'Habitat d'Aubervilliers",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-20T00:11:17.277941Z",
-"domain": "",
+"country": "France",
+"sector": "Other",
+"date": "2026-12-19T23:16:24.292146Z",
+"domain": "oph-aubervilliers.fr",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-19T00:00:00Z",
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "Brady",
@@ -80,6 +109,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QnJhZHlAU2hpYmE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shiba"
 }
 ],
 "facts": {},
@@ -10733,6 +10766,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -20130,6 +20164,29 @@
 "users": 1,
 "third_parties": 1,
 "total": 2
+}
+},
+{
+"victim": "BTEE SA",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Energy & Utilities",
+"date": "2026-12-13T17:15:19.370993Z",
+"domain": "app.bteesa.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
