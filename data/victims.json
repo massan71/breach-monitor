@@ -1120,6 +1120,25 @@
 },
 {
 "victim": "Studio Dentistico Salaris",
+"group": "medusalocker",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-19T10:19:06Z",
+"domain": "",
+"description": "Collection of dental laboratory documents including patient records, orthodontic and prosthetic prescriptions, conformity certificates for crowns and dental work, patient informed consents, invoices, and clinical documentation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40953"
+}
+],
+"facts": {}
+},
+{
+"victim": "Studio Dentistico Salaris",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -10455,6 +10474,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
