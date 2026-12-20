@@ -10767,6 +10767,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -20167,29 +20168,6 @@
 }
 },
 {
-"victim": "BTEE SA",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Energy & Utilities",
-"date": "2026-12-13T17:15:19.370993Z",
-"domain": "app.bteesa.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Maschek Automobile GmbH",
 "group": "play",
 "country": "Germany",
@@ -20345,10 +20323,10 @@
 }
 },
 {
-"victim": "BTEE Airport Leak",
+"victim": "BTEE SA",
 "group": "ven0m",
 "country": "Switzerland",
-"sector": "Transportation",
+"sector": "Energy & Utilities",
 "date": "2026-12-13T16:14:29.080331Z",
 "domain": "app.bteesa.com",
 "description": "Sector: Airport Managment | Status: FULL | Data size: 50 MB\nBTEE SA Swiss expertise in environmental services, safety and airport operations\nFounded in 1990, BTEE SA supports clients with practical consulting and training in environmental management, safety and airport operations. With offices in Geneva and Sembrancher, Switzerland, and Anvaing, Belgium, the company combines local knowledge with i",
@@ -20366,8 +20344,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40328"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
