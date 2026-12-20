@@ -1,5 +1,26 @@
 [
 {
+"victim": "Auto Contrôle Savoyard",
+"group": "alduin",
+"country": "France",
+"sector": "Manufacturing",
+"date": "2026-12-20T17:50:19.777081Z",
+"domain": "",
+"description": "Auto Contrôle Savoyard, a specialized vehicle inspection facility located in Aix-les-Bains, in Savoie, reportedly had a leaked 371,040 KB and 26,881 KB JSONL file containing customers/vehicles data, including customer names and surnames, email addresses, phone numbers, vehicle registration numbers (license plates), vehicle information (make, model, VIN and energy type), commercial information (ser",
+"attack_date": "2026-12-20T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu"
+}
+],
+"facts": {}
+},
+{
 "victim": "Neptune Marine",
 "group": "rhysida",
 "country": "",
@@ -11085,6 +11106,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
