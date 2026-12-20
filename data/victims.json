@@ -1,5 +1,53 @@
 [
 {
+"victim": "Neptune Marine",
+"group": "rhysida",
+"country": "",
+"sector": "Transportation",
+"date": "2026-12-20T15:16:39.295641Z",
+"domain": "",
+"description": "Neptune Marine 315,097 files, 867 GBStructure: complete project archive, complete HR archive, completemanagement reporting, financial administration of 15+ legal entities,e-mail archive of the Co-CEO.393 personnel folders (243 current + 150 former employees).About 900 scanned identity documents (passports, ID cards, drivinglicences, diplomas, VCA/SCC certificates).20 BSN numbers in one unprotected",
+"attack_date": "2026-12-20T15:16:11.043062Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/829a3d6cd7eabd82f8712a72e81f694a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Greater Augusta Utility District",
+"group": "qilin",
+"country": "United States",
+"sector": "Energy & Utilities",
+"date": "2026-12-20T15:15:43.086340Z",
+"domain": "greateraugustautilitydistrict.org",
+"description": "",
+"attack_date": "2026-12-20T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "First Community Credit Union",
 "group": "rhysida",
 "country": "United States",
@@ -11037,6 +11085,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
