@@ -1,5 +1,176 @@
 [
 {
+"victim": "BTEE Airport Leak",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:28.921133Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "Letunnel.com",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:27.870263Z",
+"domain": "letunnel.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 0,
+"total": 9
+}
+},
+{
+"victim": "City of Liddes",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:26.738608Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "Valais State Employee Union",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:25.733886Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kimai Valais",
+"group": "ven0m",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:24.680038Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"facts": {}
+},
+{
+"victim": "ISCKSA",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:22.555751Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "NAZIH GROUP",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:21.447555Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "CIRSA",
+"group": "sanguis",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:20.348126Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Office Public de l'Habitat d'Aubervilliers",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-20T00:11:17.277941Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "W_______ Law Firm",
+"group": "subrosa",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-19T20:16:16.264024Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have verified, factual information about a specific company called \"W_______ Law Firm\" since the name is partially redacted/anonymized and doesn't correspond to a specific, identifiable organization I can confirm details about. Providing a description would risk fabricating information about a real or fictional entity.\n\nIf you can provide the full, unredacted company na",
+"attack_date": "2026-12-19T20:16:12.826926Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V19fX19fX18gTGF3IEZpcm1AU3ViLVJvc2E="
+}
+],
+"facts": {}
+},
+{
 "victim": "[DISCLOSED]Southwest Recovery Services",
 "group": "ransomhouse",
 "country": "",
@@ -2515,6 +2686,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
 "facts": {}
@@ -2645,6 +2820,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
 "facts": {},
@@ -2699,6 +2878,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
 }
 ],
 "facts": {},
@@ -10474,6 +10657,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
@@ -20004,7 +20188,7 @@
 "victim": "JMCO",
 "group": "ven0m",
 "country": "Switzerland",
-"sector": "",
+"sector": "Hospitality",
 "date": "2026-12-13T16:14:48.822972Z",
 "domain": "jm-contactless.ch",
 "description": "Sector: Payment Proccessor | Status: FULL | Data size: 223 MB\nJM Contactless — jmco.ch Swiss cashless wristband platform — festivals, events, ski stations\nJM Contactless is the Swiss company behind the wristband cashless payment platform used by hundreds of festivals, sports events and venues — the bracelets, the mobile apps, the payment terminals, the whole stack. This is the company whose compro",
