@@ -1,5 +1,26 @@
 [
 {
+"victim": "Nan Jen Natural Gas Co., Ltd",
+"group": "wallstreet",
+"country": "Taiwan",
+"sector": "Energy & Utilities",
+"date": "2026-12-20T18:29:40.699542Z",
+"domain": "",
+"description": "Description: NAN JEHN NATURAL GAS CO., LTD is part of the Natural Gas Distribution industry and is located in Kaohsiung City Kaohsiung Taiwan.\n\nKey Principal: Jing Yu Li",
+"attack_date": "2026-12-20T18:25:51Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0"
+}
+],
+"facts": {}
+},
+{
 "victim": "Auto Contrôle Savoyard",
 "group": "alduin",
 "country": "France",
@@ -11106,6 +11127,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
