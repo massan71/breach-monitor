@@ -2,26 +2,10 @@
 {
 "victim": "BTEE Airport Leak",
 "group": "ven0m",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Transportation",
 "date": "2026-12-20T00:11:28.921133Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
-"victim": "Letunnel.com",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-20T00:11:27.870263Z",
-"domain": "letunnel.com",
+"domain": "app.bteesa.com",
 "description": "",
 "sources": [
 {
@@ -30,44 +14,13 @@
 }
 ],
 "facts": {},
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
-"users": 9,
+"users": 0,
 "third_parties": 0,
-"total": 9
+"total": 0
 }
-},
-{
-"victim": "City of Liddes",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-20T00:11:26.738608Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
-},
-{
-"victim": "Valais State Employee Union",
-"group": "ven0m",
-"country": "",
-"sector": "",
-"date": "2026-12-20T00:11:25.733886Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"facts": {}
 },
 {
 "victim": "Kimai Valais",
@@ -148,6 +101,90 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Letunnel.com",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Technology",
+"date": "2026-12-19T21:18:38.998821Z",
+"domain": "letunnel.com",
+"description": "Sector: Tunnel Operator | Status: FULL | Data size: 30 MB\nGRAND-SAINT-BERNARD TUNNEL — CONTROL-ROOM SYSTEM LEAK (TGSB/SISEX, letunnel.com) Part of the JMCO.ch leak — the maintenance system of a binational alpine road tunnel, with the control room's own credentials\nThis archive is part of our JMCO.ch leak: the complete source code of the GMAO — the maintenance-management system of the Grand-Saint-B",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 0,
+"total": 9
+},
+"attack_date": "2026-12-19T21:18:38.544840Z",
+"data_size": "30 MB"
+},
+{
+"victim": "City of Liddes",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Government & Defense",
+"date": "2026-12-19T21:18:18.773983Z",
+"domain": "liddes.ch",
+"description": "Sector: City | Status: FULL | Data size: 2.9 GB\nSWISS MUNICIPALITY — CITIZEN REGISTER LEAK (Commune de Liddes, Valais) Part of the JMCO.ch leak — a full village registry: every resident, every landowner, every child, with filiation\nThis archive is part of our JMCO.ch leak: the complete data of a Swiss municipality in the Valais, near the Grand-St-Bernard pass\nWhat is inside\nThe citizen & property",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0="
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T21:18:18.326336Z",
+"data_size": "2.9 GB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Valais State Employee Union",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Government & Defense",
+"date": "2026-12-19T21:17:58.189661Z",
+"domain": "fmep.ch",
+"description": "Sector: State Organization | Status: FULL | Data size: 180 MB\nVALAIS STATE EMPLOYEES' UNION — FULL MEMBER DATABASE LEAK (FMEP) Part of the JMCO.ch leak — the membership rolls of a cantonal employees' federation: magistrates, teachers, police, state administration\nThis archive is part of our JMCO.ch leak: the complete member database of a Swiss canton's state employees' federation — the union of ma",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt"
+}
+],
+"facts": {},
+"attack_date": "2026-12-19T21:17:57.541955Z",
+"data_size": "180 MB",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "W_______ Law Firm",
@@ -10657,6 +10694,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
