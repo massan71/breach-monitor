@@ -1,5 +1,34 @@
 [
 {
+"victim": "scigage",
+"group": "incransom",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-20T07:15:12.100906Z",
+"domain": "scigage.com",
+"description": "100GB (including: drawings/diagrams from individual clients, contracts and etc)\r\n\r\nhttps://www.scigage.com/ \r\nStandard Components, LLC, a privately owned business, specializes in the design, build, and certification of Aerospace, Defense and Automotive Checking Fixtures, Holding Fixtures, Transport Fixtures and Assembly Tooling",
+"attack_date": "2026-12-19T06:13:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20="
+}
+],
+"facts": {
+"data": "100 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Bolttech",
 "group": "syntax",
 "country": "Singapore",
@@ -10814,6 +10843,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
