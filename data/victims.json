@@ -1,5 +1,91 @@
 [
 {
+"victim": "First Community Credit Union",
+"group": "rhysida",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-20T14:19:16.154049Z",
+"domain": "",
+"description": "First Community Credit Union 73,476 files. 1,176 GB.First Community Credit Union is the largest credit union in North Dakota: 27 offices in North Dakota and western Minnesota, 1.53 billion dollars in assets and 46,875 members on the NCUA register. Its charter, number 60103, dates from 1939; the administrative office is at 310 10th Street SE, Jamestown. The Call Report for 31 December 2025 shows as",
+"attack_date": "2026-12-20T14:18:31.195213Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9a2de726ee82dd7dcfd9a0cda8a89427.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh"
+}
+],
+"facts": {
+"data": "1,176 GB"
+}
+},
+{
+"victim": "Rocky View County",
+"group": "barracuda",
+"country": "Canada",
+"sector": "Government & Defense",
+"date": "2026-12-20T13:51:57.905543Z",
+"domain": "",
+"description": "Neglect of cybersecurity within the municipal administration of Rocky View County, Canada, has resulted in a massive data breach and a complete shutdown of infrastructure.\nThe administration has refused to engage in negotiations with us, choosing to completely ignore the leak of sensitive government information. Consequently, we have decided to make the incident public; by refusing to cooperate or",
+"attack_date": "2026-12-20T13:51:44.569500Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c1f1e7d24003c7b12e33bf790fe443c8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh"
+}
+],
+"facts": {}
+},
+{
+"victim": "Standish-Sterling Community Schools",
+"group": "barracuda",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-20T13:51:25.923506Z",
+"domain": "",
+"description": "In a data breach at Standish-Sterling Community Schools, student data, grants, financial records and employee records were stolen.\nManagement refused to resolve the incident.\nAvailable for purchase.\nList of files: SSC.txt | Status: selling | $100,000",
+"attack_date": "2026-12-20T13:51:13.196414Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh"
+}
+],
+"facts": {}
+},
+{
+"victim": "Barton Kramer Inc.",
+"group": "barracuda",
+"country": "United States",
+"sector": "",
+"date": "2026-12-20T13:50:54.519266Z",
+"domain": "",
+"description": "Internal Barton Kramer databases, information on sales, purchasing and production.\n153,258 Files\nTarget website: https://bartonkramer.com/\nSCREENTECH.txt | Status: selling | $30,000",
+"attack_date": "2026-12-20T13:50:35.339761Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ=="
+}
+],
+"facts": {}
+},
+{
 "victim": "HOY-VOY: Driving Education Platform",
 "group": "kazu",
 "country": "Spain",
@@ -171,29 +257,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "JMCO Full Festivals",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Hospitality",
-"date": "2026-12-20T00:11:30.069872Z",
-"domain": "jm-contactless.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "ISCKSA",
@@ -10996,6 +11059,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -20519,7 +20583,7 @@
 }
 },
 {
-"victim": "JMCO",
+"victim": "JMCO Full Festivals",
 "group": "ven0m",
 "country": "Switzerland",
 "sector": "Hospitality",
@@ -20540,15 +20604,16 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40322"
 }
 ],
+"country_src": "ransomware.live",
 "facts": {},
-"attack_date": "2026-12-13T16:14:48.383140Z",
-"data_size": "223 MB",
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-13T16:14:48.383140Z",
+"data_size": "223 MB"
 },
 {
 "victim": "BTEE SA",
