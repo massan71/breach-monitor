@@ -1,5 +1,32 @@
 [
 {
+"victim": "HOY-VOY: Driving Education Platform",
+"group": "kazu",
+"country": "Spain",
+"sector": "Education",
+"date": "2026-12-20T13:39:05.684010Z",
+"domain": "hoy-voy.com",
+"description": "Spanish driving school company that provides flexible and innovative driver education. It offers theoretical and practical driving lessons for cars and motorcycles, refresher driving courses, and professional driver training The company combines in-person instruction with online learning tools, an AI-powered practice test system, and a mobile app to help students prepare for driving exams, manage",
+"attack_date": "2026-12-20T13:39:04.454801Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1538,
+"third_parties": 0,
+"total": 1538
+}
+},
+{
 "victim": "catalyst.com",
 "group": "lockbit5",
 "country": "",
@@ -144,6 +171,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "JMCO Full Festivals",
+"group": "ven0m",
+"country": "Switzerland",
+"sector": "Hospitality",
+"date": "2026-12-20T00:11:30.069872Z",
+"domain": "jm-contactless.ch",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ven0m"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "ISCKSA",
@@ -10924,6 +10974,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
