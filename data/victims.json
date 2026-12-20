@@ -1,5 +1,26 @@
 [
 {
+"victim": "MC Real Estate Investments",
+"group": "panzer",
+"country": "",
+"sector": "Other",
+"date": "2026-12-20T05:55:23.478417Z",
+"domain": "",
+"description": "MC Inversiones Inmobiliarias was founded in Lima in 2008 by Carlos Manuel Martínez Milón. Since then, the company has specialized in developing residential projects in the city's most established districts, with a strong presence in San Isidro and a diverse portfolio ranging from boutique buildings to mid-scale projects in Miraflores and other high-demand districts.",
+"attack_date": "2026-12-20T05:38:19Z",
+"data_size": "42GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1c08a910461d9321dcc92fbcc5a404c3.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy"
+}
+],
+"facts": {}
+},
+{
 "victim": "ISCKSA",
 "group": "sanguis",
 "country": "",
@@ -10766,6 +10787,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
