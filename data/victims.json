@@ -1,5 +1,26 @@
 [
 {
+"victim": "Bolttech",
+"group": "syntax",
+"country": "Singapore",
+"sector": "Financial Services",
+"date": "2026-12-20T06:30:15.030139Z",
+"domain": "",
+"description": "A global insurtech company that helps businesses offer embedded insurance and protection products. (450k+ records)",
+"attack_date": "2026-12-20T06:29:58.328205Z",
+"data_size": "34 MB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/4f35682db0ab83f7e78fe755abe84259.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4"
+}
+],
+"facts": {}
+},
+{
 "victim": "MC Real Estate Investments",
 "group": "panzer",
 "country": "",
@@ -299,7 +320,7 @@
 "country": "",
 "sector": "Technology",
 "date": "2026-12-19T16:10:00Z",
-"domain": "",
+"domain": "gojitsu.com",
 "description": "Jitsu (formerly AxleHire) US last-mile delivery carrier rebranded in 2024, running parcels for HelloFresh, EveryPlate, Factor 75 and similar brands out of its own routing and tracking stack.\n\nWe hold the live tracking database: 3,377,644 shipment records. 1,168,479 with exact street, apartment number and full mobile number, the rest with city, ZIP and coordinates; plus order IDs, masked emails, tw",
 "sources": [
 {
@@ -314,7 +335,13 @@
 "facts": {},
 "attack_date": "2026-12-19T16:10:00Z",
 "data_size": "2.4 GB",
-"screenshot": "https://images.ransomware.live/victims/de9bda7a68730f65a2227813e58e8b8e.png"
+"screenshot": "https://images.ransomware.live/victims/de9bda7a68730f65a2227813e58e8b8e.png",
+"infostealer": {
+"employees": 0,
+"users": 12,
+"third_parties": 0,
+"total": 12
+}
 },
 {
 "victim": "Cens",
@@ -10787,6 +10814,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
