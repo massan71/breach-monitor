@@ -1,5 +1,26 @@
 [
 {
+"victim": "Hotel Central GmbH",
+"group": "rhysida",
+"country": "Austria",
+"sector": "Hospitality",
+"date": "2026-12-20T10:09:50.406573Z",
+"domain": "",
+"description": "Hotel Central GmbH Passports and ID cards of the whole family: Martin (1961), Anita (1960),Jil (1997), Mark (1991), Daniel (Serbia), Peter (1999); plus the childIda's medical record.Staff passports (Bosnia, Hungary, Slovakia, Romania) and contracts.Guest database: 19,504 records (name, e-mail, segment) plus an extendednewsletter list with phones, addresses and dates of birth.Password list for abou",
+"attack_date": "2026-12-20T10:09:27.229640Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/730a0030b87b36a103fc9a9b75b467db.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE="
+}
+],
+"facts": {}
+},
+{
 "victim": "scigage",
 "group": "incransom",
 "country": "United States",
@@ -10849,6 +10870,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
