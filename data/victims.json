@@ -1,5 +1,59 @@
 [
 {
+"victim": "catalyst.com",
+"group": "lockbit5",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-20T11:46:59.375735Z",
+"domain": "catalyst.com",
+"description": "We partner with B2B companies at the inflection point from startup to expansion.",
+"attack_date": "2026-12-20T11:40:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/2d3e868d81f0b25f44cbf007c1febc93.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 4,
+"total": 5
+}
+},
+{
+"victim": "Zalutsky & Pinski, Ltd",
+"group": "pear",
+"country": "United States",
+"sector": "",
+"date": "2026-12-20T11:14:37.894827Z",
+"domain": "zapbillsnow.com",
+"description": "Leading law firm with over 50 years of experience in bankruptcy law",
+"attack_date": "2026-12-17T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/db3f55ade0705cf23c2f2d6edbd97f20.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Hotel Central GmbH",
 "group": "rhysida",
 "country": "Austria",
@@ -10870,6 +10924,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
