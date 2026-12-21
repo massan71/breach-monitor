@@ -1,5 +1,53 @@
 [
 {
+"victim": "Punjab Milk Foods",
+"group": "moneymessage",
+"country": "",
+"sector": "",
+"date": "2026-12-21T14:19:28.917335Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/money%20message"
+}
+],
+"facts": {}
+},
+{
+"victim": "m5 Marketing Communications",
+"group": "moneymessage",
+"country": "",
+"sector": "",
+"date": "2026-12-21T14:19:27.899050Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/money%20message"
+}
+],
+"facts": {}
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "",
+"sector": "",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"facts": {}
+},
+{
 "victim": "Momentum Textiles & Wallcovering",
 "group": "ransomhouse",
 "country": "",
@@ -12242,6 +12290,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
