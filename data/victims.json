@@ -1,5 +1,21 @@
 [
 {
+"victim": "ClaimLion Law",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-21T20:19:02.272084Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
 "victim": "Huber-Recht",
 "group": "spacebears",
 "country": "",
@@ -463,97 +479,6 @@
 "facts": {}
 },
 {
-"victim": "Palomar Technologies",
-"group": "globalsecret",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-21T17:18:25.950604Z",
-"domain": "www.palomartechnologies.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/global%20secret%20group"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "apdglobal.com",
-"group": "2027dataleaks",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T17:18:17.893360Z",
-"domain": "apdglobal.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-},
-"country_src": "ransomware.live"
-},
-{
-"victim": "aspect-studios.com",
-"group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T17:18:16.876857Z",
-"domain": "aspect-studios.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "avancecro.com",
-"group": "2027dataleaks",
-"country": "CR",
-"sector": "Professional Services",
-"date": "2026-12-21T17:18:15.879533Z",
-"domain": "avancecro.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-},
-"country_src": "ransomware.live"
-},
-{
 "victim": "bureauplattner.com",
 "group": "2027dataleaks",
 "country": "",
@@ -709,17 +634,51 @@
 }
 },
 {
+"victim": "Palomar Technologies",
+"group": "globalsecret",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-21T15:56:47.963598Z",
+"domain": "palomartechnologies.com",
+"description": "Country: California 92009, US |\nWebsite: www.palomartechnologies.com |\nRevenue: $74 Million |\nIndustry: Electronics, Manufacturing, Semiconductors |\nEmployees: 100-150 | \nProperties: 1.52 TB (604,894 Files, 81,429 Folders)",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFsb21hciBUZWNobm9sb2dpZXNAR2xvYmFsIFNlY3JldCBHcm91cA=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-21T15:55:59.333183Z",
+"data_size": "1.52 TB",
+"screenshot": "https://images.ransomware.live/victims/ba62187b4484a92e044a85ae584d1ddd.png"
+},
+{
 "victim": "adpconsulting.com",
 "group": "2027dataleaks",
 "country": "United States",
 "sector": "Professional Services",
-"date": "2026-12-21T16:19:20.056989Z",
+"date": "2026-12-21T15:52:40.726144Z",
 "domain": "adpconsulting.com",
-"description": "",
+"description": "ADP Consulting’s internal files expose the people behind its engineering business. Current staff rosters record names, roles, disciplines, offices and start dates, while recruitment files contain detailed career histories, personal contact and birth information, salary expectations and confidential interview assessments.\n\nThe records also include immigration checks and identity-document details, c",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWRwY29uc3VsdGluZy5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -729,20 +688,26 @@
 "third_parties": 0,
 "total": 0
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-21T15:52:26.241642Z",
+"screenshot": "https://images.ransomware.live/victims/187621f9d463e850d411da1c83d09a42.png"
 },
 {
 "victim": "aerzen.com",
 "group": "2027dataleaks",
 "country": "Germany",
 "sector": "Manufacturing",
-"date": "2026-12-21T16:19:19.044946Z",
+"date": "2026-12-21T15:52:06.042115Z",
 "domain": "aerzen.com",
-"description": "",
+"description": "AERZEN’s internal files expose the engineering and commercial machinery behind its international operations. Project records include wastewater-treatment designs, equipment proposals, control-system requirements and maintenance scopes. Supplier pricing, customer contacts, contractual terms and corporate bank settlement instructions sit alongside them.\n\nThe material reaches current projects and int",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWVyemVuLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -752,7 +717,95 @@
 "third_parties": 8,
 "total": 114
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-21T15:51:52.373137Z",
+"screenshot": "https://images.ransomware.live/victims/a31afbb6f463295d2a2b64d9b33cae13.png"
+},
+{
+"victim": "apdglobal.com",
+"group": "2027dataleaks",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T15:51:32.337105Z",
+"domain": "apdglobal.com",
+"description": "15,515 internal files expose the delivery machinery behind APD’s telecommunications projects. Recurring client reports track named sites, project milestones, equipment and fibre requirements, technical faults, approvals, acceptance and closure. The series reaches 15 December 2026.\n\nThe records connect hospitals, commercial buildings, research facilities and financial institutions to the people man",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXBkZ2xvYmFsLmNvbUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-21T15:51:17.732142Z",
+"screenshot": "https://images.ransomware.live/victims/9decc54a2f7b1fac670fb35edece230c.png"
+},
+{
+"victim": "aspect-studios.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "Technology",
+"date": "2026-12-21T15:50:57.737922Z",
+"domain": "aspect-studios.com",
+"description": "ASPECT Studios’ internal files expose both its people and the controls behind client work. Staff schedules record names, roles, FTE patterns, studio attendance, home-working and leave into January 2027. Client and supplier directories add named contacts and project relationships.\n\nInternal audits go beyond routine administration: project fees, missing approvals, variation records, client instructi",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXNwZWN0LXN0dWRpb3MuY29tQDIwMjcgRGF0YWxlYWtz"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-21T15:50:42.857684Z",
+"screenshot": "https://images.ransomware.live/victims/eba6d996ca70095c6db3857a8556840b.png"
+},
+{
+"victim": "avancecro.com",
+"group": "2027dataleaks",
+"country": "CR",
+"sector": "Professional Services",
+"date": "2026-12-21T15:50:22.682247Z",
+"domain": "avancecro.com",
+"description": "5,603 internal files expose clinical-trial participants and the sponsors behind them. Coded medical histories list conditions, procedures, dates and medication use. Laboratory records contain timestamped results, reference limits and clinical assessments; screening trackers add eligibility decisions, recruitment status and participant demographics.\n\nTrial protocols, medical-monitoring material and",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXZhbmNlY3JvLmNvbUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-21T15:50:06.886750Z",
+"screenshot": "https://images.ransomware.live/victims/2ee3093ab3d301b0658ed54fd98472aa.png"
 },
 {
 "victim": "accace.com",
@@ -13128,6 +13181,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
