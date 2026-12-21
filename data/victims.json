@@ -1,5 +1,71 @@
 [
 {
+"victim": "accace.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T16:19:21.130369Z",
+"domain": "accace.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 210,
+"third_parties": 14,
+"total": 234
+}
+},
+{
+"victim": "adpconsulting.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T16:19:20.056989Z",
+"domain": "adpconsulting.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "aerzen.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T16:19:19.044946Z",
+"domain": "aerzen.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 98,
+"third_parties": 8,
+"total": 114
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "",
@@ -48,52 +114,83 @@
 "facts": {}
 },
 {
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Momentum Textiles & Wallcovering",
 "group": "ransomhouse",
-"country": "",
-"sector": "",
-"date": "2026-12-21T13:18:58.873169Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-21T12:44:35.396173Z",
+"domain": "momentumco.com",
+"description": "Momentum Textiles & Wallcovering is the leading supplier of textiles and wallcoverings for the commercial interiors market, headquartered in Irvine, California. The company provides comprehensive design solutions across the hospitality, workplace, healthcare, and education sectors, with a strong focus on sustainability and innovation. Its portfolio spans four specialist brands—Momentum, D.L. Couch",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ransomhouse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ee122681a0b3b02086e42c488e5a01f3.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Happy_seed (Cayman) Limited",
 "group": "eclipse",
-"country": "",
-"sector": "",
-"date": "2026-12-21T13:18:34.976833Z",
-"domain": "",
-"description": "",
+"country": "KY",
+"sector": "Other",
+"date": "2026-12-21T12:22:27.891884Z",
+"domain": "vipthink.cn",
+"description": "The entity is Happy_seed (Cayman) Limited (PeaThink / Hualala / Magic Ears / Happy Childhood / June 1st Education). June 2026 Special Share Repurchase Term Sheet: Total price of US$30,000,000; repurchase of 182,317,060 shares (divided into 3 tranches: 15M / 7M / 8M); QIPO deadline extended to December 31, 2029. Price per share for each round (calculated retroactively from the repurchase allocation",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"facts": {}
 },
 {
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "",
-"sector": "",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFwcHlfc2VlZCAoQ2F5bWFuKSBMaW1pdGVkQEVjbGlwc2U="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/16eac24aad41656f6f8ab9ba235b2bdd.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "Auto Contrôle Savoyard - 670K",
@@ -12290,6 +12387,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
