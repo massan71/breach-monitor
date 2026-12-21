@@ -1,21 +1,5 @@
 [
 {
-"victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
-"group": "spacebears",
-"country": "",
-"sector": "",
-"date": "2026-12-21T10:19:12.396820Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/space%20bears"
-}
-],
-"facts": {}
-},
-{
 "victim": "Running Creek Casino",
 "group": "rhysida",
 "country": "",
@@ -46,6 +30,34 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+"group": "spacebears",
+"country": "Netherlands",
+"sector": "Transportation",
+"date": "2026-12-21T08:45:37.113242Z",
+"domain": "boskalis.com",
+"description": "Boskalis is a Dutch global leader in dredging and marine services, headquartered in Papendrecht. Founded in 1910, it employs ~11,000 people and operates a fleet of ~400 vessels in 70 countries. Activities: dredging and port construction, land reclamation and coastal protection, offshore energy (wind, oil and gas), marine transport and installation, and emergency response and salvage through SMIT a",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM="
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T07:45:13.447840Z",
+"screenshot": "https://images.ransomware.live/victims/8d5cffee807ec53a2d578a8bb2ebea2f.png",
+"infostealer": {
+"employees": 7,
+"users": 1,
+"third_parties": 47,
+"total": 55
+}
 },
 {
 "victim": "Clickbus & Hospital Albert Einstein",
@@ -12166,6 +12178,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
