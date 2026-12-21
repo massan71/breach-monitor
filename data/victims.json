@@ -1,5 +1,312 @@
 [
 {
+"victim": "Huber-Recht",
+"group": "spacebears",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:54.862860Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+}
+],
+"facts": {}
+},
+{
+"victim": "opisresearch.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:24.568446Z",
+"domain": "opisresearch.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 8,
+"total": 8
+}
+},
+{
+"victim": "pacificradiology.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:23.496230Z",
+"domain": "pacificradiology.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 10,
+"third_parties": 1,
+"total": 11
+}
+},
+{
+"victim": "polo.works",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:22.406353Z",
+"domain": "polo.works",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "sanatorium-kilchberg.ch",
+"group": "2027dataleaks",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-21T19:18:21.392081Z",
+"domain": "sanatorium-kilchberg.ch",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "securex.be",
+"group": "2027dataleaks",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-21T19:18:20.267776Z",
+"domain": "securex.be",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 20,
+"third_parties": 11,
+"total": 31
+}
+},
+{
+"victim": "sw-au.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:19.137319Z",
+"domain": "sw-au.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "thebartonpartnership.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:18.084096Z",
+"domain": "thebartonpartnership.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+}
+},
+{
+"victim": "tonkin.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-21T19:18:16.978554Z",
+"domain": "tonkin.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "uq.edu.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-21T19:18:15.975966Z",
+"domain": "uq.edu.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 108,
+"users": 5138,
+"third_parties": 287,
+"total": 5533
+}
+},
+{
+"victim": "vml.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:14.947377Z",
+"domain": "vml.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 28,
+"users": 25,
+"third_parties": 56,
+"total": 109
+}
+},
+{
+"victim": "wehi.edu.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-21T19:18:13.866243Z",
+"domain": "wehi.edu.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 6,
+"third_parties": 1,
+"total": 8
+}
+},
+{
+"victim": "windcave.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:12.852012Z",
+"domain": "windcave.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 824,
+"third_parties": 0,
+"total": 826
+}
+},
+{
+"victim": "zetaservice.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T19:18:11.497282Z",
+"domain": "zetaservice.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 33,
+"third_parties": 5,
+"total": 39
+}
+},
+{
 "victim": "P****n",
 "group": "payoutsking",
 "country": "",
@@ -158,10 +465,10 @@
 {
 "victim": "Palomar Technologies",
 "group": "globalsecret",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Technology",
 "date": "2026-12-21T17:18:25.950604Z",
-"domain": "",
+"domain": "www.palomartechnologies.com",
 "description": "",
 "sources": [
 {
@@ -169,13 +476,20 @@
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "apdglobal.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-21T17:18:17.893360Z",
 "domain": "apdglobal.com",
 "description": "",
@@ -191,7 +505,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "aspect-studios.com",
@@ -218,8 +533,8 @@
 {
 "victim": "avancecro.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "CR",
+"sector": "Professional Services",
 "date": "2026-12-21T17:18:15.879533Z",
 "domain": "avancecro.com",
 "description": "",
@@ -235,7 +550,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bureauplattner.com",
@@ -393,32 +709,10 @@
 }
 },
 {
-"victim": "accace.com",
-"group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T16:19:21.130369Z",
-"domain": "accace.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 10,
-"users": 210,
-"third_parties": 14,
-"total": 234
-}
-},
-{
 "victim": "adpconsulting.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-21T16:19:20.056989Z",
 "domain": "adpconsulting.com",
 "description": "",
@@ -434,13 +728,14 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "aerzen.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Manufacturing",
 "date": "2026-12-21T16:19:19.044946Z",
 "domain": "aerzen.com",
 "description": "",
@@ -456,7 +751,36 @@
 "users": 98,
 "third_parties": 8,
 "total": 114
+},
+"country_src": "ransomware.live"
+},
+{
+"victim": "accace.com",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Professional Services",
+"date": "2026-12-21T15:20:30.524899Z",
+"domain": "accace.com",
+"description": "17,368 internal files expose the multinational machinery behind Accace’s payroll, accounting, tax and HR business. The archive contains detailed employee identity and salary records, tax and social-security identifiers, home addresses, client payroll reconciliations, payment ledgers, confidential contracts, and financial and margin reporting reaching December 2026.\n\nThis is client workforce data,",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWNjYWNlLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 210,
+"third_parties": 14,
+"total": 234
+},
+"attack_date": "2026-12-21T15:20:12.315098Z",
+"screenshot": "https://images.ransomware.live/victims/698e193180f6abd14c6300d1cf26db55.png"
 },
 {
 "victim": "apple.com",
@@ -12804,6 +13128,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
