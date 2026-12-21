@@ -1,5 +1,26 @@
 [
 {
+"victim": "Clickbus & Hospital Albert Einstein",
+"group": "whitearmor",
+"country": "Brazil",
+"sector": "Healthcare",
+"date": "2026-12-21T02:31:23.251132Z",
+"domain": "",
+"description": "Password to the 7z archives is whitearmor",
+"attack_date": "2026-12-21T01:01:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "newbern",
 "group": "blackx",
 "country": "United States",
@@ -11664,6 +11685,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
