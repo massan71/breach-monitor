@@ -1,5 +1,53 @@
 [
 {
+"victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+"group": "spacebears",
+"country": "",
+"sector": "",
+"date": "2026-12-21T10:19:12.396820Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+}
+],
+"facts": {}
+},
+{
+"victim": "Running Creek Casino",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-21T10:19:10.554481Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Auto Contrôle Savoyard - 670K",
+"group": "alduin",
+"country": "",
+"sector": "",
+"date": "2026-12-21T10:18:08.148938Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Clickbus & Hospital Albert Einstein",
 "group": "whitearmor",
 "country": "Brazil",
@@ -16,6 +64,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
 }
 ],
 "facts": {}
@@ -37,6 +89,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bmV3YmVybkBCbGFjayBY"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20x"
 }
 ],
 "facts": {},
@@ -64,6 +120,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/spirals"
 }
 ],
 "facts": {}
@@ -85,6 +145,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDI0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -106,6 +170,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -127,6 +195,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -148,6 +220,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIxQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -169,6 +245,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -190,6 +270,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -211,6 +295,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -232,6 +320,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -253,6 +345,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -274,6 +370,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -295,6 +395,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE0QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -316,6 +420,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEzQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -337,6 +445,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEyQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -358,6 +470,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDExQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -379,6 +495,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEwQE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -400,6 +520,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA5QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -421,6 +545,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA4QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -442,6 +570,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -463,6 +595,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -484,6 +620,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA1QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -505,6 +645,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
 "facts": {}
@@ -526,6 +670,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
 }
 ],
 "facts": {},
@@ -553,6 +701,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJvY3VyZW1lbnQgUHJvY2Vzc2luZyBMTENARWNsaXBzZQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
 }
 ],
 "facts": {},
@@ -580,6 +732,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wallstreet"
 }
 ],
 "facts": {}
@@ -628,6 +784,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
 "facts": {}
@@ -676,6 +836,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
 "facts": {
@@ -732,6 +896,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/barracuda"
 }
 ],
 "facts": {},
@@ -759,6 +927,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/barracuda"
 }
 ],
 "facts": {},
@@ -813,6 +985,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
 }
 ],
 "facts": {},
@@ -840,6 +1016,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
 }
 ],
 "facts": {},
@@ -867,6 +1047,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
 }
 ],
 "facts": {}
@@ -888,6 +1072,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
 "facts": {
@@ -917,6 +1105,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
 }
 ],
 "facts": {}
@@ -938,6 +1130,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/panzer"
 }
 ],
 "facts": {}
@@ -11970,6 +12166,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
