@@ -1,5 +1,69 @@
 [
 {
+"victim": "INTERLAB S.A.",
+"group": "spacebears",
+"country": "",
+"sector": "",
+"date": "2026-12-21T21:18:29.125788Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+}
+],
+"facts": {}
+},
+{
+"victim": "Dagmar Wensink Physio & Training",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-21T21:18:03.449600Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
+"victim": "Spring Run Golf Club",
+"group": "aoqinleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T21:17:58.717971Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {}
+},
+{
+"victim": "AHCC",
+"group": "aoqinleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T21:17:57.691683Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "ClaimLion Law",
 "group": "rhysida",
 "country": "",
@@ -30,50 +94,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "opisresearch.com",
-"group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:24.568446Z",
-"domain": "opisresearch.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 8,
-"total": 8
-}
-},
-{
-"victim": "pacificradiology.com",
-"group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:23.496230Z",
-"domain": "pacificradiology.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 10,
-"third_parties": 1,
-"total": 11
-}
 },
 {
 "victim": "polo.works",
@@ -358,14 +378,18 @@
 "victim": "matchworks.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
-"date": "2026-12-21T18:21:50.314072Z",
+"sector": "Professional Services",
+"date": "2026-12-21T17:53:12.122422Z",
 "domain": "matchworks.com.au",
-"description": "",
+"description": "A 7,085-file archive exposes MatchWorks’ employment-service operations at their most personal: participant identities and contact details sit beside disability, homelessness, refugee and ex-offender flags, while health and wellbeing tables record appointments, sessions and attendance.\n\nHealth and financial-counselling referrals, criminal-history and employment records, payroll information and bank",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWF0Y2h3b3Jrcy5jb20uYXVAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -375,20 +399,26 @@
 "users": 7,
 "third_parties": 2,
 "total": 9
-}
+},
+"attack_date": "2026-12-21T17:52:59.401723Z",
+"screenshot": "https://images.ransomware.live/victims/3672883e7cda7c1827da060128c3430c.png"
 },
 {
 "victim": "metlifecare.co.nz",
 "group": "2027dataleaks",
 "country": "New Zealand",
-"sector": "",
-"date": "2026-12-21T18:21:49.292123Z",
+"sector": "Healthcare",
+"date": "2026-12-21T17:52:39.508236Z",
 "domain": "metlifecare.co.nz",
-"description": "",
+"description": "Metlifecare’s 1,386-file archive goes beyond routine care administration. Acquisition due diligence recorded outstanding compliance certificates and fire-rating concerns at a retirement village, alongside building-services and maintenance records. Financial statements, supplier and contractor registers, tender material and maintenance spending expose relationships and operating costs across its pr",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWV0bGlmZWNhcmUuY28ubnpAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -398,20 +428,26 @@
 "users": 2,
 "third_parties": 7,
 "total": 9
-}
+},
+"attack_date": "2026-12-21T17:52:27.003108Z",
+"screenshot": "https://images.ransomware.live/victims/adf41f3db626eacd2cb9e3899a08f40a.png"
 },
 {
 "victim": "niwa.co.nz",
 "group": "2027dataleaks",
 "country": "New Zealand",
-"sector": "",
-"date": "2026-12-21T18:21:48.166965Z",
+"sector": "Energy & Utilities",
+"date": "2026-12-21T17:52:06.985070Z",
 "domain": "niwa.co.nz",
-"description": "",
+"description": "812 internal files expose staff injury and medical-treatment narratives beside personnel contact details. Supplier banking and tax records, cardholder transactions and payment reports extend the exposure to employees, researchers and commercial counterparties.\n\nPrivileged legal material discusses property disputes, regulatory consents, contracts and litigation. These are populated working records,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bml3YS5jby5uekAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "country_src": "domain",
@@ -421,20 +457,26 @@
 "users": 81,
 "third_parties": 2,
 "total": 85
-}
+},
+"attack_date": "2026-12-21T17:51:54.162402Z",
+"screenshot": "https://images.ransomware.live/victims/6ca9da7869839ee356808fc7b9609435.png"
 },
 {
 "victim": "oceaniahealthcare.co.nz",
 "group": "2027dataleaks",
 "country": "New Zealand",
-"sector": "",
-"date": "2026-12-21T18:21:46.744194Z",
+"sector": "Healthcare",
+"date": "2026-12-21T17:51:34.185207Z",
 "domain": "oceaniahealthcare.co.nz",
-"description": "",
+"description": "7,118 internal files expose residents’ most private information: hospital and rest-home admission narratives, doctor-rounds notes, medication instructions and detailed personal-care needs. Resident emergency-contact lists also expose relatives’ names and contact details.\n\nRecruitment records identify candidates, roles, locations and pre-employment checks. Resident settlement correspondence and fin",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/b2NlYW5pYWhlYWx0aGNhcmUuY28ubnpAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -444,6 +486,89 @@
 "users": 16,
 "third_parties": 2,
 "total": 18
+},
+"attack_date": "2026-12-21T17:51:21.247567Z",
+"screenshot": "https://images.ransomware.live/victims/d0c526e33ba74686d3ef58d5f509d6a9.png"
+},
+{
+"victim": "opisresearch.com",
+"group": "2027dataleaks",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T17:51:01.357925Z",
+"domain": "opisresearch.com",
+"description": "15,619 files expose the administration behind OPIS clinical trials. Study-access records identify investigators and staff, their contact details and their rights to activate accounts, manage data and sign eCRF or eSAE records.\n\nProtocol approvals, training sign-offs and tailored confidentiality agreements carry named signers and audit trails. Study dashboards and management discussions add workloa",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/b3Bpc3Jlc2VhcmNoLmNvbUAyMDI3IERhdGFsZWFrcw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 8,
+"total": 8
+},
+"attack_date": "2026-12-21T17:50:48.491760Z",
+"screenshot": "https://images.ransomware.live/victims/1cb603727194a7178cc37409be9bb7ba.png"
+},
+{
+"victim": "pacificradiology.com",
+"group": "2027dataleaks",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-21T17:50:28.325294Z",
+"domain": "pacificradiology.com",
+"description": "9,741 files expose patients’ identities and imaging pathways. Appointment and cancellation records contain names, birth dates, NHI identifiers, phone numbers, examination requirements and scheduling requests, including breast-imaging and injection procedures.\n\nA Healthlink workflow guide carries a shared-service login for patient identity lookup. Payroll amendments, corporate card material, suppli",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cGFjaWZpY3JhZGlvbG9neS5jb21AMjAyNyBEYXRhbGVha3M="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 10,
+"third_parties": 1,
+"total": 11
+},
+"attack_date": "2026-12-21T17:50:12.670535Z",
+"screenshot": "https://images.ransomware.live/victims/512af9b3a912998897dad6134948178e.png"
+},
+{
+"victim": "Lon Smith Roofing",
+"group": "osiris",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-21T17:30:56.881652Z",
+"domain": "",
+"description": "Status: Countdown (publication 2026-12-28T15:21:16+00:00) | Country: United States | Revenue: $29,200,000 | Employees: 51-200",
+"attack_date": "2026-12-21T00:00:00Z",
+"data_size": "112.84GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TG9uIFNtaXRoIFJvb2ZpbmdAb3Npcmlz"
+}
+],
+"facts": {
+"revenue": "$29,200,000",
+"employees": "51",
+"deadline": "2026-12-28"
 }
 },
 {
@@ -465,8 +590,8 @@
 {
 "victim": "Lon Smith Roofing",
 "group": "osiris2026",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Other",
 "date": "2026-12-21T17:18:46.691992Z",
 "domain": "",
 "description": "",
@@ -476,20 +601,25 @@
 "url": "https://www.ransomlook.io/group/osiris2026"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "bureauplattner.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Switzerland",
+"sector": "Professional Services",
 "date": "2026-12-21T17:18:14.838530Z",
 "domain": "bureauplattner.com",
-"description": "",
+"description": "7,527 files expose the confidential work behind Bureau Plattner: clients’ tax and debt records, payroll and accounting ledgers, identity and estate documents, and sensitive financial correspondence.\n\nAcquisition reviews and legal-tax due diligence sit beside property, inheritance, financing and commercial negotiations. These records reveal personal liabilities, employee-linked payroll figures and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YnVyZWF1cGxhdHRuZXIuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -498,20 +628,26 @@
 "users": 13,
 "third_parties": 0,
 "total": 13
-}
+},
+"attack_date": "2026-12-21T17:56:54.065512Z",
+"screenshot": "https://images.ransomware.live/victims/f338aab975bd5b46ab771e739047bf01.png"
 },
 {
 "victim": "craigsip.com",
 "group": "2027dataleaks",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-21T17:18:13.817112Z",
 "domain": "craigsip.com",
-"description": "",
+"description": "18,665 files expose the inner workings of an investment business: client-linked trust diagnostics, custodial account structures, foreign-currency bank details, payment records and financial journals tied to adviser codes and cost centres.\n\nThe material reaches beyond internal administration. Client and account references appear alongside banking activity, fee and commission workings, staff and adv",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3JhaWdzaXAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -520,7 +656,9 @@
 "users": 31,
 "third_parties": 1,
 "total": 33
-}
+},
+"attack_date": "2026-12-21T17:56:19.688440Z",
+"screenshot": "https://images.ransomware.live/victims/c3f7934fddf691185409c85e1e6bec72.png"
 },
 {
 "victim": "eos.info",
@@ -529,11 +667,15 @@
 "sector": "",
 "date": "2026-12-21T17:18:12.801255Z",
 "domain": "eos.info",
-"description": "",
+"description": "22,820 files expose EOS’s engineering and commercial core: machine parameters, calibration limits, service adjustments, material-process readiness and part-tolerance evaluations. This is practical production know-how, not product marketing.\n\nProfitability workbooks combine regional prices, material records, customer orders and margin analysis. Contract registers map installed systems to maintenanc",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZW9zLmluZm9AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -542,20 +684,26 @@
 "users": 25,
 "third_parties": 3,
 "total": 28
-}
+},
+"attack_date": "2026-12-21T17:55:45.795291Z",
+"screenshot": "https://images.ransomware.live/victims/00c8ce28c5cdb92a201916be6f288b88.png"
 },
 {
 "victim": "finconsgroup.com",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-21T17:18:11.774501Z",
 "domain": "finconsgroup.com",
-"description": "",
+"description": "17,619 files expose software source code, database export instructions and credential strings. Client customer records connect names, addresses and contact details with orders, payment values and card-debit dates. Staffing plans and confidential commercial agreements add another layer of internal exposure.\n\nThe archive crosses the boundary between Fincons’s own operations and the customer informat",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZmluY29uc2dyb3VwLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -564,20 +712,26 @@
 "users": 119,
 "third_parties": 69,
 "total": 198
-}
+},
+"attack_date": "2026-12-21T17:55:12.282447Z",
+"screenshot": "https://images.ransomware.live/victims/95aacaeb2ff2839bed808ffd95fe5faf.png"
 },
 {
 "victim": "fmg.co.nz",
 "group": "2027dataleaks",
 "country": "New Zealand",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-21T17:18:10.666228Z",
 "domain": "fmg.co.nz",
-"description": "",
+"description": "13,242 files expose the intensely personal side of insurance: client applications containing identity, health and financial details, alongside medical underwriting correspondence and claims describing diagnoses, injuries and time off work.\n\nContact-request and client lists add names, contact details, policy requests and client identifiers. Adviser quality reviews and delegated-authority records sh",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Zm1nLmNvLm56QDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -587,20 +741,26 @@
 "users": 0,
 "third_parties": 11,
 "total": 11
-}
+},
+"attack_date": "2026-12-21T17:54:37.200511Z",
+"screenshot": "https://images.ransomware.live/victims/243f12a9e93a23cf3025d16e1051c88e.png"
 },
 {
 "victim": "ioncor-batteries.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Manufacturing",
 "date": "2026-12-21T17:18:09.580848Z",
 "domain": "ioncor-batteries.com",
-"description": "",
+"description": "18,716 files from IONCOR expose employee identity documents, multi-year headcount planning and the internal structure behind battery operations. Staff records combine names, roles, managers, sites and vacancies, while personal-information material includes national identity, citizenship, contact and banking fields.\n\nThe archive also contains populated VPN configuration and provider credential fiel",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW9uY29yLWJhdHRlcmllcy5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -609,20 +769,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-21T17:54:04.522650Z",
+"screenshot": "https://images.ransomware.live/victims/89c5943efb4cd2870a9d4156a6c3edb2.png"
 },
 {
 "victim": "julhiet-sterwen.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
+"country": "Germany",
+"sector": "Other",
 "date": "2026-12-21T17:18:08.427880Z",
 "domain": "julhiet-sterwen.com",
-"description": "",
+"description": "8,745 files expose the consulting firm’s client work, commercial strategy and people. Client audits map supplier administration, payment-site controls, staffing gaps and accounting processes. A separate client-support register links hundreds of client-labelled entries to internal managers.\n\nStaffing records contain consultant names, grades, communities, planned work and utilization. Bid material r",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/anVsaGlldC1zdGVyd2VuLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -631,7 +797,9 @@
 "users": 0,
 "third_parties": 3,
 "total": 3
-}
+},
+"attack_date": "2026-12-21T17:53:31.926986Z",
+"screenshot": "https://images.ransomware.live/victims/2a7a814eb6c4624888b005d94ee04c25.png"
 },
 {
 "victim": "Palomar Technologies",
@@ -8389,6 +8557,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 54,
+"users": 1043,
+"third_parties": 16,
+"total": 1113
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -13181,6 +13372,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
