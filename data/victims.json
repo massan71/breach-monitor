@@ -1,5 +1,452 @@
 [
 {
+"victim": "newbern",
+"group": "blackx",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-21T01:58:25.211865Z",
+"domain": "newbern.org",
+"description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company named \"Newbern.\" This name could refer to multiple small or private entities, and without more context (such as a specific location, industry sector, or associated website), I cannot provide an accurate factual description without risking inaccuracy or fabrication.",
+"attack_date": "2026-12-21T01:28:22.003000Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bb455c9c05639a57d50149f4a08eb3b9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bmV3YmVybkBCbGFjayBY"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "MDCARE Vision Infonet",
+"group": "spirals",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-21T01:12:14.187777Z",
+"domain": "",
+"description": "Vision Infonet Inc. is an Illinois-based provider of cutting-edge technologies and services for the healthcare industry. Our medical transcription, medical coding, medical billing, Electronic Medical Records (EHR), Paperless Office System implementation, and other back-office services assure maximum profit for practices as small as one doctor to as large as a hospital group with four hundred or mo",
+"attack_date": "2026-12-21T01:12:13.283688Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #424",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:08:45.236415Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:08:27.848188Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDI0QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #423",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:08:09.206766Z",
+"domain": "",
+"description": "motor club and insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:07:51.760101Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #422",
+"group": "n0n",
+"country": "Vietnam",
+"sector": "",
+"date": "2026-12-21T01:07:33.175842Z",
+"domain": "",
+"description": "military hospital · Vietnam | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:07:03.247218Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIyQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #421",
+"group": "n0n",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-21T01:06:44.624744Z",
+"domain": "",
+"description": "public hospital · South Africa | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:06:26.987731Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIxQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #420",
+"group": "n0n",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-21T01:06:08.220300Z",
+"domain": "",
+"description": "hospital · Brazil | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:05:50.710570Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIwQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #419",
+"group": "n0n",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-21T01:05:32.130251Z",
+"domain": "",
+"description": "insurance company · Belgium | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:05:10.043704Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE5QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #418",
+"group": "n0n",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-21T01:04:51.293363Z",
+"domain": "",
+"description": "statutory health insurer · Germany | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:04:31.879296Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE4QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #417",
+"group": "n0n",
+"country": "Argentina",
+"sector": "",
+"date": "2026-12-21T01:04:13.189193Z",
+"domain": "",
+"description": "university hospital system · Argentina | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:03:37.904906Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE3QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #416",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:03:19.311496Z",
+"domain": "",
+"description": "regional health system · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:03:00.803738Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE2QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #415",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:02:42.144453Z",
+"domain": "",
+"description": "regional hospital system · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:01:45.481916Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE1QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #414",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:01:26.895615Z",
+"domain": "",
+"description": "regional hospital system · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T01:01:01.588945Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDE0QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #413",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T01:00:42.828527Z",
+"domain": "",
+"description": "regional hospital system · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:59:48.480263Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEzQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #412",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:59:29.862231Z",
+"domain": "",
+"description": "regional hospital system · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:59:06.109421Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEyQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #411",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:58:47.430598Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:58:21.931978Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDExQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #410",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:58:03.282624Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:57:42.065108Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDEwQE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #409",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:57:23.406859Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:57:03.319148Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA5QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #408",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:56:44.553404Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:56:26.852041Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA4QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #407",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:56:08.125389Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:55:50.164001Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA3QE4wbg=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #406",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:55:31.389260Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:55:13.597488Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA2QE4wbg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "Company #405",
 "group": "n0n",
 "country": "United States",
@@ -11217,6 +11664,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
