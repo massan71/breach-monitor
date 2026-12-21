@@ -1,5 +1,129 @@
 [
 {
+"victim": "P****n",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-21T18:22:19.965458Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+],
+"facts": {}
+},
+{
+"victim": "C****y",
+"group": "payoutsking",
+"country": "",
+"sector": "",
+"date": "2026-12-21T18:22:18.927470Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payoutsking"
+}
+],
+"facts": {}
+},
+{
+"victim": "matchworks.com.au",
+"group": "2027dataleaks",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-21T18:21:50.314072Z",
+"domain": "matchworks.com.au",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 7,
+"third_parties": 2,
+"total": 9
+}
+},
+{
+"victim": "metlifecare.co.nz",
+"group": "2027dataleaks",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-21T18:21:49.292123Z",
+"domain": "metlifecare.co.nz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 7,
+"total": 9
+}
+},
+{
+"victim": "niwa.co.nz",
+"group": "2027dataleaks",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-21T18:21:48.166965Z",
+"domain": "niwa.co.nz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 81,
+"third_parties": 2,
+"total": 85
+}
+},
+{
+"victim": "oceaniahealthcare.co.nz",
+"group": "2027dataleaks",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-21T18:21:46.744194Z",
+"domain": "oceaniahealthcare.co.nz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 16,
+"third_parties": 2,
+"total": 18
+}
+},
+{
 "victim": "Advanced Communications and Electronics",
 "group": "qilin",
 "country": "",
@@ -335,12 +459,39 @@
 }
 },
 {
+"victim": "apple.com",
+"group": "safepay",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-21T14:47:50.030715Z",
+"domain": "apple.com",
+"description": "The information obtained covers materials related to tablets, phones, watches, network cards, cloud server platforms, and high-performance computing platforms. The …",
+"attack_date": "2026-12-21T13:50:53.255294Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/0c2081b475c037ae3aca02d1b7991637.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1727,
+"users": 4614695,
+"third_parties": 851,
+"total": 4617273
+}
+},
+{
 "victim": "Stillman Law Office",
 "group": "insomnia",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
+"domain": "stillmanlaw.com",
 "description": "",
 "sources": [
 {
@@ -12653,6 +12804,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
