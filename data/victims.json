@@ -29,7 +29,7 @@
 "domain": "newbern.org",
 "description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company named \"Newbern.\" This name could refer to multiple small or private entities, and without more context (such as a specific location, industry sector, or associated website), I cannot provide an accurate factual description without risking inaccuracy or fabrication.",
 "attack_date": "2026-12-21T01:28:22.003000Z",
-"data_size": "",
+"data_size": "200G",
 "ransom": "",
 "screenshot": "https://images.ransomware.live/victims/bb455c9c05639a57d50149f4a08eb3b9.png",
 "press": [],
@@ -945,10 +945,10 @@
 {
 "victim": "ISCKSA",
 "group": "sanguis",
-"country": "",
+"country": "Saudi Arabia",
 "sector": "",
 "date": "2026-12-19T23:31:46.184846Z",
-"domain": "",
+"domain": "iscksa.com",
 "description": "CASE-14. The maintenance portal for a Saudi contracting group handed back full user rows from its own forgot-password endpoint â MD5 hashes and reset keys included. Resetting without mailbox access produced a portal token, and the token opened every maintenance contract by IDOR. Sector: Contracting / Maintenance. Records: 2,034. Ransom ask: $150,000 (XMR). Status: open. Claimed data: portal user",
 "sources": [
 {
@@ -958,11 +958,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40988"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-19T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/154f0d96fe45d3bcc5a733e3400aed8f.png"
+"screenshot": "https://images.ransomware.live/victims/154f0d96fe45d3bcc5a733e3400aed8f.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "NAZIH GROUP",
@@ -980,6 +990,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40989"
 }
 ],
 "facts": {},
@@ -998,7 +1012,7 @@
 "country": "Spain",
 "sector": "Hospitality",
 "date": "2026-12-19T23:30:23.789973Z",
-"domain": "",
+"domain": "cirsa.com",
 "description": "CASE-12. The workforce platform behind a multinational gaming group answered to an unsigned SAML assertion. One POST to the production SSO callback returned a SuperAdmin session, and with it the time, absence and organisational record of every employee on the platform. Sector: Gaming / HR ops. Records: 4,790. Status: open. Claimed data: employee master: 4,790 team_admin records, 323 approvers; con",
 "sources": [
 {
@@ -1008,11 +1022,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40990"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-17T08:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/9ee617cf05173fd594e795a0536a6d5e.png"
+"screenshot": "https://images.ransomware.live/victims/9ee617cf05173fd594e795a0536a6d5e.png",
+"infostealer": {
+"employees": 82,
+"users": 100,
+"third_parties": 54,
+"total": 236
+}
 },
 {
 "victim": "Office Public de l'Habitat d'Aubervilliers",
@@ -1021,7 +1045,7 @@
 "sector": "Other",
 "date": "2026-12-19T23:16:24.292146Z",
 "domain": "oph-aubervilliers.fr",
-"description": "",
+"description": "Business Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -1030,6 +1054,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40991"
 }
 ],
 "facts": {},
@@ -1062,6 +1090,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shiba"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40995"
 }
 ],
 "facts": {},
@@ -1088,6 +1120,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40987"
 }
 ],
 "facts": {},
@@ -1116,6 +1152,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGV0dW5uZWwuY29tQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40984"
 }
 ],
 "facts": {},
@@ -1144,6 +1184,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2l0eSBvZiBMaWRkZXNAdmVuMG0="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40985"
 }
 ],
 "facts": {},
@@ -1172,6 +1216,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40986"
 }
 ],
 "facts": {},
@@ -1224,7 +1272,7 @@
 {
 "victim": "GoJitsu",
 "group": "emperador",
-"country": "",
+"country": "United States",
 "sector": "Technology",
 "date": "2026-12-19T16:10:00Z",
 "domain": "gojitsu.com",
@@ -1237,6 +1285,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40996"
 }
 ],
 "facts": {},
@@ -1266,6 +1318,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40979"
 }
 ],
 "facts": {},
@@ -1284,7 +1340,7 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-19T13:20:46.434247Z",
-"domain": "",
+"domain": "industriallouvers.com",
 "description": "Industrial Louvers, Inc. is an American manufacturer specializing in custom architectural metal products for commercial construction.\nIts products include:\nArchitectural louvers and vents\nDecorative metal grilles\nEquipment screens\nSunshades and sun-control devices\nColumn covers\nCustom architectural metal products\n\nThe company describes itself as woman-owned and operated. Its products are manufactu",
 "sources": [
 {
@@ -1294,11 +1350,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40973"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-19T13:20:32.238516Z",
-"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png"
+"screenshot": "https://images.ransomware.live/victims/1e9adca030d68f11c5bc7ab43e6bca7c.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Welgen One of Kentucky,  LLC",
@@ -1307,11 +1373,15 @@
 "sector": "Agriculture and Food Production",
 "date": "2026-12-19T13:19:10.935959Z",
 "domain": "welgenone.com",
-"description": "",
+"description": "US · 0 · 2026-12-15",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40974"
 }
 ],
 "facts": {},
@@ -1330,11 +1400,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-19T13:19:09.980569Z",
 "domain": "solidcam.com",
-"description": "",
+"description": "US · 0 · 2026-12-15",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/metaencryptor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40975"
 }
 ],
 "facts": {},
@@ -1353,7 +1427,7 @@
 "sector": "Technology",
 "date": "2026-12-19T13:14:48.212016Z",
 "domain": "extenet.com",
-"description": "",
+"description": "Business Services",
 "sources": [
 {
 "name": "RansomLook",
@@ -1362,6 +1436,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40981"
 }
 ],
 "facts": {},
@@ -1389,6 +1467,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40976"
 }
 ],
 "facts": {},
@@ -1408,7 +1490,7 @@
 "country": "United States",
 "sector": "Education",
 "date": "2026-12-19T12:10:25.474007Z",
-"domain": "",
+"domain": "msubfoundation.com",
 "description": "Established in 1968, the MSU Billings Foundation & Alumni is committed to advancing the goals of Montana State University Billings. Through strategic solicitation, investment, and stewardship of financial support, the Foundation fosters opportunities that benefit students, the university, and the broader community. Our mission is to promote philanthropy, build partnerships, and enhance educational",
 "sources": [
 {
@@ -1418,11 +1500,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40977"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/0c9c20fc3ad1f31ac9d5b45a573dd103.png"
+"screenshot": "https://images.ransomware.live/victims/0c9c20fc3ad1f31ac9d5b45a573dd103.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "Beetmann",
@@ -1430,7 +1522,7 @@
 "country": "Mexico",
 "sector": "",
 "date": "2026-12-19T12:09:53.503172Z",
-"domain": "",
+"domain": "beetmann.com",
 "description": "At BEETMANN we transform how companies manage energy with innovative, sustainable solutions tailored to their needs. We combine technology, expertise and strategy to optimise resources and create value.",
 "sources": [
 {
@@ -1440,11 +1532,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40978"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-18T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/a639d4ee11e52c53a7bdde3b5ab0dc08.png"
+"screenshot": "https://images.ransomware.live/victims/a639d4ee11e52c53a7bdde3b5ab0dc08.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Revenue",
@@ -1458,6 +1560,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20nevas"
+}
+],
+"facts": {}
+},
+{
+"victim": "Prima Hak d.o.o.",
+"group": "medusalocker",
+"country": "Serbia",
+"sector": "",
+"date": "2026-12-19T11:18:41Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40957"
 }
 ],
 "facts": {}
@@ -1480,6 +1601,25 @@
 },
 {
 "victim": "Kailash Trader and Broker",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-19T11:18:40Z",
+"domain": "",
+"description": "Data is being prepared for publication.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40958"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kailash Trader and Broker",
 "group": "bavacai",
 "country": "",
 "sector": "",
@@ -1493,6 +1633,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Modern Beauty Supplies",
+"group": "medusalocker",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-19T11:18:39Z",
+"domain": "modernbeauty.com",
+"description": "MODA HAIR SALON retails professional hair care products (notably Farouk Color products) and provides hair salon services. The company also works with distributors and suppliers, handling product returns under established credit terms.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40959"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 30,
+"third_parties": 0,
+"total": 30
+}
 },
 {
 "victim": "Modern Beauty Supplies",
@@ -1562,7 +1727,7 @@
 "victim": "Alvarez Asesoría",
 "group": "medusalocker",
 "country": "Spain",
-"sector": "",
+"sector": "Legal consulting",
 "date": "2026-12-19T11:18:35Z",
 "domain": "alvarez-asesoria.com",
 "description": "Organization with 198 emails extracted. Domain: juntadeandalucia.es",
@@ -1598,6 +1763,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Domcor Health, Safety & Security Inc.",
+"group": "medusalocker",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-19T11:18:34Z",
+"domain": "domcor.ca",
+"description": "Operations of a residential care facility: daily operational reports (DOR) and daily service reports (DSR) for day and night shifts (2016-2026), incident and occurrence reports, staffing notes, and client-count records (up to 80 clients in house).",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40964"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Domcor Health, Safety & Security Inc.",
@@ -1748,7 +1938,7 @@
 "victim": "J. & G. Twist (Retail) Limited",
 "group": "medusalocker",
 "country": "United Kingdom",
-"sector": "",
+"sector": "Retail (distribution)",
 "date": "2026-12-19T10:19:22Z",
 "domain": "",
 "description": "G.Twist (Wholesale) Ltd. wholesales goods, including licensed merchandise such as Harry Potter and Christmas items. The company also tracks orders, inventory, and online sales through payment systems.",
@@ -1783,7 +1973,7 @@
 "victim": "AROBS Transilvania Software",
 "group": "medusalocker",
 "country": "Romania",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-19T10:19:21Z",
 "domain": "arobs.com",
 "description": "A software project dump containing application logs, configuration files, .NET library documentation XMLs (EntityFramework, Newtonsoft.Json, SQLite, SSH.NET, protobuf-net), RTF documents, HTML pages, and a zip archive named OptimallSFA.zip, likely related to a sales force automation application.",
@@ -1824,7 +2014,7 @@
 "victim": "Volkswagen Konzernlogistik GmbH & Co. OHG",
 "group": "medusalocker",
 "country": "Germany",
-"sector": "",
+"sector": "Automotive",
 "date": "2026-12-19T10:19:20Z",
 "domain": "volkswagen-group.com",
 "description": "A mixed collection of business documents stored on a file server, including PDFs, spreadsheets, XML fiscal documents, and email messages. Filenames suggest invoices, orders, and financial records from multiple sources.",
@@ -1865,7 +2055,7 @@
 "victim": "Rumahduit",
 "group": "medusalocker",
 "country": "Indonesia",
-"sector": "",
+"sector": "Real Estate / Real Estate Management",
 "date": "2026-12-19T10:19:19Z",
 "domain": "rumahduit.id",
 "description": "Archive containing CSV data exports and an OpenNebula context log file associated with the Rumahduit platform, likely related to property listings or real estate data in Indonesia.",
@@ -1906,7 +2096,7 @@
 "victim": "Jai Industries",
 "group": "medusalocker",
 "country": "India",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-19T10:19:18Z",
 "domain": "jaiindustries.com",
 "description": "Archive of commercial invoices, delivery notes, goods receipt notes, e-way bills, certificates, and inter-unit transfer challans for industrial or manufacturing shipments, including domestic proforma invoices and bill-to/ship-to cover pages.",
@@ -1947,7 +2137,7 @@
 "victim": "Hebei Zhongye Communication Technology Service Co., Ltd.",
 "group": "medusalocker",
 "country": "China",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-19T10:19:17Z",
 "domain": "zcemotor.com",
 "description": "Collection of daily system logs, configuration spreadsheets for telecom plans and channel fees, and miscellaneous server configuration files, likely from a telecommunications operator's social channel billing or operations team.",
@@ -1988,7 +2178,7 @@
 "victim": "Rosado 13 - Comercial De Combustiveis Ltda",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Energy",
 "date": "2026-12-19T10:19:16Z",
 "domain": "empresas.serasaexperian.com.br",
 "description": "A miscellaneous file dump containing Brazilian fiscal NF-e XML invoices, pfSense firewall configuration backups for multiple network devices, and assorted compressed archives.",
@@ -2029,7 +2219,7 @@
 "victim": "Azienda Ospedaliero-Universitaria Pisana",
 "group": "medusalocker",
 "country": "Italy",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-19T10:19:15Z",
 "domain": "ao-pisa.toscana.it",
 "description": "A collection of miscellaneous files including software documentation, license agreements, configuration files, PDF documents, and spreadsheets from various unrelated sources, likely accumulated on a shared file server or workstation.",
@@ -2070,7 +2260,7 @@
 "victim": "One Budget Hotel",
 "group": "medusalocker",
 "country": "Thailand",
-"sector": "",
+"sector": "Hotel",
 "date": "2026-12-19T10:19:14Z",
 "domain": "onebudgethotel.net",
 "description": "A mixed file dump containing hotel and food-and-beverage operational documents, including daily flash reports, cost reconciliation reports, menu details in XML, and numerous Advisor log files. The content appears related to hospitality management and financial reporting.",
@@ -2111,7 +2301,7 @@
 "victim": "Medva GIS Ltd",
 "group": "medusalocker",
 "country": "Israel",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-19T10:19:12Z",
 "domain": "medva-gis.com",
 "description": "Collection of AutoCAD drawings, GIS shapefiles, and spreadsheet exports related to municipal water supply, sewerage systems, and infrastructure planning, including elevation plans, utility pole locations, and land-use layers.",
@@ -2152,7 +2342,7 @@
 "victim": "Casa de David Tabernáculo Espírita para Excepcionais",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Health",
 "date": "2026-12-19T10:19:11Z",
 "domain": "casadedavid.org.br",
 "description": "Archive containing operational documents from a health and rehabilitation facility, including quarterly activity reports, treatment plans for occupational therapy, aquatic activities, yoga, and game therapy, service contracts, procurement lists, inspection routes, and comparative service delivery reports spanning multiple years.",
@@ -2193,7 +2383,7 @@
 "victim": "Hospital de Caridade Santa Rita",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-19T10:19:10Z",
 "domain": "hospitalsantaritatriunfo.com.br",
 "description": "A collection of individually named PDF documents, likely personnel or client records, stored on a file server. Files are prefixed with a common identifier and include personal names and dates, suggesting HR, legal, or administrative documentation.",
@@ -2234,7 +2424,7 @@
 "victim": "Emmbros Autocomp Ltd",
 "group": "medusalocker",
 "country": "India",
-"sector": "",
+"sector": "Automotive",
 "date": "2026-12-19T10:19:09Z",
 "domain": "emmbros.com",
 "description": "Collection of technical documentation, configuration files, certificates, and API references for Infor OS (Operating System) server components, including IDM workflows, MES services, and microservices related to the Infor enterprise software platform.",
@@ -2275,7 +2465,7 @@
 "victim": "Apex Footwear Limited",
 "group": "medusalocker",
 "country": "Bangladesh",
-"sector": "",
+"sector": "Apparel",
 "date": "2026-12-19T10:19:08Z",
 "domain": "apexfootwearltd.com",
 "description": "A collection of Excel spreadsheets related to VAT return preparation, including local purchase, import purchase, VDS upload samples, and branch-level transaction files. The archive contains purchase notes, upload error reports, and branch data files organized by note numbers and branch codes.",
@@ -2316,7 +2506,7 @@
 "victim": "Woodlane Cabinet Company",
 "group": "medusalocker",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-19T10:19:07Z",
 "domain": "woodlane.co",
 "description": "A collection of construction project documents including architectural and engineering specifications, submittals, equipment schedules, shop drawings, and contract specifications for various commercial and institutional building projects.",
@@ -2357,9 +2547,9 @@
 "victim": "Studio Dentistico Salaris",
 "group": "medusalocker",
 "country": "Italy",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-19T10:19:06Z",
-"domain": "",
+"domain": "studiodentisticoroma.com",
 "description": "Collection of dental laboratory documents including patient records, orthodontic and prosthetic prescriptions, conformity certificates for crowns and dental work, patient informed consents, invoices, and clinical documentation.",
 "city": "",
 "region": "",
@@ -2370,7 +2560,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40953"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Studio Dentistico Salaris",
@@ -2387,6 +2583,31 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "TW-2 Architects",
+"group": "medusalocker",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-19T10:19:05Z",
+"domain": "tw-2.co.uk",
+"description": "A collection of architectural drawings, CAD files, planning documents, snagging lists, consultant reports, and construction project correspondence for multiple residential and commercial building projects, including floor plans, elevations, structural calculations, and site inspection records.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40954"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "TW-2 Architects",
@@ -2442,7 +2663,7 @@
 "country": "Switzerland",
 "sector": "Energy & Utilities",
 "date": "2026-12-19T09:23:55.975138Z",
-"domain": "",
+"domain": "deepwater.com",
 "description": "Energy - (NYSE: RIG)",
 "sources": [
 {
@@ -2452,11 +2673,21 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VHJhbnNvY2VhbiBMdGRARmFsY29u"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40955"
 }
 ],
 "facts": {},
 "attack_date": "2026-12-19T09:23:23.880553Z",
-"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+"infostealer": {
+"employees": 13,
+"users": 145,
+"third_parties": 65,
+"total": 223
+}
 },
 {
 "victim": "Ottetürk Gıda Sanayi ve Ticaret Limited Şirketi",
@@ -2584,7 +2815,7 @@
 "victim": "Dexplo",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-18T23:17:41Z",
 "domain": "dexplo.org",
 "description": "",
@@ -2625,7 +2856,7 @@
 "victim": "Hathcock",
 "group": "medusalocker",
 "country": "United States",
-"sector": "",
+"sector": "Defense",
 "date": "2026-12-18T22:19:07Z",
 "domain": "",
 "description": "Personal comprehensive reports. Individuals: Noel Ray Hathcock, Trinity John Hathcock.",
@@ -2959,7 +3190,7 @@
 "victim": "Remont",
 "group": "medusalocker",
 "country": "Czech Republic",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-18T22:18:51Z",
 "domain": "obchod.remont-cerpadla.cz",
 "description": "Czech dealer of pumps, irrigation and garden equipment: catalogs and Czech-language manuals for Pedrollo, Gardena, WEDA, EASYPUMP, RHINO and other brands, 2026 price lists, branch and stock-section sheets, inventory valuation lists, VAT documents and GoPay payment receipts.",
@@ -3272,7 +3503,7 @@
 "victim": "Radiologie Mailloux",
 "group": "medusalocker",
 "country": "Canada",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-18T22:18:32Z",
 "domain": "radiologiemailloux.com",
 "description": "The company is engaged in radiology and medical services, as confirmed by its name and mentions of a radiologists' association in the archive documents.",
@@ -3377,7 +3608,7 @@
 "victim": "Agropecuaria Punta Larga",
 "group": "medusalocker",
 "country": "Venezuela",
-"sector": "",
+"sector": "Agriculture and agribusiness",
 "date": "2026-12-18T22:18:27Z",
 "domain": "puntalarga.net",
 "description": "Organization with 16 emails extracted. Domain: o.j..ut",
@@ -3546,7 +3777,7 @@
 "victim": "FALCO SISTEMAS",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-18T22:18:17Z",
 "domain": "falcosistemas.com.br",
 "description": "Data is being prepared for publication.",
@@ -3739,7 +3970,7 @@
 "country": "Italy",
 "sector": "Professional Services",
 "date": "2026-12-18T20:50:22.105498Z",
-"domain": "",
+"domain": "chiomenti.net",
 "description": "Chiomenti’s archive exposes a live acquisition machine: shopping-centre sale drafts, transitional handover requirements, tenant-contract reviews and tax analysis moving through legal and commercial workstreams into December 2026.\n\nThe deal papers show how ownership and operations would change hands. Drafts cover business and property leases, financing security, closing conditions and a transitiona",
 "attack_date": "2026-12-18T20:50:07.492989Z",
 "data_size": "",
@@ -3754,15 +3985,25 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40994"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Carlsberg Polska - 222K",
 "group": "alduin",
 "country": "Poland",
-"sector": "",
+"sector": "Food and drinks businesses",
 "date": "2026-12-18T20:17:55.134395Z",
 "domain": "carlsbergpolska.pl",
 "description": "Date: 18 December 2026\nCarlsberg Polska, a Polish company specializing in the production and marketing of beer, reportedly had a leaked 78,577 KB JSONL file containing B2B customers data, including names and surnames, email addresses and phone numbers, commercial and administrative information (customer ID, ERP code, tax identification number), company-related information (organization name), and",
@@ -3788,7 +4029,7 @@
 "victim": "[DISCLOSED]Shanghai Pharmaceuticals (SPH)",
 "group": "ransomhouse",
 "country": "China",
-"sector": "",
+"sector": "Pharmacy and drugs manufacturing",
 "date": "2026-12-18T19:18:50.389156Z",
 "domain": "sphchina.com",
 "description": "",
@@ -3814,7 +4055,7 @@
 "victim": "[DISCLOSED]OSWALD Elektromotoren GmbH",
 "group": "ransomhouse",
 "country": "Germany",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-18T19:18:49.243044Z",
 "domain": "oswald.de",
 "description": "",
@@ -3888,6 +4129,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40993"
 }
 ],
 "facts": {},
@@ -3946,6 +4191,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40992"
 }
 ],
 "facts": {},
@@ -3980,7 +4229,7 @@
 "victim": "VP Lending",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Finance",
 "date": "2026-12-18T12:14:34Z",
 "domain": "",
 "description": "A mortgage and real estate lending document archive containing lease agreements, bank statements, tax returns, appraisals, loan applications, and borrower correspondence for various properties and borrowers, primarily in Hawaii.",
@@ -4015,7 +4264,7 @@
 "victim": "CIA DO MARMORE",
 "group": "medusalocker",
 "country": "Brazil",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-18T12:14:33Z",
 "domain": "",
 "description": "A Brazilian company document dump containing invoices (boletos), employee records (CTPS annotations, admission exams, vaccination cards, termination notices), commission spreadsheets, CNPJ registrations, and various administrative documents related to a marble and granite business.",
@@ -4050,7 +4299,7 @@
 "victim": "Water Resources Management Authority (Zambia)",
 "group": "medusalocker",
 "country": "Zambia",
-"sector": "",
+"sector": "Central administration and government",
 "date": "2026-12-18T12:14:32Z",
 "domain": "warma.org.zm",
 "description": "A mixed document archive from WARMA (Water Resources Management Authority), Zambia, containing organizational work plans, budgets, HR and procurement documents, VegET hydrological model presentations, NAPSA templates, and various administrative files from Zambian government and institutional operations.",
@@ -4092,7 +4341,7 @@
 "victim": "Iwatani Corporation",
 "group": "medusalocker",
 "country": "Japan",
-"sector": "",
+"sector": "Energy",
 "date": "2026-12-18T12:14:31Z",
 "domain": "iwatani.co.jp",
 "description": "File server dump from a Japanese company containing internal HR policies, seal application forms, and a large collection of industrial waste collection, transport, and disposal permits across multiple Japanese prefectures for various contracted waste management companies.",
@@ -4218,7 +4467,7 @@
 "victim": "kreiskrankenhaus-greiz.de",
 "group": "incransom",
 "country": "Germany",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-18T09:10:26.048132Z",
 "domain": "kreiskrankenhaus-greiz.de",
 "description": "Wir, die MitarbeiterInnen der 2022 fusionierten kommunalen Krankenhäuser Greiz und Ronneburg sowie der Tochtergesellschaften sind stolz nach dem gemeinsam erarbeiteten Leitbild zu leben. Wir sehen uns als modernes und leistungsstarkes Gesundheitszentrum im stationären und ambulanten Bereich, auch über die Grenzen des Landkreises Greiz hinaus.\r\n\r\nUnser Leitbild beschreibt, welche Werte uns im Allta",
@@ -4476,7 +4725,7 @@
 "victim": "Rang Tatva LLP",
 "group": "medusalocker",
 "country": "India",
-"sector": "",
+"sector": "Apparel",
 "date": "2026-12-18T08:05:20Z",
 "domain": "",
 "description": "Textile processing company managing digital printing and dyeing operations, with energy consumption reports for the Santosh Green Tex facility tracked on a daily and multi-day basis.",
@@ -4511,7 +4760,7 @@
 "victim": "Rumahduit property data export archive",
 "group": "medusalocker",
 "country": "Indonesia",
-"sector": "",
+"sector": "Real Estate / Real Estate Management",
 "date": "2026-12-18T08:05:19Z",
 "domain": "",
 "description": "Archive containing CSV data exports and an OpenNebula context log file associated with the Rumahduit platform, likely related to property listings or real estate data in Indonesia.",
@@ -4547,7 +4796,7 @@
 "victim": "NPrinting System Logs and Stock Reports",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-18T08:05:18Z",
 "domain": "",
 "description": "Archive containing NPrinting service and task log files alongside stock inventory CSV exports for multiple Southeast Asian markets including Singapore, Indonesia, Malaysia, Philippines, and Vietnam.",
@@ -4582,7 +4831,7 @@
 "victim": "MCG Impianti Fumari",
 "group": "medusalocker",
 "country": "Italy",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-18T08:05:17Z",
 "domain": "mcgimpiantifumari.it",
 "description": "Italian company dealing with chimney and flue systems, handling supplier price lists, vendor payments, operator registration forms, and administrative correspondence.",
@@ -4623,7 +4872,7 @@
 "victim": "Sales and Shipping Documentation Archive",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-18T08:05:16Z",
 "domain": "",
 "description": "Archive of commercial invoices, delivery notes, goods receipt notes, e-way bills, certificates, and inter-unit transfer challans for industrial or manufacturing shipments, including domestic proforma invoices and bill-to/ship-to cover pages.",
@@ -4693,7 +4942,7 @@
 "victim": "Suzhou Minghao Sensing Technology",
 "group": "medusalocker",
 "country": "China",
-"sector": "",
+"sector": "High-tech",
 "date": "2026-12-18T08:05:13Z",
 "domain": "miramems.com",
 "description": "A sensor technology company based in Suzhou, China. The archive contains electronic invoices (fapiao), monthly supplier reconciliation statements, IT equipment ledgers, and regulatory compliance confirmations covering EU-REACH, SVHC, POPs, RoHS, conflict minerals, and PPWR.",
@@ -4734,7 +4983,7 @@
 "victim": "IT system and network configuration files",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "High-tech",
 "date": "2026-12-18T08:05:12Z",
 "domain": "",
 "description": "A collection of technical files including SSL certificates, test web pages for card reader hardware, and Windows system message files, likely from an IT infrastructure or server management context.",
@@ -4769,7 +5018,7 @@
 "victim": "IT configuration and server files",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-18T08:05:11Z",
 "domain": "",
 "description": "A collection of miscellaneous IT-related files including configuration files, SSL certificates, test HTML pages, and message store files, likely from a technical workstation or server environment.",
@@ -4804,7 +5053,7 @@
 "victim": "IT network logs",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-18T08:05:10Z",
 "domain": "",
 "description": "A collection of daily system or network log files spanning May 2026 through November 2026, identified by a numeric prefix and date-stamped filenames.",
@@ -4839,7 +5088,7 @@
 "victim": "System logs archive",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-18T08:05:09Z",
 "domain": "",
 "description": "A collection of daily system or application log files spanning May through November 2026, organized by date with a numeric prefix. The logs appear to originate from an automated monitoring or operational process.",
@@ -4874,7 +5123,7 @@
 "victim": "Telecom channel operations archive",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Telecommunications",
 "date": "2026-12-18T08:05:08Z",
 "domain": "",
 "description": "Collection of daily system logs, configuration spreadsheets for telecom plans and channel fees, and miscellaneous server configuration files, likely from a telecommunications operator's social channel billing or operations team.",
@@ -4909,7 +5158,7 @@
 "victim": "IT system configuration and key files",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-18T08:05:07Z",
 "domain": "",
 "description": "A collection of technical configuration files including server settings, MIME mappings, SSL certificates, encryption key lists, and test HTML pages, likely extracted from a workstation or server system.",
@@ -6747,7 +6996,7 @@
 "victim": "File server document dump",
 "group": "medusalocker",
 "country": "",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-18T07:41:35.221074Z",
 "domain": "",
 "description": "A mixed collection of business documents stored on a file server, including PDFs, spreadsheets, XML fiscal documents, and email messages. Filenames suggest invoices, orders, and financial records from multiple sources.",
@@ -11721,6 +11970,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
