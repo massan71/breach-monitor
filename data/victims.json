@@ -1,5 +1,92 @@
 [
 {
+"victim": "Stillman Law Office",
+"group": "interlock",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T22:20:18.292863Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Tennsco LLC",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-21T22:20:14.347347Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
+"victim": "PEACE, Inc.",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-21T22:20:13.175535Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
+"victim": "Totowa Public Schools",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-21T22:20:09.587862Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
+"victim": "Casa Pacifica",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-21T22:20:08.559385Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
+},
+{
 "victim": "INTERLAB S.A.",
 "group": "spacebears",
 "country": "",
@@ -80,33 +167,21 @@
 "facts": {}
 },
 {
-"victim": "Huber-Recht",
-"group": "spacebears",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:54.862860Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/space%20bears"
-}
-],
-"facts": {}
-},
-{
 "victim": "polo.works",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:22.406353Z",
+"country": "Germany",
+"sector": "Technology",
+"date": "2026-12-21T18:55:55.203523Z",
 "domain": "polo.works",
-"description": "",
+"description": "3,932 files expose the financial machinery behind PoloWorks and its clients. Payment logs link insurers, suppliers, invoices, policy references, values, approvers and clearing records. Bank signatories and account instructions identify who could direct money and where it should go.\n\nInsurance-syndicate tax statements and actuarial opinions add reserves, premiums, claims and adjustment analysis. Co",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cG9sby53b3Jrc0AyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -115,20 +190,26 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-21T18:55:41.044997Z",
+"screenshot": "https://images.ransomware.live/victims/bb9bbffc07f7467afbabd6638c5df282.png"
 },
 {
 "victim": "sanatorium-kilchberg.ch",
 "group": "2027dataleaks",
 "country": "Switzerland",
-"sector": "",
-"date": "2026-12-21T19:18:21.392081Z",
+"sector": "Healthcare",
+"date": "2026-12-21T18:55:21.620902Z",
 "domain": "sanatorium-kilchberg.ch",
-"description": "",
+"description": "14,542 files expose the clinical and administrative machinery behind Sanatorium Kilchberg: suicide observation, restraint and custody procedures, medication consent, release of patient dossiers, retention rules and role-scoped VIP access.\n\nFinance, debt-collection and audit workflows sit beside those patient-care controls. \n\nThe exposure is not just a set of policies. It shows how the clinic manag",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2FuYXRvcml1bS1raWxjaGJlcmcuY2hAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -138,20 +219,26 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-21T18:55:07.825778Z",
+"screenshot": "https://images.ransomware.live/victims/09a59bfa1144817b62048706616f0fd2.png"
 },
 {
 "victim": "securex.be",
 "group": "2027dataleaks",
 "country": "Belgium",
-"sector": "",
-"date": "2026-12-21T19:18:20.267776Z",
+"sector": "Technology",
+"date": "2026-12-21T18:54:48.394007Z",
 "domain": "securex.be",
-"description": "",
+"description": "13,312 files expose Securex’s customer relationships and the way it delivers payroll services. A customer register links businesses and sole traders to VAT identifiers, contract periods and reasons for engaging the company.\n\nOnboarding procedures, service metrics and salary-cost campaign material reveal how customers are configured, measured and targeted. Payroll product plans and internal trainin",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c2VjdXJleC5iZUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "country_src": "domain",
@@ -161,20 +248,26 @@
 "users": 20,
 "third_parties": 11,
 "total": 31
-}
+},
+"attack_date": "2026-12-21T18:54:34.385456Z",
+"screenshot": "https://images.ransomware.live/victims/69ece2b28968f4cd6adfbeaa0d7bd4b8.png"
 },
 {
 "victim": "sw-au.com",
 "group": "2027dataleaks",
-"country": "",
+"country": "Australia",
 "sector": "",
-"date": "2026-12-21T19:18:19.137319Z",
+"date": "2026-12-21T18:54:15.177004Z",
 "domain": "sw-au.com",
-"description": "",
+"description": "9,441 files expose clients’ tax and financial affairs. Tax returns contain personal identity and income information, while client rosters link family and business structures to tax file numbers, responsible partners and filing obligations.\n\nEmployee listings, payroll-control testing, bank-account registers, tax reconciliations and client-allocation schedules add the people and money behind those e",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3ctYXUuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -183,20 +276,26 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-21T18:54:02.156686Z",
+"screenshot": "https://images.ransomware.live/victims/572b23073091ecfe4601317ede991dc1.png"
 },
 {
 "victim": "thebartonpartnership.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:18.084096Z",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-21T18:53:42.944957Z",
 "domain": "thebartonpartnership.com",
-"description": "",
+"description": "16,953 files expose the candidates and clients behind Barton’s executive-search business. Search records name candidates, career histories, compensation, availability and interview status, accompanied by private assessments of suitability and risk.\n\nClient and subcontractor registers, fee material, confidential proposals and NDAs reveal the commercial relationships surrounding those appointments.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGhlYmFydG9ucGFydG5lcnNoaXAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -205,20 +304,26 @@
 "users": 6,
 "third_parties": 0,
 "total": 6
-}
+},
+"attack_date": "2026-12-21T18:53:30.293481Z",
+"screenshot": "https://images.ransomware.live/victims/89a7ec57e039aeec6bf0b472c5dbbd41.png"
 },
 {
 "victim": "tonkin.com.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
-"date": "2026-12-21T19:18:16.978554Z",
+"sector": "Other",
+"date": "2026-12-21T18:53:10.930968Z",
 "domain": "tonkin.com.au",
-"description": "",
+"description": "7,587 files expose Tonkin’s client economics and relationship strategy. Revenue forecasts identify projects, clients, responsible leaders, direct-labour and subconsultant costs, billed work, backlog and expected future revenue.\n\nClient-event records add contact details, attendance, internal follow-up actions and frank assessments of capability, procurement and partnership opportunities. The materi",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dG9ua2luLmNvbS5hdUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "country_src": "domain",
@@ -228,20 +333,26 @@
 "users": 0,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-21T18:52:58.486925Z",
+"screenshot": "https://images.ransomware.live/victims/62346e6dd70d0f9c8d72bd351fb6db98.png"
 },
 {
 "victim": "uq.edu.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
-"date": "2026-12-21T19:18:15.975966Z",
+"sector": "Education",
+"date": "2026-12-21T18:52:39.245646Z",
 "domain": "uq.edu.au",
-"description": "",
+"description": "14,861 files expose students and staff far beyond ordinary course administration. Student identifiers, contact details, dates of birth and enrolment records sit alongside individual payroll transactions tying employees to pay periods and amounts.\n\nEmployment plans disclose positions, appointment dates, staffing fractions and personal workforce comments. Injury reports add staff and student inciden",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dXEuZWR1LmF1QDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "country_src": "domain",
@@ -251,20 +362,26 @@
 "users": 5138,
 "third_parties": 287,
 "total": 5533
-}
+},
+"attack_date": "2026-12-21T18:52:26.391606Z",
+"screenshot": "https://images.ransomware.live/victims/6ab2ecfadf55ac4f8135f8f2bdddbb33.png"
 },
 {
 "victim": "vml.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:14.947377Z",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T18:52:07.027794Z",
 "domain": "vml.com",
-"description": "",
+"description": "10,338 files expose client commercials and programme operations across agency work. Fee schedules, monthly billing and forecasts break down deliverables, discounts, payment timing and revenue recognition. Statements of work add project scopes, future delivery dates, contracting entities and approval terms.\n\nAdvisor records show invitation, acceptance and conflict-of-interest status, turning routin",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dm1sLmNvbUAyMDI3IERhdGFsZWFrcw=="
 }
 ],
 "facts": {},
@@ -273,20 +390,26 @@
 "users": 25,
 "third_parties": 56,
 "total": 109
-}
+},
+"attack_date": "2026-12-21T18:51:54.199732Z",
+"screenshot": "https://images.ransomware.live/victims/ff46f0b38ee6ea0de8f858efa720d634.png"
 },
 {
 "victim": "wehi.edu.au",
 "group": "2027dataleaks",
 "country": "Australia",
-"sector": "",
-"date": "2026-12-21T19:18:13.866243Z",
+"sector": "Healthcare",
+"date": "2026-12-21T18:51:34.921746Z",
 "domain": "wehi.edu.au",
-"description": "",
+"description": "8,360 files expose research participants, collaborators and institute operations. Coded participant tables link study identifiers with sex, age, treatment labels, PCR density and relapse outcomes. Laboratory and biobank records add visit identifiers, sample barcodes, test results and cohort classifications; coded does not mean anonymous.\n\nGrant and personnel budgets disclose project costs, salary",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2VoaS5lZHUuYXVAMjAyNyBEYXRhbGVha3M="
 }
 ],
 "country_src": "domain",
@@ -296,20 +419,26 @@
 "users": 6,
 "third_parties": 1,
 "total": 8
-}
+},
+"attack_date": "2026-12-21T18:51:22.392423Z",
+"screenshot": "https://images.ransomware.live/victims/faea682bf6f6055f8848907f41fb4d3a.png"
 },
 {
 "victim": "windcave.com",
 "group": "2027dataleaks",
-"country": "",
-"sector": "",
-"date": "2026-12-21T19:18:12.852012Z",
+"country": "New Zealand",
+"sector": "Financial Services",
+"date": "2026-12-21T18:51:03.209728Z",
 "domain": "windcave.com",
-"description": "",
+"description": "Windcave’s 12,395-file archive exposes merchant payment operations and the commercial relationships behind them. Payment exports contain masked card fields, transaction references, cardholder and request metadata. Customer contact lists add named merchant contacts and notification settings.\n\nMerchant spreadsheets include hosted-payment-page usernames and populated key fields. Those keys were not t",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2luZGNhdmUuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -318,20 +447,26 @@
 "users": 824,
 "third_parties": 0,
 "total": 826
-}
+},
+"attack_date": "2026-12-21T18:50:50.030570Z",
+"screenshot": "https://images.ransomware.live/victims/994b0479c3a445b37268f1384d13537f.png"
 },
 {
 "victim": "zetaservice.com",
 "group": "2027dataleaks",
 "country": "",
-"sector": "",
-"date": "2026-12-21T19:18:11.497282Z",
+"sector": "Technology",
+"date": "2026-12-21T18:50:30.355090Z",
 "domain": "zetaservice.com",
-"description": "",
+"description": "Zeta Service’s files expose payroll and HR operations across multiple client environments. One workbook stores usernames, passwords and login routes across HR and payroll environments, with secrets reused. Their validity was not tested.\n\nAn approval directory pairs employees and their approvers with Italian fiscal identifiers. Payroll case records cover tax and contribution corrections, shadow pay",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/emV0YXNlcnZpY2UuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -340,7 +475,9 @@
 "users": 33,
 "third_parties": 5,
 "total": 39
-}
+},
+"attack_date": "2026-12-21T18:50:14.501102Z",
+"screenshot": "https://images.ransomware.live/victims/1984f560b3a4e4167b60d1bc0b43fa2c.png"
 },
 {
 "victim": "P****n",
@@ -373,6 +510,34 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Huber-Recht",
+"group": "spacebears",
+"country": "Germany",
+"sector": "Professional Services",
+"date": "2026-12-21T18:22:08.643394Z",
+"domain": "huber-recht.com",
+"description": "Huber & Collegen is a law firm located in Dinkelsbühl (Germany), on the border between Bavaria and Baden-Württemberg, founded in 1996. The firm specializes in providing comprehensive legal services, particularly in the areas of commercial and corporate law, construction and architectural law, as well as equine law.- Client personal information- Client matters- Financial documents https://www.huber",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SHViZXItUmVjaHRAc3BhY2ViZWFycw=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T18:21:48.502611Z",
+"screenshot": "https://images.ransomware.live/victims/86c7015ee9ac036e16ad55c524120b95.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "matchworks.com.au",
@@ -8561,36 +8726,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 54,
-"users": 1043,
-"third_parties": 16,
-"total": 1113
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -8601,13 +8743,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40792"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 54,
+"users": 1043,
+"third_parties": 16,
+"total": 1113
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -13372,6 +13514,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
