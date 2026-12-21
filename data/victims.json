@@ -1,5 +1,26 @@
 [
 {
+"victim": "Company #405",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-21T00:54:54.773969Z",
+"domain": "",
+"description": "health insurance · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-21T00:54:34.019437Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDA1QE4wbg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
 "group": "rhysida",
 "country": "United States",
@@ -11196,6 +11217,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
