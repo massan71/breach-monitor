@@ -1,5 +1,26 @@
 [
 {
+"victim": "Somerset Academy of Las Vegas, Las Vegas, Nevada",
+"group": "rhysida",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-20T21:55:06.947750Z",
+"domain": "",
+"description": "Somerset Academy of Las Vegas, Las Vegas, Nevada 1,171,439 files. 1,906 GBSomerset Academy of Las Vegas is a public charter school network at 4650 Losee Road, North Las Vegas, Nevada, with seven campuses: Aliante, Lone Mountain, Losee, North Las Vegas, Skye Canyon, Skye Pointe and Stephanie. The network teaches kindergarten through grade 12 to 9,528 students with more than 400 teachers. Its back o",
+"attack_date": "2026-12-20T21:54:24.632270Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6aa447de00b32fa618595f4a3229c217.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U29tZXJzZXQgQWNhZGVteSBvZiBMYXMgVmVnYXMsIExhcyBWZWdhcywgTmV2YWRhQHJoeXNpZGE="
+}
+],
+"facts": {}
+},
+{
 "victim": "QSR24h",
 "group": "wallstreet",
 "country": "Poland",
@@ -11175,6 +11196,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
