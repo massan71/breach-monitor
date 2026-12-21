@@ -1,5 +1,274 @@
 [
 {
+"victim": "Advanced Communications and Electronics",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:48.660176Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Lon Smith Roofing",
+"group": "osiris2026",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:46.691992Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"facts": {}
+},
+{
+"victim": "Palomar Technologies",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:25.950604Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
+"victim": "apdglobal.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:17.893360Z",
+"domain": "apdglobal.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "aspect-studios.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:16.876857Z",
+"domain": "aspect-studios.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "avancecro.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:15.879533Z",
+"domain": "avancecro.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "bureauplattner.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:14.838530Z",
+"domain": "bureauplattner.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 13,
+"third_parties": 0,
+"total": 13
+}
+},
+{
+"victim": "craigsip.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:13.817112Z",
+"domain": "craigsip.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 31,
+"third_parties": 1,
+"total": 33
+}
+},
+{
+"victim": "eos.info",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:12.801255Z",
+"domain": "eos.info",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 25,
+"third_parties": 3,
+"total": 28
+}
+},
+{
+"victim": "finconsgroup.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:11.774501Z",
+"domain": "finconsgroup.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 119,
+"third_parties": 69,
+"total": 198
+}
+},
+{
+"victim": "fmg.co.nz",
+"group": "2027dataleaks",
+"country": "New Zealand",
+"sector": "",
+"date": "2026-12-21T17:18:10.666228Z",
+"domain": "fmg.co.nz",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 11,
+"total": 11
+}
+},
+{
+"victim": "ioncor-batteries.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:09.580848Z",
+"domain": "ioncor-batteries.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "julhiet-sterwen.com",
+"group": "2027dataleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-21T17:18:08.427880Z",
+"domain": "julhiet-sterwen.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
 "victim": "accace.com",
 "group": "2027dataleaks",
 "country": "",
@@ -66,65 +335,17 @@
 }
 },
 {
-"victim": "Punjab Milk Foods",
-"group": "moneymessage",
-"country": "",
-"sector": "",
-"date": "2026-12-21T14:19:28.917335Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/money%20message"
-}
-],
-"facts": {}
-},
-{
-"victim": "m5 Marketing Communications",
-"group": "moneymessage",
-"country": "",
-"sector": "",
-"date": "2026-12-21T14:19:27.899050Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/money%20message"
-}
-],
-"facts": {}
-},
-{
 "victim": "Stillman Law Office",
 "group": "insomnia",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-21T14:19:10.580994Z",
-"domain": "",
+"domain": "www.stillmanlaw.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"facts": {}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
 }
 ],
 "facts": {},
@@ -135,6 +356,50 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Punjab Milk Foods",
+"group": "moneymessage",
+"country": "India",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-21T13:41:35.592288Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a specific company named \"Punjab Milk Foods.\" While this name suggests a dairy or food processing company likely based in Punjab, India or Punjab, Pakistan, I cannot confirm details about its operations, founding, products, or corporate status without risking providing inaccurate information. There may be multiple small or regio",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/money%20message"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T13:41:19.617760Z",
+"screenshot": "https://images.ransomware.live/victims/43b8dfa689bb622b42203b0b7f4ca065.png"
+},
+{
+"victim": "m5 Marketing Communications",
+"group": "moneymessage",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-21T13:41:00.793379Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verified information about a specific company called \"m5 Marketing Communications\" in my knowledge base. There may be multiple small or regional companies using similar names, and I don't want to provide fabricated or unreliable details about ownership, operations, or location that I cannot confirm. If you have additional context (such as a website, locat",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/money%20message"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T13:40:43.543681Z",
+"screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
@@ -7596,8 +7861,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -7606,7 +7871,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -7618,14 +7883,15 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-18T01:56:20Z",
-"screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png",
+"country_src": "ransomware.live",
 "infostealer": {
-"employees": 53,
-"users": 1040,
-"third_parties": 16,
-"total": 1109
-}
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-18T01:56:20Z",
+"screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
 },
 {
 "victim": "Runergy USA Inc.",
@@ -12387,6 +12653,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
