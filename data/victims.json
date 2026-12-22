@@ -1,44 +1,5 @@
 [
 {
-"victim": "ITS InfoCom",
-"group": "qilin",
-"country": "India",
-"sector": "Technology",
-"date": "2026-12-22T00:20:35.772186Z",
-"domain": "itsinfocom.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 10,
-"users": 43,
-"third_parties": 61,
-"total": 114
-}
-},
-{
-"victim": "Ravi Autos Sundar (Pvt) Ltd",
-"group": "spacebears",
-"country": "",
-"sector": "",
-"date": "2026-12-21T23:19:08.955860Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/space%20bears"
-}
-],
-"facts": {}
-},
-{
 "victim": "Pioneer Drive Baptist Church",
 "group": "darkproject",
 "country": "",
@@ -55,28 +16,12 @@
 "facts": {}
 },
 {
-"victim": "Premier Care Dental Management & Dental 365",
-"group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-21T23:18:42.128142Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
-}
-],
-"facts": {}
-},
-{
 "victim": "Tennsco LLC",
 "group": "globalsecret",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Manufacturing",
 "date": "2026-12-21T22:20:14.347347Z",
-"domain": "",
+"domain": "www.tennsco.com",
 "description": "",
 "sources": [
 {
@@ -84,63 +29,163 @@
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Ravi Autos Sundar (Pvt) Ltd",
+"group": "spacebears",
+"country": "Sri Lanka",
+"sector": "Transportation",
+"date": "2026-12-21T21:59:16.216127Z",
+"domain": "ravisundar.com",
+"description": "Lahore-based automotive components manufacturer — high-pressure aluminium die casting, plastic injection moulding, machining and metalizing. Tier 1 supplier to Indus Motor Company and Yamaha Motor Pakistan; same entity runs the OKLA electric scooter brand.~500 GB from the company's file server. Finance, costing, tax and audit files; board and strategy material; HR records and employee photos; impo",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM="
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T21:58:56.261843Z",
+"screenshot": "https://images.ransomware.live/victims/53164dc1d6c43eceebf6bf05bb8d8118.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 12,
+"total": 12
+}
 },
 {
 "victim": "PEACE, Inc.",
 "group": "globalsecret",
-"country": "",
+"country": "United States",
 "sector": "",
-"date": "2026-12-21T22:20:13.175535Z",
-"domain": "",
-"description": "",
+"date": "2026-12-21T21:27:31.382622Z",
+"domain": "peace-caa.org",
+"description": "Country: Syracuse, New York, 13202, US |\nWebsite: www.peace-caa.org |\nRevenue: $33.8 Million |\nIndustry: Non-Profit & Charitable Organizations, Organizations |\nEmployees: 201-500 |\nProperties: 235 GB (520,843 Files 38,115 Folders)",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UEVBQ0UsIEluYy5AR2xvYmFsIFNlY3JldCBHcm91cA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T21:26:42.680355Z",
+"data_size": "235 GB",
+"screenshot": "https://images.ransomware.live/victims/4d750df6932ab4ca4c979395ce662f53.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Totowa Public Schools",
 "group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-21T22:20:09.587862Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-21T21:23:00.386835Z",
+"domain": "totowa.k12.nj.us",
+"description": "About Totowa Totowa Public Schools is an educational district focused on providing quality education for students from preschool through grade 5. The district emphasizes a supportive learning environment, offering various programs including gifted and talented education, sports, and extracurricular activities. It serves the local community, aiming to foster student success and well-being. The dist",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VG90b3dhIFB1YmxpYyBTY2hvb2xzQERhcmsgUHJvamVjdA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T20:46:11.719182Z",
+"screenshot": "https://images.ransomware.live/victims/eacc285249896725588d580100bd2413.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 14,
+"total": 14
+}
 },
 {
 "victim": "Casa Pacifica",
 "group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-21T22:20:08.559385Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-21T21:22:19.007690Z",
+"domain": "casapacifica.org",
+"description": "About Casa Pacifica Casa Pacifica is a nonprofit organization in California dedicated to supporting young adults, and families facing mental health challenges. Casa Pacifica serves over 2,100 youth and families annually in Ventura and Santa Barbara Counties. Casa Pacifica fell victim to a cyberattack, resulting in the theft of more than 290 GB of data and over 280,440 files, including confidential",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FzYSBQYWNpZmljYUBEYXJrIFByb2plY3Q="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T20:36:03.419396Z",
+"screenshot": "https://images.ransomware.live/victims/2cf747a5f7e001a1759b0bf834685d96.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Premier Care Dental Management & Dental 365",
+"group": "darkproject",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-21T21:21:36.428032Z",
+"domain": "pcdentalmgmt.com",
+"description": "Premier Care Dental Management About Premier Care Dental Management Premier Care Dental Management is a rapidly growing dental clinical organization in the Northeast, encompassing over 150 general, pediatric, orthodontic, and specialty practices. The company provides comprehensive practice management and support for dentists and team members, facilitating career growth and ensuring patient-centere",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJlbWllciBDYXJlIERlbnRhbCBNYW5hZ2VtZW50ICYgRGVudGFsIDM2NUBEYXJrIFByb2plY3Q="
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T21:19:57.535691Z",
+"screenshot": "https://images.ransomware.live/victims/560c103675094a442a77f7d18ab92dca.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "INTERLAB S.A.",
 "group": "spacebears",
-"country": "",
-"sector": "",
+"country": "Ecuador",
+"sector": "Manufacturing",
 "date": "2026-12-21T21:18:29.125788Z",
-"domain": "",
+"domain": "interlab.com.ec",
 "description": "",
 "sources": [
 {
@@ -148,7 +193,14 @@
 "url": "https://www.ransomlook.io/group/space%20bears"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 377,
+"third_parties": 0,
+"total": 377
+}
 },
 {
 "victim": "Spring Run Golf Club",
@@ -1333,29 +1385,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13706,6 +13735,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -25211,7 +25241,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"data_size": "518 GB",
+"screenshot": "https://images.ransomware.live/victims/22af48f1244a428b0789c9c5216dc783.png"
 },
 {
 "victim": "busykid.com",
@@ -26943,7 +26975,7 @@
 },
 {
 "victim": "ITS InfoCom",
-"group": "thegentlemen",
+"group": "qilin",
 "country": "India",
 "sector": "Technology",
 "date": "2026-12-11T11:36:29.843295Z",
@@ -26952,7 +26984,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
+"url": "https://www.ransomlook.io/group/qilin"
 },
 {
 "name": "ransomware.live",
@@ -26963,14 +26995,15 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40221"
 }
 ],
+"country_src": "ransomware.live",
 "facts": {},
-"attack_date": "2026-12-11T10:28:16Z",
 "infostealer": {
 "employees": 10,
 "users": 43,
-"third_parties": 60,
-"total": 113
-}
+"third_parties": 61,
+"total": 114
+},
+"attack_date": "2026-12-11T10:28:16Z"
 },
 {
 "victim": "Eagle Creek Renewable Energy",
