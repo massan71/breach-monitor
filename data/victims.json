@@ -1,22 +1,5 @@
 [
 {
-"victim": "MediCard | AIA",
-"group": "spirals",
-"country": "Philippines",
-"sector": "Healthcare",
-"date": "2026-12-22T04:19:43.968467Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/spirals"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
 "victim": "Company #9www.co********it.org",
 "group": "obsoft",
 "country": "",
@@ -31,6 +14,28 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "MediCard | AIA",
+"group": "spirals",
+"country": "Philippines",
+"sector": "Healthcare",
+"date": "2026-12-22T04:00:53.371205Z",
+"domain": "",
+"description": "MediCard is a leading Health\nMaintenance Organization (HMO) Offering total healthcare services to individuals, families, SMEs and\ncorporations.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/spirals"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVkaUNhcmQgfCBBSUFAU3BpcmFscw=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-22T04:00:52.211543Z"
 },
 {
 "victim": "Bayawan City",
@@ -1677,29 +1682,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13997,6 +13979,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
