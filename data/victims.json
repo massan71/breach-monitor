@@ -1,5 +1,143 @@
 [
 {
+"victim": "Cracks in the Cloud....",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-22T21:21:03.724721Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Usha Fire",
+"group": "netrunner",
+"country": "",
+"sector": "",
+"date": "2026-12-22T21:20:57.137854Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/netrunner"
+}
+],
+"facts": {}
+},
+{
+"victim": "Opus Packaging",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-22T21:20:36.734752Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
+"victim": "rba.es",
+"group": "braincipher",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-22T21:20:30.751174Z",
+"domain": "rba.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 1019,
+"third_parties": 9,
+"total": 1036
+}
+},
+{
+"victim": "isoskele.fr",
+"group": "braincipher",
+"country": "France",
+"sector": "",
+"date": "2026-12-22T21:20:29.698035Z",
+"domain": "isoskele.fr",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 3,
+"total": 8
+}
+},
+{
+"victim": "ascendlaboratories.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-22T21:20:28.551239Z",
+"domain": "ascendlaboratories.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "dcwater.com",
+"group": "braincipher",
+"country": "",
+"sector": "",
+"date": "2026-12-22T21:20:27.452846Z",
+"domain": "dcwater.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 38,
+"third_parties": 4,
+"total": 47
+}
+},
+{
 "victim": "JBAConsulting (JBA Group)",
 "group": "whitearmor",
 "country": "",
@@ -50,10 +188,10 @@
 {
 "victim": "Reinova S.p.A.",
 "group": "climax",
-"country": "",
-"sector": "",
+"country": "Italy",
+"sector": "Manufacturing",
 "date": "2026-12-22T19:18:46.210772Z",
-"domain": "",
+"domain": "reinova.tech",
 "description": "",
 "sources": [
 {
@@ -61,55 +199,14 @@
 "url": "https://www.ransomlook.io/group/climax"
 }
 ],
-"facts": {}
-},
-{
-"victim": "RCO Services",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-22T18:18:55.698674Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
-],
-"facts": {}
-},
-{
-"victim": "HE Profilcenter",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-22T18:18:54.459977Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
-},
-{
-"victim": "Oralhome",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-22T18:18:53.310283Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
 },
 {
 "victim": "Pollak Food & Medical Distributors",
@@ -127,6 +224,117 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "Reinova S.p.A.",
+"group": "climaxinc",
+"country": "Italy",
+"sector": "Manufacturing",
+"date": "2026-12-22T17:51:28.126022Z",
+"domain": "reinova.tech",
+"description": "Sector: Manufacturing\nStatus: Paused",
+"attack_date": "2026-12-21T00:00:00Z",
+"data_size": "564GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6f73840c112158b296a51ab0de5ab3cb.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVpbm92YSBTLnAuQS5AQ2xpbWF4IEluYw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "RCO Services",
+"group": "play",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-22T17:41:26.612233Z",
+"domain": "rco.com",
+"description": "United States",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkNPIFNlcnZpY2VzQHBsYXk="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T17:41:11.303178Z",
+"screenshot": "https://images.ransomware.live/victims/c4d7db1785a649ed831fb135c1d37c64.png",
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 1,
+"total": 3
+}
+},
+{
+"victim": "HE Profilcenter",
+"group": "play",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-22T17:40:52.641990Z",
+"domain": "he-profilcenter.de",
+"description": "Germany",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SEUgUHJvZmlsY2VudGVyQHBsYXk="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T17:40:36.880575Z",
+"screenshot": "https://images.ransomware.live/victims/43cf82ba6cec472df8a395d836c185d4.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "Oralhome",
+"group": "play",
+"country": "Colombia",
+"sector": "Healthcare",
+"date": "2026-12-22T17:40:17.850129Z",
+"domain": "oralhome.com.co",
+"description": "Colombia",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T3JhbGhvbWVAcGxheQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T17:39:59.520232Z",
+"screenshot": "https://images.ransomware.live/victims/dd34d03ed47098045c0aad3f677c1413.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "Kangra Coal",
@@ -3087,6 +3295,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15458,6 +15689,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -19507,6 +19739,29 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "abeonatherapeutics.com",
