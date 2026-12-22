@@ -1,5 +1,28 @@
 [
 {
+"victim": "ITS InfoCom",
+"group": "qilin",
+"country": "India",
+"sector": "Technology",
+"date": "2026-12-22T00:20:35.772186Z",
+"domain": "itsinfocom.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 43,
+"third_parties": 61,
+"total": 114
+}
+},
+{
 "victim": "Ravi Autos Sundar (Pvt) Ltd",
 "group": "spacebears",
 "country": "",
@@ -128,22 +151,6 @@
 "facts": {}
 },
 {
-"victim": "Dagmar Wensink Physio & Training",
-"group": "darkproject",
-"country": "",
-"sector": "",
-"date": "2026-12-21T21:18:03.449600Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
-}
-],
-"facts": {}
-},
-{
 "victim": "Spring Run Golf Club",
 "group": "aoqinleaks",
 "country": "United States",
@@ -176,6 +183,34 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
+},
+{
+"victim": "Dagmar Wensink Physio & Training",
+"group": "darkproject",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-21T20:21:33.964842Z",
+"domain": "dagmar-physio.de",
+"description": "About Dagmar Wensink Physio & Training Dagmar Wensink offers a wide range of professional therapeutic services specifically designed to achieve these goals—to improve and maintain your health and enhance your well-being. From traditional therapeutic exercises, manual therapy, osteopathy, and wellness massages to personalized fitness training: thanks to our extensive expertise, our open and qualifi",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGFnbWFyIFdlbnNpbmsgUGh5c2lvICYgVHJhaW5pbmdARGFyayBQcm9qZWN0"
+}
+],
+"facts": {},
+"attack_date": "2026-12-21T20:00:39.782021Z",
+"screenshot": "https://images.ransomware.live/victims/df204e2696fe698d85486700e5f1c4e1.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Spring Run Golf Club",
@@ -1298,6 +1333,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13595,6 +13653,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
