@@ -1,5 +1,85 @@
 [
 {
+"victim": "RCO Services",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-22T18:18:55.698674Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "HE Profilcenter",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-22T18:18:54.459977Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Oralhome",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-22T18:18:53.310283Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Kangra Coal",
+"group": "eclipse",
+"country": "",
+"sector": "",
+"date": "2026-12-22T18:18:31.255331Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {}
+},
+{
+"victim": "Pollak Food & Medical Distributors",
+"group": "aoqinleaks",
+"country": "",
+"sector": "",
+"date": "2026-12-22T18:18:25.877633Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {}
+},
+{
 "victim": "Company #9www.c**********.org",
 "group": "obsoft",
 "country": "",
@@ -40,8 +120,8 @@
 {
 "victim": "Dragasur C.A",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "Venezuela",
+"sector": "Other",
 "date": "2026-12-22T15:19:43.544417Z",
 "domain": "",
 "description": "",
@@ -49,6 +129,28 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Dragasur C.A",
+"group": "aoqin",
+"country": "Venezuela",
+"sector": "Other",
+"date": "2026-12-22T14:20:42.290996Z",
+"domain": "",
+"description": "Dragasur C.A. specializes in engineering and services, focusing on various projects. The company is committed to social responsibility and aims to provide high-quality services that distinguish it in the industry. Their intended clients include those seeking reliable engineering solutions. Dragasur also encourages potential employees to join their team. Status: Not paid. Data publication: 2026-12-",
+"attack_date": "2026-12-22T14:20:27.080274Z",
+"data_size": "13 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RHJhZ2FzdXIgQy5BQEFvcWlu"
 }
 ],
 "facts": {}
@@ -2882,29 +2984,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15273,6 +15352,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -19322,29 +19402,6 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
-},
-{
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "abeonatherapeutics.com",
