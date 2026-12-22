@@ -2,8 +2,8 @@
 {
 "victim": "MediCard | AIA",
 "group": "spirals",
-"country": "",
-"sector": "",
+"country": "Philippines",
+"sector": "Healthcare",
 "date": "2026-12-22T04:19:43.968467Z",
 "domain": "",
 "description": "",
@@ -13,39 +13,8 @@
 "url": "https://www.ransomlook.io/group/spirals"
 }
 ],
-"facts": {}
-},
-{
-"victim": "Hallmark Luxury Care Homes",
-"group": "spacebears",
-"country": "",
-"sector": "",
-"date": "2026-12-22T04:19:42.781286Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/space%20bears"
-}
-],
-"facts": {}
-},
-{
-"victim": "Athena Care Homes (UK) Limited",
-"group": "spacebears",
-"country": "",
-"sector": "",
-"date": "2026-12-22T04:19:41.702546Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/space%20bears"
-}
-],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #9www.co********it.org",
@@ -59,22 +28,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/obsoft"
-}
-],
-"facts": {}
-},
-{
-"victim": "L & Co PLT",
-"group": "incransom",
-"country": "",
-"sector": "",
-"date": "2026-12-22T03:20:08.620839Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
 "facts": {}
@@ -101,6 +54,83 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Hallmark Luxury Care Homes",
+"group": "spacebears",
+"country": "United Kingdom",
+"sector": "Healthcare",
+"date": "2026-12-22T03:19:30.890591Z",
+"domain": "hallmarkcarehomes.co.uk",
+"description": "A family-run operator of premium care homes in England and Wales, founded in 1997 by the Goyal family. It runs 22 homes and provides residential, nursing, dementia and respite care, and is developing a private-residences format (The Residences). Headquartered in Billericay, Essex. Rated 9.8–9.9/10 by residents and relatives on carehome.co.uk and named a Top 20 Care Home Group for 11 consecutive ye",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFsbG1hcmsgTHV4dXJ5IENhcmUgSG9tZXNAc3BhY2ViZWFycw=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T03:19:11.728202Z",
+"screenshot": "https://images.ransomware.live/victims/18e065e60ecd16592a30b9e98fbc5dcb.png",
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 4,
+"total": 12
+}
+},
+{
+"victim": "Athena Care Homes (UK) Limited",
+"group": "spacebears",
+"country": "United Kingdom",
+"sector": "Healthcare",
+"date": "2026-12-22T03:18:51.627466Z",
+"domain": "athenacarehomes.co.uk",
+"description": "A family-run operator of care homes in East Anglia, founded in 2014 by Mala Agarwal. It began with Amberley Hall and has grown into a group of seven homes providing residential, nursing and dementia care. Headquartered in King's Lynn, Norfolk; registered office at Unit 5, Russel House, Southfields Business Park, Hornsby Way, Laindon, Essex SS15 6TF. Its mission is to be the first choice for high-q",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXRoZW5hIENhcmUgSG9tZXMgKFVLKSBMaW1pdGVkQHNwYWNlYmVhcnM="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T03:18:30.528525Z",
+"screenshot": "https://images.ransomware.live/victims/56f154654922a4f58278d4d795129335.png",
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 0,
+"total": 8
+}
+},
+{
+"victim": "L & Co PLT",
+"group": "incransom",
+"country": "Malaysia",
+"sector": "",
+"date": "2026-12-22T03:13:36.210071Z",
+"domain": "",
+"description": "L & Co Plt.\r\n\r\nhttps://landco.my\r\n\r\nhttps://www.zoominfo.com/c/l--co-accountants/1318385249\r\n\r\nTotal leak: 230 GB, 367,387 Files\r\n\r\nThe leak includes: Audit documents and Audit Reports, KYC, Passport and ID information for customers,\r\nInformation on Shareholders and Beneficiaries, Clients' Financial and Confidential Information.\r\nCustomers' Personal and Financial Information.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T02:05:00Z"
 },
 {
 "victim": "Medcare",
@@ -1649,6 +1679,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -2914,29 +2967,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "BTEE Airport Leak",
-"group": "ven0m",
-"country": "Switzerland",
-"sector": "Transportation",
-"date": "2026-12-20T00:11:28.921133Z",
-"domain": "app.bteesa.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ven0m"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "ISCKSA",
@@ -14027,6 +14057,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -23583,10 +23614,10 @@
 "data_size": "223 MB"
 },
 {
-"victim": "BTEE SA",
+"victim": "BTEE Airport Leak",
 "group": "ven0m",
 "country": "Switzerland",
-"sector": "Energy & Utilities",
+"sector": "Transportation",
 "date": "2026-12-13T16:14:29.080331Z",
 "domain": "app.bteesa.com",
 "description": "Sector: Airport Managment | Status: FULL | Data size: 50 MB\nBTEE SA Swiss expertise in environmental services, safety and airport operations\nFounded in 1990, BTEE SA supports clients with practical consulting and training in environmental management, safety and airport operations. With offices in Geneva and Sembrancher, Switzerland, and Anvaing, Belgium, the company combines local knowledge with i",
