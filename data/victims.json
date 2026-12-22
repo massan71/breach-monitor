@@ -1,5 +1,229 @@
 [
 {
+"victim": "Costanzo Pepper",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:48:23.842907Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hardin County Schools",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:48:22.686975Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Big 5 Electronics",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:36:47.203288Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "McInnis Electric",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:24:28.532729Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Paul Bunyan Technologies",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:24:26.387170Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Natsoft Corporation: FULL DATA LIVE-TAX RETURNS, VISAS, SSNs",
+"group": "leaknet",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:19:33.353188Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/leaknet"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hof Hotels",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:38.564356Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "NeuroCheck",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:37.535286Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Parker Waichman",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:36.428489Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Shamrock Plumbing",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:35.295533Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Panion BF Biotech",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:34.209885Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "AtlasInvest",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:33.206635Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "CLC Marketing Ventures Corp",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:12:32.180777Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "Cracks in the Cloud....",
 "group": "whitearmor",
 "country": "",
@@ -156,56 +380,59 @@
 {
 "victim": "Blauer",
 "group": "globalsecret",
-"country": "",
-"sector": "",
-"date": "2026-12-22T20:19:02.178798Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-22T18:54:24.278929Z",
+"domain": "blauer.com",
+"description": "Country: Boston, Massachusetts, US |\nWebsite: www.blauer.com |\nRevenue: $100 Million |\nIndustry: Manufacturing · Massachusetts |\nEmployees: 501-1,000 |\nProperties: 408 GB (1,509,492 Files, 57,178 Folders)",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmxhdWVyQEdsb2JhbCBTZWNyZXQgR3JvdXA="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-22T18:53:36.548972Z",
+"data_size": "408 GB",
+"screenshot": "https://images.ransomware.live/victims/ba2a9b67d068b87f0176bd6c82cdc92e.png",
+"infostealer": {
+"employees": 0,
+"users": 41,
+"third_parties": 0,
+"total": 41
+}
 },
 {
 "victim": "The Northwest Group, LLC",
 "group": "globalsecret",
-"country": "",
-"sector": "",
-"date": "2026-12-22T20:19:01.000428Z",
-"domain": "",
-"description": "",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-22T18:53:16.565821Z",
+"domain": "thenorthwest.com",
+"description": "Country: Garden City, New York, United States |\nWebsite: www.thenorthwest.com |\nRevenue: $167.2 Million |\nIndustry: Household Goods |\nEmployees: 201-500 |\nProperties: 200 GB (246,615 Files, 4,694 Folders)",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
-}
-],
-"facts": {}
 },
 {
-"victim": "Reinova S.p.A.",
-"group": "climax",
-"country": "Italy",
-"sector": "Manufacturing",
-"date": "2026-12-22T19:18:46.210772Z",
-"domain": "reinova.tech",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/climax"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIE5vcnRod2VzdCBHcm91cCwgTExDQEdsb2JhbCBTZWNyZXQgR3JvdXA="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
+"attack_date": "2026-12-22T18:52:26.594014Z",
+"data_size": "200 GB",
+"screenshot": "https://images.ransomware.live/victims/743a2794dc3fa78fcef540c081a25d82.png",
 "infostealer": {
-"employees": 0,
-"users": 0,
+"employees": 1,
+"users": 9,
 "third_parties": 0,
-"total": 0
+"total": 10
 }
 },
 {
@@ -227,30 +454,33 @@
 },
 {
 "victim": "Reinova S.p.A.",
-"group": "climaxinc",
+"group": "climax",
 "country": "Italy",
 "sector": "Manufacturing",
 "date": "2026-12-22T17:51:28.126022Z",
 "domain": "reinova.tech",
 "description": "Sector: Manufacturing\nStatus: Paused",
-"attack_date": "2026-12-21T00:00:00Z",
-"data_size": "564GB",
-"ransom": "",
-"screenshot": "https://images.ransomware.live/victims/6f73840c112158b296a51ab0de5ab3cb.png",
-"press": [],
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+},
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVpbm92YSBTLnAuQS5AQ2xpbWF4IEluYw=="
 }
 ],
 "facts": {},
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-21T00:00:00Z",
+"data_size": "564GB",
+"screenshot": "https://images.ransomware.live/victims/6f73840c112158b296a51ab0de5ab3cb.png"
 },
 {
 "victim": "RCO Services",
@@ -3295,29 +3525,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15690,6 +15897,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -19739,29 +19947,6 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
-},
-{
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "abeonatherapeutics.com",
