@@ -1,5 +1,53 @@
 [
 {
+"victim": "JBAConsulting (JBA Group)",
+"group": "whitearmor",
+"country": "",
+"sector": "",
+"date": "2026-12-22T20:19:26.808785Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {}
+},
+{
+"victim": "Blauer",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-22T20:19:02.178798Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
+"victim": "The Northwest Group, LLC",
+"group": "globalsecret",
+"country": "",
+"sector": "",
+"date": "2026-12-22T20:19:01.000428Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {}
+},
+{
 "victim": "Reinova S.p.A.",
 "group": "climax",
 "country": "",
@@ -64,26 +112,10 @@
 "facts": {}
 },
 {
-"victim": "Kangra Coal",
-"group": "eclipse",
-"country": "",
-"sector": "",
-"date": "2026-12-22T18:18:31.255331Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"facts": {}
-},
-{
 "victim": "Pollak Food & Medical Distributors",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-22T18:18:25.877633Z",
 "domain": "",
 "description": "",
@@ -91,6 +123,56 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
+}
+],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Kangra Coal",
+"group": "eclipse",
+"country": "South Africa",
+"sector": "Energy & Utilities",
+"date": "2026-12-22T16:52:21.645255Z",
+"domain": "kangracoal.co.za",
+"description": "Kangra's washabilities allows it to produce, a range of thermal coal products for both international and domestic customers. The majority of Kangra's coal is exported through Richards Bay Coal Terminal for power producers. Kangra's consistent quality and secure production have made it a highly sought-after supplier to key international markets. Kangra's location, being close to Richards Bay, posit",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S2FuZ3JhIENvYWxARWNsaXBzZQ=="
+}
+],
+"facts": {},
+"attack_date": "2026-12-22T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/c914fb8c0137aa5b5e94e948e0185c64.png",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
+"victim": "Pollak Food & Medical Distributors",
+"group": "aoqin",
+"country": "United States",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-22T16:50:52.285780Z",
+"domain": "",
+"description": "Pollak Food Distributors specializes in providing high-quality wholesale food supplies to senior living facilities, healthcare facilities, schools, and restaurants. They offer an extensive range of products and a seamless ecommerce platform designed to streamline the purchasing process with competitive pricing and timely delivery. Committed to exceptional service, Pollak treats its customers like",
+"attack_date": "2026-12-22T16:50:36.542169Z",
+"data_size": "830 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UG9sbGFrIEZvb2QgJiBNZWRpY2FsIERpc3RyaWJ1dG9yc0BBb3Fpbg=="
 }
 ],
 "facts": {}
@@ -3005,29 +3087,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15398,6 +15457,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -19449,29 +19509,6 @@
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
 },
 {
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "abeonatherapeutics.com",
 "group": "2027dataleaks",
 "country": "United States",
@@ -20822,29 +20859,6 @@
 },
 "attack_date": "2026-12-15T20:52:11.062650Z",
 "screenshot": "https://images.ransomware.live/victims/537f8366d76a0737a01925630e5dbc7b.png"
-},
-{
-"victim": "yp.ca",
-"group": "braincipher",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-15T20:14:49.945764Z",
-"domain": "yp.ca",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 25,
-"users": 369,
-"third_parties": 26,
-"total": 420
-}
 },
 {
 "victim": "nshealth.ca",
