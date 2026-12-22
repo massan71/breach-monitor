@@ -1,5 +1,44 @@
 [
 {
+"victim": "Premier Medical Laboratory, Inc",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-22T14:20:38.551195Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company 2",
+"group": "kn0tt",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-22T13:50:15.965677Z",
+"domain": "gu*****n.co.kr",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kn0tt"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Company 2",
 "group": "kn0tt",
 "country": "South Korea",
@@ -1054,29 +1093,6 @@
 "users": 949,
 "third_parties": 80,
 "total": 1107
-}
-},
-{
-"victim": "Bay Area Community Health",
-"group": "morpheus",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-22T11:20:00.100063Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/morpheus"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
 }
 },
 {
@@ -2807,29 +2823,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15194,6 +15187,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -19212,9 +19206,9 @@
 "screenshot": "https://images.ransomware.live/victims/261964a1ea2ec89a3785e2619b577166.png"
 },
 {
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
+"victim": "Bay Area Community Health",
+"group": "morpheus",
+"country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-16T15:14:49.416487Z",
 "domain": "bach.health",
@@ -19222,7 +19216,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+"url": "https://www.ransomlook.io/group/morpheus"
 },
 {
 "name": "ransomware.live",
@@ -19234,6 +19228,7 @@
 }
 ],
 "facts": {},
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
