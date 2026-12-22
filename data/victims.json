@@ -1,41 +1,92 @@
 [
 {
-"victim": "Pioneer Drive Baptist Church",
-"group": "darkproject",
+"victim": "Seneca Insurance",
+"group": "incransom",
 "country": "",
 "sector": "",
-"date": "2026-12-21T23:18:43.179664Z",
+"date": "2026-12-22T02:19:34.442621Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
+"url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
 "facts": {}
 },
 {
-"victim": "Tennsco LLC",
-"group": "globalsecret",
+"victim": "TAKKION",
+"group": "vortex",
+"country": "",
+"sector": "",
+"date": "2026-12-21T22:36:19.272271Z",
+"domain": "",
+"description": "Deadline: 2026-12-24T21:26:14Z",
+"attack_date": "2026-12-21T22:36:04.744712Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c054621d3bb70e07909a5f5e151e9f7a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg="
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+}
+},
+{
+"victim": "Castle Biosciences, Inc.",
+"group": "vortex",
 "country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-21T22:20:14.347347Z",
-"domain": "www.tennsco.com",
-"description": "",
+"sector": "Healthcare",
+"date": "2026-12-21T22:35:46.022981Z",
+"domain": "",
+"description": "Deadline: 2026-12-24T21:26:14Z",
+"attack_date": "2026-12-21T22:35:17.687682Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/1b82198361c374d734eaa8b349e870df.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FzdGxlIEJpb3NjaWVuY2VzLCBJbmMuQFZvcnRleA=="
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+}
+},
+{
+"victim": "Pioneer Drive Baptist Church",
+"group": "darkproject",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-21T22:21:33.681058Z",
+"domain": "pioneerdrive.org",
+"description": "About PDBC Pioneer Drive Baptist Church — a growing family of faith, reflecting a glimpse of heaven in the Big Country. We are people who live joyfully for God's Kingdom. Rooted in Scripture, shaped by the Spirit, we fix our eyes on Jesus Christ, the pioneer and perfecter of our faith. In Him, we build bridges between God and people, bring hope to the hopeless, and experience transformed lives thr",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/global%20secret%20group"
+"url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q="
 }
 ],
 "facts": {},
-"country_src": "ransomware.live",
+"attack_date": "2026-12-21T21:42:06.665864Z",
+"screenshot": "https://images.ransomware.live/victims/b324bb4bb9d9df295267f3ea5adeedf0.png",
 "infostealer": {
 "employees": 0,
 "users": 0,
-"third_parties": 0,
-"total": 0
+"third_parties": 1,
+"total": 1
 }
 },
 {
@@ -186,11 +237,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-21T21:18:29.125788Z",
 "domain": "interlab.com.ec",
-"description": "",
+"description": "INTERLAB S.A. — Ecuador's largest clinical laboratory.Full SQL databases covering 10 years of patients: over 2,000,000 people, results, invoices, personal data, plus internal infrastructure and company operations.The largest patient data leak in the Ecuadorian laboratory sector. https://interlab.com.ec/",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/space%20bears"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SU5URVJMQUIgUy5BLkBzcGFjZWJlYXJz"
 }
 ],
 "facts": {},
@@ -200,7 +255,9 @@
 "users": 377,
 "third_parties": 0,
 "total": 377
-}
+},
+"attack_date": "2026-12-21T20:59:34.991021Z",
+"screenshot": "https://images.ransomware.live/victims/823a85a9f4c6c547ea8ee8b03b4569b3.png"
 },
 {
 "victim": "Spring Run Golf Club",
@@ -1385,6 +1442,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13736,6 +13816,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -25213,8 +25294,8 @@
 "screenshot": "https://images.ransomware.live/victims/ff0e2c200648772037e4ac2adeac2221.png"
 },
 {
-"victim": "Tennsco",
-"group": "wallstreet",
+"victim": "Tennsco LLC",
+"group": "globalsecret",
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-12T04:28:32.130574Z",
@@ -25223,7 +25304,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
 },
 {
 "name": "ransomware.live",
@@ -25235,13 +25316,14 @@
 }
 ],
 "facts": {},
-"attack_date": "2026-12-12T03:34:59Z",
+"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
 },
+"attack_date": "2026-12-12T03:34:59Z",
 "data_size": "518 GB",
 "screenshot": "https://images.ransomware.live/victims/22af48f1244a428b0789c9c5216dc783.png"
 },
