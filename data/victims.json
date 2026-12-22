@@ -1,16 +1,16 @@
 [
 {
-"victim": "Pentiuk Couvreur Kobiljak P C",
-"group": "thegentlemen",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-22T12:30:18.965990Z",
-"domain": "pck-law.com",
+"victim": "Company 2",
+"group": "kn0tt",
+"country": "South Korea",
+"sector": "Not Found",
+"date": "2026-12-22T13:50:15.965677Z",
+"domain": "www.gu*****n.co.kr",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
+"url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
 "country_src": "ransomware.live",
@@ -23,10 +23,59 @@
 }
 },
 {
+"victim": "West & Feinberg, P.C. (WFLAW)",
+"group": "kn0tt",
+"country": "",
+"sector": "",
+"date": "2026-12-22T13:49:51.173745Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kn0tt"
+}
+],
+"facts": {}
+},
+{
+"victim": "City of Alamogordo, New Mexico (COA)",
+"group": "kn0tt",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-22T13:49:31.130826Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kn0tt"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
+"victim": "Menominee Indian School District (MISD)",
+"group": "kn0tt",
+"country": "",
+"sector": "",
+"date": "2026-12-22T13:49:02.528002Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kn0tt"
+}
+],
+"facts": {}
+},
+{
 "victim": "Lackas",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "Not Found",
+"sector": "",
 "date": "2026-12-22T12:30:17.898431Z",
 "domain": "lackas.de",
 "description": "",
@@ -1010,10 +1059,10 @@
 {
 "victim": "Bay Area Community Health",
 "group": "morpheus",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-22T11:20:00.100063Z",
-"domain": "",
+"domain": "bach.health",
 "description": "",
 "sources": [
 {
@@ -1021,7 +1070,14 @@
 "url": "https://www.ransomlook.io/group/morpheus"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Anderson Industrial Engines Co., Inc.",
@@ -2751,6 +2807,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15048,6 +15127,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
@@ -29083,8 +29163,8 @@
 }
 },
 {
-"victim": "Pentiuk, Couvreur & Kobiljak P.C.",
-"group": "pear",
+"victim": "Pentiuk Couvreur Kobiljak P C",
+"group": "thegentlemen",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-10T21:20:48.684341Z",
@@ -29093,15 +29173,15 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/pear"
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 },
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40202"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
