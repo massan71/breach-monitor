@@ -1,26 +1,51 @@
 [
 {
-"victim": "Stillman Law Office",
-"group": "interlock",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T22:20:18.292863Z",
-"domain": "www.stillmanlaw.com",
+"victim": "Ravi Autos Sundar (Pvt) Ltd",
+"group": "spacebears",
+"country": "",
+"sector": "",
+"date": "2026-12-21T23:19:08.955860Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/interlock"
+"url": "https://www.ransomlook.io/group/space%20bears"
 }
 ],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"facts": {}
+},
+{
+"victim": "Pioneer Drive Baptist Church",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-21T23:18:43.179664Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
 }
+],
+"facts": {}
+},
+{
+"victim": "Premier Care Dental Management & Dental 365",
+"group": "darkproject",
+"country": "",
+"sector": "",
+"date": "2026-12-21T23:18:42.128142Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {}
 },
 {
 "victim": "Tennsco LLC",
@@ -121,8 +146,8 @@
 {
 "victim": "Spring Run Golf Club",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Hospitality",
 "date": "2026-12-21T21:17:58.717971Z",
 "domain": "",
 "description": "",
@@ -132,13 +157,14 @@
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "AHCC",
 "group": "aoqinleaks",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-21T21:17:57.691683Z",
 "domain": "",
 "description": "",
@@ -148,23 +174,72 @@
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
 ],
+"facts": {},
+"country_src": "ransomware.live"
+},
+{
+"victim": "Spring Run Golf Club",
+"group": "aoqin",
+"country": "United States",
+"sector": "Hospitality",
+"date": "2026-12-21T19:21:31.956156Z",
+"domain": "",
+"description": "Spring Run Golf Club is a vibrant bundled golf community providing superior value to its members. Desirably located close to all that Southwest Florida has to offer, we provide outstanding golf and tennis facilities, excellent recreational and social activities, and enjoyable dining experiences. A well-managed and dedicated professional staff provides a lifestyle that complements member desires wi",
+"attack_date": "2026-12-21T19:21:14.747625Z",
+"data_size": "25 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3ByaW5nIFJ1biBHb2xmIENsdWJAQW9xaW4="
+}
+],
+"facts": {}
+},
+{
+"victim": "AHCC",
+"group": "aoqin",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-21T19:20:56.077369Z",
+"domain": "",
+"description": "AHCCINC specializes in integrated logistics systems, providing advanced technology solutions across various industries including transportation, retail, government, manufacturing, and banking. With over 23 years of experience, the company offers products such as computer-aided dispatching, inventory and asset management, and business intelligence dashboards. AHCCINC caters to organizations seeking",
+"attack_date": "2026-12-21T19:20:40.296237Z",
+"data_size": "5 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bdd6a1b10c1c05378e99d5a0872e64c9.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUhDQ0BBb3Fpbg=="
+}
+],
 "facts": {}
 },
 {
 "victim": "ClaimLion Law",
 "group": "rhysida",
 "country": "",
-"sector": "",
-"date": "2026-12-21T20:19:02.272084Z",
+"sector": "Professional Services",
+"date": "2026-12-21T19:16:10.431473Z",
 "domain": "",
-"description": "",
+"description": "ClaimLion Law 3,897,652 files 2.9 TB70,117 clients (name, address, date of birth, phone, e-mail, creditor, status).36,917 e-mail addresses, 117,218 phone numbers, 64,525 postal codes.1,206 national insurance numbers and 885 annual salaries.Scans of passports, driving licences and proof-of-address documents (POI packs).Bank statements covering 6-12 years (2,319 files, 81.4 GB).129,227 bank response",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2xhaW1MaW9uIExhd0ByaHlzaWRh"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-21T19:15:46.617687Z",
+"screenshot": "https://images.ransomware.live/victims/9ff377591cb306eb078a4c38fc214ab5.png"
 },
 {
 "victim": "polo.works",
@@ -1197,26 +1272,32 @@
 },
 {
 "victim": "Stillman Law Office",
-"group": "insomnia",
+"group": "interlock",
 "country": "United States",
 "sector": "Professional Services",
 "date": "2026-12-21T14:19:10.580994Z",
 "domain": "stillmanlaw.com",
-"description": "",
+"description": "Stillman Law Office specializes in debt collection services, providing legal assistance to clients Despite a good reputation prior to this incident, they decided to cut corners on security and were negligent with records related to clients, debtors, and partners. As a result, the personal data of clients, debtors, and the vendors they worked with was compromised and stolen. They had the opportunit",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
+"url": "https://www.ransomlook.io/group/interlock"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RpbGxtYW4gTGF3IE9mZmljZUBpbnRlcmxvY2s="
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-21T19:45:42.133522Z",
+"screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13514,6 +13595,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
