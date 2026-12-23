@@ -1,5 +1,148 @@
 [
 {
+"victim": "Sante Health System",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T17:00:32.609318Z",
+"domain": "santehealth.net",
+"description": "Santé Health System, a Fresno management services organization incorporated in 1994, runs Santé Physicians IPA, Santé Foundation Medical Group, Advantek Benefit Administrators and Santé Health Foundation. Psychiatrist Mateo De Soto, founder of Bio-Behavioral Medical Clinics, is CEO and president, with Grant Nakamura as secretary and Kevin Follansbee as treasurer. The network claims",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41233"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 1,
+"total": 6
+}
+},
+{
+"victim": "Oakwood Communities",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T17:00:31.262508Z",
+"domain": "oakwoodcommunitiesinc.com",
+"description": "Oakwood Communities, Inc. builds and manages housing in Southern California from Irvine, where owner-president Carl Renezeder started his own homebuilding company in 1996 and incorporated the current entity in 2012. The flagship, Wagon Wheel, covers 62 acres in Oxnard under a 2009 specific plan for 1,500 homes: 120 affordable family apartments, 219 units at The Junction,",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41234"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Rexel USA",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T16:49:25.302670Z",
+"domain": "rexelusa.com",
+"description": "Rexel USA, the Dallas-based US arm of Paris-listed Rexel, runs about 460 branches and eight regions under the Rexel, Gexpro, Mayer, Platt, Talley, Capitol Light and Parts Super Center banners, with roughly 7,500 employees serving some 160,000 customers. CEO Roger Little, in post since December 2023 and head of the North America cluster, leads a team that includes strategy chief Jordan",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41235"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"employees": "7,500"
+},
+"infostealer": {
+"employees": 16,
+"users": 558,
+"third_parties": 10,
+"total": 584
+}
+},
+{
+"victim": "Carient",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T16:49:23.981222Z",
+"domain": "carient.com",
+"description": "Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced practice providers across nine offices in Northern Virginia, handling about 1,100 new patient visits and",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41236"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "nh***c.com",
+"group": "everstake",
+"country": "",
+"sector": "",
+"date": "2026-12-23T16:18:29.442500Z",
+"domain": "nh",
+"description": "Category: Medicine | Size: 1.03 TB | Release: 2027-01-01T11:27:00+00:00 | Status: Scheduled",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41237"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
+}
+],
+"facts": {
+"data": "1.03 TB"
+}
+},
+{
 "victim": "Barry Roofing, Inc.",
 "group": "qilin",
 "country": "United States",
@@ -690,7 +833,7 @@
 "victim": "Miriam Minas Mercedes Benz",
 "group": "thegentlemen",
 "country": "Brazil",
-"sector": "",
+"sector": "Automotive",
 "date": "2026-12-23T00:48:32.193793Z",
 "domain": "miriam.com.br",
 "description": "Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Roberto dos Reis Lavouras has been president since 1996, alongside directors Claudio and Sergio Lavoura",
@@ -719,7 +862,7 @@
 "victim": "IML Group",
 "group": "thegentlemen",
 "country": "United Kingdom",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-23T00:48:31.085310Z",
 "domain": "imlgroup.co.uk",
 "description": "250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75–100% of the holding company I M L Group Ltd, registered in 1989 and renamed from I M L Group plc in 2016; Susan",
@@ -750,7 +893,7 @@
 "victim": "New Tech Global",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "High-tech",
 "date": "2026-12-23T00:48:30.068077Z",
 "domain": "ntglobal.com",
 "description": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital, bought the Ventures, Rig Personnel and Auburn units for an undisclosed sum, lifting its US contractor base",
@@ -779,7 +922,7 @@
 "victim": "BInfinite",
 "group": "thegentlemen",
 "country": "Malaysia",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-23T00:48:28.995151Z",
 "domain": "binfinite.com.my",
 "description": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven 30%, ASX-listed Xamble Group 19%, Commerce.Asia 16%, with Sorb Ventures and Swee Ing holding 15% and 5%",
@@ -808,7 +951,7 @@
 "victim": "Neurologie Psychiatrie",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-23T00:48:27.952515Z",
 "domain": "neurologie-psychiatrie-velbert.de",
 "description": "Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsausübungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstraße 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the traffic-medicine qualification, Dr. Jana-Isabel Huhn-Doll, a migraine researcher trained at Essen, Dr. Sebastian Voc",
@@ -837,7 +980,7 @@
 "victim": "Ostdeutsche Psychotherapeutenkammer",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "Health",
 "date": "2026-12-23T00:48:26.825967Z",
 "domain": "opk-info.de",
 "description": "The Ostdeutsche Psychotherapeutenkammer, a public-law body seated at Goyastraße 2d in Leipzig, represents and supervises about 7,500 psychotherapists across Brandenburg, Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia, the only cross-state chamber among Germany's twelve. The state treaty of 2 June 2005 took effect on 1 April 2006, the first assembly met on 30 March 2",
@@ -866,7 +1009,7 @@
 "victim": "Sunay Yildirim",
 "group": "thegentlemen",
 "country": "Turkey",
-"sector": "",
+"sector": "Consulting",
 "date": "2026-12-22T23:36:20.989730Z",
 "domain": "sunayyildirim.com.tr",
 "description": "Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company-owned office in Nurol Park, Bağcılar, Istanbul since 2018. TOBB registry T08519-EATC dates from 4 March 2009; the agency employs about 30 people and serves 30,000 registered and over 10,000 active cu",
@@ -892,7 +1035,7 @@
 "victim": "SG Stores",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Retail (distribution)",
 "date": "2026-12-22T23:24:23.674318Z",
 "domain": "stopandgostores.com",
 "description": "S&G Stores LLC of Sylvania, Ohio runs the Stop & Go chain that Dan Dergham Ridi started with one Toledo store in 1999; 82 company-operated stores now span western Ohio and southeast Michigan. CSP ranked it 80th among US c-store chains for 2026 with 86 stores, up from 66 two years earlier, and Ridi targets 150 locations within five years; another 15 sites are leased to independe",
@@ -918,7 +1061,7 @@
 "victim": "MAG Mannheimer",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-22T23:24:22.626499Z",
 "domain": "maimarkt.de",
 "description": "MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as its commercial operator. Jan Goschmann, managing director since 2009, owns the company through EXPO Südwest GmbH, which also holds MAHAB, MEAG, MWG, SVT and SMA in Villingen-Schwenningen. The Maimarkt",
@@ -944,7 +1087,7 @@
 "victim": "Costanzo Pepper",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Agriculture and agribusiness",
 "date": "2026-12-22T22:48:23.842907Z",
 "domain": "costanzopepper.com",
 "description": "Costanzo & Pepper, CPAs has practiced in Pasadena, California since 1983, when Gary F. Pepper joined Costanzo, Mueller & Company as partner; the firm took its current name in 1991. Pepper, a 1977 CSUN accounting graduate licensed as California CPA 27526 in March 1979, handles individual, partnership, corporate, estate and trust returns and negotiates with the IRS and Franchise T",
@@ -970,7 +1113,7 @@
 "victim": "Hardin County Schools",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Academic Institutions",
 "date": "2026-12-22T22:48:22.686975Z",
 "domain": "hardincoschools.com",
 "description": "Hardin County Schools runs seven public schools around Savannah, Tennessee, serving 3,294 students from pre-K to grade 12, including a single 951-student high school. Stephen Johnson became Director of Schools on 1 July 2026 on a three-year, $150,000-a-year contract, succeeding Michael Davis after 12 years; Laura Hinton serves as CFO and Greg Seaton chairs the ten-member board.",
@@ -996,7 +1139,7 @@
 "victim": "Big 5 Electronics",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Retail (distribution)",
 "date": "2026-12-22T22:36:47.203288Z",
 "domain": "big5electronics.com",
 "description": "300GB. 443 200 of your most sensitive files. Big 5 Electronics, Inc., a California corporation formed on 14 April 2003, wholesales 12-volt car audio and mobile electronics from Cerritos and sells only to dealers with a seller's permit. Brothers Latif Bawaney, chief executive, and Rizwan Bawaney, chief financial officer, founded the company; revenue estimates of $6.3m to $25m. T",
@@ -1022,7 +1165,7 @@
 "victim": "McInnis Electric",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-22T22:24:28.532729Z",
 "domain": "mcinnis.systems",
 "description": "McInnis Electric, founded in 1972 in Jackson, Mississippi out of the M&J Electric house-wiring business started in 1954, works from 5475 I-55 South in Byram. His son Glade bought the company in 2000 and grew revenue to about $25m with up to 300 employees; in 2020 it was renamed McInnis Systems, and Tony Senger, an apprentice who joined in 2001, became president in February 2026. Th",
@@ -1074,7 +1217,7 @@
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-22T22:24:26.387170Z",
 "domain": "paulbunyantech.com",
 "description": "Paul Bunyan Technologies, LLC, a Minnesota company formed on 18 September 2016 and run by Andrew Murnane from Brainerd, builds property-wide WiFi for resorts and campgrounds and has since added fiber, network engineering, managed IT, CCTV and hosting. It serves all of Minnesota from the Brainerd Lakes area, and its LinkedIn page lists two employees and about $3.7m of revenue. Th",
@@ -1100,7 +1243,7 @@
 "victim": "Natsoft Corporation: FULL DATA LIVE-TAX RETURNS, VISAS, SSNs",
 "group": "leaknet",
 "country": "United States",
-"sector": "",
+"sector": "Information Technologies Consulting",
 "date": "2026-12-22T22:19:33.353188Z",
 "domain": "natsoft.us",
 "description": "#Natsoft #LeakNet #SecurityCulture #DigitalPrivacy #PasswordSecurity #CyberDefense #IdentityProtection #Infosecurity #SensitiveData #Fulldata",
@@ -1126,7 +1269,7 @@
 "victim": "Hof Hotels",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "Hotel",
 "date": "2026-12-22T22:12:38.564356Z",
 "domain": "hof-hotels.de",
 "description": "100GB. 18 560 of your most sensitive files.Books the Hof Hotels of Bad Salzuflen, a family group opened in 1953, run by Christian and Madlen Steffen. The flagship Der Lippische Hof holds 65 rooms plus 35 design rooms in the THEhotel annex, six studios, four lofts and a family loft, with the 280 m² Royal Orchid spa free to guests. Dining covers Walter's Pharmacy with dry-aged beef, th",
@@ -1152,7 +1295,7 @@
 "victim": "NeuroCheck",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "High-tech",
 "date": "2026-12-22T22:12:37.535286Z",
 "domain": "neurocheck.com",
 "description": "800 GB. 2 800 000 of your most sensitive files. NeuroCheck GmbH, registered in Remseck near Stuttgart on 22 November 1993, develops machine vision software and turnkey inspection systems; co-founder Bernd Streicher-Abel and Dirk Zinnäcker, appointed in 2014, manage the company. The platform runs in more than 20,000 applications worldwide, with 37 employees in 2024 and sales partners",
@@ -1178,7 +1321,7 @@
 "victim": "Parker Waichman",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Attorney",
 "date": "2026-12-22T22:12:36.428489Z",
 "domain": "yourlawyer.com",
 "description": "1TB zoominfo.com/c/parker-waichman-llp/1123385938 Parker Waichman LLP, founded in 1992 by Jerrold S. Parker and Herbert L. Waichman, runs seven offices in New York, New Jersey and Florida with about 70 staff, 20-plus attorneys. The Port Washington headquarters handles a mass tort docket led by Melanie Muhlstock and Jason Goldstein, appointed to plaintiffs' leadership in the Elmiron,",
@@ -1204,7 +1347,7 @@
 "victim": "Shamrock Plumbing",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-22T22:12:35.295533Z",
 "domain": "shamrockplumbing.net",
 "description": "Shamrock Plumbing, LLC of North Salt Lake, Utah was founded in 1980 by Kevin Flannery with a used truck and one helper and today runs a three-acre campus with more than 130 employees and over $30 million of revenue, according to contractor Zwick Construction. Kevin remains president and CEO, while sons Blake and Zak Flannery have taken over ownership; Rob Barber serves as CFO.",
@@ -1230,7 +1373,7 @@
 "victim": "Panion BF Biotech",
 "group": "thegentlemen",
 "country": "Taiwan",
-"sector": "",
+"sector": "Pharmacy and drugs manufacturing",
 "date": "2026-12-22T22:12:34.209885Z",
 "domain": "pbf.com.tw",
 "description": "en.pbf.com.tw stockanalysis.com/quote/tpe/1760/ Panion & BF Biotech Inc., founded in Taipei on 7 January 1976 and listed on the Taiwan Stock Exchange as 1760 since January 2018, runs 675 employees and posted 2025 revenue of NT$2.06bn with net income of NT$190m, or EPS of NT$2.22. Its lead drug is ferric citrate, sold as Nephoxil and licensed out as Auryxia in the US and Riona in Japan; China appro",
@@ -1256,7 +1399,7 @@
 "victim": "AtlasInvest",
 "group": "thegentlemen",
 "country": "Belgium",
-"sector": "",
+"sector": "Finance",
 "date": "2026-12-22T22:12:33.206635Z",
 "domain": "atlasinvest.be",
 "description": "AtlasInvest, founded in 2007 by Dutch businessman Marcel van Poecke, invests from Chaussée de la Hulpe 120 in Brussels in energy assets across the full supply chain. Through its partnership with Carlyle it manages the Carlyle International Energy Partners funds, holding over $7bn of conventional energy assets outside North America. The portfolio spans ONE-Dyas, Discover Exploration,",
@@ -1282,7 +1425,7 @@
 "victim": "CLC Marketing Ventures Corp",
 "group": "thegentlemen",
 "country": "Philippines",
-"sector": "",
+"sector": "Marketing",
 "date": "2026-12-22T22:12:32.180777Z",
 "domain": "clcmv.com.ph",
 "description": "CLC Marketing Ventures Corp., founded in 1983 in Quezon City as an upholstery shop, describes itself as the Philippines' largest metal-tube furniture maker, with plants in Quezon City, Cebu and San Rafael, Bulacan and five brands. Home Suite sells metal beds and sofa beds, Anthro Office Systems covers offices as an authorised Kokuyo Lamex dealer, Furnicon equips hotels, cinemas and ai",
@@ -2593,7 +2736,7 @@
 "victim": "West & Feinberg, P.C. (WFLAW)",
 "group": "kn0tt",
 "country": "United States",
-"sector": "",
+"sector": "Attorney",
 "date": "2026-12-22T13:49:51.173745Z",
 "domain": "wflaw.com",
 "description": "",
@@ -2614,7 +2757,7 @@
 "victim": "City of Alamogordo, New Mexico (COA)",
 "group": "kn0tt",
 "country": "Mexico",
-"sector": "",
+"sector": "Local administrations",
 "date": "2026-12-22T13:49:31.130826Z",
 "domain": "alamogordo.nm.us",
 "description": "",
@@ -2636,7 +2779,7 @@
 "victim": "Menominee Indian School District (MISD)",
 "group": "kn0tt",
 "country": "United States",
-"sector": "",
+"sector": "Academic Institutions",
 "date": "2026-12-22T13:49:02.528002Z",
 "domain": "misd.k12.wi.us",
 "description": "",
@@ -2683,7 +2826,7 @@
 "victim": "Lackas",
 "group": "thegentlemen",
 "country": "Germany",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-22T12:30:17.898431Z",
 "domain": "lackas.de",
 "description": "Lackas Rhein-Ruhr GmbH, HRB 25933 Amtsgericht Duisburg, entered November 2013 with €100,000 capital, Rudolf-Diesel-Straße 48-50, Wesel; 99% GILB Holding AG (Zug), 1% Carlo Lackas, also managing director. Founded 1962 by Karl-Heinz Lackas in Duisburg, Toyota dealer since 1972, Lexus since 1997, owned by sons Carlo and André Lackas since 1991. Sells Toyota, Lexus, Suzuki, Fiat Professional",
@@ -2710,7 +2853,7 @@
 "victim": "Associated Medical Professionals",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-22T12:30:16.877379Z",
 "domain": "ampofny.com",
 "description": "Very sensitive data. Associated Medical Professionals of NY, PLLC, NY DOS ID 3508468, filed 26 April 2007, is a Syracuse urology and radiation oncology group formed in 2008 and based at 100 Metropolitan Park Drive, Liverpool, NY. Built from eight merged practices in 2008–2011, it has been an affiliate of U.S. Urology Partners since 23 November 2020; NMS Capital exited the platform to G",
@@ -2758,7 +2901,7 @@
 "victim": "SDG Group",
 "group": "thegentlemen",
 "country": "Italy",
-"sector": "",
+"sector": "Consulting",
 "date": "2026-12-22T12:30:14.632902Z",
 "domain": "sdggroup.com",
 "description": "SDG Group We have taken 177733 critical files! is a data, analytics and AI consultancy founded in Italy in 1994 by Luca Quagini and based in Milan, with a Spanish arm opened in 1998 that now produces over half of group revenue. ALTEN, the French engineering group, bought it in November 2020 for an undisclosed sum when SDG had 950 staff and €76 million of sales. Albert Mas, a 20-year company vetera",
@@ -2941,7 +3084,7 @@
 "victim": "Lean Industries",
 "group": "thegentlemen",
 "country": "Canada",
-"sector": "",
+"sector": "Technologies",
 "date": "2026-12-22T12:30:01.983320Z",
 "domain": "leanindustries.com",
 "description": "Lean Industries, founded in 2005 near Toronto, builds payment dispute software for banks, credit unions, acquirers and processors, and has belonged to Jonas Software under Constellation Software (TSX: CSU) since January 2022. Its AdjustmentHub platform runs card, ACH, Zelle, wire, ATM, bill-pay and cheque disputes on one engine, with NetworkHub connecting in real time to Visa VR",
@@ -2962,7 +3105,7 @@
 "victim": "Bornquist",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Distribution",
 "date": "2026-12-22T12:30:00.909122Z",
 "domain": "bornquist.com",
 "description": "Bornquist, Inc., founded in Chicago in 1937 by Bell & Gossett reps led by George Bornquist, sells and services equipment across Chicagoland, northern and central Illinois, northwest Indiana and eastern Iowa. The company represents about 25 manufacturers, with Bell & Gossett pumps, Metraflex, Wessels, Cemline, AERCO, Danfoss and PVI, and a Sandberg division in East Moline for Division",
@@ -2983,7 +3126,7 @@
 "victim": "Storr Office Environments",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-22T12:29:59.817488Z",
 "domain": "storr.com",
 "description": "Storr Office Environments, founded in Raleigh in 1914 as the H. S. Storr Company, ranks among the ten largest Steelcase dealers in the US and serves North Carolina and the Southeast. Tom Vande Guchte bought the struggling business in 1992, with Bob Schanz as co-owner from 1996; revenue grew from about $8m to roughly $80m. The Zaf Group, Mike Zafirovski's family office, acquired 100% on 1",
@@ -3004,7 +3147,7 @@
 "victim": "Avmax Group",
 "group": "thegentlemen",
 "country": "Canada",
-"sector": "",
+"sector": "Air transport",
 "date": "2026-12-22T12:29:58.696795Z",
 "domain": "avmax.com",
 "description": "Avmax Group, founded in Calgary in 1976 as Western Avionics and incorporated as Avmax in 1996, leases, sells and maintains regional aircraft across Canada, the US, Kenya and Chad. Sunward Intelligent Equipment (Shenzhen 002097), controlled by Guangzhou Industrial Investment, owns 100% after a 2016–2019 buyout of founder John Binder; the 2015 deal valued its assets at up to $312m. CEO Ste",
@@ -3025,7 +3168,7 @@
 "victim": "WIIK",
 "group": "thegentlemen",
 "country": "Thailand",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-22T12:29:57.607980Z",
 "domain": "wiik.co.th",
 "description": "WIIK Public Company Limited (SET: WIIK), founded in 1983 as Wiik & Hoeglund with KWH Pipe of Finland and listed in Bangkok since 8 February 1996, makes HDPE, PP and Weholite pipes plus fittings in Chonburi and runs a water-management arm. 2025 revenue reached THB 1.40bn (+4%) and net profit THB 70.8m (+63%), with backlog of THB 1.24bn; nine-month 2026 net profit hit THB 104.3m, up 90%,",
@@ -3046,7 +3189,7 @@
 "victim": "AW Indonesia",
 "group": "thegentlemen",
 "country": "Indonesia",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-22T12:29:56.502082Z",
 "domain": "awrestaurants.co.id",
 "description": "A&W Restaurants Indonesia, operated by PT Prima Usaha Era Mandiri, opened in Melawai, South Jakarta on 21 April 1985 and now runs about 280 restaurants, the brand's largest international market. It serves about 5 million guests a month with 5,000-plus employees across 30-plus cities. Formats cover in-line mall, shophouse, kiosk and drive-thru; 2025–2026 openings include Summare",
@@ -3068,7 +3211,7 @@
 "victim": "Zipps Sports Grill",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Hospitality",
 "date": "2026-12-22T12:29:55.482269Z",
 "domain": "zippssportsgrills.com",
 "description": "300 GB 360 852 of your most sensitive files.Zipps Sports Grill, founded in 1995 in Scottsdale by the Goldman family after their 1993 Goldie's Sports Cafe, runs 13 company-owned locations across the Phoenix metro plus Goldie's, all in Arizona. Ownership sits with Neighborhood Restaurants, LLC and Goldman Management, Inc.; H. Todd Goldman is owner, Tiffany Doby runs PR and mark",
@@ -3089,7 +3232,7 @@
 "victim": "Kaufman Music Center",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Culture and entertainment",
 "date": "2026-12-22T12:29:54.401509Z",
 "domain": "kaufmanmusiccenter.org",
 "description": "Kaufman Music Center, legally the Elaine Kaufman Cultural Center (EIN 13-1991118), was founded in 1952 by Tzipora Jochsberger as the Hebrew Arts School and has occupied the Abraham Goodman House at 129 West 67th Street since 1978. Anthony Mazzocchi, a Grammy-nominated trombonist and former Montclair State music director, became president and CEO in 2025; Justin Berrie chairs",
@@ -3127,7 +3270,7 @@
 "victim": "Nutricia MMP Danone Multi Nutrition",
 "group": "thegentlemen",
 "country": "Iran",
-"sector": "",
+"sector": "Food and drinks businesses",
 "date": "2026-12-22T12:29:52.232065Z",
 "domain": "nutricia-mmp.com",
 "description": "Nutricia MMP (Danone Multi Nutrition) is the trading name of Mashhad Milk Powder Industries Co, whose Mashhad plant, opened in 2006 at 16,000 tonnes a year, was the Middle East's largest infant formula factory. The local owners signed a joint venture with Danone Nutricia in August 2008, the first product shipped in April 2009, and Danone now holds 60%. The plant makes Aptamil, Beb",
@@ -5676,29 +5819,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -5741,6 +5861,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -18026,6 +18169,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
