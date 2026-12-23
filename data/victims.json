@@ -1,10 +1,217 @@
 [
 {
+"victim": "Rayus",
+"group": "xcorp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T14:21:59.676887Z",
+"domain": "rayusradiology.com",
+"description": "Rayus provides scanning technology to help diagnose patients and failed to contact us. The data we took includes 24GB scans, lists of clients injury's with their names, numbers and emails attached, many images of scans and what profit they make from their clients. Pay or be displayed, their team is clearly stupid to not contact us, this is devastating for their reputation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41224"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {
+"data": "24 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 17,
+"third_parties": 2,
+"total": 19
+}
+},
+{
+"victim": "Vizient Inc",
+"group": "xcorp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T14:21:17.517185Z",
+"domain": "vizientinc.com",
+"description": "Vizient Inc is a corporation that serves over 5,000 not-for-profit health system members and their affiliates, they failed to contact us. It includes 12.3GB of their CEO records, hospital records, children's records, client meeting and a big database.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41225"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {
+"data": "12.3 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 37,
+"third_parties": 6,
+"total": 44
+}
+},
+{
+"victim": "B.one Furniture Co., Ltd",
+"group": "ransomhouse",
+"country": "China",
+"sector": "",
+"date": "2026-12-23T14:20:38.962247Z",
+"domain": "b.one",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41226"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Transworld Systems",
+"group": "xcorp",
+"country": "",
+"sector": "",
+"date": "2026-12-23T14:19:24.179247Z",
+"domain": "transworld",
+"description": "is global shipping & logistics company which failed to contact us. The amount of data is small but contains 848MB of passwords, employee criminal convictions, email lists, order lists with addresses and names, recordings of meetings and all of their book records.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41227"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {
+"data": "848 MB"
+}
+},
+{
+"victim": "Outreach AI",
+"group": "xcorp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T14:16:32.793154Z",
+"domain": "outreach.io",
+"description": "Outreach AI is an AI for revenue teams that failed to contact us. This contains 37GB of live videos of source code being edited, source code itself, AMEX reports, group reporting, user data and long lists of names and numbers from salesforce. Reputation ruined for not sending a simple message. Pay or be displayed.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41228"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {
+"data": "37 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 439,
+"third_parties": 3,
+"total": 443
+}
+},
+{
+"victim": "American Equity",
+"group": "xcorp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T14:14:39.624130Z",
+"domain": "american-equity.com",
+"description": "American Equity is a life insurance company. They refused to contact us after a lack of security which resulted in this breach. In the files it includes mostly financial data but also comes with some of their source code research. Only 3.9GB but will still ruin their reputation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41229"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {
+"data": "3.9 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 199,
+"third_parties": 4,
+"total": 203
+}
+},
+{
+"victim": "Intersnack Group",
+"group": "ivyglimmer",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-23T14:07:34.467792Z",
+"domain": "intersnackgroup.com",
+"description": "Intersnack Group GmbH & Co. KG is a German savoury snack manufacturer headquartered in Düsseldorf. It is one of Europe’s largest producers of salty snacks, making potato chips, nuts, extruded snacks, popcorn, crackers, pretzels and speciality baked goods under both its own brands and retailer private labels.\r\n\r\nThe group traces its origins to a regional German potato-chip producer in the 1960s. It",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41230"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ivy%20glimmer"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Apollo Group Management",
 "group": "paradox",
 "country": "United States",
 "sector": "Technology",
-"date": "2026-12-23T14:03:36Z",
+"date": "2026-12-23T14:03:36.488631Z",
 "domain": "apollo",
 "description": "",
 "city": "",
@@ -14,6 +221,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41221"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/paradox"
 }
 ],
 "country_src": "ransomware.live",
@@ -172,8 +383,8 @@
 "victim": "DVA International GmbH",
 "group": "aurora",
 "country": "Germany",
-"sector": "",
-"date": "2026-12-23T11:19:19.356687Z",
+"sector": "Other",
+"date": "2026-12-23T10:52:53.128103Z",
 "domain": "dva.com",
 "description": "DVA Group — legally DVA International GmbH, commercial register HRB 100926 of the Hamburg District Court, VAT ID DE814886292 — is a family-owned global chemical company founded in 1968 by Detlef von Appen and headquartered at Valentinskamp 70 / EMPORIO, 20355 Hamburg, Germany, under Managing Directors Matthias Damm and Peter Zimmermann. The group operates four divisions — DVA Agro (crop protection",
 "city": "",
@@ -187,6 +398,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE="
 }
 ],
 "facts": {},
@@ -195,7 +410,9 @@
 "users": 8,
 "third_parties": 6,
 "total": 14
-}
+},
+"attack_date": "2026-12-23T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/257473ebd1d0830565e7e17c0dfe0208.png"
 },
 {
 "victim": "BI Management GmbH",
@@ -5393,29 +5610,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -12953,6 +13147,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -17836,6 +18053,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21905,29 +22123,6 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
-},
-{
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "abeonatherapeutics.com",
