@@ -1,5 +1,85 @@
 [
 {
+"victim": "Apollo Group Management",
+"group": "paradox",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-23T14:03:36Z",
+"domain": "apollo",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41221"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
+},
+{
+"victim": "USRobotics",
+"group": "ransomhouse",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T13:20:23.960790Z",
+"domain": "usr.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41222"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ransomhouse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 5,
+"total": 9
+}
+},
+{
+"victim": "Morgan Lewis",
+"group": "paradox",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T13:02:02Z",
+"domain": "morganlewis.com",
+"description": "Morgan, Lewis & Bockius LLP is a Philadelphia law firm founded in 1873, with 2,200+ lawyers in 33 offices and $3.36 billion in revenue in 2025. On December 14, 2026, three Convexity Group companies sued the firm for €10 million over alleged negligent deal advice.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41223"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/paradox"
+}
+],
+"facts": {
+"revenue": "$3.36 billion"
+},
+"infostealer": {
+"employees": 1,
+"users": 12,
+"third_parties": 10,
+"total": 23
+}
+},
+{
 "victim": "DOMOSA Decoraciones, C.A.",
 "group": "ransomhouse",
 "country": "Venezuela",
@@ -58,64 +138,6 @@
 }
 },
 {
-"victim": "Adecco Group AG",
-"group": "falcon",
-"country": "Switzerland",
-"sector": "",
-"date": "2026-12-23T12:21:08.171133Z",
-"domain": "adeccogroup.com",
-"description": "2d 22:04:09",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41219"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/falcon"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 2142,
-"third_parties": 62,
-"total": 2204
-}
-},
-{
-"victim": "Neurocrine Biosciences, Inc",
-"group": "falcon",
-"country": "United States",
-"sector": "",
-"date": "2026-12-23T12:21:06.871676Z",
-"domain": "neurocrine.com",
-"description": "2d 22:04:09",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41220"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/falcon"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 3,
-"total": 4
-}
-},
-{
 "victim": "Chesterfield Township Police Department",
 "group": "rhysida",
 "country": "United States",
@@ -147,35 +169,6 @@
 }
 },
 {
-"victim": "BI Management GmbH",
-"group": "aurora",
-"country": "Germany",
-"sector": "",
-"date": "2026-12-23T11:19:20.571175Z",
-"domain": "bi-management.de",
-"description": "BA – Gebäude-, Bau- und Immobilienmanagement GmbH (\"GBI\") — a Nürnberg-based property, construction and facility-management company founded in January 2001 as a 100 % subsidiary of the Bundesagentur für Arbeit (German Federal Employment Agency), with its registered office at Lina-Ammon-Straße 9, 90471 Nürnberg (AG Nürnberg HRB 17947, share capital EUR 25,000) and regional Stützpunkte in Berlin, Dü",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41215"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aurora"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "DVA International GmbH",
 "group": "aurora",
 "country": "Germany",
@@ -203,6 +196,111 @@
 "third_parties": 6,
 "total": 14
 }
+},
+{
+"victim": "BI Management GmbH",
+"group": "aurora",
+"country": "Germany",
+"sector": "Professional Services",
+"date": "2026-12-23T09:44:22.276462Z",
+"domain": "bi-management.de",
+"description": "BA – Gebäude-, Bau- und Immobilienmanagement GmbH (\"GBI\") — a Nürnberg-based property, construction and facility-management company founded in January 2001 as a 100 % subsidiary of the Bundesagentur für Arbeit (German Federal Employment Agency), with its registered office at Lina-Ammon-Straße 9, 90471 Nürnberg (AG Nürnberg HRB 17947, share capital EUR 25,000) and regional Stützpunkte in Berlin, Dü",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41215"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-23T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/2644f1a9f83bbeb4d0027f5dece32331.png"
+},
+{
+"victim": "Adecco Group AG",
+"group": "falcon",
+"country": "Switzerland",
+"sector": "Professional Services",
+"date": "2026-12-23T09:22:33.538527Z",
+"domain": "adeccogroup.com",
+"description": "2d 22:04:09",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41219"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2142,
+"third_parties": 62,
+"total": 2204
+},
+"attack_date": "2026-12-23T09:22:15.319277Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
+},
+{
+"victim": "Neurocrine Biosciences, Inc",
+"group": "falcon",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-23T09:21:56.597046Z",
+"domain": "neurocrine.com",
+"description": "2d 22:04:09",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41220"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmV1cm9jcmluZSBCaW9zY2llbmNlcywgSW5jQEZhbGNvbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 3,
+"total": 4
+},
+"attack_date": "2026-12-23T09:21:37.711565Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
 },
 {
 "victim": "Collins Law",
@@ -5297,6 +5395,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -5341,27 +5462,20 @@
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
 },
 {
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
+"victim": "DICKINSON WRIGHT PLLC",
+"group": "xcorp",
+"country": "",
+"sector": "",
+"date": "2026-12-21T13:10:12Z",
+"domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/x%20corp"
 }
 ],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
@@ -6415,6 +6529,22 @@
 "third_parties": 0,
 "total": 1538
 }
+},
+{
+"victim": "Nordstrom",
+"group": "xcorp",
+"country": "",
+"sector": "",
+"date": "2026-12-20T13:12:53Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/x%20corp"
+}
+],
+"facts": {}
 },
 {
 "victim": "catalyst.com",
@@ -12823,8 +12953,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -12833,7 +12963,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -12847,10 +12977,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 54,
-"users": 1043,
-"third_parties": 16,
-"total": 1113
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -17705,6 +17835,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21774,6 +21905,29 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "abeonatherapeutics.com",
