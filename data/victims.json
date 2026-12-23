@@ -1,5 +1,36 @@
 [
 {
+"victim": "Detego Global",
+"group": "metaencryptor",
+"country": "United Kingdom",
+"sector": "Software Development",
+"date": "2026-12-23T22:20:05.368360Z",
+"domain": "detegoglobal.com",
+"description": "GB · 169 Gb · 0 · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41271"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/metaencryptor"
+}
+],
+"facts": {
+"data": "169 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
 "victim": "Ivandafish",
 "group": "play",
 "country": "Canada",
@@ -290,35 +321,6 @@
 }
 },
 {
-"victim": "Fowler Financial Group",
-"group": "n0n",
-"country": "Canada",
-"sector": "Financial Services",
-"date": "2026-12-23T19:19:31.119280Z",
-"domain": "fowler-financial.com",
-"description": "financial planning · Canada",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41251"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Fidelidade",
 "group": "n0n",
 "country": "Portugal",
@@ -403,35 +405,6 @@
 "users": 0,
 "third_parties": 0,
 "total": 3
-}
-},
-{
-"victim": "Ardagh Financial",
-"group": "n0n",
-"country": "Canada",
-"sector": "Financial Services",
-"date": "2026-12-23T19:19:24.747679Z",
-"domain": "ardaghfinancial.com",
-"description": "financial planning · Canada",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41256"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
 }
 },
 {
@@ -696,6 +669,76 @@
 }
 },
 {
+"victim": "Fowler Financial Group",
+"group": "n0n",
+"country": "Canada",
+"sector": "Financial Services",
+"date": "2026-12-23T18:34:44.506810Z",
+"domain": "fowler-financial.com",
+"description": "financial planning · Canada",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41251"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rm93bGVyIEZpbmFuY2lhbCBHcm91cEBOMG4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-23T18:34:27.193714Z",
+"screenshot": "https://images.ransomware.live/victims/815fa7f2f1fd624a657f2d050cf838da.png"
+},
+{
+"victim": "Ardagh Financial",
+"group": "n0n",
+"country": "Canada",
+"sector": "Financial Services",
+"date": "2026-12-23T18:31:46.055881Z",
+"domain": "ardaghfinancial.com",
+"description": "financial planning · Canada",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41256"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXJkYWdoIEZpbmFuY2lhbEBOMG4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-23T18:31:29.071493Z",
+"screenshot": "https://images.ransomware.live/victims/c6ed36831cf4bec9d834b88e0fbfaba8.png"
+},
+{
 "victim": "Guangdong Nanfeng Group",
 "group": "vexy",
 "country": "China",
@@ -818,6 +861,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWxsaWVkIE1vdWxkZWQgUHJvZHVjdHNAR2xvYmFsIFNlY3JldCBHcm91cA=="
 }
 ],
 "facts": {
@@ -830,7 +877,10 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-23T18:23:39.810198Z",
+"data_size": "546 GB",
+"screenshot": "https://images.ransomware.live/victims/438713ad3f278f9b8b151ea66a42a1fc.png"
 },
 {
 "victim": "Merit Software",
@@ -1234,7 +1284,7 @@
 "victim": "Outreach AI",
 "group": "xcorp",
 "country": "United States",
-"sector": "",
+"sector": "Software Development",
 "date": "2026-12-23T14:16:32.793154Z",
 "domain": "outreach.io",
 "description": "Outreach AI is an AI for revenue teams that failed to contact us. This contains 37GB of live videos of source code being edited, source code itself, AMEX reports, group reporting, user data and long lists of names and numbers from salesforce. Reputation ruined for not sending a simple message. Pay or be displayed.",
@@ -1265,7 +1315,7 @@
 "victim": "American Equity",
 "group": "xcorp",
 "country": "United States",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-23T14:14:39.624130Z",
 "domain": "american-equity.com",
 "description": "American Equity is a life insurance company. They refused to contact us after a lack of security which resulted in this breach. In the files it includes mostly financial data but also comes with some of their source code research. Only 3.9GB but will still ruin their reputation.",
@@ -1356,7 +1406,7 @@
 "victim": "USRobotics",
 "group": "ransomhouse",
 "country": "United States",
-"sector": "",
+"sector": "Computer Hardware Manufacturing",
 "date": "2026-12-23T13:20:23.960790Z",
 "domain": "usr.com",
 "description": "",
@@ -1423,7 +1473,7 @@
 "victim": "DOMOSA Decoraciones, C.A.",
 "group": "ransomhouse",
 "country": "Venezuela",
-"sector": "",
+"sector": "Wholesale and Retail Trade",
 "date": "2026-12-23T12:21:31.823126Z",
 "domain": "domosadecoraciones.com",
 "description": "",
@@ -6751,6 +6801,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -14288,6 +14361,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -19080,6 +19176,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
