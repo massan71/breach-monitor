@@ -1,10 +1,10 @@
 [
 {
-"victim": "Costanzo Pepper",
+"victim": "Sunay Yildirim",
 "group": "thegentlemen",
 "country": "",
 "sector": "",
-"date": "2026-12-22T22:48:23.842907Z",
+"date": "2026-12-22T23:36:20.989730Z",
 "domain": "",
 "description": "",
 "sources": [
@@ -14,262 +14,480 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "SG Stores",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T23:24:23.674318Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "MAG Mannheimer",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T23:24:22.626499Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
+"victim": "Costanzo Pepper",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-22T22:48:23.842907Z",
+"domain": "costanzopepper.com",
+"description": "Costanzo & Pepper, CPAs has practiced in Pasadena, California since 1983, when Gary F. Pepper joined Costanzo, Mueller & Company as partner; the firm took its current name in 1991. Pepper, a 1977 CSUN accounting graduate licensed as California CPA 27526 in March 1979, handles individual, partnership, corporate, estate and trust returns and negotiates with the IRS and Franchise T",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41181"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hardin County Schools",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:48:22.686975Z",
-"domain": "",
-"description": "",
+"domain": "hardincoschools.com",
+"description": "Hardin County Schools runs seven public schools around Savannah, Tennessee, serving 3,294 students from pre-K to grade 12, including a single 951-student high school. Stephen Johnson became Director of Schools on 1 July 2026 on a three-year, $150,000-a-year contract, succeeding Michael Davis after 12 years; Laura Hinton serves as CFO and Greg Seaton chairs the ten-member board.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41182"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Big 5 Electronics",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:36:47.203288Z",
-"domain": "",
-"description": "",
+"domain": "big5electronics.com",
+"description": "300GB. 443 200 of your most sensitive files. Big 5 Electronics, Inc., a California corporation formed on 14 April 2003, wholesales 12-volt car audio and mobile electronics from Cerritos and sells only to dealers with a seller's permit. Brothers Latif Bawaney, chief executive, and Rizwan Bawaney, chief financial officer, founded the company; revenue estimates of $6.3m to $25m. T",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41183"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "McInnis Electric",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:24:28.532729Z",
-"domain": "",
-"description": "",
+"domain": "mcinnis.systems",
+"description": "McInnis Electric, founded in 1972 in Jackson, Mississippi out of the M&J Electric house-wiring business started in 1954, works from 5475 I-55 South in Byram. His son Glade bought the company in 2000 and grew revenue to about $25m with up to 300 employees; in 2020 it was renamed McInnis Systems, and Tony Senger, an apprentice who joined in 2001, became president in February 2026. Th",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41184"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Podt Alplain Group",
 "group": "thegentlemen",
-"country": "",
+"country": "Netherlands",
 "sector": "",
 "date": "2026-12-22T22:24:27.425790Z",
-"domain": "",
-"description": "",
+"domain": "pagroup.nl",
+"description": "Podt Alplain Group, with brand pages for Podt Alplain, Plastirol, Hagedorn Plastirol and Redisol, each with its own contacts and material list. Thirteen material pages describe ABS, PE, PET, PS, PP, PC, PMMA, POM, PVC, SAN, ESD and aluminium composite. Sixteen project cases range from infrared-detectable APET food packaging and WHO face shields to a Tribus interior and DUUX displays. Do",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41185"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:24:26.387170Z",
-"domain": "",
-"description": "",
+"domain": "paulbunyantech.com",
+"description": "Paul Bunyan Technologies, LLC, a Minnesota company formed on 18 September 2016 and run by Andrew Murnane from Brainerd, builds property-wide WiFi for resorts and campgrounds and has since added fiber, network engineering, managed IT, CCTV and hosting. It serves all of Minnesota from the Brainerd Lakes area, and its LinkedIn page lists two employees and about $3.7m of revenue. Th",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41186"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Natsoft Corporation: FULL DATA LIVE-TAX RETURNS, VISAS, SSNs",
 "group": "leaknet",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:19:33.353188Z",
-"domain": "",
-"description": "",
+"domain": "natsoft.us",
+"description": "#Natsoft #LeakNet #SecurityCulture #DigitalPrivacy #PasswordSecurity #CyberDefense #IdentityProtection #Infosecurity #SensitiveData #Fulldata",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/leaknet"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41187"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Hof Hotels",
 "group": "thegentlemen",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-22T22:12:38.564356Z",
-"domain": "",
-"description": "",
+"domain": "hof-hotels.de",
+"description": "100GB. 18 560 of your most sensitive files.Books the Hof Hotels of Bad Salzuflen, a family group opened in 1953, run by Christian and Madlen Steffen. The flagship Der Lippische Hof holds 65 rooms plus 35 design rooms in the THEhotel annex, six studios, four lofts and a family loft, with the 280 m² Royal Orchid spa free to guests. Dining covers Walter's Pharmacy with dry-aged beef, th",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41188"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "NeuroCheck",
 "group": "thegentlemen",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-22T22:12:37.535286Z",
-"domain": "",
-"description": "",
+"domain": "neurocheck.com",
+"description": "800 GB. 2 800 000 of your most sensitive files. NeuroCheck GmbH, registered in Remseck near Stuttgart on 22 November 1993, develops machine vision software and turnkey inspection systems; co-founder Bernd Streicher-Abel and Dirk Zinnäcker, appointed in 2014, manage the company. The platform runs in more than 20,000 applications worldwide, with 37 employees in 2024 and sales partners",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41189"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Parker Waichman",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:12:36.428489Z",
-"domain": "",
-"description": "",
+"domain": "yourlawyer.com",
+"description": "1TB zoominfo.com/c/parker-waichman-llp/1123385938 Parker Waichman LLP, founded in 1992 by Jerrold S. Parker and Herbert L. Waichman, runs seven offices in New York, New Jersey and Florida with about 70 staff, 20-plus attorneys. The Port Washington headquarters handles a mass tort docket led by Melanie Muhlstock and Jason Goldstein, appointed to plaintiffs' leadership in the Elmiron,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41190"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 4,
+"total": 8
+}
 },
 {
 "victim": "Shamrock Plumbing",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T22:12:35.295533Z",
-"domain": "",
-"description": "",
+"domain": "shamrockplumbing.net",
+"description": "Shamrock Plumbing, LLC of North Salt Lake, Utah was founded in 1980 by Kevin Flannery with a used truck and one helper and today runs a three-acre campus with more than 130 employees and over $30 million of revenue, according to contractor Zwick Construction. Kevin remains president and CEO, while sons Blake and Zak Flannery have taken over ownership; Rob Barber serves as CFO.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41191"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Panion BF Biotech",
 "group": "thegentlemen",
-"country": "",
+"country": "Taiwan",
 "sector": "",
 "date": "2026-12-22T22:12:34.209885Z",
-"domain": "",
-"description": "",
+"domain": "pbf.com.tw",
+"description": "en.pbf.com.tw stockanalysis.com/quote/tpe/1760/ Panion & BF Biotech Inc., founded in Taipei on 7 January 1976 and listed on the Taiwan Stock Exchange as 1760 since January 2018, runs 675 employees and posted 2025 revenue of NT$2.06bn with net income of NT$190m, or EPS of NT$2.22. Its lead drug is ferric citrate, sold as Nephoxil and licensed out as Auryxia in the US and Riona in Japan; China appro",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41192"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
 },
 {
 "victim": "AtlasInvest",
 "group": "thegentlemen",
-"country": "",
+"country": "Belgium",
 "sector": "",
 "date": "2026-12-22T22:12:33.206635Z",
-"domain": "",
-"description": "",
+"domain": "atlasinvest.be",
+"description": "AtlasInvest, founded in 2007 by Dutch businessman Marcel van Poecke, invests from Chaussée de la Hulpe 120 in Brussels in energy assets across the full supply chain. Through its partnership with Carlyle it manages the Carlyle International Energy Partners funds, holding over $7bn of conventional energy assets outside North America. The portfolio spans ONE-Dyas, Discover Exploration,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41193"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "CLC Marketing Ventures Corp",
 "group": "thegentlemen",
-"country": "",
+"country": "Philippines",
 "sector": "",
 "date": "2026-12-22T22:12:32.180777Z",
-"domain": "",
-"description": "",
+"domain": "clcmv.com.ph",
+"description": "CLC Marketing Ventures Corp., founded in 1983 in Quezon City as an upholstery shop, describes itself as the Philippines' largest metal-tube furniture maker, with plants in Quezon City, Cebu and San Rafael, Bulacan and five brands. Home Suite sells metal beds and sofa beds, Anthro Office Systems covers offices as an authorised Kokuyo Lamex dealer, Furnicon equips hotels, cinemas and ai",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41194"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 3,
+"third_parties": 3,
+"total": 6
+}
 },
 {
 "victim": "Cracks in the Cloud....",
 "group": "whitearmor",
-"country": "",
+"country": "Singapore",
 "sector": "",
 "date": "2026-12-22T21:21:03.724721Z",
-"domain": "",
-"description": "",
+"domain": "cloudsek.com",
+"description": "CloudSEK is an AI-native predictive cyber intelligence platform founded in 2015 and headquartered in Singapore. It identifies attack paths and initial access vectors before exploitation, helping enterprises predict and disrupt cyberattacks through external threat monitoring and attack surface analysis.\n\nWe hold CloudSEK's full internal stack: 143 mapped internal services with env vars and credenti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41195"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 43,
+"third_parties": 3,
+"total": 46
+}
 },
 {
 "victim": "Usha Fire",
 "group": "netrunner",
-"country": "",
+"country": "India",
 "sector": "",
 "date": "2026-12-22T21:20:57.137854Z",
-"domain": "",
-"description": "",
+"domain": "ushafire.com",
+"description": "Website: ushafire.com | Location: Chennai, India | Revenue: 11M | Status: Locked, Exfiltrated\nUsha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories and safety solutions.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/netrunner"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41196"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 8,
+"total": 8
+}
 },
 {
 "victim": "Opus Packaging",
 "group": "globalsecret",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T21:20:36.734752Z",
-"domain": "",
-"description": "",
+"domain": "opuspkg.com",
+"description": "Country: Caledonia, Michigan 49316, US |\nWebsite: www.opuspkg.com |\nRevenue: $74.5 Million |\nIndustry: Packaging and Containers Manufacturing |\nEmployees: 150-200 |\nProperties: 125 GB (193,717 Files, 1,830 Folders)",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41197"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "rba.es",
@@ -278,11 +496,15 @@
 "sector": "",
 "date": "2026-12-22T21:20:30.751174Z",
 "domain": "rba.es",
-"description": "",
+"description": "RBA DATA BREACH. 907 GB of data leaked including 500,000+ files: bank contracts, HR/payroll, customer PII, domain credentials. Financial records, client information, internal strat...",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41198"
 }
 ],
 "country_src": "domain",
@@ -301,11 +523,15 @@
 "sector": "",
 "date": "2026-12-22T21:20:29.698035Z",
 "domain": "isoskele.fr",
-"description": "",
+"description": "ISOSKELE - DATA BREACH. 400,000+ files (~500 GB) leaked including password databases for 15+ major clients (La Poste, Carrefour, Desjardins, EDF, Dior, AXA), complete billing histo...",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41199"
 }
 ],
 "country_src": "domain",
@@ -320,15 +546,19 @@
 {
 "victim": "ascendlaboratories.com",
 "group": "braincipher",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T21:20:28.551239Z",
 "domain": "ascendlaboratories.com",
-"description": "",
+"description": "ASCEND LABORATORIES DATA BREACH. 340,044 files totaling 483.21 GB leaked including chargeback data, EDI transactions, SAP logs, bank payment files, database backups, and production...",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41200"
 }
 ],
 "facts": {},
@@ -342,15 +572,19 @@
 {
 "victim": "dcwater.com",
 "group": "braincipher",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T21:20:27.452846Z",
 "domain": "dcwater.com",
-"description": "",
+"description": "DC WATER DATA BREACH. 616 GB of data leaked including 1,157,000+ files: HR system source code, database backups, SCADA process data, financial system configurations, leak detection...",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41201"
 }
 ],
 "facts": {},
@@ -364,18 +598,34 @@
 {
 "victim": "JBAConsulting (JBA Group)",
 "group": "whitearmor",
-"country": "",
-"sector": "",
-"date": "2026-12-22T20:19:26.808785Z",
-"domain": "",
-"description": "",
+"country": "United Kingdom",
+"sector": "Professional Services",
+"date": "2026-12-22T19:52:49.488350Z",
+"domain": "jbaconsulting.com",
+"description": "JBA Group is an international, employee-owned group of specialist environmental, engineering and risk management companies, founded in 1995.\nThe group helps governments, businesses, insurers and communities manage environmental challenges, particularly flooding, climate change and natural disasters.\n\nThe full size of all collected data is: 9.65 GB (10,367,055,622 bytes)\n\nRoughly about 28,679,699 l",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SkJBQ29uc3VsdGluZyAoSkJBIEdyb3VwKUBXaGl0ZWFybW9y"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41177"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-22T18:06:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 8,
+"total": 9
+}
 },
 {
 "victim": "Blauer",
@@ -393,6 +643,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QmxhdWVyQEdsb2JhbCBTZWNyZXQgR3JvdXA="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41178"
 }
 ],
 "facts": {},
@@ -422,6 +676,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGhlIE5vcnRod2VzdCBHcm91cCwgTExDQEdsb2JhbCBTZWNyZXQgR3JvdXA="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41179"
 }
 ],
 "facts": {},
@@ -468,6 +726,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVpbm92YSBTLnAuQS5AQ2xpbWF4IEluYw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41180"
 }
 ],
 "facts": {},
@@ -498,6 +760,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UkNPIFNlcnZpY2VzQHBsYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41172"
 }
 ],
 "facts": {},
@@ -526,6 +792,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SEUgUHJvZmlsY2VudGVyQHBsYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41173"
 }
 ],
 "facts": {},
@@ -554,6 +824,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/T3JhbGhvbWVAcGxheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41174"
 }
 ],
 "facts": {},
@@ -582,6 +856,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/S2FuZ3JhIENvYWxARWNsaXBzZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41175"
 }
 ],
 "facts": {},
@@ -600,7 +878,7 @@
 "country": "United States",
 "sector": "Agriculture and Food Production",
 "date": "2026-12-22T16:50:52.285780Z",
-"domain": "",
+"domain": "pollakdist.com",
 "description": "Pollak Food Distributors specializes in providing high-quality wholesale food supplies to senior living facilities, healthcare facilities, schools, and restaurants. They offer an extensive range of products and a seamless ecommerce platform designed to streamline the purchasing process with competitive pricing and timely delivery. Committed to exceptional service, Pollak treats its customers like",
 "attack_date": "2026-12-22T16:50:36.542169Z",
 "data_size": "830 GB",
@@ -611,25 +889,19 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UG9sbGFrIEZvb2QgJiBNZWRpY2FsIERpc3RyaWJ1dG9yc0BBb3Fpbg=="
-}
-],
-"facts": {}
 },
 {
-"victim": "Company #9www.c**********.org",
-"group": "obsoft",
-"country": "",
-"sector": "",
-"date": "2026-12-22T16:19:16.111788Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41176"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Dragasur C.A",
@@ -664,6 +936,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZG91Z2xhc2NvdW50eS1uZS5nb3ZAaW5jcmFuc29t"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41170"
 }
 ],
 "facts": {},
@@ -681,7 +957,7 @@
 "country": "Venezuela",
 "sector": "Other",
 "date": "2026-12-22T14:20:42.290996Z",
-"domain": "",
+"domain": "dragasur.com",
 "description": "Dragasur C.A. specializes in engineering and services, focusing on various projects. The company is committed to social responsibility and aims to provide high-quality services that distinguish it in the industry. Their intended clients include those seeking reliable engineering solutions. Dragasur also encourages potential employees to join their team. Status: Not paid. Data publication: 2026-12-",
 "attack_date": "2026-12-22T14:20:27.080274Z",
 "data_size": "13 GB",
@@ -692,9 +968,40 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RHJhZ2FzdXIgQy5BQEFvcWlu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41171"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 5,
+"total": 5
+}
+},
+{
+"victim": "Company #9www.c**********.org",
+"group": "obsoft",
+"country": "United States",
+"sector": "",
+"date": "2026-12-22T13:50:15Z",
+"domain": "company",
+"description": "Status: Pending | Size: — | Country: United States | Updated: Dec 22, 2026 9:00 AM UTC | Deadline: 2026-12-25T09:00:00.000Z",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41169"
+}
+],
+"facts": {},
+"country_src": "text"
 },
 {
 "victim": "Company 2",
@@ -745,18 +1052,23 @@
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
 "group": "kn0tt",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T13:49:51.173745Z",
-"domain": "",
+"domain": "wflaw.com",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kn0tt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41166"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "City of Alamogordo, New Mexico (COA)",
@@ -764,32 +1076,42 @@
 "country": "Mexico",
 "sector": "",
 "date": "2026-12-22T13:49:31.130826Z",
-"domain": "",
+"domain": "alamogordo.nm.us",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kn0tt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41167"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Menominee Indian School District (MISD)",
 "group": "kn0tt",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T13:49:02.528002Z",
-"domain": "",
+"domain": "misd.k12.wi.us",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kn0tt"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41168"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Premier Medical Laboratory, Inc",
@@ -797,7 +1119,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T13:45:55.500712Z",
-"domain": "",
+"domain": "premierlab.info",
 "description": "For over 25 years Premier Medical Laboratory has been providing a plethora of clinical laboratory services with quality and service at the forefront. With a long-standing history of accurate, efficient and reliable services being provided across the northeast Premier Medical Laboratory is your best source for clinical laboratory services.\r\n\r\nWith online portal access, results have never been easie",
 "sources": [
 {
@@ -807,10 +1129,15 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJlbWllciBNZWRpY2FsIExhYm9yYXRvcnksIEluY0BpbmNyYW5zb20="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41164"
 }
 ],
 "facts": {},
-"attack_date": "2026-12-22T12:53:00Z"
+"attack_date": "2026-12-22T12:53:00Z",
+"infostealer": {}
 },
 {
 "victim": "Lackas",
@@ -819,11 +1146,15 @@
 "sector": "",
 "date": "2026-12-22T12:30:17.898431Z",
 "domain": "lackas.de",
-"description": "",
+"description": "Lackas Rhein-Ruhr GmbH, HRB 25933 Amtsgericht Duisburg, entered November 2013 with €100,000 capital, Rudolf-Diesel-Straße 48-50, Wesel; 99% GILB Holding AG (Zug), 1% Carlo Lackas, also managing director. Founded 1962 by Karl-Heinz Lackas in Duisburg, Toyota dealer since 1972, Lexus since 1997, owned by sons Carlo and André Lackas since 1991. Sells Toyota, Lexus, Suzuki, Fiat Professional",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41104"
 }
 ],
 "country_src": "ransomware.live",
@@ -838,18 +1169,23 @@
 {
 "victim": "Associated Medical Professionals",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:30:16.877379Z",
-"domain": "",
-"description": "",
+"domain": "ampofny.com",
+"description": "Very sensitive data. Associated Medical Professionals of NY, PLLC, NY DOS ID 3508468, filed 26 April 2007, is a Syracuse urology and radiation oncology group formed in 2008 and based at 100 Metropolitan Park Drive, Liverpool, NY. Built from eight merged practices in 2008–2011, it has been an affiliate of U.S. Urology Partners since 23 November 2020; NMS Capital exited the platform to G",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41105"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Trevali",
@@ -858,11 +1194,15 @@
 "sector": "Energy & Utilities",
 "date": "2026-12-22T12:30:15.844429Z",
 "domain": "trevali.com",
-"description": "",
+"description": "Revenue $316 Million We have taken 2743398 critical files/1.2TB DATA! Trevali Mining Corporation, a Vancouver zinc producer incorporated in British Columbia in 1964 and renamed in 2011, bought Glencore's Rosh Pinah and Perkoa mines for US$400 million in 2017 and became a top-ten zinc producer.  On 16 April 2022 a flash flood at Perkoa killed eight workers; on 19 August 2022 Trevali ent",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41106"
 }
 ],
 "country_src": "ransomware.live",
@@ -877,18 +1217,23 @@
 {
 "victim": "SDG Group",
 "group": "thegentlemen",
-"country": "",
+"country": "Italy",
 "sector": "",
 "date": "2026-12-22T12:30:14.632902Z",
-"domain": "",
-"description": "",
+"domain": "sdggroup.com",
+"description": "SDG Group We have taken 177733 critical files! is a data, analytics and AI consultancy founded in Italy in 1994 by Luca Quagini and based in Milan, with a Spanish arm opened in 1998 that now produces over half of group revenue. ALTEN, the French engineering group, bought it in November 2020 for an undisclosed sum when SDG had 950 staff and €76 million of sales. Albert Mas, a 20-year company vetera",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41107"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Diamonds Factory",
@@ -897,11 +1242,15 @@
 "sector": "Retail & E-Commerce",
 "date": "2026-12-22T12:30:13.611501Z",
 "domain": "diamondsfactory.co.uk",
-"description": "",
+"description": "We have taken critical 271GB DATA! Diamonds Factory trading name of Neve Jewels Ltd (No. 06453160, incorporated 2007), based in London's Hatton Garden, part of Neve Jewels Group with Austen & Blake and Sacet. Founder Priyaj Jain became chairman in March 2026, passing the CEO role to Christoffer Sellin (ex-Brompton CCO, 18 years at H&M/COS); Matthew Gratze is brand MD. FY2025",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41108"
 }
 ],
 "country_src": "ransomware.live",
@@ -920,11 +1269,15 @@
 "sector": "Financial Services",
 "date": "2026-12-22T12:30:12.488369Z",
 "domain": "biocatch.com",
-"description": "",
+"description": "Revenue $96.2 Million We have taken 1.3million critical files. BioCatch, a behavioral-biometrics fraud and financial-crime vendor founded in Tel Aviv in 2011, was bought by Visa for $2.4 bn in cash, agreed 3 August and closed 1 December 2026. At 30 September 2026 it served 400+ financial institutions, analyzing 20 billion sessions a month for 760 million users on 1.8 billion devices,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41109"
 }
 ],
 "country_src": "ransomware.live",
@@ -943,11 +1296,15 @@
 "sector": "Healthcare",
 "date": "2026-12-22T12:30:11.468195Z",
 "domain": "abiomed.com",
-"description": "",
+"description": "Revenue $250.7 Million We have taken critical, 516GB DATA. Abiomed, founded in 1981 in Danvers, Massachusetts and bought by Johnson & Johnson for $16.6 billion in December 2022, runs as J&J MedTech's Heart Recovery unit under president Devi Govender, with Impella inventor Thorsten Siess as CTO. Impella, the only FDA-approved percutaneous heart pump, has treated 450,000+ patients at 1,1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41110"
 }
 ],
 "country_src": "ransomware.live",
@@ -966,11 +1323,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-22T12:30:10.330125Z",
 "domain": "nationalchimney.com",
-"description": "",
+"description": "National Chimney, founded in 1992 by Marty Fuller and led since 2022 by owner and Coast Guard veteran Darin Bibeau, manufactures stainless steel chimney liners and components in Indianapolis. Three plants, in Indianapolis, Finksburg, Maryland and South Burlington, Vermont, ship to sweeps in all 50 states via its truck fleet and an online store. The M-Flex line, made since 1992",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41111"
 }
 ],
 "country_src": "ransomware.live",
@@ -989,11 +1350,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-22T12:30:09.328275Z",
 "domain": "ezgitekstil.com",
-"description": "",
+"description": "ETS Ezgi Tekstil, incorporated in Inegol, Bursa on 15 September 1992, weaves, dyes and finishes jacquard and dobby fabrics on a 20,000 m² site in the İnegöl industrial zone. Raim Ezgi founded the firm after his father Yunus started contract weaving in 1965; Belen Ezgi now leads sales and Yunus Yiğit Ezgi production and finance, Raim now advises. The plant runs 48 jacquard and 21 do",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41112"
 }
 ],
 "country_src": "ransomware.live",
@@ -1012,11 +1377,15 @@
 "sector": "Technology",
 "date": "2026-12-22T12:30:08.244441Z",
 "domain": "opustechllc.com",
-"description": "",
+"description": "Opus Technologies, LLC, registered in Mississippi on 28 November 2005 and operating in the Jackson area since December 2005, provides network design, installation and support from Ridgeland. Owner Gerald \"JJ\" Coker, a Millsaps physics graduate, runs it with IT consultant Trevor Hamilton and one to four staff. Work centres on small-business networks: remote monitoring through Pulsew",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41113"
 }
 ],
 "country_src": "ransomware.live",
@@ -1031,82 +1400,107 @@
 {
 "victim": "Lean Industries",
 "group": "thegentlemen",
-"country": "",
+"country": "Canada",
 "sector": "",
 "date": "2026-12-22T12:30:01.983320Z",
-"domain": "",
-"description": "",
+"domain": "leanindustries.com",
+"description": "Lean Industries, founded in 2005 near Toronto, builds payment dispute software for banks, credit unions, acquirers and processors, and has belonged to Jonas Software under Constellation Software (TSX: CSU) since January 2022. Its AdjustmentHub platform runs card, ACH, Zelle, wire, ATM, bill-pay and cheque disputes on one engine, with NetworkHub connecting in real time to Visa VR",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41119"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Bornquist",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:30:00.909122Z",
-"domain": "",
-"description": "",
+"domain": "bornquist.com",
+"description": "Bornquist, Inc., founded in Chicago in 1937 by Bell & Gossett reps led by George Bornquist, sells and services equipment across Chicagoland, northern and central Illinois, northwest Indiana and eastern Iowa. The company represents about 25 manufacturers, with Bell & Gossett pumps, Metraflex, Wessels, Cemline, AERCO, Danfoss and PVI, and a Sandberg division in East Moline for Division",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41120"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Storr Office Environments",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:59.817488Z",
-"domain": "",
-"description": "",
+"domain": "storr.com",
+"description": "Storr Office Environments, founded in Raleigh in 1914 as the H. S. Storr Company, ranks among the ten largest Steelcase dealers in the US and serves North Carolina and the Southeast. Tom Vande Guchte bought the struggling business in 1992, with Bob Schanz as co-owner from 1996; revenue grew from about $8m to roughly $80m. The Zaf Group, Mike Zafirovski's family office, acquired 100% on 1",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41121"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Avmax Group",
 "group": "thegentlemen",
-"country": "",
+"country": "Canada",
 "sector": "",
 "date": "2026-12-22T12:29:58.696795Z",
-"domain": "",
-"description": "",
+"domain": "avmax.com",
+"description": "Avmax Group, founded in Calgary in 1976 as Western Avionics and incorporated as Avmax in 1996, leases, sells and maintains regional aircraft across Canada, the US, Kenya and Chad. Sunward Intelligent Equipment (Shenzhen 002097), controlled by Guangzhou Industrial Investment, owns 100% after a 2016–2019 buyout of founder John Binder; the 2015 deal valued its assets at up to $312m. CEO Ste",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41122"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "WIIK",
 "group": "thegentlemen",
-"country": "",
+"country": "Thailand",
 "sector": "",
 "date": "2026-12-22T12:29:57.607980Z",
-"domain": "",
-"description": "",
+"domain": "wiik.co.th",
+"description": "WIIK Public Company Limited (SET: WIIK), founded in 1983 as Wiik & Hoeglund with KWH Pipe of Finland and listed in Bangkok since 8 February 1996, makes HDPE, PP and Weholite pipes plus fittings in Chonburi and runs a water-management arm. 2025 revenue reached THB 1.40bn (+4%) and net profit THB 70.8m (+63%), with backlog of THB 1.24bn; nine-month 2026 net profit hit THB 104.3m, up 90%,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41123"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "AW Indonesia",
@@ -1114,48 +1508,63 @@
 "country": "Indonesia",
 "sector": "",
 "date": "2026-12-22T12:29:56.502082Z",
-"domain": "",
-"description": "",
+"domain": "awrestaurants.co.id",
+"description": "A&W Restaurants Indonesia, operated by PT Prima Usaha Era Mandiri, opened in Melawai, South Jakarta on 21 April 1985 and now runs about 280 restaurants, the brand's largest international market. It serves about 5 million guests a month with 5,000-plus employees across 30-plus cities. Formats cover in-line mall, shophouse, kiosk and drive-thru; 2025–2026 openings include Summare",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41124"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Zipps Sports Grill",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:55.482269Z",
-"domain": "",
-"description": "",
+"domain": "zippssportsgrills.com",
+"description": "300 GB 360 852 of your most sensitive files.Zipps Sports Grill, founded in 1995 in Scottsdale by the Goldman family after their 1993 Goldie's Sports Cafe, runs 13 company-owned locations across the Phoenix metro plus Goldie's, all in Arizona. Ownership sits with Neighborhood Restaurants, LLC and Goldman Management, Inc.; H. Todd Goldman is owner, Tiffany Doby runs PR and mark",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41125"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Kaufman Music Center",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:54.401509Z",
-"domain": "",
-"description": "",
+"domain": "kaufmanmusiccenter.org",
+"description": "Kaufman Music Center, legally the Elaine Kaufman Cultural Center (EIN 13-1991118), was founded in 1952 by Tzipora Jochsberger as the Hebrew Arts School and has occupied the Abraham Goodman House at 129 West 67th Street since 1978. Anthony Mazzocchi, a Grammy-nominated trombonist and former Montclair State music director, became president and CEO in 2025; Justin Berrie chairs",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41126"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Macefield Ventures",
@@ -1177,95 +1586,124 @@
 {
 "victim": "Nutricia MMP Danone Multi Nutrition",
 "group": "thegentlemen",
-"country": "",
+"country": "Iran",
 "sector": "",
 "date": "2026-12-22T12:29:52.232065Z",
-"domain": "",
-"description": "",
+"domain": "nutricia-mmp.com",
+"description": "Nutricia MMP (Danone Multi Nutrition) is the trading name of Mashhad Milk Powder Industries Co, whose Mashhad plant, opened in 2006 at 16,000 tonnes a year, was the Middle East's largest infant formula factory. The local owners signed a joint venture with Danone Nutricia in August 2008, the first product shipped in April 2009, and Danone now holds 60%. The plant makes Aptamil, Beb",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41128"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "GFUN",
 "group": "thegentlemen",
-"country": "",
+"country": "Taiwan",
 "sector": "",
 "date": "2026-12-22T12:29:51.221141Z",
-"domain": "",
-"description": "",
+"domain": "gfun.com.tw",
+"description": "GFUN Industrial Corporation, founded in Taoyuan in 1999 by Tsai Chiu-hsiung with NT$18m, coats and laminates waterproof-breathable fabrics and has been a wholly owned subsidiary of TPEx-listed Singtex (4433) since 2022. The Guanyin site spans 40,000 m² with 240 staff and 36 million yards of annual coating output; membranes are also sold to partners in Japan, Korea and Europe. Clients i",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41129"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Millennium Smiles",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:50.125275Z",
-"domain": "",
-"description": "",
+"domain": "millenniumsmiles.com",
+"description": "454GB 906,000 files. Millennium Smiles, a privately owned dental practice in Frisco, Texas, has been led since 2016 by owner and lead dentist Dr. Dunia Korous, a DDS from UT Health San Antonio with a neuroscience degree from UT Dallas and ICOI mastership. It runs two offices, on Lebanon Road near The Star and on FM 423, with a team of roughly ten and 4.9 stars across more than",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41130"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Schwerer Dental Care",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:49.141282Z",
-"domain": "",
-"description": "",
+"domain": "schwererdentalcare.com",
+"description": "Schwerer Dental Care, a four-office dental group in Florida, grew out of the Fort Pierce practice Dr. John Schwerer started in 1987 after a University of Florida DMD and three years in the US Navy. Offices sit at 25th Street and Sunrise Blvd in Fort Pierce, Jensen Beach and Oviedo, the last three under PLLCs formed in 2020, 2022 and 2024. Eleven dentists work across the grou",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41131"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Dana Butcher Associates",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:48.131422Z",
-"domain": "",
-"description": "",
+"domain": "danabutcher.com",
+"description": "Dana Butcher Associates, founded in Fresno in 1986 and incorporated in 1993, manages more than 6 million square feet of office, retail and industrial space across the San Joaquin Valley, Sacramento, Monterey and Carmel. President Dana Jean Butcher, a Certified Property Manager and designated DRE officer, runs the firm with secretary Christina Butcher and office manager Chris Butche",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41132"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Northwest Synergy",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:47.050371Z",
-"domain": "",
-"description": "",
+"domain": "northwestsynergyinc.com",
+"description": "Northwest Synergy, Inc., incorporated in Washington in 1996 by Robert and Christine King, runs a family-owned Redmond agency for toys and baby goods that now provides online retail services with 21 staff. Its three lines are marketplace account management, Amazon advertising and fulfillment, covering detail pages, Brand Registry, demand planning, purchase orders and weekly",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41133"
 }
 ],
 "facts": {}
@@ -1273,15 +1711,19 @@
 {
 "victim": "Glamera",
 "group": "thegentlemen",
-"country": "",
+"country": "Saudi Arabia",
 "sector": "",
 "date": "2026-12-22T12:29:45.924723Z",
-"domain": "",
-"description": "",
+"domain": "glamera.com",
+"description": "Glamera, launched in Cairo in 2019 and now headquartered in Riyadh, sells an all-in-one SaaS and payments platform to salons, spas, gyms and clinics, plus a consumer booking app. Saudi entity Glamera Arabia for Information Technology is ZATCA phase 2 qualified, and Glamera Pay holds a Saudi Payments SoftPOS permit. The site claims 3,500 businesses in 10-plus countries; reported GMV rea",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41134"
 }
 ],
 "facts": {}
@@ -1289,15 +1731,19 @@
 {
 "victim": "DA Services",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:44.858746Z",
-"domain": "",
-"description": "",
+"domain": "dnasllc.com",
+"description": "D&A Services, LLC, an Illinois collection agency registered in 2006 and renamed in 2015, works from Des Plaines with offices in Houston and Clearwater. Anthony Crews, president and managing member, and Michael Prowicz, SVP of operations, lead it; Jeff Hasenmiller became CEO in July 2023 after joining in 2019. The firm handles pre-charge-off, early-out and third-party collections for ba",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41135"
 }
 ],
 "facts": {}
@@ -1305,15 +1751,19 @@
 {
 "victim": "Thousand Islands Playhouse",
 "group": "thegentlemen",
-"country": "",
+"country": "Canada",
 "sector": "",
 "date": "2026-12-22T12:29:43.823473Z",
-"domain": "",
-"description": "",
+"domain": "1000islandsplayhouse.com",
+"description": "120GB 21 000 of your most sensitive files. Thousand Islands Playhouse, the operating name of the Thousand Islands Foundation for the Performing Arts, opened on 25 June 1982 in a Gananoque canoe club bought from the Rotary Club. It runs the 340-seat Springer Theatre on the St. Lawrence and the 120-seat Firehall, stages seven or eight shows from May to November and calls its",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41136"
 }
 ],
 "facts": {}
@@ -1321,15 +1771,19 @@
 {
 "victim": "Parkside Management Services",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:42.725548Z",
-"domain": "",
-"description": "",
+"domain": "parksidemanagement.com",
+"description": "Parkside Management Services, Inc., a New York corporation formed in 1991 and based at 338 Harris Hill Road, Suite 207, Williamsville, provides medical billing for physician practices and hospital clinics. Owner and CEO Elizabeth L. Lauria runs a staff that directories put at two to twenty people, with Jamie Dorsheimer as office manager. Work covers charge entry, payment pos",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41137"
 }
 ],
 "facts": {}
@@ -1337,15 +1791,19 @@
 {
 "victim": "REACH4 Communications",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:41.632110Z",
-"domain": "",
-"description": "",
+"domain": "reach4com.com",
+"description": "REACH4 Communications, the trade name of Gonthier, Inc. in Crowley, Louisiana, grew out of a family two-way radio shop founded in 1959 and now serves Acadia Parish with fiber internet, fixed wireless and VoIP. Karen McBride is chief executive, Donna Domingue chairs the board and Karl \"Jay\" Domingue is president; staff estimates run from four to sixteen and revenue from $1.2 million t",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41138"
 }
 ],
 "facts": {}
@@ -1353,15 +1811,19 @@
 {
 "victim": "Protean Construction Products",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:40.552506Z",
-"domain": "",
-"description": "",
+"domain": "protean.com",
+"description": "Protean Construction Products, founded in 1989 in Burnsville, Minnesota, fabricates architectural metal wall panels: honeycomb, insulated, aluminum plate and aluminum composite, plus column covers and beam wraps. CNC Metalcraft, founded in 2004 behind the Sure-Panel line, acquired it in late 2024 for undisclosed terms, kept all staff and moved its headquarters into Protean's 62,500 sq",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41139"
 }
 ],
 "facts": {}
@@ -1369,15 +1831,19 @@
 {
 "victim": "Sprint Logistics",
 "group": "thegentlemen",
-"country": "",
+"country": "United Kingdom",
 "sector": "",
 "date": "2026-12-22T12:29:39.408450Z",
-"domain": "",
-"description": "",
+"domain": "sprintlogistics.com",
+"description": "Sprint Logistics Limited, incorporated in 1991 and renamed from Trans World Couriers and Transworld Global Logistics in May 2018, runs eCommerce fulfilment and freight from Heathrow, Northampton and Peterborough. The group, owned by Sprint Logistics Holdings and controlled by CEO Aizad Hussain, posted £14.1 million turnover in FY2025, up 26%, but a £839,000 net loss and negativ",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41140"
 }
 ],
 "facts": {}
@@ -1385,15 +1851,19 @@
 {
 "victim": "Hyttetorget",
 "group": "thegentlemen",
-"country": "",
+"country": "Norway",
 "sector": "",
 "date": "2026-12-22T12:29:38.380907Z",
-"domain": "",
-"description": "",
+"domain": "hyttetorget.no",
+"description": "Hyttetorget AS, founded in 1992 as Vera Miljø and renamed in 2006, sells equipment for cabins with and without power and water: toilets, solar and battery systems, water and sewage, heating and furniture. Gunnar Larsen started it with the Snurredass composting toilet in 1993; his sons Bengt Larsen, CEO, and Geir Larsen, board chair, own it through Vera AS, 50/50. Revenue fell to NOK",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41141"
 }
 ],
 "facts": {}
@@ -1401,15 +1871,19 @@
 {
 "victim": "Banco Santa Cruz",
 "group": "thegentlemen",
-"country": "",
+"country": "Argentina",
 "sector": "",
 "date": "2026-12-22T12:29:37.197249Z",
-"domain": "",
-"description": "",
+"domain": "bancosantacruz.com",
+"description": "Banco de Santa Cruz S.A., BCRA code 00086 and CUIT 30-50009880-1, was founded in 1958 as the provincial bank, privatised to Grupo Petersen by 1998 and is now 51% owned by Holding Santa Cruz S.A. and 49% by the Province of Santa Cruz. Eduardo Garrote chairs the board and Paulo Loncon is general manager. It acts as the province's financial agent under a 2018 ten-year agreement and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41142"
 }
 ],
 "facts": {}
@@ -1417,15 +1891,19 @@
 {
 "victim": "Banco Entre Rios",
 "group": "thegentlemen",
-"country": "",
+"country": "Argentina",
 "sector": "",
 "date": "2026-12-22T12:29:36.071661Z",
-"domain": "",
-"description": "",
+"domain": "bancoentrerios.com.ar",
+"description": "Nuevo Banco de Entre Ríos, founded in Paraná in 1933 and privatised in 1995, serves as financial agent and compulsory cashier of Entre Ríos province under a 2020 contract running ten years. Nuevo Banco de Santa Fe will absorb it under a merger commitment approved on 17 December 2026; Banco San Juan and Holding del Litoral also dissolve, and the BCRA and shareholders still hav",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41143"
 }
 ],
 "facts": {}
@@ -1433,15 +1911,19 @@
 {
 "victim": "ADSi",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T12:29:34.972283Z",
-"domain": "",
-"description": "",
+"domain": "adsisoftware.com",
+"description": "Application Data Systems (ADSi), incorporated in Mississippi in April 1981 and based in Southaven, builds public safety software for police, sheriff, fire, EMS and 911 agencies. Founder William R. Perkins started it after a metro fire department asked him to automate dispatch; CADForce first shipped in 1982, and the company claims more than 200 agency installations. Mike Perkins,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41144"
 }
 ],
 "facts": {}
@@ -1449,15 +1931,19 @@
 {
 "victim": "ICP Logística",
 "group": "thegentlemen",
-"country": "",
+"country": "Spain",
 "sector": "",
 "date": "2026-12-22T12:29:33.898705Z",
-"domain": "",
-"description": "",
+"domain": "icp.es",
+"description": "700 GB 164 900 of your most sensitive files. Información, Control y Planificación, S.A. (ICP Logística), founded in 1995 and based in Meco, Madrid, ranks 20th among Spanish logistics operators and calls itself a 4PL with 100% Spanish capital. Rafael Lusarreta chairs the board and shares the CEO role with Gabriel del Toro; both families sit on it. Parent revenue was €120.6 million in 2025, u",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41145"
 }
 ],
 "facts": {}
@@ -1465,15 +1951,19 @@
 {
 "victim": "AGILE",
 "group": "thegentlemen",
-"country": "",
+"country": "Czech Republic",
 "sector": "",
 "date": "2026-12-22T12:29:32.860212Z",
-"domain": "",
-"description": "",
+"domain": "agilevm.cz",
+"description": "AGILE spol. s r.o., IČO 15030741, founded on 25 November 1991 in Ústí nad Orlicí and seated in Vysoké Mýto since 1997, works as a general contractor and developer in the Pardubice region. Turnover rose from CZK 435 million in 2011 to about CZK 1.3 billion in 2023–2024, with 50–99 staff on record. Klavarská elektrárenská a.s. has held 90% since September 2015 and Miroslav Hospůdka 10%; f",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41146"
 }
 ],
 "facts": {}
@@ -1481,15 +1971,19 @@
 {
 "victim": "Double Click Consulting",
 "group": "thegentlemen",
-"country": "",
+"country": "Tanzania",
 "sector": "",
 "date": "2026-12-22T12:29:31.709766Z",
-"domain": "",
-"description": "",
+"domain": "doubleclick.co.tz",
+"description": "Double Click Consulting Limited, founded in Dar es Salaam in 2008, sells and supports SAP Business One and S/4HANA Public Cloud across East and Central Africa from IT Plaza on Ohio Street. It calls itself an SAP Gold Partner, while SAP's directory lists seven certified consultants; ISO/IEC 27001:2022 certification followed in 2026. Its DCC Logistics Suite NG covers fleet, tyres,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41147"
 }
 ],
 "facts": {}
@@ -1497,15 +1991,19 @@
 {
 "victim": "De Kuiper Infrabouw",
 "group": "thegentlemen",
-"country": "",
+"country": "Netherlands",
 "sector": "",
 "date": "2026-12-22T12:29:30.654060Z",
-"domain": "",
-"description": "",
+"domain": "dekuiperinfrabouw.nl",
+"description": "De Kuiper Infrabouw B.V., a family contractor in Hardinxveld-Giessendam tracing back to 1954 and split from De Kuiper Noordeloos in 2017, works as a designing contractor in ground, road and water construction for water boards and municipalities. It designs, prefabricates and builds sewers, district layouts, bridges, polder and sewage pumping stations, weirs and fish passages,",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41148"
 }
 ],
 "facts": {}
@@ -1513,15 +2011,19 @@
 {
 "victim": "Romasco Group",
 "group": "thegentlemen",
-"country": "",
+"country": "Virgin Islands",
 "sector": "",
 "date": "2026-12-22T12:29:29.558931Z",
-"domain": "",
-"description": "",
+"domain": "romascogroup.com",
+"description": "omascogroup.com Romasco Group, the Romney family holding in Road Town, Tortola, was founded by former Chief Minister Cyril B. Romney, pioneer of BVI cruise tourism, and is run by daughters Marian Romney-Chomiak (finance) and Patricia Romney (operations). The group spans Romney Associates Consultants, the cruise port agency holding most cruise line appointments, Travel Plan Ltd (1969), and Travel P",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41149"
 }
 ],
 "facts": {}
@@ -1529,15 +2031,19 @@
 {
 "victim": "Grupo Azevedos",
 "group": "thegentlemen",
-"country": "",
+"country": "Portugal",
 "sector": "",
 "date": "2026-12-22T12:29:28.470149Z",
-"domain": "",
-"description": "",
+"domain": "grupoazevedos.com",
+"description": "Grupo Azevedos, a Portuguese family-owned pharma holding, traces its brand to a Lisbon pharmacy founded in 1775 and was separated from Sociedade Industrial Farmacêutica in 1985. Chairman Thebar Miranda has led it for over 30 years; João Miranda and Catarina Miranda sit on the board. Its plant Sofarimex, majority-acquired in 1994, is Portugal's largest medicines factory, with 180",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41150"
 }
 ],
 "facts": {}
@@ -1545,15 +2051,19 @@
 {
 "victim": "Shabra Group",
 "group": "thegentlemen",
-"country": "",
+"country": "Ireland",
 "sector": "",
 "date": "2026-12-22T12:29:27.393528Z",
-"domain": "",
-"description": "",
+"domain": "shabra.com",
+"description": "shabragroup.co.uk 300GB. The Shabra Group, founded 1984 County Monaghan by Rita Shah and Oliver Brady, runs Ireland's only closed-loop plastics business: collecting, sorting, hot-washing and reprocessing LDPE, PET and HDPE, then extruding bags, sacks and rPET flake. Rita Shah, CEO until March 2025, is now group president; Jude Torley is group CEO, Colm Fearon deputy CEO, Brian Finnegan CTO and Eli",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41151"
 }
 ],
 "facts": {}
@@ -1561,15 +2071,19 @@
 {
 "victim": "Budapest District",
 "group": "thegentlemen",
-"country": "",
+"country": "Hungary",
 "sector": "",
 "date": "2026-12-22T12:29:26.378987Z",
-"domain": "",
-"description": "",
+"domain": "bp16.hu",
+"description": "Municipality of Budapest's 16th District, the garden-suburb 'Kertváros' of 71,239 residents across Árpádföld, Cinkota, Mátyásföld, Rákosszentmihály and Sashalom. Mayor Péter Kovács of Fidesz-KDNP, in office since 2006 and re-elected in 2024 with 56.1%, heads the council; notary Zsófia Baktay runs the 1163 Havashalom utca town hall. The 2026 budget totals HUF 42.6bn after two amendments, wi",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41152"
 }
 ],
 "facts": {}
@@ -1581,11 +2095,15 @@
 "sector": "Technology",
 "date": "2026-12-22T12:29:25.311523Z",
 "domain": "zones.com",
-"description": "",
+"description": "Revenue $3.2 Billion We have taken 535469 critical files/711GB DATA! Zones, LLC, registered in Washington in 1988 and based at 1102 15th Street SW, Auburn, WA, grew from a 1986 mail-order Mac-software catalogue into a global IT reseller and services provider. It listed on Nasdaq in 1996 and was taken private on 30 December 2008 at $7.00 a share by Firoz Lalji, who with his family owns al",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41153"
 }
 ],
 "country_src": "ransomware.live",
@@ -1604,11 +2122,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-22T12:29:24.213236Z",
 "domain": "cemex.com",
-"description": "",
+"description": "Revenue $17 Billion We have taken 3.9million critical files. Cemex, S.A.B. de C.V. (NYSE: CX, BMV: CEMEX.CPO), founded in Monterrey in 1906 and based in San Pedro Garza García, is one of the world's largest cement producers with 52 plants, 78 Mt capacity and 38,023 employees. 2025 sales were $16.1bn, EBITDA $3.08bn and net income $960m; 9M26 sales rose 10% to $13.2bn, EBITDA 22% to $2.80",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41154"
 }
 ],
 "country_src": "ransomware.live",
@@ -1627,11 +2149,15 @@
 "sector": "Retail & E-Commerce",
 "date": "2026-12-22T12:29:23.137802Z",
 "domain": "bigy.com",
-"description": "",
+"description": "Revenue $2.5 Billion We have taken critical, 602GB DATA. Big Y Foods supermarket chain with 79 supermarkets, 17 Big Y Express convenience stores and Table & Vine wine and spirits. It self-distributes through a 425,000-square-foot Fresh & Local Distribution Center in Springfield. Sales are estimated at about $3.0 billion for 2025 (No. 71 on Progressive Grocer's PG 100), with more than 10,0",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41155"
 }
 ],
 "country_src": "ransomware.live",
@@ -1650,11 +2176,15 @@
 "sector": "Transportation",
 "date": "2026-12-22T12:29:22.129251Z",
 "domain": "bahri.sa",
-"description": "",
+"description": "Revenue $2.5 Billion We have taken critical, 1.1TB DATA. Bahri (National Shipping Company of Saudi Arabia), founded by royal decree in 1978 in Riyadh, trades on Tadawul as 4030; PIF owns 22.55%, Aramco 20%, free float 57.45%, market cap SAR 33.7bn. It is the world's second-largest VLCC operator with 49 VLCCs, 5% of global capacity, and the exclusive carrier of Aramco's delivered-basis cru",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41156"
 }
 ],
 "country_src": "ransomware.live",
@@ -1673,11 +2203,15 @@
 "sector": "Technology",
 "date": "2026-12-22T12:29:21.093181Z",
 "domain": "advantech.com",
-"description": "",
+"description": "Revenue $2.9 Billion We have taken critical, 1TB DATA. Advantech, founded by K.C. Liu in 1983 in Taipei and listed on the TWSE as 2395, is the world's largest industrial PC maker, with plants in Linkou, Kunshan and Fukuoka, offices in 27 countries and about 9,500 staff. FY2025 revenue was NT$70.9bn (+19%) with EPS NT$12.25; 9M 2026 revenue hit NT$78.95bn (+49%) and Q3 NT$32.44bn (+83",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41157"
 }
 ],
 "country_src": "ransomware.live",
@@ -1696,11 +2230,15 @@
 "sector": "Energy & Utilities",
 "date": "2026-12-22T12:29:20.042439Z",
 "domain": "acwapower.com",
-"description": "",
+"description": "Revenue $2 Billion We have taken critical, 351GB DATA. Acwa (formerly ACWA Power), founded in 2004 in Riyadh by Mohammad Abunayyan and listed on Tadawul as 2082, builds and runs power, desalination, hydrogen and storage plants; PIF holds 44.2%, Vision Invest 22.8%, market cap SAR 131bn. At 30 September 2026 it ran 112 assets in 16 countries, SAR 478bn AUM, 98.2 GW of power (52.3 GW r",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41158"
 }
 ],
 "country_src": "ransomware.live",
@@ -1719,11 +2257,15 @@
 "sector": "Agriculture and Food Production",
 "date": "2026-12-22T12:29:18.959434Z",
 "domain": "cokeflorida.com",
-"description": "",
+"description": "Revenue $1.8 Billion We have taken critical 375GB DATA! Coca-Cola, invented in Atlanta by John Pemberton in 1886 and franchised to bottlers since 1899, sells concentrate and brands, not drinks: ~200 bottling partners do the rest, lifting system revenue above $180bn versus $47.9bn for the company in 2025. It pours 2.2bn servings a day in 200+ countries, 33.8bn unit cases in 2025, an",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41159"
 }
 ],
 "country_src": "ransomware.live",
@@ -1742,11 +2284,15 @@
 "sector": "Energy & Utilities",
 "date": "2026-12-22T12:29:17.876382Z",
 "domain": "vale.com",
-"description": "",
+"description": "Revenue $41.2 Billion We have taken 671938 critical files/1.1TB DATA! Vale, founded in 1942 and based in Rio de Janeiro, is a B3/NYSE-listed Brazilian miner led by Gustavo Pimenta, with iron ore and nickel at its core and copper as its growth engine. It is protecting iron-ore margins through Carajas. For 2027, Vale guides 325–340 Mt of iron ore, 385–405 kt of copper and 185–205 kt of nick",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41160"
 }
 ],
 "country_src": "ransomware.live",
@@ -1756,6 +2302,29 @@
 "users": 5871,
 "third_parties": 1392,
 "total": 7706
+}
+},
+{
+"victim": "SAS",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-22T12:29:16Z",
+"domain": "sas.com",
+"description": "Revenue $3.2 Billion We have taken 487748 critical files/662GB DATA! SAS Institute Inc., a North Carolina corporation formed 1 March 1976 and based at 100 SAS Campus Drive, Cary, NC, is an analytics and AI software maker with more than $3 billion in annual sales, about 11,000 employees and 50-plus offices in 39 countries. Jim Goodnight, 83, co-founder and CEO since 1976, owns about two-thi",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41161"
+}
+],
+"facts": {
+"revenue": "$3.2 Billion",
+"employees": "11,000",
+"data": "662 GB"
 }
 },
 {
@@ -1781,11 +2350,15 @@
 "sector": "Manufacturing",
 "date": "2026-12-22T12:29:15.669700Z",
 "domain": "cosentino.com",
-"description": "",
+"description": "Revenue $1.8 Billion We have taken critical 1.6TB DATA! Cosentino Global, S.L.U. (NIF B01966597, set up in 2020) sales arm of Cosentino Group, founded in 1979 in Macael, Almería, and owned 40/40/20. Net profit €39m (-41%); the 5,884 staff run eight Spanish plants, one in Brazil and 180+ commercial sites in 120+ countries, 52% of sales being North American. Brands are Silestone, Dekto",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41162"
 }
 ],
 "country_src": "ransomware.live",
@@ -1803,7 +2376,7 @@
 "country": "United States",
 "sector": "Manufacturing",
 "date": "2026-12-22T08:58:32.837816Z",
-"domain": "",
+"domain": "ai-engines.com",
 "description": "Anderson Industrial Engines Co., Inc. distributes and packages industrial engine and electrical generator sets.",
 "sources": [
 {
@@ -1813,6 +2386,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QW5kZXJzb24gSW5kdXN0cmlhbCBFbmdpbmVzIENvLiwgSW5jLkBSdW5Tb21lV2FyZXM="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41101"
 }
 ],
 "facts": {},
@@ -3525,6 +4102,23 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15898,6 +16492,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -16014,6 +16609,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41114"
 }
 ],
 "facts": {},
@@ -16045,6 +16644,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41115"
 }
 ],
 "facts": {},
@@ -16076,6 +16679,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41116"
 }
 ],
 "facts": {},
@@ -16107,6 +16714,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41117"
 }
 ],
 "facts": {
@@ -16140,6 +16751,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41118"
 }
 ],
 "facts": {
@@ -19947,6 +20562,23 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
 },
 {
 "victim": "abeonatherapeutics.com",
