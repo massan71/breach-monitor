@@ -1,5 +1,94 @@
 [
 {
+"victim": "Chesterfield Township Police Department",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T11:19:50.449849Z",
+"domain": "chesterfieldtwp.org",
+"description": "Chesterfield Township Police Department\n114,142 files, 1.84 TB.Full Social Security Numbers: 52,290 in the CAD call database and13,248 in the master person index - 65,538 records in total, plus SSNs inhiring forms and college transcripts (some unmasked).Dates of birth: 802,241. Driver licences: 245,561. Addresses, phones ande-mail addresses: hundreds of thousands.Staff data: home addresses, person",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41214"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {
+"data": "1.84 TB"
+},
+"infostealer": {
+"employees": 0,
+"users": 7,
+"third_parties": 0,
+"total": 7
+}
+},
+{
+"victim": "BI Management GmbH",
+"group": "aurora",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-23T11:19:20.571175Z",
+"domain": "bi-management.de",
+"description": "BA – Gebäude-, Bau- und Immobilienmanagement GmbH (\"GBI\") — a Nürnberg-based property, construction and facility-management company founded in January 2001 as a 100 % subsidiary of the Bundesagentur für Arbeit (German Federal Employment Agency), with its registered office at Lina-Ammon-Straße 9, 90471 Nürnberg (AG Nürnberg HRB 17947, share capital EUR 25,000) and regional Stützpunkte in Berlin, Dü",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41215"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "DVA International GmbH",
+"group": "aurora",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-23T11:19:19.356687Z",
+"domain": "dva.com",
+"description": "DVA Group — legally DVA International GmbH, commercial register HRB 100926 of the Hamburg District Court, VAT ID DE814886292 — is a family-owned global chemical company founded in 1968 by Detlef von Appen and headquartered at Valentinskamp 70 / EMPORIO, 20355 Hamburg, Germany, under Managing Directors Matthias Damm and Peter Zimmermann. The group operates four divisions — DVA Agro (crop protection",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41216"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/aurora"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 8,
+"third_parties": 6,
+"total": 14
+}
+},
+{
 "victim": "Collins Law",
 "group": "qilin",
 "country": "United States",
@@ -5084,6 +5173,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -12593,36 +12705,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 54,
-"users": 1043,
-"third_parties": 16,
-"total": 1113
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -12636,10 +12725,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 54,
+"users": 1043,
+"third_parties": 16,
+"total": 1113
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -17492,6 +17581,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21561,6 +21651,29 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "abeonatherapeutics.com",
