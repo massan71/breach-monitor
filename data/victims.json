@@ -1,9 +1,125 @@
 [
 {
+"victim": "Ivandafish",
+"group": "play",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-23T21:19:10.654721Z",
+"domain": "ivandafish.net",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41267"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Green Newton Jamison",
+"group": "play",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-23T21:19:09.502118Z",
+"domain": "gnjcpa.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41268"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "EZ Pay Buildings",
+"group": "play",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-23T21:19:08.023957Z",
+"domain": "ezpaybuildings.net",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41269"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 10,
+"third_parties": 0,
+"total": 10
+}
+},
+{
+"victim": "CARSTAR",
+"group": "play",
+"country": "Canada",
+"sector": "Automotive",
+"date": "2026-12-23T21:19:06.570346Z",
+"domain": "carstar.ca",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41270"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
 "victim": "TA Equipment Finance",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-23T19:19:38.664755Z",
 "domain": "taeqfin.com",
 "description": "equipment financing · United States",
@@ -32,7 +148,7 @@
 "victim": "Simons",
 "group": "n0n",
 "country": "Canada",
-"sector": "",
+"sector": "Retail",
 "date": "2026-12-23T19:19:37.353946Z",
 "domain": "simons.ca",
 "description": "department store retail · Canada",
@@ -61,7 +177,7 @@
 "victim": "Qubole Inc.",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Software Development",
 "date": "2026-12-23T19:19:36.090857Z",
 "domain": "qubole.com",
 "description": "cloud data platform software · United States",
@@ -90,7 +206,7 @@
 "victim": "McKesson Corporation",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Pharmaceutical Distribution",
 "date": "2026-12-23T19:19:34.705964Z",
 "domain": "mckesson.com",
 "description": "healthcare distribution · United States",
@@ -119,7 +235,7 @@
 "victim": "Lyft, Inc.",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Transport",
 "date": "2026-12-23T19:19:33.506126Z",
 "domain": "lyft.com",
 "description": "consumer mobility platform · United States",
@@ -148,7 +264,7 @@
 "victim": "HD Supply",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Distribution",
 "date": "2026-12-23T19:19:32.255810Z",
 "domain": "hdsupply.com",
 "description": "industrial and maintenance supplies distribution · United States",
@@ -177,7 +293,7 @@
 "victim": "Fowler Financial Group",
 "group": "n0n",
 "country": "Canada",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-23T19:19:31.119280Z",
 "domain": "fowler-financial.com",
 "description": "financial planning · Canada",
@@ -206,7 +322,7 @@
 "victim": "Fidelidade",
 "group": "n0n",
 "country": "Portugal",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-23T19:19:29.804806Z",
 "domain": "fidelidade.pt",
 "description": "insurance · Portugal",
@@ -235,7 +351,7 @@
 "victim": "Dynata",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Marketing",
 "date": "2026-12-23T19:19:28.464016Z",
 "domain": "dynata.com",
 "description": "market research panel and first-party data · United States",
@@ -264,7 +380,7 @@
 "victim": "C&C Offset Printing",
 "group": "n0n",
 "country": "Hong Kong",
-"sector": "",
+"sector": "Printing Services",
 "date": "2026-12-23T19:19:26.001373Z",
 "domain": "candcprinting.com",
 "description": "book manufacturing and publishing production services · United States",
@@ -293,7 +409,7 @@
 "victim": "Ardagh Financial",
 "group": "n0n",
 "country": "Canada",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-23T19:19:24.747679Z",
 "domain": "ardaghfinancial.com",
 "description": "financial planning · Canada",
@@ -322,7 +438,7 @@
 "victim": "Alphabet",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Information Technology",
 "date": "2026-12-23T19:19:23.393714Z",
 "domain": "abc.xyz",
 "description": "technology and streaming media · United States",
@@ -351,7 +467,7 @@
 "victim": "Coegi",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Advertising Services",
 "date": "2026-12-23T19:19:22.084176Z",
 "domain": "coegipartners.com",
 "description": "digital marketing and media agency · United States",
@@ -380,7 +496,7 @@
 "victim": "Mix Media Group, LLC",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Media and Communication",
 "date": "2026-12-23T19:19:20.111540Z",
 "domain": "mix.com",
 "description": "consumer content discovery platform · United States",
@@ -409,7 +525,7 @@
 "victim": "HUMAN Security, Inc.",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Software Development",
 "date": "2026-12-23T19:19:18.925058Z",
 "domain": "humansecurity.com",
 "description": "cybersecurity (bot detection and ad fraud prevention) · United States",
@@ -438,7 +554,7 @@
 "victim": "Ariat International, Inc.",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Apparel",
 "date": "2026-12-23T19:19:17.563415Z",
 "domain": "ariat.com",
 "description": "footwear and apparel · United States",
@@ -467,7 +583,7 @@
 "victim": "Splash",
 "group": "n0n",
 "country": "UAE",
-"sector": "",
+"sector": "Retail",
 "date": "2026-12-23T19:19:16.392831Z",
 "domain": "splashfashions.com",
 "description": "fashion retail · Middle East",
@@ -496,7 +612,7 @@
 "victim": "Scienture Holdings, Inc.",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Pharmacy and drugs manufacturing",
 "date": "2026-12-23T19:19:13.868142Z",
 "domain": "scienture.com",
 "description": "specialty pharmaceutical (hospital and cardiovascular products) · United States",
@@ -525,7 +641,7 @@
 "victim": "Babyshop",
 "group": "n0n",
 "country": "UAE",
-"sector": "",
+"sector": "Retail",
 "date": "2026-12-23T19:19:12.723695Z",
 "domain": "babyshopstores.com",
 "description": "children's products retail · Middle East",
@@ -554,7 +670,7 @@
 "victim": "Affinitiv",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Marketing",
 "date": "2026-12-23T19:19:11.467954Z",
 "domain": "affinitiv.com",
 "description": "automotive sales, service and marketing technology · United States",
@@ -583,7 +699,7 @@
 "victim": "Guangdong Nanfeng Group",
 "group": "vexy",
 "country": "China",
-"sector": "",
+"sector": "Diversified Conglomerate",
 "date": "2026-12-23T18:19:51.617873Z",
 "domain": "nanfeng.cn",
 "description": "Nanfeng Group is a privately owned diversified conglomerate based in Dongguan, China, founded in 1995. The company primarily focuses on real estate development, construction, and property management, with additional business activities in environmental protection, passenger transportation, shipping, and building materials. The group operates through more than 20 subsidiaries across various industr",
@@ -612,7 +728,7 @@
 "victim": "Sunset Ripples Wedding",
 "group": "vexy",
 "country": "South Korea",
-"sector": "",
+"sector": "Services",
 "date": "2026-12-23T18:19:50.299886Z",
 "domain": "sunset-ripples-wedding.com",
 "description": "A small, privately operated photography business based in Yeongdeungpo-gu, Seoul, South Korea, specializing in wedding photography, wedding snap photography, and portrait studio services. The company operates two photography brands from the same location, offering professional photo shoots, studio portraits, and wedding album production. Its services are presented through its website, sunset-rippl",
@@ -687,7 +803,7 @@
 "victim": "Allied Moulded Products",
 "group": "globalsecret",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-23T18:19:23.628629Z",
 "domain": "alliedmoulded.com",
 "description": "Country: Bryan, Ohio, 43506, US |\nWebsite: www.alliedmoulded.com |\nRevenue: $66 Million |\nIndustry: Manufacturing, Building Materials, Plastic & Packing, Conteyners |\nEmployees: 201-500 |\nProperties: 546 GB (1,326,175 Files, 625,502 Folders)",
@@ -717,41 +833,10 @@
 }
 },
 {
-"victim": "milberg.com",
-"group": "braincipher",
-"country": "United States",
-"sector": "",
-"date": "2026-12-23T18:19:17.680772Z",
-"domain": "milberg.com",
-"description": "MILBERG LLP — DATA BREACH. 39.9GB of data leaked including 8,026 files: client PII, settlement documents, internal strategy, audit records, and passwords. Medical records of 1,00...",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41244"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {
-"data": "39.9 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
-},
-{
 "victim": "Merit Software",
 "group": "rhysida",
 "country": "Australia",
-"sector": "",
+"sector": "Technology",
 "date": "2026-12-23T17:19:45.314332Z",
 "domain": "merit.com.au",
 "description": "Merit Software\n21 files. 165 GB.Merit is an Australian software house. It sells two systems: BMS, the border management system thatruns passport control, visas and permits for island states, and Proclaim, a records and requestssystem for local councils in New South Wales and Victoria. What was taken is not a file server. Itis the vendor's own hosting: the client databases it keeps on its side, and",
@@ -763,6 +848,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41238"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVyaXQgU29mdHdhcmVAcmh5c2lkYQ=="
 }
 ],
 "facts": {},
@@ -771,13 +860,15 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-23T17:45:10.121144Z",
+"screenshot": "https://images.ransomware.live/victims/4a2ff773dc744d78d27d8176961127d4.png"
 },
 {
 "victim": "Sante Health System",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare Management",
 "date": "2026-12-23T17:00:32.609318Z",
 "domain": "santehealth.net",
 "description": "Santé Health System, a Fresno management services organization incorporated in 1994, runs Santé Physicians IPA, Santé Foundation Medical Group, Advantek Benefit Administrators and Santé Health Foundation. Psychiatrist Mateo De Soto, founder of Bio-Behavioral Medical Clinics, is CEO and president, with Grant Nakamura as secretary and Kevin Follansbee as treasurer. The network claims",
@@ -806,7 +897,7 @@
 "victim": "Oakwood Communities",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-23T17:00:31.262508Z",
 "domain": "oakwoodcommunitiesinc.com",
 "description": "Oakwood Communities, Inc. builds and manages housing in Southern California from Irvine, where owner-president Carl Renezeder started his own homebuilding company in 1996 and incorporated the current entity in 2012. The flagship, Wagon Wheel, covers 62 acres in Oxnard under a 2009 specific plan for 1,500 homes: 120 affordable family apartments, 219 units at The Junction,",
@@ -832,10 +923,47 @@
 }
 },
 {
+"victim": "milberg.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-23T16:51:43.333106Z",
+"domain": "milberg.com",
+"description": "MILBERG LLP — DATA BREACH. 39.9GB of data leaked including 8,026 files: client PII, settlement documents, internal strategy, audit records, and passwords. Medical records of 1,00...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41244"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWlsYmVyZy5jb21AQnJhaW5DaXBoZXI="
+}
+],
+"facts": {
+"data": "39.9 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-23T16:51:15.500379Z",
+"screenshot": "https://images.ransomware.live/victims/c0e27291a4ad3543c88b55902e29004c.png"
+},
+{
 "victim": "Rexel USA",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Distribution",
 "date": "2026-12-23T16:49:25.302670Z",
 "domain": "rexelusa.com",
 "description": "Rexel USA, the Dallas-based US arm of Paris-listed Rexel, runs about 460 branches and eight regions under the Rexel, Gexpro, Mayer, Platt, Talley, Capitol Light and Parts Super Center banners, with roughly 7,500 employees serving some 160,000 customers. CEO Roger Little, in post since December 2023 and head of the North America cluster, leads a team that includes strategy chief Jordan",
@@ -866,7 +994,7 @@
 "victim": "Carient",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-23T16:49:23.981222Z",
 "domain": "carient.com",
 "description": "Carient Heart & Vascular, a Manassas, Virginia cardiology group wholly owned by US Health Virginia, was formed in 2013 when Virginia Cardiovascular Care (1997) and Virginia Cardiovascular Associates (1999) merged. President Merdod Ghafouri leads 19 physicians and roughly 19 advanced practice providers across nine offices in Northern Virginia, handling about 1,100 new patient visits and",
@@ -895,7 +1023,7 @@
 "victim": "nh***c.com",
 "group": "everstake",
 "country": "",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-23T15:07:56.225735Z",
 "domain": "nh",
 "description": "Category: Medicine | Size: 1.03 TB | Release: 2027-01-01T11:27:00+00:00 | Status: Scheduled",
@@ -990,7 +1118,7 @@
 "victim": "Rayus",
 "group": "xcorp",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-23T14:21:59.676887Z",
 "domain": "rayusradiology.com",
 "description": "Rayus provides scanning technology to help diagnose patients and failed to contact us. The data we took includes 24GB scans, lists of clients injury's with their names, numbers and emails attached, many images of scans and what profit they make from their clients. Pay or be displayed, their team is clearly stupid to not contact us, this is devastating for their reputation.",
@@ -1021,7 +1149,7 @@
 "victim": "Vizient Inc",
 "group": "xcorp",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare Management",
 "date": "2026-12-23T14:21:17.517185Z",
 "domain": "vizientinc.com",
 "description": "Vizient Inc is a corporation that serves over 5,000 not-for-profit health system members and their affiliates, they failed to contact us. It includes 12.3GB of their CEO records, hospital records, children's records, client meeting and a big database.",
@@ -1052,7 +1180,7 @@
 "victim": "B.one Furniture Co., Ltd",
 "group": "ransomhouse",
 "country": "China",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-23T14:20:38.962247Z",
 "domain": "b.one",
 "description": "",
@@ -1081,7 +1209,7 @@
 "victim": "Transworld Systems",
 "group": "xcorp",
 "country": "",
-"sector": "",
+"sector": "Logistics",
 "date": "2026-12-23T14:19:24.179247Z",
 "domain": "transworld",
 "description": "is global shipping & logistics company which failed to contact us. The amount of data is small but contains 848MB of passwords, employee criminal convictions, email lists, order lists with addresses and names, recordings of meetings and all of their book records.",
@@ -1168,7 +1296,7 @@
 "victim": "Intersnack Group",
 "group": "ivyglimmer",
 "country": "Germany",
-"sector": "",
+"sector": "Agriculture and Food Production",
 "date": "2026-12-23T14:07:34.467792Z",
 "domain": "intersnackgroup.com",
 "description": "Intersnack Group GmbH & Co. KG is a German savoury snack manufacturer headquartered in Düsseldorf. It is one of Europe’s largest producers of salty snacks, making potato chips, nuts, extruded snacks, popcorn, crackers, pretzels and speciality baked goods under both its own brands and retailer private labels.\r\n\r\nThe group traces its origins to a regional German potato-chip producer in the 1960s. It",
@@ -1183,6 +1311,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ivy%20glimmer"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW50ZXJzbmFjayBHcm91cEBJdnkgR2xpbW1lcg=="
 }
 ],
 "facts": {},
@@ -1191,7 +1323,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-23T16:51:11.700330Z",
+"data_size": "3 TB",
+"screenshot": "https://images.ransomware.live/victims/085777ca0aef6ded237b65d8b744b95b.png"
 },
 {
 "victim": "Apollo Group Management",
@@ -1250,7 +1385,7 @@
 "victim": "Morgan Lewis",
 "group": "paradox",
 "country": "United States",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-23T13:02:02Z",
 "domain": "morganlewis.com",
 "description": "Morgan, Lewis & Bockius LLP is a Philadelphia law firm founded in 1873, with 2,200+ lawyers in 33 offices and $3.36 billion in revenue in 2025. On December 14, 2026, three Convexity Group companies sued the firm for €10 million over alleged negligent deal advice.",
@@ -1265,6 +1400,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/paradox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9yZ2FuIExld2lzQFBhcmFkb3g="
 }
 ],
 "facts": {
@@ -1275,7 +1414,10 @@
 "users": 12,
 "third_parties": 10,
 "total": 23
-}
+},
+"attack_date": "2026-12-23T17:06:26.548111Z",
+"data_size": "3.7 GB",
+"screenshot": "https://images.ransomware.live/victims/6e6d4fea06bfeaf2f5f4225a21ff8fc8.png"
 },
 {
 "victim": "DOMOSA Decoraciones, C.A.",
@@ -6611,29 +6753,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -6676,29 +6795,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -14192,8 +14288,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -14202,7 +14298,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -14216,10 +14312,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -18984,6 +19080,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
@@ -46120,7 +46217,7 @@
 "victim": "Doordash - Sample",
 "group": "thecabal",
 "country": "United States",
-"sector": "",
+"sector": "Logistics",
 "date": "2026-12-04T17:17:38.349886Z",
 "domain": "doordash.com",
 "description": "Size: 455.3 MB\nDate: 04·XII·2026",
