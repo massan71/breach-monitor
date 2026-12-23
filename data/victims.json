@@ -1,5 +1,34 @@
 [
 {
+"victim": "Collins Law",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T09:19:52.642678Z",
+"domain": "acollinslaw.com",
+"description": "Law Firms & Legal Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41213"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "MDFlow Systems",
 "group": "spirals",
 "country": "United States",
@@ -5057,6 +5086,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -5099,29 +5151,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
@@ -12583,8 +12612,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -12593,7 +12622,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -12607,10 +12636,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 54,
-"users": 1043,
-"third_parties": 16,
-"total": 1113
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -17461,6 +17490,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21530,6 +21560,29 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "abeonatherapeutics.com",
