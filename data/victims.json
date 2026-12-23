@@ -1,5 +1,585 @@
 [
 {
+"victim": "TA Equipment Finance",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:38.664755Z",
+"domain": "taeqfin.com",
+"description": "equipment financing · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41245"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Simons",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-23T19:19:37.353946Z",
+"domain": "simons.ca",
+"description": "department store retail · Canada",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41246"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 1428,
+"third_parties": 8,
+"total": 1438
+}
+},
+{
+"victim": "Qubole Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:36.090857Z",
+"domain": "qubole.com",
+"description": "cloud data platform software · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41247"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 46,
+"third_parties": 1,
+"total": 47
+}
+},
+{
+"victim": "McKesson Corporation",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:34.705964Z",
+"domain": "mckesson.com",
+"description": "healthcare distribution · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41248"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 110,
+"users": 1188,
+"third_parties": 118,
+"total": 1416
+}
+},
+{
+"victim": "Lyft, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:33.506126Z",
+"domain": "lyft.com",
+"description": "consumer mobility platform · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41249"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 141,
+"third_parties": 90,
+"total": 231
+}
+},
+{
+"victim": "HD Supply",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:32.255810Z",
+"domain": "hdsupply.com",
+"description": "industrial and maintenance supplies distribution · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41250"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 23,
+"users": 77,
+"third_parties": 33,
+"total": 133
+}
+},
+{
+"victim": "Fowler Financial Group",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-23T19:19:31.119280Z",
+"domain": "fowler-financial.com",
+"description": "financial planning · Canada",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41251"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Fidelidade",
+"group": "n0n",
+"country": "Portugal",
+"sector": "",
+"date": "2026-12-23T19:19:29.804806Z",
+"domain": "fidelidade.pt",
+"description": "insurance · Portugal",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41252"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 92,
+"users": 9447,
+"third_parties": 20,
+"total": 9559
+}
+},
+{
+"victim": "Dynata",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:28.464016Z",
+"domain": "dynata.com",
+"description": "market research panel and first-party data · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41253"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 19,
+"users": 1191,
+"third_parties": 29,
+"total": 1239
+}
+},
+{
+"victim": "C&C Offset Printing",
+"group": "n0n",
+"country": "Hong Kong",
+"sector": "",
+"date": "2026-12-23T19:19:26.001373Z",
+"domain": "candcprinting.com",
+"description": "book manufacturing and publishing production services · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41255"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 0,
+"third_parties": 0,
+"total": 3
+}
+},
+{
+"victim": "Ardagh Financial",
+"group": "n0n",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-23T19:19:24.747679Z",
+"domain": "ardaghfinancial.com",
+"description": "financial planning · Canada",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41256"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Alphabet",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:23.393714Z",
+"domain": "abc.xyz",
+"description": "technology and streaming media · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41257"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 27,
+"total": 28
+}
+},
+{
+"victim": "Coegi",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:22.084176Z",
+"domain": "coegipartners.com",
+"description": "digital marketing and media agency · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41258"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Mix Media Group, LLC",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:20.111540Z",
+"domain": "mix.com",
+"description": "consumer content discovery platform · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41259"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 82,
+"third_parties": 50,
+"total": 133
+}
+},
+{
+"victim": "HUMAN Security, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:18.925058Z",
+"domain": "humansecurity.com",
+"description": "cybersecurity (bot detection and ad fraud prevention) · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41260"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
+},
+{
+"victim": "Ariat International, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:17.563415Z",
+"domain": "ariat.com",
+"description": "footwear and apparel · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41261"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 854,
+"third_parties": 5,
+"total": 860
+}
+},
+{
+"victim": "Splash",
+"group": "n0n",
+"country": "UAE",
+"sector": "",
+"date": "2026-12-23T19:19:16.392831Z",
+"domain": "splashfashions.com",
+"description": "fashion retail · Middle East",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41262"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2013,
+"third_parties": 0,
+"total": 2013
+}
+},
+{
+"victim": "Scienture Holdings, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:13.868142Z",
+"domain": "scienture.com",
+"description": "specialty pharmaceutical (hospital and cardiovascular products) · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41264"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Babyshop",
+"group": "n0n",
+"country": "UAE",
+"sector": "",
+"date": "2026-12-23T19:19:12.723695Z",
+"domain": "babyshopstores.com",
+"description": "children's products retail · Middle East",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41265"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 795,
+"third_parties": 0,
+"total": 795
+}
+},
+{
+"victim": "Affinitiv",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T19:19:11.467954Z",
+"domain": "affinitiv.com",
+"description": "automotive sales, service and marketing technology · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41266"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 6,
+"total": 8
+}
+},
+{
 "victim": "Guangdong Nanfeng Group",
 "group": "vexy",
 "country": "China",
@@ -316,7 +896,7 @@
 "group": "everstake",
 "country": "",
 "sector": "",
-"date": "2026-12-23T16:18:29.442500Z",
+"date": "2026-12-23T15:07:56.225735Z",
 "domain": "nh",
 "description": "Category: Medicine | Size: 1.03 TB | Release: 2027-01-01T11:27:00+00:00 | Status: Scheduled",
 "city": "",
@@ -330,11 +910,18 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everstake"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bmgqKioqKmMuY29tQGV2ZXJzdGFrZQ=="
 }
 ],
 "facts": {
 "data": "1.03 TB"
-}
+},
+"attack_date": "2026-12-23T15:07:33.264476Z",
+"data_size": "1.03 TB",
+"screenshot": "https://images.ransomware.live/victims/2c3f6199e29876df95d323c36ea86f5c.png"
 },
 {
 "victim": "Barry Roofing, Inc.",
@@ -2928,8 +3515,8 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
@@ -6022,29 +6609,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13586,36 +14150,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -13629,10 +14170,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -18397,6 +18938,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
