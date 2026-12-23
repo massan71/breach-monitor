@@ -618,36 +618,368 @@
 }
 },
 {
-"victim": "Cracks in the Cloud....",
-"group": "whitearmor",
-"country": "Singapore",
-"sector": "",
-"date": "2026-12-22T21:21:03.724721Z",
-"domain": "cloudsek.com",
-"description": "CloudSEK is an AI-native predictive cyber intelligence platform founded in 2015 and headquartered in Singapore. It identifies attack paths and initial access vectors before exploitation, helping enterprises predict and disrupt cyberattacks through external threat monitoring and attack surface analysis.\n\nWe hold CloudSEK's full internal stack: 143 mapped internal services with env vars and credenti",
+"victim": "Little Otter Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-22T21:37:56.636931Z",
+"domain": "littleotterhealth.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:10 UTC\nLittle Otter Health is a US pediatric mental-health practice providing virtual care for children and families (littleotterhealth.com)\nWe hold over 160,000 patient records covering the complete child and family client base: children's names, dates of birth, together with family caregiver details.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpj",
+"attack_date": "2026-12-22T21:37:32.970221Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f414b75f19a161bdb3b616fc24f86207.png",
+"press": [],
 "sources": [
 {
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41195"
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl"
 }
 ],
-"facts": {},
+"facts": {
+"deadline": "2026-12-24"
+},
 "infostealer": {
 "employees": 0,
-"users": 43,
+"users": 18,
+"third_parties": 0,
+"total": 18
+}
+},
+{
+"victim": "Wellthy",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-22T21:37:13.137207Z",
+"domain": "wellthy.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:10 UTC\nWellthy is a US care-coordination platform providing caregiving support services to employees of major companies (wellthy.com)\nWe hold over 237,000 member records from the care-coordination platform: member names, email addresses, and where provided, phone numbers. The complete member directory of individuals using the caregiving support services.",
+"attack_date": "2026-12-22T21:36:49.416612Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/e077df367d11361dfecd5f8c52c19f48.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl"
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 0,
+"users": 96,
+"third_parties": 0,
+"total": 96
+}
+},
+{
+"victim": "Aster DM Healthcare",
+"group": "redwire",
+"country": "India",
+"sector": "Healthcare",
+"date": "2026-12-22T21:36:29.324612Z",
+"domain": "asterdmhealthcare.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:14 UTC\nAster DM Healthcare is one of the largest and most trusted private hospital groups in Asia and the Gulf (asterdmhealthcare.com, $496M revenue)\nWe hold over 7.4 million patient records (6.1 GB) from the hospital information systems across their UAE facilities: complete medical records for more than 828,000 patients, including names, dates of birth,",
+"attack_date": "2026-12-22T21:36:05.096969Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d64df34316ec79c513cbd24373aa0822.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "7.4 million",
+"data": "6.1 GB",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 61,
+"users": 277,
+"third_parties": 25,
+"total": 363
+}
+},
+{
+"victim": "Freedom Mortgage",
+"group": "redwire",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-22T21:35:44.562487Z",
+"domain": "freedommortgage.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nFreedom Mortgage is one of the largest mortgage lenders in the United States (freedommortgage.com)\nWe hold over 8.4 million application records covering more than 54,000 mortgage applicants: borrower names, email addresses, loan amounts, loan numbers, home values, down payments, credit details, and property information from every state's applicatio",
+"attack_date": "2026-12-22T21:35:19.802978Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cbbf48314820366d1f05ff2626d74600.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl"
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 21,
+"users": 3540,
+"third_parties": 13,
+"total": 3574
+}
+},
+{
+"victim": "Coyote Logistics",
+"group": "redwire",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-22T21:34:59.606470Z",
+"domain": "coyote.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCoyote Logistics is a major US freight brokerage and third-party logistics provider, now part of RXO (coyote.com, $1.6B revenue)\nWe hold over 6.3 million records (5.4 GB) from the freight brokerage platform: over 547,000 carrier records with company names, DOT and MC registration numbers, business addresses, and contact phone numbers, and over 5.8",
+"attack_date": "2026-12-22T21:34:35.892392Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6572f285640ec1241fe7dcecaa4ad786.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q295b3RlIExvZ2lzdGljc0BSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "6.3 million",
+"data": "5.4 GB",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 6,
+"users": 1363,
+"third_parties": 27,
+"total": 1396
+}
+},
+{
+"victim": "Thomson Linear",
+"group": "redwire",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-22T21:34:16.747714Z",
+"domain": "thomsonlinear.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nThomson Linear is a leading US manufacturer of linear motion systems, part of Regal Rexnord (thomsonlinear.com)\nWe hold over 179,000 records from the engineering portal: over 27,000 customer account profiles with names, work email addresses, cities, and countries from the single-sign-on directory, plus over 152,000 CAD file download records coverin",
+"attack_date": "2026-12-22T21:33:53.466631Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/39e3d41e6f8f211c0df33b55dc335a7e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhvbXNvbiBMaW5lYXJAUmVkd2lyZQ=="
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 0,
+"users": 81,
 "third_parties": 3,
-"total": 46
+"total": 84
+}
+},
+{
+"victim": "Keep",
+"group": "redwire",
+"country": "China",
+"sector": "Technology",
+"date": "2026-12-22T21:33:33.330657Z",
+"domain": "gotokeep.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nKeep is China's leading fitness platform with millions of users (gotokeep.com, $228M revenue)\nWe hold over 836,000 user profile records from the fitness platform: usernames, gender, city locations, training histories and workout details, membership status, and activity levels of the user base, spanning over 456,000 unique user identifiers.\nA sample",
+"attack_date": "2026-12-22T21:32:49.337888Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/01d2c55970c1fe3d27d8ec1a8245cbbf.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S2VlcEBSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "$228M",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 2,
+"users": 101,
+"third_parties": 0,
+"total": 103
+}
+},
+{
+"victim": "Saia",
+"group": "redwire",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-22T21:32:29.263587Z",
+"domain": "saia.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nSaia is a major US less-than-truckload freight carrier (saia.com, $3.23B revenue)\nWe hold over 210,000 records from the cargo claims and freight systems: over 201,000 cargo claim records with claimant and customer names, pay-to addresses, claim amounts, adjusters, and shipper and consignee details, more than 7,000 shipment records, and over 2,000 b",
+"attack_date": "2026-12-22T21:32:05.815466Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/492b529e2decd066bbe9ea64b0f4a3dc.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2FpYUBSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "$3.23B",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 7,
+"users": 184,
+"third_parties": 20,
+"total": 211
+}
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-22T21:31:45.963217Z",
+"domain": "commonspirit.org",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nCommonSpirit Health is one of the largest nonprofit health systems in the United States, operating more than 140 hospitals nationwide (commonspirit.org, $42.4B revenue)\nWe hold over 337,000 records from their systems: the complete employee directory of over 324,000 staff records with full names, work emails, job titles, job families, and facility l",
+"attack_date": "2026-12-22T21:31:22.527853Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tbW9uU3Bpcml0IEhlYWx0aEBSZWR3aXJl"
+}
+],
+"facts": {
+"revenue": "$42.4B",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 2,
+"users": 501,
+"third_parties": 170,
+"total": 673
+}
+},
+{
+"victim": "Pitt Ohio",
+"group": "redwire",
+"country": "United States",
+"sector": "Transportation",
+"date": "2026-12-22T21:31:02.111512Z",
+"domain": "pittohio.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nPitt Ohio is a major US less-than-truckload freight carrier serving the Mid-Atlantic and Midwest (pittohio.com, $971.4M revenue)\nWe hold over 2 million records (917 GB): the complete shipment trace database of over 1.7 million trace records with shipper and consignee details, over 114,000 invoices, and over 223,000 shipment documents including bill",
+"attack_date": "2026-12-22T21:30:38.228710Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/0c840e9d4b68f57961a9f114d032572e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGl0dCBPaGlvQFJlZHdpcmU="
+}
+],
+"facts": {
+"revenue": "2 million",
+"data": "917 GB",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 2,
+"users": 62,
+"third_parties": 1,
+"total": 65
+}
+},
+{
+"victim": "MeUndies",
+"group": "redwire",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-22T21:30:18.300451Z",
+"domain": "meundies.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nMeUndies is a US direct-to-consumer underwear and loungewear brand based in Los Angeles (meundies.com)\nWe hold over 181,000 customer records from the online store: full names, email addresses, shipping addresses, order counts, and purchase histories of the complete customer base.\nA sample is available at:\nhttp://pgapyhd5dvytvaxjvfpjmzoroeha6j3h4jn6",
+"attack_date": "2026-12-22T21:29:50.081079Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f0b81cf5619df8d3cba157501055592f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVVbmRpZXNAUmVkd2lyZQ=="
+}
+],
+"facts": {
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 0,
+"users": 1396,
+"third_parties": 3,
+"total": 1399
+}
+},
+{
+"victim": "Protective Life",
+"group": "redwire",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-22T21:29:30.270374Z",
+"domain": "protective.com",
+"description": "Status: Pending | Leak date: 2026-12-24 20:41 UTC\nProtective Life is a century-old US life-insurance company (protective.com, $8B revenue)\nWe hold over 50,000 records from the life-insurance illustration platform: more than 30,000 agent records with names, license numbers, titles, and contact details, and more than 20,000 insurance case records with client references, products, and plan informatio",
+"attack_date": "2026-12-22T21:29:04.670871Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/61db35b731bf01e2fd08e5b8a425f623.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJvdGVjdGl2ZSBMaWZlQFJlZHdpcmU="
+}
+],
+"facts": {
+"revenue": "$8B",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 6,
+"users": 924,
+"third_parties": 6,
+"total": 936
 }
 },
 {
 "victim": "Usha Fire",
 "group": "netrunner",
 "country": "India",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-22T21:20:57.137854Z",
 "domain": "ushafire.com",
 "description": "Website: ushafire.com | Location: Chennai, India | Revenue: 11M | Status: Locked, Exfiltrated\nUsha Fire Safety Equipment provides fire and safety products, including portable extinguishers, fixed fire-protection systems, accessories and safety solutions.",
@@ -659,6 +991,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41196"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VXNoYSBGaXJlQG5ldHJ1bm5lcg=="
 }
 ],
 "facts": {},
@@ -667,13 +1003,15 @@
 "users": 0,
 "third_parties": 8,
 "total": 8
-}
+},
+"attack_date": "2026-12-22T21:26:50.050273Z",
+"screenshot": "https://images.ransomware.live/victims/ffdf6cbbc1ad676cc321dbfcaa7c037e.png"
 },
 {
 "victim": "isoskele.fr",
 "group": "braincipher",
 "country": "France",
-"sector": "",
+"sector": "Technology",
 "date": "2026-12-22T21:20:29.698035Z",
 "domain": "isoskele.fr",
 "description": "ISOSKELE - DATA BREACH. 400,000+ files (~500 GB) leaked including password databases for 15+ major clients (La Poste, Carrefour, Desjardins, EDF, Dior, AXA), complete billing histo...",
@@ -685,6 +1023,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41199"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aXNvc2tlbGUuZnJAQnJhaW5DaXBoZXI="
 }
 ],
 "country_src": "domain",
@@ -694,13 +1036,15 @@
 "users": 5,
 "third_parties": 3,
 "total": 8
-}
+},
+"attack_date": "2026-12-22T21:22:24.156345Z",
+"screenshot": "https://images.ransomware.live/victims/eec0b56d0fe37a0f69dfc20e05c70fcf.png"
 },
 {
 "victim": "ascendlaboratories.com",
 "group": "braincipher",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-22T21:20:28.551239Z",
 "domain": "ascendlaboratories.com",
 "description": "ASCEND LABORATORIES DATA BREACH. 340,044 files totaling 483.21 GB leaked including chargeback data, EDI transactions, SAP logs, bank payment files, database backups, and production...",
@@ -712,6 +1056,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41200"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXNjZW5kbGFib3JhdG9yaWVzLmNvbUBCcmFpbkNpcGhlcg=="
 }
 ],
 "facts": {},
@@ -720,13 +1068,15 @@
 "users": 1,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-22T21:21:47.368864Z",
+"screenshot": "https://images.ransomware.live/victims/77164a5c59a8a15b86c6a6f65fa6262d.png"
 },
 {
 "victim": "dcwater.com",
 "group": "braincipher",
 "country": "United States",
-"sector": "",
+"sector": "Energy & Utilities",
 "date": "2026-12-22T21:20:27.452846Z",
 "domain": "dcwater.com",
 "description": "DC WATER DATA BREACH. 616 GB of data leaked including 1,157,000+ files: HR system source code, database backups, SCADA process data, financial system configurations, leak detection...",
@@ -738,6 +1088,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41201"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZGN3YXRlci5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -746,7 +1100,41 @@
 "users": 38,
 "third_parties": 4,
 "total": 47
+},
+"attack_date": "2026-12-22T21:21:05.509824Z",
+"screenshot": "https://images.ransomware.live/victims/c43d3e7e99d3d2af9096cf2c9ecb5eda.png"
+},
+{
+"victim": "Cracks in the Cloud....",
+"group": "whitearmor",
+"country": "Singapore",
+"sector": "Technology",
+"date": "2026-12-22T21:15:47.126352Z",
+"domain": "cloudsek.com",
+"description": "CloudSEK is an AI-native predictive cyber intelligence platform founded in 2015 and headquartered in Singapore. It identifies attack paths and initial access vectors before exploitation, helping enterprises predict and disrupt cyberattacks through external threat monitoring and attack surface analysis.\n\nWe hold CloudSEK's full internal stack: 143 mapped internal services with env vars and credenti",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41195"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q3JhY2tzIGluIHRoZSBDbG91ZC4uLi5AV2hpdGVhcm1vcg=="
 }
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 43,
+"third_parties": 3,
+"total": 46
+},
+"attack_date": "2026-12-22T19:41:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png"
 },
 {
 "victim": "1-800Accountant",
@@ -2885,7 +3273,13 @@
 ],
 "facts": {},
 "attack_date": "2026-12-22T08:58:10.955873Z",
-"screenshot": "https://images.ransomware.live/victims/b2c2e9aac0aa2bcb560fc70c84f9b0fc.png"
+"screenshot": "https://images.ransomware.live/victims/b2c2e9aac0aa2bcb560fc70c84f9b0fc.png",
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 0,
+"total": 4
+}
 },
 {
 "victim": "DOMAR Construction & Development Ltd, Yehud, Israel",
@@ -4595,6 +4989,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -4637,23 +5054,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {}
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
@@ -12115,8 +12515,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -12125,7 +12525,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -12138,14 +12538,14 @@
 ],
 "country_src": "ransomware.live",
 "facts": {},
+"attack_date": "2026-12-18T01:56:20Z",
+"screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png",
 "infostealer": {
 "employees": 54,
 "users": 1043,
 "third_parties": 16,
 "total": 1113
-},
-"attack_date": "2026-12-18T01:56:20Z",
-"screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
+}
 },
 {
 "victim": "Runergy USA Inc.",
@@ -16985,6 +17385,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21054,6 +21455,29 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
+},
+{
+"victim": "bach.health",
+"group": "2027dataleaks",
+"country": "Germany",
+"sector": "Healthcare",
+"date": "2026-12-16T15:14:49.416487Z",
+"domain": "bach.health",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/2027%20dataleaks"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "abeonatherapeutics.com",
