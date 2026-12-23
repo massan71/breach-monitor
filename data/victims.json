@@ -1,19 +1,197 @@
 [
 {
+"victim": "Guangdong Nanfeng Group",
+"group": "vexy",
+"country": "China",
+"sector": "",
+"date": "2026-12-23T18:19:51.617873Z",
+"domain": "nanfeng.cn",
+"description": "Nanfeng Group is a privately owned diversified conglomerate based in Dongguan, China, founded in 1995. The company primarily focuses on real estate development, construction, and property management, with additional business activities in environmental protection, passenger transportation, shipping, and building materials. The group operates through more than 20 subsidiaries across various industr",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41239"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Sunset Ripples Wedding",
+"group": "vexy",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-23T18:19:50.299886Z",
+"domain": "sunset-ripples-wedding.com",
+"description": "A small, privately operated photography business based in Yeongdeungpo-gu, Seoul, South Korea, specializing in wedding photography, wedding snap photography, and portrait studio services. The company operates two photography brands from the same location, offering professional photo shoots, studio portraits, and wedding album production. Its services are presented through its website, sunset-rippl",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41240"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Unknown - France",
+"group": "vexy",
+"country": "France",
+"sector": "",
+"date": "2026-12-23T18:19:48.897703Z",
+"domain": "",
+"description": "Data that is not linked or affiliated with any company, organization, or entity.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41241"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Unknown - Netherlands",
+"group": "vexy",
+"country": "Netherlands",
+"sector": "",
+"date": "2026-12-23T18:19:47.541247Z",
+"domain": "",
+"description": "Data that is not linked or affiliated with any company, organization, or entity.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41242"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {}
+},
+{
+"victim": "Allied Moulded Products",
+"group": "globalsecret",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T18:19:23.628629Z",
+"domain": "alliedmoulded.com",
+"description": "Country: Bryan, Ohio, 43506, US |\nWebsite: www.alliedmoulded.com |\nRevenue: $66 Million |\nIndustry: Manufacturing, Building Materials, Plastic & Packing, Conteyners |\nEmployees: 201-500 |\nProperties: 546 GB (1,326,175 Files, 625,502 Folders)",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41243"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+}
+],
+"facts": {
+"revenue": "$66 Million",
+"employees": "201",
+"data": "546 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "milberg.com",
+"group": "braincipher",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T18:19:17.680772Z",
+"domain": "milberg.com",
+"description": "MILBERG LLP — DATA BREACH. 39.9GB of data leaked including 8,026 files: client PII, settlement documents, internal strategy, audit records, and passwords. Medical records of 1,00...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41244"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {
+"data": "39.9 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
 "victim": "Merit Software",
 "group": "rhysida",
-"country": "",
+"country": "Australia",
 "sector": "",
 "date": "2026-12-23T17:19:45.314332Z",
-"domain": "",
-"description": "",
+"domain": "merit.com.au",
+"description": "Merit Software\n21 files. 165 GB.Merit is an Australian software house. It sells two systems: BMS, the border management system thatruns passport control, visas and permits for island states, and Proclaim, a records and requestssystem for local councils in New South Wales and Victoria. What was taken is not a file server. Itis the vendor's own hosting: the client databases it keeps on its side, and",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41238"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Sante Health System",
@@ -162,8 +340,8 @@
 "victim": "Barry Roofing, Inc.",
 "group": "qilin",
 "country": "United States",
-"sector": "",
-"date": "2026-12-23T15:19:54.440401Z",
+"sector": "Manufacturing",
+"date": "2026-12-23T14:39:50.256262Z",
 "domain": "barry",
 "description": "Construction",
 "city": "",
@@ -177,16 +355,22 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFycnkgUm9vZmluZywgSW5jLkBxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-23T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/52e67af8d09337c30b24567c11591b2e.png"
 },
 {
 "victim": "Wekke/BBM Schoonmaakdiensten",
 "group": "qilin",
 "country": "Netherlands",
-"sector": "",
-"date": "2026-12-23T15:19:53.262864Z",
+"sector": "Professional Services",
+"date": "2026-12-23T14:39:00.562613Z",
 "domain": "wekkebbm.nl",
 "description": "Business Services",
 "city": "",
@@ -200,6 +384,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2Vra2UvQkJNIFNjaG9vbm1hYWtkaWVuc3RlbkBxaWxpbg=="
 }
 ],
 "facts": {},
@@ -208,7 +396,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-23T00:00:00Z"
 },
 {
 "victim": "Rayus",
@@ -2728,10 +2917,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Not Found",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "",
+"domain": "www.gu*****n.co.kr",
 "description": "",
 "sources": [
 {
@@ -2739,7 +2928,14 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -5830,10 +6026,10 @@
 {
 "victim": "Stillman Law Office",
 "group": "insomnia",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-21T14:19:10.580994Z",
-"domain": "",
+"domain": "www.stillmanlaw.com",
 "description": "",
 "sources": [
 {
@@ -5841,7 +6037,14 @@
 "url": "https://www.ransomlook.io/group/insomnia"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -13379,6 +13582,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -18171,6 +18397,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
