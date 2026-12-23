@@ -1,51 +1,257 @@
 [
 {
-"victim": "Sunay Yildirim",
+"victim": "Miriam Minas Mercedes Benz",
 "group": "thegentlemen",
-"country": "",
+"country": "Brazil",
 "sector": "",
-"date": "2026-12-22T23:36:20.989730Z",
-"domain": "",
-"description": "",
+"date": "2026-12-23T00:48:32.193793Z",
+"domain": "miriam.com.br",
+"description": "Miriam Minas Rio Automóveis e Máquinas S/A, an acronym for Minas Rio Automóveis e Máquinas, has sold and serviced Mercedes-Benz trucks and buses in Rio de Janeiro since 1959 and operates from Avenida Brasil 7600 in Ramos. The Lavouras family controls the closed corporation: Armando Roberto dos Reis Lavouras has been president since 1996, alongside directors Claudio and Sergio Lavoura",
+"city": "",
+"region": "",
+"published": false,
 "sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41202"
+},
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "IML Group",
+"group": "thegentlemen",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-23T00:48:31.085310Z",
+"domain": "imlgroup.co.uk",
+"description": "250GB. 157 365 of your most sensitive files. IML Group Ltd, a family-owned B2B publisher based at Blair House in Tonbridge, Kent, has produced trade magazines and events since 1978 through its operating arm Industrial Media Ltd. Peter Norman Jago, born in 1947, controls 75–100% of the holding company I M L Group Ltd, registered in 1989 and renamed from I M L Group plc in 2016; Susan",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41203"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"data": "250 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "New Tech Global",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T00:48:30.068077Z",
+"domain": "ntglobal.com",
+"description": "airswift.com ntglobal.com New Tech Global, founded in Houston by Larry Cress in 1998, grew from New Tech Engineering into a five-unit energy services group: Ventures, Rig Personnel, Auburn Energy Management, Environmental and Staffing. In September 2026 Airswift, backed by Gemspring Capital, bought the Ventures, Rig Personnel and Auburn units for an undisclosed sum, lifting its US contractor base",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41204"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 17,
+"third_parties": 3,
+"total": 20
+}
+},
+{
+"victim": "BInfinite",
+"group": "thegentlemen",
+"country": "Malaysia",
+"sector": "",
+"date": "2026-12-23T00:48:28.995151Z",
+"domain": "binfinite.com.my",
+"description": "biz.binfinite.com.my BInfinite (formerly BCard), launched in 2010 by Vincent Tan's Berjaya group and run by BLoyalty Sdn Bhd from Menara Cosway in Kuala Lumpur, operates Malaysia's multi-partner loyalty programme. A consortium led by 7-Eleven Malaysia bought 85% in May 2025 for RM2.55m: 7-Eleven 30%, ASX-listed Xamble Group 19%, Commerce.Asia 16%, with Sorb Ventures and Swee Ing holding 15% and 5%",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41205"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2162,
+"third_parties": 4,
+"total": 2166
+}
+},
+{
+"victim": "Neurologie Psychiatrie",
+"group": "thegentlemen",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-23T00:48:27.952515Z",
+"domain": "neurologie-psychiatrie-velbert.de",
+"description": "Neurologie & Psychiatrie Gemeinschaftspraxis, the Velbert Berufsausübungsgemeinschaft of Siquet, Vocke and Huhn-Doll at Blumenstraße 3, treats neurological and psychiatric patients under KV Nordrhein. The team comprises Dominik Siquet, who holds the traffic-medicine qualification, Dr. Jana-Isabel Huhn-Doll, a migraine researcher trained at Essen, Dr. Sebastian Voc",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41206"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Ostdeutsche Psychotherapeutenkammer",
+"group": "thegentlemen",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-23T00:48:26.825967Z",
+"domain": "opk-info.de",
+"description": "The Ostdeutsche Psychotherapeutenkammer, a public-law body seated at Goyastraße 2d in Leipzig, represents and supervises about 7,500 psychotherapists across Brandenburg, Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt and Thuringia, the only cross-state chamber among Germany's twelve. The state treaty of 2 June 2005 took effect on 1 April 2006, the first assembly met on 30 March 2",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41207"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Sunay Yildirim",
+"group": "thegentlemen",
+"country": "Turkey",
+"sector": "",
+"date": "2026-12-22T23:36:20.989730Z",
+"domain": "sunayyildirim.com.tr",
+"description": "Sunay Yildirim Sigorta Aracilik Hizmetleri Ltd. Şti. operates from Erzurum, where founder and general manager Sunay Yıldırım started the agency in 2001, and runs a second, company-owned office in Nurol Park, Bağcılar, Istanbul since 2018. TOBB registry T08519-EATC dates from 4 March 2009; the agency employs about 30 people and serves 30,000 registered and over 10,000 active cu",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41208"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 2,
+"total": 4
+}
 },
 {
 "victim": "SG Stores",
 "group": "thegentlemen",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-22T23:24:23.674318Z",
-"domain": "",
-"description": "",
+"domain": "stopandgostores.com",
+"description": "S&G Stores LLC of Sylvania, Ohio runs the Stop & Go chain that Dan Dergham Ridi started with one Toledo store in 1999; 82 company-operated stores now span western Ohio and southeast Michigan. CSP ranked it 80th among US c-store chains for 2026 with 86 stores, up from 66 two years earlier, and Ridi targets 150 locations within five years; another 15 sites are leased to independe",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41209"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "MAG Mannheimer",
 "group": "thegentlemen",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-22T23:24:22.626499Z",
-"domain": "",
-"description": "",
+"domain": "maimarkt.de",
+"description": "MAG Mannheimer Ausstellungs-GmbH, registered in 1966 as Mannheimer Ausstellungsgesellschaft mbH in Mannheim (HRB 892, share capital €62,000), has run the Mannheimer Maimarkt since 1962 as its commercial operator. Jan Goschmann, managing director since 2009, owns the company through EXPO Südwest GmbH, which also holds MAHAB, MEAG, MWG, SVT and SMA in Villingen-Schwenningen. The Maimarkt",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41210"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Costanzo Pepper",
@@ -464,59 +670,6 @@
 }
 },
 {
-"victim": "Opus Packaging",
-"group": "globalsecret",
-"country": "United States",
-"sector": "",
-"date": "2026-12-22T21:20:36.734752Z",
-"domain": "opuspkg.com",
-"description": "Country: Caledonia, Michigan 49316, US |\nWebsite: www.opuspkg.com |\nRevenue: $74.5 Million |\nIndustry: Packaging and Containers Manufacturing |\nEmployees: 150-200 |\nProperties: 125 GB (193,717 Files, 1,830 Folders)",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/global%20secret%20group"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41197"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "rba.es",
-"group": "braincipher",
-"country": "Spain",
-"sector": "",
-"date": "2026-12-22T21:20:30.751174Z",
-"domain": "rba.es",
-"description": "RBA DATA BREACH. 907 GB of data leaked including 500,000+ files: bank contracts, HR/payroll, customer PII, domain credentials. Financial records, client information, internal strat...",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41198"
-}
-],
-"country_src": "domain",
-"facts": {},
-"infostealer": {
-"employees": 8,
-"users": 1019,
-"third_parties": 9,
-"total": 1036
-}
-},
-{
 "victim": "isoskele.fr",
 "group": "braincipher",
 "country": "France",
@@ -593,6 +746,318 @@
 "users": 38,
 "third_parties": 4,
 "total": 47
+}
+},
+{
+"victim": "1-800Accountant",
+"group": "redwire",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-22T20:31:36.339306Z",
+"domain": "1800accountant.com",
+"description": "Status: Pending | Leak date: 2026-12-24 19:46 UTC\n1-800Accountant is a leading US provider of online accounting, bookkeeping and tax services for small businesses (1800accountant.com)\nWe hold over 2 million records (39 GB) covering their entire customer base: over 287,000 customer records with names, home addresses, email addresses and complete payment histories, over 2 million invoices showing ev",
+"attack_date": "2026-12-22T20:31:09.672633Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b97def15a3e22b49296a89d5b7de99e8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/MS04MDBBY2NvdW50YW50QFJlZHdpcmU="
+}
+],
+"facts": {
+"data": "39 GB",
+"deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 8,
+"users": 329,
+"third_parties": 23,
+"total": 360
+}
+},
+{
+"victim": "Opus Packaging",
+"group": "globalsecret",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-22T20:23:23.848655Z",
+"domain": "opuspkg.com",
+"description": "Country: Caledonia, Michigan 49316, US |\nWebsite: www.opuspkg.com |\nRevenue: $74.5 Million |\nIndustry: Packaging and Containers Manufacturing |\nEmployees: 150-200 |\nProperties: 125 GB (193,717 Files, 1,830 Folders)",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/global%20secret%20group"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41197"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T3B1cyBQYWNrYWdpbmdAR2xvYmFsIFNlY3JldCBHcm91cA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-22T20:22:33.617486Z",
+"data_size": "125 GB",
+"screenshot": "https://images.ransomware.live/victims/23573c99bad20dbc5ab1a114838c6164.png"
+},
+{
+"victim": "rba.es",
+"group": "braincipher",
+"country": "Spain",
+"sector": "Professional Services",
+"date": "2026-12-22T20:21:18.976573Z",
+"domain": "rba.es",
+"description": "RBA DATA BREACH. 907 GB of data leaked including 500,000+ files: bank contracts, HR/payroll, customer PII, domain credentials. Financial records, client information, internal strat...",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41198"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cmJhLmVzQEJyYWluQ2lwaGVy"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 1019,
+"third_parties": 9,
+"total": 1036
+},
+"attack_date": "2026-12-22T20:21:00.449283Z",
+"screenshot": "https://images.ransomware.live/victims/d92663561c23b9d237f67885efc72159.png"
+},
+{
+"victim": "alfagroup.it",
+"group": "safepay",
+"country": "Italy",
+"sector": "Other",
+"date": "2026-12-22T20:09:19.790880Z",
+"domain": "alfagroup.it",
+"description": "Founded in 1996 and headquartered in Rome, Italy, the company initially operated as a system integrator and developer of business …",
+"attack_date": "2026-12-22T19:03:14.560785Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d7fadaaeee13793fc9e5e3550b30fe1c.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWxmYWdyb3VwLml0QHNhZmVwYXk="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 1,
+"total": 3
+}
+},
+{
+"victim": "comarcadelaranda.com",
+"group": "safepay",
+"country": "Spain",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-22T20:08:47.255002Z",
+"domain": "comarcadelaranda.com",
+"description": "Its administrative headquarters are located in Illueca. The organization operates as an intermediate level of local government between individual municipalities …",
+"attack_date": "2026-12-22T19:05:55.509963Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/4fb450769690bd2df0526b40426378de.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y29tYXJjYWRlbGFyYW5kYS5jb21Ac2FmZXBheQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "grobotics.eu",
+"group": "safepay",
+"country": "Greece",
+"sector": "Manufacturing",
+"date": "2026-12-22T20:08:14.293142Z",
+"domain": "grobotics.eu",
+"description": "Founded in 2018, the company is headquartered in Schimatari, Viotia, Greece, and operates as part of the broader Gizelis Group, …",
+"attack_date": "2026-12-22T19:08:34.919374Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/fa8f9f5468d4af587090f14f3bd3d21f.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z3JvYm90aWNzLmV1QHNhZmVwYXk="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "habitat.org",
+"group": "safepay",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-22T20:07:41.468281Z",
+"domain": "habitat.org",
+"description": "Founded in 1976 and headquartered in Atlanta, Georgia, United States, the organization operates through a global network of national organizations, …",
+"attack_date": "2026-12-22T19:10:20.066746Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/9ccd4016c3e54fe6f19cae091cf17a11.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aGFiaXRhdC5vcmdAc2FmZXBheQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 72,
+"third_parties": 5,
+"total": 78
+}
+},
+{
+"victim": "mfrc.org",
+"group": "safepay",
+"country": "Canada",
+"sector": "Professional Services",
+"date": "2026-12-22T20:07:08.816600Z",
+"domain": "mfrc.org",
+"description": "Established in 1983, the organization focuses on strengthening individuals, families, and communities through accessible social services, educational programs, and community …",
+"attack_date": "2026-12-22T19:12:19.087780Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6039098894db152750e1b9c4333f0bc8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWZyYy5vcmdAc2FmZXBheQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 17,
+"third_parties": 1,
+"total": 21
+}
+},
+{
+"victim": "distrihb.com.co",
+"group": "safepay",
+"country": "Colombia",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-22T20:06:36.341956Z",
+"domain": "distrihb.com.co",
+"description": "The company specializes in supplying everyday consumer products, including personal care, hair care, hygiene, household and food-related products. Its website …",
+"attack_date": "2026-12-22T19:14:10.015683Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/07cd24a29a9f369f41bb05ca1baf5846.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZGlzdHJpaGIuY29tLmNvQHNhZmVwYXk="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "tsbtrans.com",
+"group": "safepay",
+"country": "Spain",
+"sector": "Transportation",
+"date": "2026-12-22T20:06:03.883869Z",
+"domain": "tsbtrans.com",
+"description": "Founded in 1967, the company has developed an extensive transportation network covering Spain, Portugal, and numerous international destinations across Europe. …",
+"attack_date": "2026-12-22T19:16:16.771901Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/89761c4431d4fafe43b1d6f283b05a8e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dHNidHJhbnMuY29tQHNhZmVwYXk="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "bp-sinopec.com.sg",
+"group": "safepay",
+"country": "Singapore",
+"sector": "Energy & Utilities",
+"date": "2026-12-22T20:05:30.613636Z",
+"domain": "bp-sinopec.com.sg",
+"description": "The company specializes in marine fuel bunkering, petroleum product trading, and the global supply of marine fuels to shipowners, shipping …",
+"attack_date": "2026-12-22T19:17:43.271874Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/fe9046bbd46950e12e3eea586131f826.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YnAtc2lub3BlYy5jb20uc2dAc2FmZXBheQ=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -1706,7 +2171,13 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41133"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 4,
+"total": 4
+}
 },
 {
 "victim": "Glamera",
@@ -1726,7 +2197,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41134"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "DA Services",
@@ -1746,7 +2218,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41135"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Thousand Islands Playhouse",
@@ -1766,7 +2239,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41136"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Parkside Management Services",
@@ -1786,7 +2260,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41137"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "REACH4 Communications",
@@ -1806,7 +2281,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41138"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Protean Construction Products",
@@ -1826,7 +2302,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41139"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Sprint Logistics",
@@ -1846,7 +2323,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41140"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Hyttetorget",
@@ -1866,7 +2344,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41141"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Banco Santa Cruz",
@@ -1886,7 +2365,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41142"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Banco Entre Rios",
@@ -1906,7 +2386,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41143"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "ADSi",
@@ -1926,7 +2407,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41144"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "ICP Logística",
@@ -1946,7 +2428,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41145"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "AGILE",
@@ -1966,7 +2449,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41146"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Double Click Consulting",
@@ -1986,7 +2470,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41147"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "De Kuiper Infrabouw",
@@ -2006,7 +2491,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41148"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Romasco Group",
@@ -2026,7 +2512,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41149"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Grupo Azevedos",
@@ -2046,7 +2533,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41150"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Shabra Group",
@@ -2066,7 +2554,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41151"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Budapest District",
@@ -2086,7 +2575,8 @@
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41152"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Zones",
@@ -2325,7 +2815,8 @@
 "revenue": "$3.2 Billion",
 "employees": "11,000",
 "data": "662 GB"
-}
+},
+"infostealer": {}
 },
 {
 "victim": "SAS",
@@ -4104,23 +4595,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -4163,6 +4637,23 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
@@ -16493,6 +16984,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -20562,23 +21054,6 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
-},
-{
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {}
 },
 {
 "victim": "abeonatherapeutics.com",
