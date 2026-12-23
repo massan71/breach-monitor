@@ -1,19 +1,60 @@
 [
 {
+"victim": "Bridgeway, Inc. Data Breach",
+"group": "hyflock",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T06:19:53.557775Z",
+"domain": "bway.org",
+"description": "Bridgeway, Inc. (Galesburg, IL) is a behavioral health, medical, and social services provider offering mental health, behavioral health, housing (FHA), and residential services in Illinois.\nOver 500 GB of data was obtained; below are the high-value files\n(Medical PHI + Core Financial Data)\n1. **gbfs-behavioralhealth.zip 868MB** — — Behavioral health department data, including patient PHI, treatmen",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41211"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {
+"data": "500 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "MDFlow Systems",
 "group": "spirals",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-23T05:19:10.248129Z",
-"domain": "",
-"description": "",
+"domain": "mdflow.com",
+"description": "MDFlow systems empower healthcare providers, payers and care partners to work and communicate more efficiently and collaboratively.",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/spirals"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41212"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 1,
+"total": 10
+}
 },
 {
 "victim": "Miriam Minas Mercedes Benz",
@@ -5003,29 +5044,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -12531,6 +12549,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 54,
+"users": 1043,
+"third_parties": 16,
+"total": 1113
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -17406,6 +17447,7 @@
 "***law.com",
 "***law.com",
 "***law.com",
+"***law.com",
 "***law.com"
 ]
 },
@@ -21475,29 +21517,6 @@
 },
 "attack_date": "2026-12-16T17:01:46.302946Z",
 "screenshot": "https://images.ransomware.live/victims/033c659506d24a822e3dd9a9f5259f22.png"
-},
-{
-"victim": "bach.health",
-"group": "2027dataleaks",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-16T15:14:49.416487Z",
-"domain": "bach.health",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/2027%20dataleaks"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "abeonatherapeutics.com",
