@@ -1,5 +1,57 @@
 [
 {
+"victim": "Community Resource Project",
+"group": "abyssdata",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T12:20:20.064751Z",
+"domain": "communityresourceproject.org",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41291"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/abyss-data"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Company #10",
+"group": "obsoft",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-24T08:53:07.126407Z",
+"domain": "",
+"description": "Status: Pending\nDeadline: 2026-12-26T21:00:00.000Z",
+"attack_date": "2026-12-24T08:31:00Z",
+"data_size": "420.86GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/dad576b5515cb4ba67d933a3e19cf0e5.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMTBAT0JTT0ZU"
+}
+],
+"facts": {
+"deadline": "2026-12-26"
+}
+},
+{
 "victim": "Lancer Insurance",
 "group": "everest",
 "country": "United States",
@@ -7541,6 +7593,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -7583,6 +7658,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
