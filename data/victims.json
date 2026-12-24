@@ -1,5 +1,63 @@
 [
 {
+"victim": "Canadian Fruit & Produce",
+"group": "qilin",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-24T20:20:33.592220Z",
+"domain": "canadianfruit.com",
+"description": "Grocery Retail",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41310"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Conduent Incorporated",
+"group": "falcon",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T20:20:09.849490Z",
+"domain": "conduent.com",
+"description": "2d 22:08:50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41311"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 882,
+"users": 1880,
+"third_parties": 462,
+"total": 3224
+}
+},
+{
 "victim": "Regard Caméra",
 "group": "vexy",
 "country": "France",
@@ -174,6 +232,116 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+}
+},
+{
+"victim": "R...",
+"group": "silentransom",
+"country": "",
+"sector": "",
+"date": "2026-12-24T16:48:21.280991Z",
+"domain": "",
+"description": "Redacted entry - full company name pending disclosure (FULL DATA TIMER active).",
+"attack_date": "2026-12-24T16:48:15.146391Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA=="
+}
+],
+"facts": {}
+},
+{
+"victim": "Premier Inc",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-24T16:32:57.643770Z",
+"domain": "premierinc.com",
+"description": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nPremier Inc is one of the largest healthcare group purchasing organizations in the United States (premierinc.com, $1.3B revenue)\nWe hold a substantial portion of their continuing-education database: approximately 345,000 healthcare professional profiles containing full names, email addresses, dates of birth, state professional license numbers, NABP",
+"attack_date": "2026-12-24T16:32:32.996801Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/2d71f8dc0c3df12dc3864abaf11638d1.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ=="
+}
+],
+"facts": {
+"revenue": "$1.3B",
+"deadline": "2026-12-26"
+},
+"infostealer": {
+"employees": 4,
+"users": 74,
+"third_parties": 18,
+"total": 96
+}
+},
+{
+"victim": "Regence",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-24T16:32:13.839876Z",
+"domain": "regence.com",
+"description": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nRegence is a family of Blue Cross Blue Shield health plans serving the Pacific Northwest (regence.com)\nWe hold their complete provider directory: approximately 7,000,000 provider records covering all five of their state indexes, including provider names, NPI numbers, specialties, practice addresses, direct phone numbers, geocoordinates, and plan en",
+"attack_date": "2026-12-24T16:31:48.325339Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/f1067b75dad0d805911aa6fbbe14aeda.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl"
+}
+],
+"facts": {
+"deadline": "2026-12-26"
+},
+"infostealer": {
+"employees": 0,
+"users": 1080,
+"third_parties": 5,
+"total": 1085
+}
+},
+{
+"victim": "Intermountain Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-24T16:31:28.672561Z",
+"domain": "intermountainhealthcare.org",
+"description": "Status: Pending | Leak date: 2026-12-26 15:49 UTC\nIntermountain Health is the largest nonprofit health system in the Intermountain West (intermountainhealthcare.org, $18.5B revenue)\nWe hold a substantial amount of their data: approximately 77,000 named patient records covering full names, DOB, email addresses, phone numbers, home street addresses, pregnancy due dates, scheduled surgical procedures",
+"attack_date": "2026-12-24T16:31:03.084145Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/d497a3ebb2a7d320790425a84cb07e2b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ=="
+}
+],
+"facts": {
+"revenue": "$18.5B",
+"deadline": "2026-12-26"
+},
+"infostealer": {
+"employees": 7,
+"users": 1429,
+"third_parties": 1,
+"total": 1437
 }
 },
 {
@@ -8191,6 +8359,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -8233,6 +8424,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
