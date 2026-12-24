@@ -1,5 +1,36 @@
 [
 {
+"victim": "University Hospitals Health System",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T14:20:00.396991Z",
+"domain": "uhhospitals.org",
+"description": "University Hospitals Health System\n653,891 files, 362 GB, 8 departments, documents 2011-2026TOP FILES pack: 112 files, 42.2 MBUniversity Hospitals Health System is breached. We gained access to its research, survey and project systems on 21-22 October 2026 and took the complete research archive. For sixty days the hospital called it a 'cybersecurity incident' and would not say that patient data ha",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41293"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {
+"data": "362 GB"
+},
+"infostealer": {
+"employees": 42,
+"users": 318,
+"third_parties": 33,
+"total": 393
+}
+},
+{
 "victim": "boad.org",
 "group": "lockbit5",
 "country": "Togo",
@@ -58,6 +89,27 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Community Resource Project",
+"group": "abyss",
+"country": "",
+"sector": "Healthcare",
+"date": "2026-12-24T10:27:59.142791Z",
+"domain": "",
+"description": "Community Resource Project, Inc. provides essential services to families and individuals in need across Sacramento, San Joaquin, Sutter, and Yuba Counties. Their offerings include health services, utility assistance, and energy efficiency programs aimed at improving the quality of life for low-income residents.",
+"attack_date": "2026-12-24T10:27:58.123977Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M="
+}
+],
+"facts": {}
 },
 {
 "victim": "Company #10",
@@ -7624,6 +7676,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -15157,6 +15232,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
 },
 {
 "victim": "Spanische Agentur für internationale Entwicklung",
