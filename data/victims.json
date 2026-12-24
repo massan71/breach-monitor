@@ -1,5 +1,57 @@
 [
 {
+"victim": "Lancer Insurance",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T04:19:25.958638Z",
+"domain": "lancerinsurance.com",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41289"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 19,
+"third_parties": 0,
+"total": 19
+}
+},
+{
+"victim": "Department of Environmental Protection",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T04:19:24.911286Z",
+"domain": "department",
+"description": "3 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41290"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
 "victim": "CNC Catastrophe & National Claims",
 "group": "everest",
 "country": "United States",
@@ -361,8 +413,8 @@
 "victim": "SUN Automation Group",
 "group": "qilin",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T01:21:19.902459Z",
+"sector": "Manufacturing",
+"date": "2026-12-24T00:46:09.858453Z",
 "domain": "sunautomation.com",
 "description": "Industrial Machinery & Equipment",
 "city": "",
@@ -376,6 +428,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U1VOIEF1dG9tYXRpb24gR3JvdXBAcWlsaW4="
 }
 ],
 "facts": {},
@@ -384,7 +440,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-23T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/3e040617483831c212a477aa7fb6ef28.png"
 },
 {
 "victim": "ISCC / JAROUDI GROUP",
@@ -7387,6 +7445,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -7429,6 +7510,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -19714,6 +19818,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
