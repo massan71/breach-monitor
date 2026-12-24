@@ -1,5 +1,34 @@
 [
 {
+"victim": "Audio-Digest Foundation",
+"group": "direwolf",
+"country": "United States",
+"sector": "",
+"date": "2026-12-23T23:19:15.323800Z",
+"domain": "audio-digest.org",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41272"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/direwolf"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 98,
+"third_parties": 0,
+"total": 98
+}
+},
+{
 "victim": "Detego Global",
 "group": "metaencryptor",
 "country": "United Kingdom",
@@ -144,6 +173,33 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
+}
+},
+{
+"victim": "ATICO-Fakhreldin Group",
+"group": "interlock",
+"country": "Jordan",
+"sector": "Other",
+"date": "2026-12-23T19:32:27.946718Z",
+"domain": "atico-jo.com",
+"description": "ATICO Fakhreldin Group neglected critical cybersecurity measures and was negligent in protecting customer, partner, and employee data. As a result, the personal data of customers, suppliers, and employees was compromised and stolen. The company had the opportunity to negotiate, but chose not to do so. Their unwillingness to devote sufficient resources to security ultimately resulted in the comprom",
+"attack_date": "2026-12-23T19:32:14.899436Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ad7edf2784cd24e77902cf50b22f0916.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVRJQ08tRmFraHJlbGRpbiBHcm91cEBpbnRlcmxvY2s="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -757,6 +813,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3Vhbmdkb25nIE5hbmZlbmcgR3JvdXBAVmV4eSBSYW5zb213YXJl"
 }
 ],
 "facts": {},
@@ -765,7 +825,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-21T20:18:04Z",
+"data_size": "80.9 GB"
 },
 {
 "victim": "Sunset Ripples Wedding",
@@ -786,6 +848,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3Vuc2V0IFJpcHBsZXMgV2VkZGluZ0BWZXh5IFJhbnNvbXdhcmU="
 }
 ],
 "facts": {},
@@ -794,7 +860,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-22T17:22:41Z",
+"data_size": "1.79 TB - Only Encrypted"
 },
 {
 "victim": "Unknown - France",
@@ -815,9 +883,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5rbm93biAtIEZyYW5jZUBWZXh5IFJhbnNvbXdhcmU="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-22T21:32:54Z",
+"data_size": "738.7 GB - Only Encrypted"
 },
 {
 "victim": "Unknown - Netherlands",
@@ -838,9 +912,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5rbm93biAtIE5ldGhlcmxhbmRzQFZleHkgUmFuc29td2FyZQ=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-22T22:05:47Z",
+"data_size": "979.6 GB - Only Encrypted"
 },
 {
 "victim": "Allied Moulded Products",
@@ -6801,29 +6881,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -14365,36 +14422,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -14408,10 +14442,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -19176,6 +19210,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
