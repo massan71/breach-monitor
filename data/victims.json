@@ -55,8 +55,8 @@
 "victim": "CNC Catastrophe & National Claims",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T03:18:42.116053Z",
+"sector": "Financial Services",
+"date": "2026-12-24T01:47:42.909345Z",
 "domain": "adjustingexpectations.com",
 "description": "2 posts - 1h",
 "city": "",
@@ -70,6 +70,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q05DIENhdGFzdHJvcGhlICYgTmF0aW9uYWwgQ2xhaW1zQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -78,14 +82,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/065c4f7fb1c6cff22e69d96a6ac2bc71.png"
 },
 {
 "victim": "COMPEX",
 "group": "everest",
 "country": "United States",
 "sector": "",
-"date": "2026-12-24T03:18:40.982877Z",
+"date": "2026-12-24T01:47:06.174309Z",
 "domain": "compex",
 "description": "2 posts - 1h",
 "city": "",
@@ -99,16 +105,22 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q09NUEVYQGV2ZXJlc3Q="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/cc30f3eb7469cf2c66f7f2f5580094ec.png"
 },
 {
 "victim": "MCMC",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T03:18:39.959423Z",
+"sector": "Other",
+"date": "2026-12-24T01:46:29.118586Z",
 "domain": "mcmc",
 "description": "2 posts - 1h",
 "city": "",
@@ -122,16 +134,22 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUNNQ0BldmVyZXN0"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/ba75beda57175f697553b0a7c3b8c753.png"
 },
 {
 "victim": "Bordas & Bordas",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T03:18:38.811380Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:45:52.656483Z",
 "domain": "bordaslaw.com",
 "description": "2 posts - 1h",
 "city": "",
@@ -145,6 +163,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qm9yZGFzICYgQm9yZGFzQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -153,14 +175,16 @@
 "users": 2,
 "third_parties": 2,
 "total": 4
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/ae9b6b8565f13f505527763e7edcb103.png"
 },
 {
 "victim": "Reddy Neumann Brown PC",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:56.366097Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:45:16.803561Z",
 "domain": "rnlawgroup.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -171,6 +195,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41275"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVkZHkgTmV1bWFubiBCcm93biBQQ0BldmVyZXN0"
 }
 ],
 "facts": {},
@@ -179,14 +207,16 @@
 "users": 37,
 "third_parties": 9,
 "total": 46
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/bb7009afda185507e036e341b1deba1b.png"
 },
 {
 "victim": "Pacific Coast Title Company",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:55.180627Z",
+"sector": "Financial Services",
+"date": "2026-12-24T01:44:39.447539Z",
 "domain": "pct.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -197,6 +227,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41276"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFjaWZpYyBDb2FzdCBUaXRsZSBDb21wYW55QGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -205,14 +239,16 @@
 "users": 0,
 "third_parties": 2,
 "total": 2
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/647a978e96b2fabf2181b4a526e08903.png"
 },
 {
 "victim": "Southern Oak Insurance",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:47.642913Z",
+"sector": "Financial Services",
+"date": "2026-12-24T01:44:02.407920Z",
 "domain": "southernoak.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -223,6 +259,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41277"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U291dGhlcm4gT2FrIEluc3VyYW5jZUBldmVyZXN0"
 }
 ],
 "facts": {},
@@ -231,14 +271,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/bd605e39e6b007f1e9eca5c5d65e6967.png"
 },
 {
 "victim": "Column Case Management",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:36.283393Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:43:24.796033Z",
 "domain": "columncase.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -249,6 +291,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41278"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29sdW1uIENhc2UgTWFuYWdlbWVudEBldmVyZXN0"
 }
 ],
 "facts": {},
@@ -257,14 +303,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/d6b90655b24860c55726c5a828f7f43a.png"
 },
 {
 "victim": "Answering Legal",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:29.854523Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:42:48.784194Z",
 "domain": "answeringlegal.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -275,6 +323,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41279"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QW5zd2VyaW5nIExlZ2FsQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -283,14 +335,16 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/eac54cb5228f78bbfe8e655de28f7dbe.png"
 },
 {
 "victim": "Benincasa Law Firm",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:26.724238Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:42:11.658746Z",
 "domain": "benincasalaw.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -301,6 +355,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41280"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmVuaW5jYXNhIExhdyBGaXJtQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -309,14 +367,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/eec594732a0bdae4caf0f9f4cac82a73.png"
 },
 {
 "victim": "Hankins Eastup Deaton Tonn Seay & Scarborough",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:24.498586Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:41:34.804633Z",
 "domain": "hankinseastup.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -327,6 +387,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41281"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SGFua2lucyBFYXN0dXAgRGVhdG9uIFRvbm4gU2VheSAmIFNjYXJib3JvdWdoQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -335,14 +399,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/2f3c89d11b59645503714d5111ce8e08.png"
 },
 {
 "victim": "Esquire Deposition Solutions",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:23.507442Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:40:58.570521Z",
 "domain": "esquiresolutions.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -353,6 +419,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41282"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXNxdWlyZSBEZXBvc2l0aW9uIFNvbHV0aW9uc0BldmVyZXN0"
 }
 ],
 "facts": {},
@@ -361,14 +431,16 @@
 "users": 0,
 "third_parties": 3,
 "total": 4
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/cddc4fc7d6c21cc77bb682b6e6dcbd29.png"
 },
 {
 "victim": "Biomedical Equipment",
 "group": "everest",
 "country": "",
-"sector": "",
-"date": "2026-12-24T02:22:21.049306Z",
+"sector": "Healthcare",
+"date": "2026-12-24T01:40:21.635183Z",
 "domain": "biomedical",
 "description": "2 posts - 1h",
 "sources": [
@@ -379,16 +451,22 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41283"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmlvbWVkaWNhbCBFcXVpcG1lbnRAZXZlcmVzdA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/ecee5e137145850d65953b9968bc77bc.png"
 },
 {
 "victim": "Raines Feldman Littrell LLP",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T02:22:19.892032Z",
+"sector": "Professional Services",
+"date": "2026-12-24T01:39:43.998150Z",
 "domain": "raineslaw.com",
 "description": "2 posts - 1h",
 "sources": [
@@ -399,6 +477,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41284"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmFpbmVzIEZlbGRtYW4gTGl0dHJlbGwgTExQQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -407,7 +489,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:37:04.399966Z",
+"screenshot": "https://images.ransomware.live/victims/bcdeaa153a45a5b118cd032dc965c7b1.png"
 },
 {
 "victim": "SUN Automation Group",
@@ -7445,29 +7529,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -7510,29 +7571,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -15026,8 +15064,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -15036,7 +15074,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -15050,10 +15088,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -19818,6 +19856,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
