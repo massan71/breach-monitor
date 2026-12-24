@@ -1,131 +1,315 @@
 [
 {
-"victim": "Reddy Neumann Brown PC",
+"victim": "CNC Catastrophe & National Claims",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
-"date": "2026-12-24T02:22:56.366097Z",
-"domain": "",
-"description": "",
+"date": "2026-12-24T03:18:42.116053Z",
+"domain": "adjustingexpectations.com",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
 "sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41285"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "COMPEX",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T03:18:40.982877Z",
+"domain": "compex",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41286"
+},
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
 }
 ],
 "facts": {}
+},
+{
+"victim": "MCMC",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T03:18:39.959423Z",
+"domain": "mcmc",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41287"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Bordas & Bordas",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T03:18:38.811380Z",
+"domain": "bordaslaw.com",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41288"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 2,
+"total": 4
+}
+},
+{
+"victim": "Reddy Neumann Brown PC",
+"group": "everest",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T02:22:56.366097Z",
+"domain": "rnlawgroup.com",
+"description": "2 posts - 1h",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41275"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 37,
+"third_parties": 9,
+"total": 46
+}
 },
 {
 "victim": "Pacific Coast Title Company",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:55.180627Z",
-"domain": "",
-"description": "",
+"domain": "pct.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41276"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
 },
 {
 "victim": "Southern Oak Insurance",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:47.642913Z",
-"domain": "",
-"description": "",
+"domain": "southernoak.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41277"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Column Case Management",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:36.283393Z",
-"domain": "",
-"description": "",
+"domain": "columncase.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41278"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Answering Legal",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:29.854523Z",
-"domain": "",
-"description": "",
+"domain": "answeringlegal.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41279"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Benincasa Law Firm",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:26.724238Z",
-"domain": "",
-"description": "",
+"domain": "benincasalaw.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41280"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Hankins Eastup Deaton Tonn Seay & Scarborough",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:24.498586Z",
-"domain": "",
-"description": "",
+"domain": "hankinseastup.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41281"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Esquire Deposition Solutions",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:23.507442Z",
-"domain": "",
-"description": "",
+"domain": "esquiresolutions.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41282"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 3,
+"total": 4
+}
 },
 {
 "victim": "Biomedical Equipment",
@@ -133,12 +317,16 @@
 "country": "",
 "sector": "",
 "date": "2026-12-24T02:22:21.049306Z",
-"domain": "",
-"description": "",
+"domain": "biomedical",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41283"
 }
 ],
 "facts": {}
@@ -146,18 +334,28 @@
 {
 "victim": "Raines Feldman Littrell LLP",
 "group": "everest",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-24T02:22:19.892032Z",
-"domain": "",
-"description": "",
+"domain": "raineslaw.com",
+"description": "2 posts - 1h",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41284"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "SUN Automation Group",
@@ -192,8 +390,8 @@
 "victim": "ISCC / JAROUDI GROUP",
 "group": "sanguis",
 "country": "Saudi Arabia",
-"sector": "",
-"date": "2026-12-24T00:20:12.219051Z",
+"sector": "Manufacturing",
+"date": "2026-12-23T22:56:03.317518Z",
 "domain": "jaroudigroup.com",
 "description": "CASE-15\nStatus: open\nRecords: 52,212\nSector: Contracting / Aramco supply chain\nPrice: $250,000",
 "city": "",
@@ -207,6 +405,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw=="
 }
 ],
 "facts": {},
@@ -215,7 +417,9 @@
 "users": 0,
 "third_parties": 7,
 "total": 7
-}
+},
+"attack_date": "2026-12-23T22:55:46.132016Z",
+"screenshot": "https://images.ransomware.live/victims/dcc288d3906e27faa343edaf96b10588.png"
 },
 {
 "victim": "Detego Global",
@@ -715,29 +919,6 @@
 "users": 1191,
 "third_parties": 29,
 "total": 1239
-}
-},
-{
-"victim": "DoorDash",
-"group": "n0n",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-23T19:19:27.189284Z",
-"domain": "doordash.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 217,
-"users": 97948,
-"third_parties": 139,
-"total": 98304
 }
 },
 {
@@ -7204,29 +7385,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -14768,36 +14926,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -14811,10 +14946,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
@@ -19579,6 +19714,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
@@ -46718,34 +46854,32 @@
 }
 },
 {
-"victim": "Doordash - Sample",
-"group": "thecabal",
+"victim": "DoorDash",
+"group": "n0n",
 "country": "United States",
-"sector": "Logistics",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-04T17:17:38.349886Z",
 "domain": "doordash.com",
 "description": "Size: 455.3 MB\nDate: 04·XII·2026",
-"city": "",
-"region": "",
-"published": false,
 "sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=39756"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20cabal"
 }
 ],
+"country_src": "ransomware.live",
 "facts": {
 "data": "455.3 MB"
 },
 "infostealer": {
-"employees": 211,
-"users": 96952,
+"employees": 217,
+"users": 97948,
 "third_parties": 139,
-"total": 97302
+"total": 98304
 }
 },
 {
