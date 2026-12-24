@@ -1,19 +1,250 @@
 [
 {
-"victim": "Darrois Villey Maillot Brochier",
-"group": "anubis",
+"victim": "SouthGobi Resources",
+"group": "thegentlemen",
+"country": "Hong Kong",
+"sector": "",
+"date": "2026-12-24T16:24:20.658964Z",
+"domain": "southgobi.com",
+"description": "Revenue $791.1 million SouthGobi Resources (HKEX: 1878, TSXV: SGQ), incorporated in British Columbia and headquartered, mines semi-soft coking coal at Ovoot Tolgoi in Mongolia's South Gobi, 45 km from the Ceke border crossing. Nine-month 2026 revenue rose 45% to $619.2m, with a Q3 operating profit of $47.9m and net profit of $19.7m on 3.27 Mt sold at $72.9 per tonne. The December 202",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41296"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"revenue": "$791.1 million"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 10,
+"total": 10
+}
+},
+{
+"victim": "R...",
+"group": "leakeddata",
 "country": "",
 "sector": "",
-"date": "2026-12-24T15:20:44.380312Z",
+"date": "2026-12-24T16:19:17Z",
+"domain": "r",
+"description": "To be announced...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41297"
+}
+],
+"facts": {}
+},
+{
+"victim": "R...",
+"group": "leakeddata",
+"country": "",
+"sector": "",
+"date": "2026-12-24T16:19:17.038296Z",
 "domain": "",
 "description": "",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/anubis"
+"url": "https://www.ransomlook.io/group/leakeddata"
 }
 ],
 "facts": {}
+},
+{
+"victim": "Access Health Louisiana",
+"group": "booba",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T16:19:08.283845Z",
+"domain": "accesshealthla.org",
+"description": "Hospitals and Health Care\nWebsite: accesshealthla.org\nStolen data: 95 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41298"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "95 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 9,
+"total": 18
+}
+},
+{
+"victim": "Los Angeles Homeless Services Authority",
+"group": "booba",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T16:19:07.162788Z",
+"domain": "lahsa.org",
+"description": "Government Administration\nWebsite: lahsa.org\nStolen data: 326 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41299"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "326 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 39,
+"third_parties": 0,
+"total": 39
+}
+},
+{
+"victim": "Eye Associates",
+"group": "booba",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T16:19:06.162291Z",
+"domain": "eye-assoc.com",
+"description": "Hospitals and Health Care\nWebsite: eye-assoc.com\nStolen data: 8 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41300"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "8 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Lelie zorggroep",
+"group": "booba",
+"country": "Netherlands",
+"sector": "",
+"date": "2026-12-24T16:19:05.165017Z",
+"domain": "leliezorggroep.nl",
+"description": "Hospitals and Health Care\nWebsite: leliezorggroep.nl\nStolen data: 162 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41301"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "162 GB"
+},
+"infostealer": {
+"employees": 7,
+"users": 1,
+"third_parties": 12,
+"total": 20
+}
+},
+{
+"victim": "Liewen Dobaussen",
+"group": "booba",
+"country": "Luxembourg",
+"sector": "",
+"date": "2026-12-24T16:19:04.040532Z",
+"domain": "liewen-dobaussen.lu",
+"description": "Recreation\nWebsite: liewen-dobaussen.lu\nStolen data: 33 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41302"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "33 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Darrois Villey Maillot Brochier",
+"group": "anubis",
+"country": "France",
+"sector": "",
+"date": "2026-12-24T15:20:44.380312Z",
+"domain": "darroisvilley.com",
+"description": "France's legal elite has a data breach.",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41294"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Event USA",
@@ -21,16 +252,26 @@
 "country": "United States",
 "sector": "",
 "date": "2026-12-24T15:18:55.963308Z",
-"domain": "",
-"description": "",
+"domain": "eventusa.com",
+"description": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\r\n\r\nOne thing to keep in mind, though: customer data is already in our possession and may soon become public. If management stays on the sidelin",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41295"
 }
 ],
 "country_src": "text",
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
 },
 {
 "victim": "University Hospitals Health System",
@@ -7709,6 +7950,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -7751,6 +8015,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
