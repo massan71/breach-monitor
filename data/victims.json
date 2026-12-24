@@ -1,5 +1,165 @@
 [
 {
+"victim": "Reddy Neumann Brown PC",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:56.366097Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Pacific Coast Title Company",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:55.180627Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Southern Oak Insurance",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:47.642913Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Column Case Management",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:36.283393Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Answering Legal",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:29.854523Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Benincasa Law Firm",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:26.724238Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hankins Eastup Deaton Tonn Seay & Scarborough",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:24.498586Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Esquire Deposition Solutions",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:23.507442Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Biomedical Equipment",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:21.049306Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
+"victim": "Raines Feldman Littrell LLP",
+"group": "everest",
+"country": "",
+"sector": "",
+"date": "2026-12-24T02:22:19.892032Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {}
+},
+{
 "victim": "SUN Automation Group",
 "group": "qilin",
 "country": "United States",
@@ -558,6 +718,29 @@
 }
 },
 {
+"victim": "DoorDash",
+"group": "n0n",
+"country": "United States",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-23T19:19:27.189284Z",
+"domain": "doordash.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 217,
+"users": 97948,
+"third_parties": 139,
+"total": 98304
+}
+},
+{
 "victim": "C&C Offset Printing",
 "group": "n0n",
 "country": "Hong Kong",
@@ -759,6 +942,23 @@
 "third_parties": 0,
 "total": 2013
 }
+},
+{
+"victim": "Tolmar, Inc.",
+"group": "n0n",
+"country": "United States",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-23T19:19:15.187561Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"country_src": "ransomware.live",
+"facts": {}
 },
 {
 "victim": "Scienture Holdings, Inc.",
@@ -7004,6 +7204,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -14541,6 +14764,29 @@
 "facts": {}
 },
 {
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
+},
+{
 "victim": "Spanische Agentur für internationale Entwicklung",
 "group": "eclipse",
 "country": "Spain",
@@ -19333,6 +19579,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
