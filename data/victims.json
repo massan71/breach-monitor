@@ -1,5 +1,38 @@
 [
 {
+"victim": "Darrois Villey Maillot Brochier",
+"group": "anubis",
+"country": "",
+"sector": "",
+"date": "2026-12-24T15:20:44.380312Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/anubis"
+}
+],
+"facts": {}
+},
+{
+"victim": "Event USA",
+"group": "incransom",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T15:18:55.963308Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
 "victim": "University Hospitals Health System",
 "group": "rhysida",
 "country": "United States",
@@ -7676,29 +7709,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -15238,36 +15248,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -15281,10 +15268,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
