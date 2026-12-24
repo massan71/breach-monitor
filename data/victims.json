@@ -3,7 +3,7 @@
 "victim": "SouthGobi Resources",
 "group": "thegentlemen",
 "country": "Hong Kong",
-"sector": "",
+"sector": "Mining",
 "date": "2026-12-24T16:24:20.658964Z",
 "domain": "southgobi.com",
 "description": "Revenue $791.1 million SouthGobi Resources (HKEX: 1878, TSXV: SGQ), incorporated in British Columbia and headquartered, mines semi-soft coking coal at Ovoot Tolgoi in Mongolia's South Gobi, 45 km from the Ceke border crossing. Nine-month 2026 revenue rose 45% to $619.2m, with a Q3 operating profit of $47.9m and net profit of $19.7m on 3.27 Mt sold at $72.9 per tonne. The December 202",
@@ -69,7 +69,7 @@
 "victim": "Access Health Louisiana",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-24T16:19:08.283845Z",
 "domain": "accesshealthla.org",
 "description": "Hospitals and Health Care\nWebsite: accesshealthla.org\nStolen data: 95 GB.",
@@ -100,7 +100,7 @@
 "victim": "Los Angeles Homeless Services Authority",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Local administrations",
 "date": "2026-12-24T16:19:07.162788Z",
 "domain": "lahsa.org",
 "description": "Government Administration\nWebsite: lahsa.org\nStolen data: 326 GB.",
@@ -131,7 +131,7 @@
 "victim": "Eye Associates",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-24T16:19:06.162291Z",
 "domain": "eye-assoc.com",
 "description": "Hospitals and Health Care\nWebsite: eye-assoc.com\nStolen data: 8 GB.",
@@ -162,7 +162,7 @@
 "victim": "Lelie zorggroep",
 "group": "booba",
 "country": "Netherlands",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-24T16:19:05.165017Z",
 "domain": "leliezorggroep.nl",
 "description": "Hospitals and Health Care\nWebsite: leliezorggroep.nl\nStolen data: 162 GB.",
@@ -193,7 +193,7 @@
 "victim": "Liewen Dobaussen",
 "group": "booba",
 "country": "Luxembourg",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-24T16:19:04.040532Z",
 "domain": "liewen-dobaussen.lu",
 "description": "Recreation\nWebsite: liewen-dobaussen.lu\nStolen data: 33 GB.",
@@ -224,7 +224,7 @@
 "victim": "Darrois Villey Maillot Brochier",
 "group": "anubis",
 "country": "France",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-24T15:20:44.380312Z",
 "domain": "darroisvilley.com",
 "description": "France's legal elite has a data breach.",
@@ -250,7 +250,7 @@
 "victim": "Event USA",
 "group": "incransom",
 "country": "United States",
-"sector": "",
+"sector": "Travel and tourism industry",
 "date": "2026-12-24T15:18:55.963308Z",
 "domain": "eventusa.com",
 "description": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\r\n\r\nOne thing to keep in mind, though: customer data is already in our possession and may soon become public. If management stays on the sidelin",
@@ -277,7 +277,7 @@
 "victim": "boad.org",
 "group": "lockbit5",
 "country": "Togo",
-"sector": "",
+"sector": "Banking institutions",
 "date": "2026-12-24T13:19:22.209679Z",
 "domain": "boad.org",
 "description": "****************************************************\n215,421 Files, 25,907 Folders\n257 GB (276,467...",
@@ -292,6 +292,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU="
 }
 ],
 "facts": {
@@ -302,7 +306,9 @@
 "users": 1,
 "third_parties": 8,
 "total": 16
-}
+},
+"attack_date": "2026-12-24T12:01:00Z",
+"screenshot": "https://images.ransomware.live/victims/3181e0a689e7a137c960468c1beeffe9.png"
 },
 {
 "victim": "University Hospitals Health System",
@@ -345,7 +351,7 @@
 "victim": "Community Resource Project",
 "group": "abyssdata",
 "country": "United States",
-"sector": "",
+"sector": "Non-profit Organization",
 "date": "2026-12-24T12:20:20.064751Z",
 "domain": "communityresourceproject.org",
 "description": "",
@@ -7956,6 +7962,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -15489,6 +15518,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
 },
 {
 "victim": "Spanische Agentur für internationale Entwicklung",
