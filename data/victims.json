@@ -3,8 +3,8 @@
 "victim": "Lancer Insurance",
 "group": "everest",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T04:19:25.958638Z",
+"sector": "Financial Services",
+"date": "2026-12-24T03:35:28.302195Z",
 "domain": "lancerinsurance.com",
 "description": "2 posts - 1h",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0"
 }
 ],
 "facts": {},
@@ -26,14 +30,16 @@
 "users": 19,
 "third_parties": 0,
 "total": 19
-}
+},
+"attack_date": "2026-12-24T02:07:35.895119Z",
+"screenshot": "https://images.ransomware.live/victims/3ecd2e4d601608f5b36a9b516e322c8c.png"
 },
 {
 "victim": "Department of Environmental Protection",
 "group": "everest",
 "country": "",
-"sector": "",
-"date": "2026-12-24T04:19:24.911286Z",
+"sector": "Government & Defense",
+"date": "2026-12-24T03:34:52.842617Z",
 "domain": "department",
 "description": "3 posts - 1h",
 "city": "",
@@ -47,9 +53,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-24T02:07:35.895119Z",
+"screenshot": "https://images.ransomware.live/victims/b470884abd9880f3902e2558de8d7225.png"
 },
 {
 "victim": "CNC Catastrophe & National Claims",
@@ -7527,29 +7539,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15091,36 +15080,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -15134,10 +15100,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
