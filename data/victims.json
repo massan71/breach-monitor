@@ -1,5 +1,34 @@
 [
 {
+"victim": "ISCC / JAROUDI GROUP",
+"group": "sanguis",
+"country": "Saudi Arabia",
+"sector": "",
+"date": "2026-12-24T00:20:12.219051Z",
+"domain": "jaroudigroup.com",
+"description": "CASE-15\nStatus: open\nRecords: 52,212\nSector: Contracting / Aramco supply chain\nPrice: $250,000",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41273"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 7,
+"total": 7
+}
+},
+{
 "victim": "Audio-Digest Foundation",
 "group": "direwolf",
 "country": "United States",
@@ -64,9 +93,9 @@
 "group": "play",
 "country": "Canada",
 "sector": "",
-"date": "2026-12-23T21:19:10.654721Z",
+"date": "2026-12-23T20:31:33.697673Z",
 "domain": "ivandafish.net",
-"description": "",
+"description": "Canada",
 "city": "",
 "region": "",
 "published": false,
@@ -78,6 +107,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SXZhbmRhZmlzaEBwbGF5"
 }
 ],
 "facts": {},
@@ -86,16 +119,18 @@
 "users": 0,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-23T20:31:18.586428Z",
+"screenshot": "https://images.ransomware.live/victims/8c13c05c9342ed14199f9cdb3d567313.png"
 },
 {
 "victim": "Green Newton Jamison",
 "group": "play",
 "country": "United States",
 "sector": "Financial Services",
-"date": "2026-12-23T21:19:09.502118Z",
+"date": "2026-12-23T20:30:59.828340Z",
 "domain": "gnjcpa.com",
-"description": "",
+"description": "United States",
 "city": "",
 "region": "",
 "published": false,
@@ -107,6 +142,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JlZW4gTmV3dG9uIEphbWlzb25AcGxheQ=="
 }
 ],
 "facts": {},
@@ -115,16 +154,18 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-23T20:30:41.269364Z",
+"screenshot": "https://images.ransomware.live/victims/3e599540dc819b50af48764471add67f.png"
 },
 {
 "victim": "EZ Pay Buildings",
 "group": "play",
 "country": "United States",
 "sector": "Financial Services",
-"date": "2026-12-23T21:19:08.023957Z",
+"date": "2026-12-23T20:30:22.654051Z",
 "domain": "ezpaybuildings.net",
-"description": "",
+"description": "United States",
 "city": "",
 "region": "",
 "published": false,
@@ -136,6 +177,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RVogUGF5IEJ1aWxkaW5nc0BwbGF5"
 }
 ],
 "facts": {},
@@ -144,16 +189,18 @@
 "users": 10,
 "third_parties": 0,
 "total": 10
-}
+},
+"attack_date": "2026-12-23T20:30:07.641892Z",
+"screenshot": "https://images.ransomware.live/victims/79b044a9e76f8e68be5390ed8f747fc6.png"
 },
 {
 "victim": "CARSTAR",
 "group": "play",
 "country": "Canada",
 "sector": "Automotive",
-"date": "2026-12-23T21:19:06.570346Z",
+"date": "2026-12-23T20:29:48.883988Z",
 "domain": "carstar.ca",
-"description": "",
+"description": "Canada",
 "city": "",
 "region": "",
 "published": false,
@@ -165,6 +212,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q0FSU1RBUkBwbGF5"
 }
 ],
 "facts": {},
@@ -173,6 +224,35 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
+},
+"attack_date": "2026-12-23T20:29:33.237062Z",
+"screenshot": "https://images.ransomware.live/victims/ab45f1344c3c38a8e26f3a8399c19aaa.png"
+},
+{
+"victim": "Pelayo Seguros",
+"group": "takeover",
+"country": "Spain",
+"sector": "Financial Services",
+"date": "2026-12-23T20:18:26.399827Z",
+"domain": "pelayo.com",
+"description": "One of Spain's largest mutual insurers. We hold the production payment engine ( MUTUA_SINIES ), the customer/CRM master, the policy and claims tables, the document archive index and the employee directory — 2,015,927 unique Spanish NIF/DNI, 6.95 million payments worth €11.57 billion, 219,210 bank accounts, 5.16 million vehicle plates. We also held write access to the live payment table and demonst",
+"attack_date": "2026-12-23T19:41:00Z",
+"data_size": "120 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/746d62eab04973b20b89e9b4d7e4a367.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 19,
+"users": 3335,
+"third_parties": 8,
+"total": 3362
 }
 },
 {
@@ -6883,6 +6963,29 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -6925,6 +7028,29 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
+},
+{
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-21T13:18:33.845845Z",
+"domain": "www.aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -19210,6 +19336,7 @@
 },
 "attack_date": "2026-12-19T02:52:17.706831Z",
 "masked_as": [
+"***law.com",
 "***law.com",
 "***law.com",
 "***law.com",
