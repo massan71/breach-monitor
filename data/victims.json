@@ -274,37 +274,6 @@
 }
 },
 {
-"victim": "University Hospitals Health System",
-"group": "rhysida",
-"country": "United States",
-"sector": "",
-"date": "2026-12-24T14:20:00.396991Z",
-"domain": "uhhospitals.org",
-"description": "University Hospitals Health System\n653,891 files, 362 GB, 8 departments, documents 2011-2026TOP FILES pack: 112 files, 42.2 MBUniversity Hospitals Health System is breached. We gained access to its research, survey and project systems on 21-22 October 2026 and took the complete research archive. For sixty days the hospital called it a 'cybersecurity incident' and would not say that patient data ha",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41293"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {
-"data": "362 GB"
-},
-"infostealer": {
-"employees": 42,
-"users": 318,
-"third_parties": 33,
-"total": 393
-}
-},
-{
 "victim": "boad.org",
 "group": "lockbit5",
 "country": "Togo",
@@ -334,6 +303,43 @@
 "third_parties": 8,
 "total": 16
 }
+},
+{
+"victim": "University Hospitals Health System",
+"group": "rhysida",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-24T13:12:26.759444Z",
+"domain": "uhhospitals.org",
+"description": "University Hospitals Health System\n653,891 files, 362 GB, 8 departments, documents 2011-2026TOP FILES pack: 112 files, 42.2 MBUniversity Hospitals Health System is breached. We gained access to its research, survey and project systems on 21-22 October 2026 and took the complete research archive. For sixty days the hospital called it a 'cybersecurity incident' and would not say that patient data ha",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41293"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh"
+}
+],
+"facts": {
+"data": "362 GB"
+},
+"infostealer": {
+"employees": 42,
+"users": 318,
+"third_parties": 33,
+"total": 393
+},
+"attack_date": "2026-12-24T13:11:51.744472Z",
+"screenshot": "https://images.ransomware.live/victims/e8ae6be03565a83c471152dd6ce115c9.png"
 },
 {
 "victim": "Community Resource Project",
@@ -7950,29 +7956,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -8015,29 +7998,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -15531,8 +15491,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -15541,7 +15501,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -15555,10 +15515,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
