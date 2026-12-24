@@ -32,8 +32,8 @@
 "victim": "Regard Caméra",
 "group": "vexy",
 "country": "France",
-"sector": "",
-"date": "2026-12-24T19:20:05.286873Z",
+"sector": "Other",
+"date": "2026-12-24T18:32:02.767551Z",
 "domain": "fiffh.com",
 "description": "French non-profit film association based in Plaisance-du-Touch that runs the FIFFH historical fiction film festival and Festival CitéCiné.",
 "city": "",
@@ -47,6 +47,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl"
 }
 ],
 "facts": {},
@@ -55,14 +59,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T12:23:51Z",
+"data_size": "5.66 GiB"
 },
 {
 "victim": "TUS Network",
 "group": "vexy",
 "country": "Indonesia",
-"sector": "",
-"date": "2026-12-24T19:20:04.137444Z",
+"sector": "Technology",
+"date": "2026-12-24T18:31:41.842920Z",
 "domain": "tus.net.id",
 "description": "Indonesian private internet service provider and IT infrastructure company offering connectivity, fiber, data center, cybersecurity, and hosting services",
 "city": "",
@@ -76,6 +82,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/vexy"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VFVTIE5ldHdvcmtAVmV4eSBSYW5zb213YXJl"
 }
 ],
 "facts": {},
@@ -84,14 +94,16 @@
 "users": 12,
 "third_parties": 0,
 "total": 12
-}
+},
+"attack_date": "2026-12-24T13:04:27Z",
+"data_size": "20.02 GiB"
 },
 {
 "victim": "Adient US LLC",
 "group": "eclipse",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T19:19:37.978549Z",
+"sector": "Manufacturing",
+"date": "2026-12-24T18:23:51.364647Z",
 "domain": "adient.com",
 "description": "Adient plc is an Irish-domiciled, US-headquartered Tier-1 automotive seating supplier — the world's largest automotive seating manufacturer, spun off from Johnson Controls in 2016. ~65,000 employees, ~200 manufacturing/assembly plants in 29 countries. FY2025 revenue US$14.5B, net loss US$281M. The affected estate is its Eilisys Ascent ESS HR/employee-self-service portal at tms-in.adient.com (198.3",
 "city": "",
@@ -105,6 +117,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWRpZW50IFVTIExMQ0BFY2xpcHNl"
 }
 ],
 "facts": {
@@ -116,14 +132,16 @@
 "users": 147,
 "third_parties": 98,
 "total": 418
-}
+},
+"attack_date": "2026-12-24T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/e643c0384438a082cca26225ed831268.png"
 },
 {
 "victim": "Shanghai Yutian Guanjia Technology (\"Mobitech\")",
 "group": "eclipse",
 "country": "China",
-"sector": "",
-"date": "2026-12-24T19:19:36.896574Z",
+"sector": "Manufacturing",
+"date": "2026-12-24T18:23:18.001248Z",
 "domain": "mobitech.com.cn",
 "description": "SZSE ChiNext 301173, listed 2025, founded 2004. R&D + manufacturing across Shanghai, Changchun, Xiangtan, Tianjin, Guangzhou, Wuhu, Chongqing. ~2,417 AD users, 1,556 computers, 100 servers, 3 DCs, 6 plants",
 "city": "",
@@ -137,6 +155,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2hhbmdoYWkgWXV0aWFuIEd1YW5qaWEgVGVjaG5vbG9neSAoIk1vYml0ZWNoIilARWNsaXBzZQ=="
 }
 ],
 "facts": {},
@@ -145,14 +167,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/cfe01de261e710c554a0001d357bb9fc.png"
 },
 {
 "victim": "Carolina Warehousing LLC",
 "group": "eclipse",
 "country": "United States",
-"sector": "",
-"date": "2026-12-24T19:19:35.894052Z",
+"sector": "Transportation",
+"date": "2026-12-24T18:22:44.248623Z",
 "domain": "carolinawarehousing.com",
 "description": "Small family-owned third-party logistics and distribution centre near Columbia Metropolitan Airport, in SC's \"Logistics Triangle\". 20+ years serving the telecom industry; climate-controlled storage, restricted access, video surveillance, fire protection; runs a TotalRecall warehouse-management system with 24/7 client access. Internally: CRIM.loc AD domain, 18 accounts, 11 computers, single domain",
 "city": "",
@@ -166,6 +190,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2Fyb2xpbmEgV2FyZWhvdXNpbmcgTExDQEVjbGlwc2U="
 }
 ],
 "facts": {},
@@ -174,14 +202,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/e9c5d7543886fc7fb04a6d5d014f0ede.png"
 },
 {
 "victim": "ALANOD GmbH & Co. KG",
 "group": "eclipse",
 "country": "Germany",
-"sector": "",
-"date": "2026-12-24T19:19:34.777710Z",
+"sector": "Manufacturing",
+"date": "2026-12-24T18:22:10.286823Z",
 "domain": "alanod.com",
 "description": "German mid-market industrial manufacturer specialising in surface finishing of aluminium. Runs a single AD domain alanod.intra with two DCs (10.16.90.30/.31), an SAP backend, IF6040 time & attendance / payroll (Oracle), ~10 terminal servers, and a DATEV wage-export chain. ~318 people on the German payroll.",
 "city": "",
@@ -195,6 +225,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QUxBTk9EIEdtYkggJiBDby4gS0dARWNsaXBzZQ=="
 }
 ],
 "facts": {},
@@ -203,6 +237,35 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-24T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/eec061111c2f9b6f8ff704c14873edae.png"
+},
+{
+"victim": "DeQueen Public School",
+"group": "interlock",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-24T18:10:58.272548Z",
+"domain": "dequeenleopards.org",
+"description": "DeQueen Public Schools claims to serve the interests of its students. But in reality, it serves only itself. The DeQueen School District was compromised, and student and teacher data was stolen. Those responsible had a peaceful solution that would have preserved student privacy and the district's reputation. But they chose not to. Greed made that choice for them.",
+"attack_date": "2026-12-24T18:10:25.692936Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 6,
+"total": 6
 }
 },
 {
@@ -3737,7 +3800,7 @@
 "victim": "Podt Alplain Group",
 "group": "thegentlemen",
 "country": "Netherlands",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-22T22:24:27.425790Z",
 "domain": "pagroup.nl",
 "description": "Podt Alplain Group, with brand pages for Podt Alplain, Plastirol, Hagedorn Plastirol and Redisol, each with its own contacts and material list. Thirteen material pages describe ABS, PE, PET, PS, PP, PC, PMMA, POM, PVC, SAN, ESD and aluminium composite. Sixteen project cases range from infrared-detectable APET food packaging and WHO face shields to a Tribus interior and DUUX displays. Do",
@@ -3749,6 +3812,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41185"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UG9kdCBBbHBsYWluIEdyb3VwQEVjbGlwc2U="
 }
 ],
 "facts": {},
@@ -3757,7 +3824,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-24T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -8363,6 +8432,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -15898,6 +15990,29 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
+"group": "hyflock",
+"country": "Spain",
+"sector": "Government & Defense",
+"date": "2026-12-18T03:08:19.566595Z",
+"domain": "aecid.es",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
+}
 },
 {
 "victim": "Spanische Agentur für internationale Entwicklung",
