@@ -1,5 +1,182 @@
 [
 {
+"victim": "Regard Caméra",
+"group": "vexy",
+"country": "France",
+"sector": "",
+"date": "2026-12-24T19:20:05.286873Z",
+"domain": "fiffh.com",
+"description": "French non-profit film association based in Plaisance-du-Touch that runs the FIFFH historical fiction film festival and Festival CitéCiné.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41303"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "TUS Network",
+"group": "vexy",
+"country": "Indonesia",
+"sector": "",
+"date": "2026-12-24T19:20:04.137444Z",
+"domain": "tus.net.id",
+"description": "Indonesian private internet service provider and IT infrastructure company offering connectivity, fiber, data center, cybersecurity, and hosting services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41304"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vexy"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 12,
+"third_parties": 0,
+"total": 12
+}
+},
+{
+"victim": "Adient US LLC",
+"group": "eclipse",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T19:19:37.978549Z",
+"domain": "adient.com",
+"description": "Adient plc is an Irish-domiciled, US-headquartered Tier-1 automotive seating supplier — the world's largest automotive seating manufacturer, spun off from Johnson Controls in 2016. ~65,000 employees, ~200 manufacturing/assembly plants in 29 countries. FY2025 revenue US$14.5B, net loss US$281M. The affected estate is its Eilisys Ascent ESS HR/employee-self-service portal at tms-in.adient.com (198.3",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41305"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {
+"revenue": "$14.5B",
+"employees": "65,000"
+},
+"infostealer": {
+"employees": 173,
+"users": 147,
+"third_parties": 98,
+"total": 418
+}
+},
+{
+"victim": "Shanghai Yutian Guanjia Technology (\"Mobitech\")",
+"group": "eclipse",
+"country": "China",
+"sector": "",
+"date": "2026-12-24T19:19:36.896574Z",
+"domain": "mobitech.com.cn",
+"description": "SZSE ChiNext 301173, listed 2025, founded 2004. R&D + manufacturing across Shanghai, Changchun, Xiangtan, Tianjin, Guangzhou, Wuhu, Chongqing. ~2,417 AD users, 1,556 computers, 100 servers, 3 DCs, 6 plants",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41306"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Carolina Warehousing LLC",
+"group": "eclipse",
+"country": "United States",
+"sector": "",
+"date": "2026-12-24T19:19:35.894052Z",
+"domain": "carolinawarehousing.com",
+"description": "Small family-owned third-party logistics and distribution centre near Columbia Metropolitan Airport, in SC's \"Logistics Triangle\". 20+ years serving the telecom industry; climate-controlled storage, restricted access, video surveillance, fire protection; runs a TotalRecall warehouse-management system with 24/7 client access. Internally: CRIM.loc AD domain, 18 accounts, 11 computers, single domain",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41307"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "ALANOD GmbH & Co. KG",
+"group": "eclipse",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-24T19:19:34.777710Z",
+"domain": "alanod.com",
+"description": "German mid-market industrial manufacturer specialising in surface finishing of aluminium. Runs a single AD domain alanod.intra with two DCs (10.16.90.30/.31), an SAP backend, IF6040 time & attendance / payroll (Oracle), ~10 terminal servers, and a DATEV wage-export chain. ~318 people on the German payroll.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41308"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "SouthGobi Resources",
 "group": "thegentlemen",
 "country": "Hong Kong",
@@ -66,37 +243,6 @@
 "facts": {}
 },
 {
-"victim": "Access Health Louisiana",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare services",
-"date": "2026-12-24T16:19:08.283845Z",
-"domain": "accesshealthla.org",
-"description": "Hospitals and Health Care\nWebsite: accesshealthla.org\nStolen data: 95 GB.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41298"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {
-"data": "95 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 9,
-"third_parties": 9,
-"total": 18
-}
-},
-{
 "victim": "Los Angeles Homeless Services Authority",
 "group": "booba",
 "country": "United States",
@@ -128,99 +274,6 @@
 }
 },
 {
-"victim": "Eye Associates",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare services",
-"date": "2026-12-24T16:19:06.162291Z",
-"domain": "eye-assoc.com",
-"description": "Hospitals and Health Care\nWebsite: eye-assoc.com\nStolen data: 8 GB.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41300"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {
-"data": "8 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Lelie zorggroep",
-"group": "booba",
-"country": "Netherlands",
-"sector": "Healthcare services",
-"date": "2026-12-24T16:19:05.165017Z",
-"domain": "leliezorggroep.nl",
-"description": "Hospitals and Health Care\nWebsite: leliezorggroep.nl\nStolen data: 162 GB.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41301"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {
-"data": "162 GB"
-},
-"infostealer": {
-"employees": 7,
-"users": 1,
-"third_parties": 12,
-"total": 20
-}
-},
-{
-"victim": "Liewen Dobaussen",
-"group": "booba",
-"country": "Luxembourg",
-"sector": "Healthcare services",
-"date": "2026-12-24T16:19:04.040532Z",
-"domain": "liewen-dobaussen.lu",
-"description": "Recreation\nWebsite: liewen-dobaussen.lu\nStolen data: 33 GB.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41302"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {
-"data": "33 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Darrois Villey Maillot Brochier",
 "group": "anubis",
 "country": "France",
@@ -247,11 +300,38 @@
 }
 },
 {
+"victim": "GKSS Limited",
+"group": "interlock",
+"country": "United Kingdom",
+"sector": "Manufacturing",
+"date": "2026-12-24T15:10:29.945447Z",
+"domain": "oseyo.co.uk",
+"description": "Despite its excellent reputation in the community prior to the incident, the management of GKSS Limited chose to disregard cybersecurity measures and acted negligently in protecting the personal data of customers, employees, and suppliers. As a result, the personal data of customers, employees, and suppliers was compromised and stolen. Although the responsible parties offered an opportunity for ne",
+"attack_date": "2026-12-24T15:10:15.737093Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/5817c5c9373f989d770255a04c993e42.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Event USA",
 "group": "incransom",
 "country": "United States",
 "sector": "Travel and tourism industry",
-"date": "2026-12-24T15:18:55.963308Z",
+"date": "2026-12-24T15:09:50.246565Z",
 "domain": "eventusa.com",
 "description": "Event USA (www.eventusa.com) sells tickets and arranges trips to NFL games, primarily Green Bay Packers games. The company offers home and road game packages, private suite rentals, and tailgate events, and serves both individual fans and corporate groups.\r\n\r\nOne thing to keep in mind, though: customer data is already in our possession and may soon become public. If management stays on the sidelin",
 "sources": [
@@ -262,6 +342,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41295"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ=="
 }
 ],
 "country_src": "text",
@@ -271,7 +355,152 @@
 "users": 5,
 "third_parties": 0,
 "total": 5
+},
+"attack_date": "2026-12-24T13:00:00Z"
+},
+{
+"victim": "Access Health Louisiana",
+"group": "booba",
+"country": "United States",
+"sector": "Healthcare services",
+"date": "2026-12-24T14:52:09.950068Z",
+"domain": "accesshealthla.org",
+"description": "Hospitals and Health Care\nWebsite: accesshealthla.org\nStolen data: 95 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41298"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA=="
 }
+],
+"facts": {
+"data": "95 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 9,
+"third_parties": 9,
+"total": 18
+},
+"attack_date": "2026-12-24T14:26:54.003000Z"
+},
+{
+"victim": "Eye Associates",
+"group": "booba",
+"country": "United States",
+"sector": "Healthcare services",
+"date": "2026-12-24T14:51:28.479727Z",
+"domain": "eye-assoc.com",
+"description": "Hospitals and Health Care\nWebsite: eye-assoc.com\nStolen data: 8 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41300"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXllIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA=="
+}
+],
+"facts": {
+"data": "8 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-24T14:34:09.812000Z"
+},
+{
+"victim": "Lelie zorggroep",
+"group": "booba",
+"country": "Netherlands",
+"sector": "Healthcare services",
+"date": "2026-12-24T14:51:07.648377Z",
+"domain": "leliezorggroep.nl",
+"description": "Hospitals and Health Care\nWebsite: leliezorggroep.nl\nStolen data: 162 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41301"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "162 GB"
+},
+"infostealer": {
+"employees": 7,
+"users": 1,
+"third_parties": 12,
+"total": 20
+},
+"attack_date": "2026-12-24T14:37:40.563000Z"
+},
+{
+"victim": "Liewen Dobaussen",
+"group": "booba",
+"country": "Luxembourg",
+"sector": "Healthcare services",
+"date": "2026-12-24T14:50:46.761424Z",
+"domain": "liewen-dobaussen.lu",
+"description": "Recreation\nWebsite: liewen-dobaussen.lu\nStolen data: 33 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41302"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGlld2VuIERvYmF1c3NlbkBCb29iYSBQcm9qZWN0"
+}
+],
+"facts": {
+"data": "33 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-24T14:40:33.973000Z"
 },
 {
 "victim": "boad.org",
@@ -7962,29 +8191,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -15524,36 +15730,13 @@
 "group": "hyflock",
 "country": "Spain",
 "sector": "Government & Defense",
-"date": "2026-12-18T03:08:19.566595Z",
-"domain": "aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
-}
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
 "domain": "aecid.es",
 "description": "Core Organizational Business Documents (Highest Value): FCAS (Spanish Cooperation Fund) 7,724 items, SharePoint (SharePoint Document Library) 2,857 items, CAMINOS RURALES 1,484 items, MINSAL Liquidaciones e Informes (Ministry of Health Settlements) 1,380 items, Calls for Proposals 2010–2014: 1,108; Communications 2013 and 2014: 1,379; FFI: 1,765 Finance/Accounting Backups: backup as of 09/30/2016",
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
+"url": "https://www.ransomlook.io/group/hyflock"
 },
 {
 "name": "ransomware.live",
@@ -15567,10 +15750,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 55,
+"users": 1044,
+"third_parties": 16,
+"total": 1115
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
