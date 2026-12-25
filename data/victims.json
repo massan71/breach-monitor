@@ -140,7 +140,7 @@
 "victim": "Instacart",
 "group": "emperador",
 "country": "United States",
-"sector": "",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-25T06:56:00Z",
 "domain": "instacart.com",
 "description": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada.\n\nWe hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog data, sensitive PDFs and agent logs.\n\n- Slack: 28,677 users with 23,640 emails, 11,633 phone numbers an",
@@ -152,6 +152,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41325"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg=="
 }
 ],
 "facts": {},
@@ -160,7 +164,10 @@
 "users": 24227,
 "third_parties": 33,
 "total": 24263
-}
+},
+"attack_date": "2026-12-25T06:56:00Z",
+"data_size": "74.2 MB",
+"screenshot": "https://images.ransomware.live/victims/739e5849de9635b90ed696219356499e.png"
 },
 {
 "victim": "CSX Group",
@@ -8834,29 +8841,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
