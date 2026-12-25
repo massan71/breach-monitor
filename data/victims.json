@@ -1,5 +1,34 @@
 [
 {
+"victim": "Ventura Securities Limited",
+"group": "ammit",
+"country": "India",
+"sector": "",
+"date": "2026-12-25T21:19:15.546084Z",
+"domain": "venturasecurities.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41365"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/ammit"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
 "victim": "ESMT (https://www.esmt.com.tw/en)",
 "group": "qilin",
 "country": "Taiwan",
@@ -9895,29 +9924,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
