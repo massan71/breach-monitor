@@ -1,32 +1,280 @@
 [
 {
+"victim": "Lueder Larkin Hunter",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T17:00:28.928105Z",
+"domain": "luederlaw.com",
+"description": "Lueder, Larkin & Hunter, founded in Alpharetta in 2004 by John Lueder and renamed in 2010, runs at least 35 offices across six states with some 85 lawyers and 170-220 staff. Lueder, licensed in 1995, remains managing partner and general counsel; Joseph Larkin and Brendan Hunter lead association and real estate litigation, and Jennifer Lewis Lueder heads association insurance defense.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41338"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Citrus Grande Hotel Pattaya",
+"group": "thegentlemen",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-25T17:00:27.891378Z",
+"domain": "citrusgrandepattaya.com",
+"description": "Citrus Grande Hotel Pattaya, a 510-room, ten-building hotel on Khao Phra Tam Nak in South Pattaya that opened in November 2017 and claims five stars. Bangkok-based Compass Hospitality, led by owner Harmil Singh, manages it under the Citrus brand; staff profiles point to Hollywood Hill Co., Ltd. as the owner. Inventory spans deluxe city-view rooms, premier balcony rooms, exe",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41339"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 14,
+"users": 1,
+"third_parties": 20,
+"total": 35
+}
+},
+{
+"victim": "Calbee America",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T17:00:26.853731Z",
+"domain": "calbeeamerica.com",
+"description": "Calbee America, Inc., set up in 1970 as the first overseas arm of Tokyo-listed Calbee, runs the US snack business from Fairfield, California with plants in Fairfield, Madera, Boardman and Senatobia. CEO Yukio Kanemitsu and president Tim Bateman lead roughly 430 staff, per the parent's securities report, while ZoomInfo estimates 501-1,000 and $235.4m of revenue. Harvest Snaps, lau",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41340"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Licking Heights Local School District",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T16:48:29.064675Z",
+"domain": "lhschools.org",
+"description": "80GB. 122 852 of your most sensitive files. Identity documents: SSN cards, birthdates, DOB verifications. Licking Heights Local School District, based in Pataskala, Ohio, runs seven schools across 36 square miles of Licking and Franklin counties for about 5,465 students, one of Ohio's ten fastest-growing districts. Kevin Miller has served as superintendent since 2022, and the 2025-26",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41341"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"data": "80 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 78,
+"total": 82
+}
+},
+{
+"victim": "Secure America",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T16:48:27.990730Z",
+"domain": "fuzionliving.com",
+"description": "Secure America, Inc., incorporated in Ohio in 1997 and owned by president Kerry Mickler, operates from Milford near Cincinnati as Fuzion Living, formerly Fuzion Home Technologies. It designs, installs and maintains low-voltage systems for homes and small commercial sites in Greater Cincinnati, often with builders on new construction. Offerings span intrusion, fire, flood and tempe",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41342"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Lumos Nigeria",
+"group": "thegentlemen",
+"country": "Nigeria",
+"sector": "",
+"date": "2026-12-25T16:48:26.910277Z",
+"domain": "lumos.com.ng",
+"description": "Lumos Nigeria and Txtlight Power Solutions Limited are one business: registered in Lagos in August 2013 as RC-1136227, trading as Lumos and selling pay-as-you-go solar home systems. It belongs to Lumos Global B.V. of Amstelveen, founded in 2012 by Davidi Vortman, Nir Marom and Adam Howard and led by CEO Alistair Gordon. MTN Nigeria handles distribution, marketing and sales, while Lumo",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41343"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 13,
+"total": 14
+}
+},
+{
+"victim": "Melimu",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T16:36:39.086319Z",
+"domain": "melimu.com",
+"description": "Melimu LLC, founded in 2012 by Rajeev Gupta, Damnish Kumar and Tushar Vohra, has traded since 2025 as MapleLMS, run from Bethesda, Maryland with delivery from Noida, India. The product began as a tablet-based 'Digital University-in-a-Box' for African universities; it now serves associations, universities and public agencies in 30+ countries, claiming 400+ organizations and four million",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41344"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 3532,
+"third_parties": 0,
+"total": 3534
+}
+},
+{
+"victim": "Greenfield Industries, Inc.",
+"group": "incransom",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T16:19:43.088398Z",
+"domain": "gfii.com",
+"description": "Founded in 1874 and headquartered in Seneca, South Carolina, Greenfield Industries Inc manufactures and sells drills, taps, end mills, and other cutting tools for a variety of industrial, maintenance, commercial, and construction applications",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41345"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 4,
+"total": 6
+}
+},
+{
 "victim": "Ventec Life Systems",
 "group": "rhysida",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-25T15:19:46.379879Z",
-"domain": "",
-"description": "",
+"domain": "reacthealth.com",
+"description": "Ventec Life Systems\n1,267 files. 161 GB.Ventec Life Systems makes portable ventilators, including the VOCSN and Trilogy, and now trades as React Health.In November 2026 a complete copy of the company's systems was taken: 1,267 files, 161 GB. Folder structure, file names and dates are preserved.The copy includes the SYSPRO ERP, the uniPoint quality system, the tracker service registry, the producti",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41331"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 11,
+"third_parties": 1,
+"total": 13
+}
 },
 {
 "victim": "Bayside Auto Group",
 "group": "qilin",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-25T15:19:43.594915Z",
-"domain": "",
-"description": "",
+"domain": "bayside",
+"description": "Automotive Parts",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41332"
 }
 ],
 "facts": {}
@@ -34,31 +282,45 @@
 {
 "victim": "Centrum Usług Logistycznych",
 "group": "qilin",
-"country": "",
+"country": "Poland",
 "sector": "",
 "date": "2026-12-25T15:19:42.483535Z",
-"domain": "",
-"description": "",
+"domain": "cul.com.pl",
+"description": "Hospitality",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41333"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Aluminum Blanking Company",
 "group": "qilin",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-25T15:19:41.481826Z",
-"domain": "",
-"description": "",
+"domain": "aluminum",
+"description": "Industrial Machinery & Equipment",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41334"
 }
 ],
 "facts": {}
@@ -66,50 +328,80 @@
 {
 "victim": "Avantia Labs, Inc.",
 "group": "qilin",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-25T15:19:40.386986Z",
-"domain": "",
-"description": "",
+"domain": "avantialabs.com",
+"description": "0",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41335"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "GSK InTek Co., Ltd",
 "group": "qilin",
-"country": "",
+"country": "Taiwan",
 "sector": "",
 "date": "2026-12-25T15:19:39.257763Z",
-"domain": "",
-"description": "",
+"domain": "gskit.com.tw",
+"description": "Automotive Parts",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41336"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
 },
 {
 "victim": "PSALM Corporation",
 "group": "qilin",
-"country": "",
+"country": "Philippines",
 "sector": "",
 "date": "2026-12-25T15:19:38.224376Z",
-"domain": "",
-"description": "",
+"domain": "psalm.gov.ph",
+"description": "Government",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41337"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 12,
+"third_parties": 6,
+"total": 21
+}
 },
 {
 "victim": "Comcast - Sample",
@@ -8966,6 +9258,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
