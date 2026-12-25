@@ -19,7 +19,7 @@
 "victim": "CSX Group",
 "group": "whitearmor",
 "country": "United States",
-"sector": "",
+"sector": "Transportation",
 "date": "2026-12-25T03:18:58.007237Z",
 "domain": "csx.com",
 "description": "CSX Corporation is one of North America's largest Class I railroads, running\nsome 20,000 route miles across 23 states, the District of Columbia and two\nCanadian provinces, ...\n\nThe following data was compromised : \n\nRoughly about 180,154 rows containing employee, visitor, vendor, fleet and\npayroll records.\n...\nThe workforce data covers 30,307 named employees (28,708 with a work email),\ntheir worke",
@@ -34,6 +34,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I="
 }
 ],
 "facts": {},
@@ -42,7 +46,9 @@
 "users": 134,
 "third_parties": 17,
 "total": 204
-}
+},
+"attack_date": "2026-12-25T01:34:00Z",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png"
 },
 {
 "victim": "UniNet",
@@ -8681,6 +8687,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
