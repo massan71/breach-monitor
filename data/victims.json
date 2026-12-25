@@ -1,5 +1,117 @@
 [
 {
+"victim": "Ventec Life Systems",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:46.379879Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Bayside Auto Group",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:43.594915Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Centrum Usług Logistycznych",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:42.483535Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Aluminum Blanking Company",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:41.481826Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Avantia Labs, Inc.",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:40.386986Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "GSK InTek Co., Ltd",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:39.257763Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "PSALM Corporation",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-25T15:19:38.224376Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Comcast - Sample",
 "group": "thecabal",
 "country": "United States",
@@ -8854,29 +8966,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
