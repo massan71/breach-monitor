@@ -1,19 +1,166 @@
 [
 {
-"victim": "Instacart",
-"group": "emperador",
+"victim": "Comcast - Sample",
+"group": "thecabal",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T09:19:18.639918Z",
+"domain": "comcast.com",
+"description": "Pending\nSize: 422.1 MB\nDate: 25·XII·2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41326"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20cabal"
+}
+],
+"facts": {
+"data": "422.1 MB"
+},
+"infostealer": {
+"employees": 790,
+"users": 3550,
+"third_parties": 0,
+"total": 4340
+}
+},
+{
+"victim": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad",
+"group": "rhysida",
+"country": "Israel",
+"sector": "",
+"date": "2026-12-25T09:19:16.499358Z",
+"domain": "domarltd.com",
+"description": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad\nwww.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41327"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {
+"data": "141 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Mantina Quarries and Mantina Concrete",
+"group": "incransom",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-25T09:18:53.722074Z",
+"domain": "mantinaquarries.com.au",
+"description": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\r\nWE HAS COLLECTED SUCH DATA AS: \r\n- Confidential documents \r\n- Clients Data \r\n- NDA \r\n- Financial data \r\n- Operations \r\n- Corporate data \r\n- Business Agreements \r\n- Development",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41328"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "L** T**** L**************",
+"group": "doommageddon",
 "country": "",
 "sector": "",
+"date": "2026-12-25T09:18:50.511409Z",
+"domain": "l",
+"description": "upcoming | — | 0 files",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41329"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/doommageddon"
+}
+],
+"facts": {}
+},
+{
+"victim": "NEW ANNOUNCEMENT",
+"group": "doommageddon",
+"country": "",
+"sector": "",
+"date": "2026-12-25T09:18:49.483364Z",
+"domain": "new",
+"description": "upcoming | — | 0 files",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41330"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/doommageddon"
+}
+],
+"facts": {}
+},
+{
+"victim": "Instacart",
+"group": "emperador",
+"country": "United States",
+"sector": "",
 "date": "2026-12-25T06:56:00Z",
-"domain": "",
-"description": "",
+"domain": "instacart.com",
+"description": "Instacart is the US grocery delivery marketplace - 10.6k corporate staff and a shopper network across the US and Canada.\n\nWe hold an internal data pack pulled from Instacart's corporate estate: 63 files, 74 MB zipped (~255 MB unpacked), spanning Slack, Salesforce, retail partner exports, catalog data, sensitive PDFs and agent logs.\n\n- Slack: 28,677 users with 23,640 emails, 11,633 phone numbers an",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/emperador"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41325"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 24227,
+"third_parties": 33,
+"total": 24263
+}
 },
 {
 "victim": "CSX Group",
@@ -8687,29 +8834,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
