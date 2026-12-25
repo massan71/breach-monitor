@@ -31,89 +31,6 @@
 }
 },
 {
-"victim": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad",
-"group": "rhysida",
-"country": "Israel",
-"sector": "",
-"date": "2026-12-25T09:19:16.499358Z",
-"domain": "domarltd.com",
-"description": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad\nwww.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41327"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {
-"data": "141 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Mantina Quarries and Mantina Concrete",
-"group": "incransom",
-"country": "Australia",
-"sector": "",
-"date": "2026-12-25T09:18:53.722074Z",
-"domain": "mantinaquarries.com.au",
-"description": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\r\nWE HAS COLLECTED SUCH DATA AS: \r\n- Confidential documents \r\n- Clients Data \r\n- NDA \r\n- Financial data \r\n- Operations \r\n- Corporate data \r\n- Business Agreements \r\n- Development",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41328"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "L** T**** L**************",
-"group": "doommageddon",
-"country": "",
-"sector": "",
-"date": "2026-12-25T09:18:50.511409Z",
-"domain": "l",
-"description": "upcoming | — | 0 files",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41329"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/doommageddon"
-}
-],
-"facts": {}
-},
-{
 "victim": "NEW ANNOUNCEMENT",
 "group": "doommageddon",
 "country": "",
@@ -135,6 +52,129 @@
 }
 ],
 "facts": {}
+},
+{
+"victim": "Comcast",
+"group": "thecabal",
+"country": "United States",
+"sector": "Technology",
+"date": "2026-12-25T08:29:21.532874Z",
+"domain": "",
+"description": "Sample data published | Status: Pending | Data size: 422.1 MB",
+"attack_date": "2026-12-25T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/975b3cbdb84a3a515d5e977d4364fd2e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA=="
+}
+],
+"facts": {
+"data": "422.1 MB"
+}
+},
+{
+"victim": "L** T**** L**************",
+"group": "doommageddon",
+"country": "",
+"sector": "",
+"date": "2026-12-25T08:21:55.394067Z",
+"domain": "l",
+"description": "upcoming | — | 0 files",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41329"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/doommageddon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TCoqIFQqKioqIEwqKioqKioqKioqKioqKkBEb29tbWFnZWRkb24="
+}
+],
+"facts": {},
+"attack_date": "2026-12-25T08:21:41.960286Z",
+"screenshot": "https://images.ransomware.live/victims/485afbd6a76d725aa2a5cfcd9df14e10.png"
+},
+{
+"victim": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad",
+"group": "rhysida",
+"country": "Israel",
+"sector": "Hospitality",
+"date": "2026-12-25T08:13:43.694633Z",
+"domain": "domarltd.com",
+"description": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad\nwww.domarltd.com, www.inbar-hotel.co.il181,446 files. 141 GB.DOMAR Construction & Development Ltd is a construction and real estate company at Altalef 11, Yehud, Israel. The company was founded in 1973, employs about 20 people and is 96 per cent owned by David Merari. The group includes 19 companies; its main asset is Inbar Hotel",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41327"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkIGFuZCBJbmJhciBIb3RlbCwgWWVodWQgYW5kIEFyYWRAcmh5c2lkYQ=="
+}
+],
+"facts": {
+"data": "141 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-25T08:13:00.761868Z",
+"screenshot": "https://images.ransomware.live/victims/f552eea7d508739a80a66945191ad324.png"
+},
+{
+"victim": "Mantina Quarries and Mantina Concrete",
+"group": "incransom",
+"country": "Australia",
+"sector": "Manufacturing",
+"date": "2026-12-25T08:10:05.929163Z",
+"domain": "mantinaquarries.com.au",
+"description": "Mantina Earthmovers & Constructions Pty Ltd / Mantina Quarries & Concrete\r\nWE HAS COLLECTED SUCH DATA AS: \r\n- Confidential documents \r\n- Clients Data \r\n- NDA \r\n- Financial data \r\n- Operations \r\n- Corporate data \r\n- Business Agreements \r\n- Development",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41328"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-25T07:14:00Z"
 },
 {
 "victim": "Instacart",
@@ -8841,6 +8881,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
