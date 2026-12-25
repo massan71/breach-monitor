@@ -93,6 +93,33 @@
 "facts": {}
 },
 {
+"victim": "Erotikk1.no",
+"group": "whitearmor",
+"country": "Norway",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-24T21:04:01.485400Z",
+"domain": "erotikk1.no",
+"description": "In December 2026, threat actors from the SystemInvaders x WhiteArmor collaboration gained full access to the cPanel and database of erotikk1.no, a sex toy retailer based in Norway. You were contacted on December 17 with deadline December 24. You have 7 days before we dump your full cPanel backup with databases included. We recommend treating this communication accordingly.",
+"attack_date": "2026-12-24T20:23:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/716108c3c9ba2b1421f15ec8afef3956.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 15,
+"third_parties": 0,
+"total": 15
+}
+},
+{
 "victim": "Canadian Fruit & Produce",
 "group": "qilin",
 "country": "Canada",
@@ -4178,6 +4205,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41315"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4207,6 +4242,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41316"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4236,6 +4279,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41317"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4267,6 +4318,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RnJlZWRvbSBNb3J0Z2FnZUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41318"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4386,6 +4445,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U2FpYUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41319"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4477,6 +4544,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWVVbmRpZXNAUmVkd2lyZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41320"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -4506,6 +4581,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJvdGVjdGl2ZSBMaWZlQFJlZHdpcmU="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41321"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -7003,6 +7086,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41322"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -8533,29 +8624,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -8598,29 +8666,6 @@
 "facts": {},
 "attack_date": "2026-12-21T13:40:43.543681Z",
 "screenshot": "https://images.ransomware.live/victims/4a3bee41e75c432dacd07bb978c8f3cb.png"
-},
-{
-"victim": "Spanische Agentur für internationale Entwicklung",
-"group": "eclipse",
-"country": "Spain",
-"sector": "Government & Defense",
-"date": "2026-12-21T13:18:33.845845Z",
-"domain": "www.aecid.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "DICKINSON WRIGHT PLLC",
@@ -16114,8 +16159,8 @@
 "facts": {}
 },
 {
-"victim": "AECID = Spanish Agency for International Development Cooperation (AECID) El Salvador Offic",
-"group": "hyflock",
+"victim": "Spanische Agentur für internationale Entwicklung",
+"group": "eclipse",
 "country": "Spain",
 "sector": "Government & Defense",
 "date": "2026-12-18T02:22:01.172692Z",
@@ -16124,7 +16169,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "ransomware.live",
@@ -16138,10 +16183,10 @@
 "country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
-"employees": 55,
-"users": 1044,
-"third_parties": 16,
-"total": 1115
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-18T01:56:20Z",
 "screenshot": "https://images.ransomware.live/victims/86e12a682d40ae92e6ced4ceeb71bdfc.png"
