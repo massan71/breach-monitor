@@ -6961,33 +6961,6 @@
 }
 },
 {
-"victim": "Advantech",
-"group": "thegentlemen",
-"country": "Taiwan",
-"sector": "Technology",
-"date": "2026-12-22T12:29:21.093181Z",
-"domain": "advantech.com",
-"description": "Revenue $2.9 Billion We have taken critical, 1TB DATA. Advantech, founded by K.C. Liu in 1983 in Taipei and listed on the TWSE as 2395, is the world's largest industrial PC maker, with plants in Linkou, Kunshan and Fukuoka, offices in 27 countries and about 9,500 staff. FY2025 revenue was NT$70.9bn (+19%) with EPS NT$12.25; 9M 2026 revenue hit NT$78.95bn (+49%) and Q3 NT$32.44bn (+83",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41157"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 23,
-"users": 1647,
-"third_parties": 67,
-"total": 1737
-}
-},
-{
 "victim": "ACWA Power",
 "group": "thegentlemen",
 "country": "Saudi Arabia",
@@ -8881,6 +8854,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
