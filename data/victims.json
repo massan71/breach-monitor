@@ -1,5 +1,133 @@
 [
 {
+"victim": "Krypton Chemists",
+"group": "rhysida",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-25T19:19:24.149935Z",
+"domain": "kryptonchemical.com",
+"description": "Krypton Chemists\nSales database ZZESBI - 653 customers, 6,696 delivery notes, 33,522 lines, 402 unique e-mails, 40 countries. The whole customer base with contact persons.ERP EQGEST - 10.7 million text rows extracted: customers, orders, e-mail addresses, technical data. Shows who buys what and how much.Price list - 26,106 SKU, 12,908 with a price (distributor and recommended retail, e.g. RAYSTON V",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41360"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "Big Star Transportation",
+"group": "pear",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T19:19:21.119817Z",
+"domain": "bigstarteam.com",
+"description": "Providing  hauling, logistics and oil field transportation",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41361"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/pear"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Publicis Groupe",
+"group": "n0n",
+"country": "France",
+"sector": "",
+"date": "2026-12-25T19:19:18.555905Z",
+"domain": "publicisgroupe.com",
+"description": "advertising and media agency (Starcom) · France",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41362"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 129,
+"third_parties": 34,
+"total": 171
+}
+},
+{
+"victim": "V&A Inc.",
+"group": "incransom",
+"country": "United States",
+"sector": "",
+"date": "2026-12-25T19:19:00Z",
+"domain": "va-incorp.com",
+"description": "Provider of civil engineering services intended to support infrastructure project delivery. The company offers roadway design, site design, grading design, drainage design, traffic signal design, and construction management, thereby enabling public and private agencies to utilize subsurface intelligence and artificial intelligence for smarter planning and stronger designs.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41363"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "V&A Inc.",
+"group": "incransom",
+"country": "",
+"sector": "",
+"date": "2026-12-25T19:19:00.431971Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {}
+},
+{
 "victim": "NIITKD - First part",
 "group": "rooklocker",
 "country": "Russia",
@@ -9726,29 +9854,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
