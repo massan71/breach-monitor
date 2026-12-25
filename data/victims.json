@@ -1,5 +1,34 @@
 [
 {
+"victim": "ESMT (https://www.esmt.com.tw/en)",
+"group": "qilin",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-25T20:19:07.056841Z",
+"domain": "esmt.com.tw",
+"description": "Business Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41364"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 7,
+"third_parties": 6,
+"total": 15
+}
+},
+{
 "victim": "Krypton Chemists",
 "group": "rhysida",
 "country": "Spain",
@@ -712,6 +741,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41331"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmVudGVjIExpZmUgU3lzdGVtc0ByaHlzaWRh"
 }
 ],
 "facts": {},
@@ -720,7 +753,9 @@
 "users": 11,
 "third_parties": 1,
 "total": 13
-}
+},
+"attack_date": "2026-12-25T15:50:24.610102Z",
+"screenshot": "https://images.ransomware.live/victims/2027cb6684ff463c9b27d3f76cd69d0b.png"
 },
 {
 "victim": "Bayside Auto Group",
@@ -758,6 +793,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41337"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UFNBTE0gQ29ycG9yYXRpb25AcWlsaW4="
 }
 ],
 "facts": {},
@@ -766,7 +805,9 @@
 "users": 12,
 "third_parties": 6,
 "total": 21
-}
+},
+"attack_date": "2026-12-25T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/5d4d1a3e792f11ba0b41a96991f08e3d.png"
 },
 {
 "victim": "Greenfield Industries, Inc.",
@@ -9854,6 +9895,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
