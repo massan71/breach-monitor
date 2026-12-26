@@ -1,5 +1,803 @@
 [
 {
+"victim": "Jennings County School",
+"group": "interlock",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:36:41.680272Z",
+"domain": "jcsc.org",
+"description": "https://www.jcsc.org/\n\t\t\t\t\t\t\t\t\tJennings County School Despite a strong reputation prior to the incident, Jennings School District administration chose to neglect cybersecurity measures and demonstrated negligence in protecting the personal information of students, parents, and staff. As a result, the personal information of students, parents, and staff was compromised and stolen. Although the resp",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41379"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 23,
+"total": 25
+}
+},
+{
+"victim": "firstmethodistplano",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:19:10.868139Z",
+"domain": "firstmethodistplano.org",
+"description": "Accounting Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41392"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Urologic Specialists",
+"group": "nitrogen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:19:08.548513Z",
+"domain": "urologicspecialists.com",
+"description": "[ ALL STOLEN DATA ]\nUrologic Specialists is a medical organization specializing in the diagnosis and treatment of urological conditions in men, women, and children. Established in 1948, the company provides comprehensive urological care, including treatment for kidney and bladder disorders, prostate conditions, and urologic cancers. Urologic Specialists serving communities in Oklahoma and Arkansas",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41393"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nitrogen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Walbro",
+"group": "nitrogen",
+"country": "",
+"sector": "",
+"date": "2026-12-26T14:19:07.507735Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nitrogen"
+}
+],
+"facts": {}
+},
+{
+"victim": "D&W Fine Pack",
+"group": "nitrogen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:19:06.508804Z",
+"domain": "dwfinepack.com",
+"description": "[ ALL STOLEN DATA ]\nD&W Fine Pack is a leading manufacturer and supplier of food packaging solutions in North America. The company specializes in producing high-quality packaging products for the foodservice, supermarket, bakery, and food processing industries. Its product range includes plastic and aluminum containers, trays, lids, bakery packaging, and disposable tableware.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41394"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nitrogen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 0,
+"third_parties": 0,
+"total": 4
+}
+},
+{
+"victim": "United Bay Community Credit Union",
+"group": "nitrogen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:19:05.434553Z",
+"domain": "ubccu.org",
+"description": "[ ALL STOLEN DATA ]\nUnited Bay Community Credit Union is a Michigan-based financial institution that provides banking services to individuals and businesses. Its main services include checking and savings accounts, personal and auto loans, mortgages, and digital banking.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41395"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nitrogen"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 0,
+"total": 5
+}
+},
+{
+"victim": "Blanco &amp; Etcheverry",
+"group": "gunra",
+"country": "Uruguay",
+"sector": "",
+"date": "2026-12-26T14:18:44.407829Z",
+"domain": "blancoetcheverry.com",
+"description": "Location: Uruguay\nRevenue: US$ 5,000,000\nIndustry: Law Firm\nData size: 300 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41397"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 5,000,000",
+"data": "300 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Occidental",
+"group": "gunra",
+"country": "",
+"sector": "",
+"date": "2026-12-26T14:18:43.410910Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {}
+},
+{
+"victim": "Blokland Coldstores",
+"group": "gunra",
+"country": "Netherlands",
+"sector": "",
+"date": "2026-12-26T14:18:42.256232Z",
+"domain": "bloklandcoldstores.com",
+"description": "Location: Netherlands\nRevenue: US$ 6,000,000\nIndustry: Cold Chain Logistics and Warehousing\nData size: 1200 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41398"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 6,000,000",
+"data": "1200 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "W&amp;B Technology Ltd.",
+"group": "gunra",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-26T14:18:41.230718Z",
+"domain": "wnbtech.com",
+"description": "Location: TW\nRevenue: US$ 80,000,000\nIndustry: Manufacturing &#x2F; EMS supply chain\nData size: 100 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41399"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 80,000,000",
+"data": "100 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "AMBASSADOR TOURS &amp; TRAVELS",
+"group": "gunra",
+"country": "India",
+"sector": "",
+"date": "2026-12-26T14:18:40.226051Z",
+"domain": "ambassadortours.in",
+"description": "Location: India\nRevenue: US$ 50,000,000\nIndustry: vehicle rental service provider\nData size: 600 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41400"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 50,000,000",
+"data": "600 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "Teuto Bauelemente GmbH",
+"group": "gunra",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-26T14:18:39.194556Z",
+"domain": "teuto-tueren.de",
+"description": "Location: Germany\nRevenue: US$ 5,000,000\nIndustry: Building materials\nData size: 60 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41401"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 5,000,000",
+"data": "60 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Uknowbooks",
+"group": "gunra",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T14:18:38.070118Z",
+"domain": "uknowbooks",
+"description": "Location: Korea\nRevenue: US$ 5,000,000\nIndustry: Book Publishing\nData size: 500 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41402"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 5,000,000",
+"data": "500 GB"
+}
+},
+{
+"victim": "Winnitex",
+"group": "gunra",
+"country": "Hong Kong",
+"sector": "",
+"date": "2026-12-26T14:18:37.043221Z",
+"domain": "winnitex.com",
+"description": "Location: HK\nRevenue: US$ 600,000,000\nIndustry: Manufacturing\nData size: 100 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41403"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 600,000,000",
+"data": "100 GB"
+},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "Lucinova",
+"group": "gunra",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T14:18:35.968713Z",
+"domain": "lucinova.com",
+"description": "Location: Korea\nRevenue: US$ 100,000,000\nIndustry: Automotive Parts Manufacturing\nData size: 1000 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41404"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 100,000,000",
+"data": "1000 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Careernet",
+"group": "gunra",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T14:18:34.893274Z",
+"domain": "career.co.kr",
+"description": "Location: Korea\nRevenue: US$ 9,000,000\nIndustry: HR\nData size: 50 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41405"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/gunra"
+}
+],
+"facts": {
+"revenue": "$ 9,000,000",
+"data": "50 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 645,
+"third_parties": 0,
+"total": 645
+}
+},
+{
+"victim": "Towa Elex Co., Ltd.",
+"group": "blacknevas",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-26T14:18:28.227713Z",
+"domain": "towaelex.co.jp",
+"description": "The company serves as a specialized technical trading partner for the Hitachi Group. It supplies and maintains equipment for the nuclear and thermal power sectors, industrial cables, and construction machinery, while also developing services that utilize commercial drones.Data leak: 200,000+ docs,pdf,xls, plans, pst files, confidential and secret docs, copies of top management desktops + managemen",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41406"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20nevas"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "B P International",
+"group": "blacknevas",
+"country": "Hong Kong",
+"sector": "",
+"date": "2026-12-26T14:18:27.134258Z",
+"domain": "bpih.com.hk",
+"description": "BREAKING: A group of hackers has breached the systems of BP International Hotel Hong Kong and stolen sensitive guest data.According to cybersecurity sources, the leaked information includes:• Full names• Passport details• Phone numbers• Booking records and stay datesThousands of guests who stayed at the hotel may be affected. The hotel has not yet issued an official statement. Authorities and cybe",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41407"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/black%20nevas"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 70,
+"third_parties": 0,
+"total": 70
+}
+},
+{
+"victim": "SPG International, LLC",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:10.502787Z",
+"domain": "spgusa.com",
+"description": "[PUBLISHED] Manufacturing Create: 2026-11-16 Volume: 483 GB Revenue: $56.0M Employees: 203",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41408"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$56.0M",
+"employees": "203",
+"data": "483 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "TOUCHMARK",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:09.403831Z",
+"domain": "touchmark.com",
+"description": "[PUBLISHED] SENIOR LIVING & HEALTHCARE Create: 2026-11-16 Volume: 134 GB Revenue: $359.5M Employees: 1,135",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41409"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$359.5M",
+"employees": "1,135",
+"data": "134 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 4,
+"total": 4
+}
+},
+{
+"victim": "Anchor Glass Container Corporation",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:08.305006Z",
+"domain": "anchorglass.com",
+"description": "[PUBLISHED] Glass Packaging Manufacturing Create: 2026-11-16 Volume: 271 GB Revenue: $980.8M Employees: 1,300",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41410"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$980.8M",
+"employees": "1,300",
+"data": "271 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Yakima Chief Hops Inc",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:07.189860Z",
+"domain": "yakimachief.com",
+"description": "[PUBLISHED] HOP PRODUCTS Create: 2026-11-25 Volume: 536 GB Revenue: $410.98M Employees: 270",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41411"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$410.98M",
+"employees": "270",
+"data": "536 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 15,
+"third_parties": 0,
+"total": 15
+}
+},
+{
+"victim": "Ellison Technologies",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:06.098766Z",
+"domain": "ellisontechnologies.com",
+"description": "[PUBLISHED] Machine tool services, spindle rebuild Create: 2026-11-25 Volume: 281 GB Revenue: $81.5 Employees: 453",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41412"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$81.5",
+"employees": "81.5",
+"data": "281 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 4,
+"third_parties": 1,
+"total": 6
+}
+},
+{
+"victim": "NATIONAL INDOOR RV CENTERS",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:04.925119Z",
+"domain": "nirvc.com",
+"description": "[PROOFS] RV DEALERSHIP & STORAGE Create: 2026-11-16 Volume: 435 GB Revenue: $403.6M Employees: 373 Deadline: 2026-12-27T01:00:00+00:00",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41413"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$403.6M",
+"employees": "373",
+"data": "435 GB",
+"deadline": "2026-12-27"
+},
+"infostealer": {}
+},
+{
+"victim": "TAKKT AG",
+"group": "silentvault",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-26T14:17:03.742743Z",
+"domain": "takkt.de",
+"description": "[PROOFS] B2B omnichannel distribution for business equipment Create: 2026-11-16 Volume: 1.3 TB Revenue: €964M Employees: 3,500 Deadline: 2026-12-27T01:00:00+00:00",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41414"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "€964M",
+"employees": "3,500",
+"data": "1.3 TB",
+"deadline": "2026-12-27"
+},
+"infostealer": {}
+},
+{
+"victim": "BWI Group",
+"group": "silentvault",
+"country": "China",
+"sector": "",
+"date": "2026-12-26T14:17:02.529683Z",
+"domain": "bwigroup.com",
+"description": "[PROOFS] AUTOMOTIVE — SUSPENSION AND BRAKING SYSTEMS Create: 2026-11-25 Volume: 8.3 TB Revenue: $835.08M Employees: 9,336 Deadline: 2026-12-26T14:00:00+00:00",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41415"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$835.08M",
+"employees": "9,336",
+"data": "8.3 TB",
+"deadline": "2026-12-26"
+},
+"infostealer": {}
+},
+{
+"victim": "Melissa's",
+"group": "silentvault",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T14:17:01.364355Z",
+"domain": "melissas.com",
+"description": "[PROOFS] PRODUCE DISTRIBUTION Create: 2026-11-25 Volume: 2.2 TB Revenue: $44.3M Employees: 270 Deadline: 2026-12-26T14:00:00+00:00",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41416"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/silentvault"
+}
+],
+"facts": {
+"revenue": "$44.3M",
+"employees": "270",
+"data": "2.2 TB",
+"deadline": "2026-12-26"
+},
+"infostealer": {}
+},
+{
 "victim": "Cognex Corporation",
 "group": "takahashi",
 "country": "United States",
@@ -79,6 +877,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QuG7h25oIHZp4buHbiDEkGEga2hvYSBLaMOhbmggSMOyYUBIWUZMT0NL"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41396"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
 }
 ],
 "facts": {},
@@ -2120,6 +2926,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41382"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
 }
 ],
 "facts": {},
@@ -2415,6 +3229,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41381"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
 }
 ],
 "facts": {},
@@ -3582,6 +4404,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QVRJQ08tRmFraHJlbGRpbiBHcm91cEBpbnRlcmxvY2s="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41380"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/interlock"
 }
 ],
 "facts": {},
@@ -6690,6 +7520,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YWxmYWdyb3VwLml0QHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41384"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6717,6 +7555,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y29tYXJjYWRlbGFyYW5kYS5jb21Ac2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41385"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6744,6 +7590,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z3JvYm90aWNzLmV1QHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41386"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6771,6 +7625,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aGFiaXRhdC5vcmdAc2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41387"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6798,6 +7660,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/bWZyYy5vcmdAc2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41388"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6825,6 +7695,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZGlzdHJpaGIuY29tLmNvQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41389"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6852,6 +7730,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dHNidHJhbnMuY29tQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41390"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -6879,6 +7765,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YnAtc2lub3BlYy5jb20uc2dAc2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41391"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -7336,12 +8230,7 @@
 ],
 "country_src": "ransomware.live",
 "facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"infostealer": {}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -10399,6 +11288,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41383"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -10437,6 +11334,24 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Punjab Milk Foods",
