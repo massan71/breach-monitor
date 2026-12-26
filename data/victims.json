@@ -63,11 +63,38 @@
 }
 },
 {
+"victim": "Bệnh viện Đa khoa Khánh Hòa",
+"group": "hyflock",
+"country": "Vietnam",
+"sector": "Healthcare",
+"date": "2026-12-26T09:54:05.474592Z",
+"domain": "benhvienkhanhhoa.org.vn",
+"description": "Full Name: Bệnh viện Đa khoa tỉnh Khánh Hòa (Khanh Hoa General Hospital) Type: The largest public general hospital in Khanh Hoa Province (provincial hospital) Address: 19 Yersin, Loc Tho, Nha Trang Phone: 0258 3822 175 Website: https://benhvienkhanhhoa.org.vn/ Brief Introduction: Founded in 1975, it is the largest and most important general public hospital in Khanh Hoa Province. Currently, it has",
+"attack_date": "2026-12-26T09:28:15Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/40c1eab09914faa139eafccc9214bcf3.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QuG7h25oIHZp4buHbiDEkGEga2hvYSBLaMOhbmggSMOyYUBIWUZMT0NL"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "akgun.com.tr",
 "group": "lockbit5",
 "country": "Turkey",
-"sector": "",
-"date": "2026-12-26T09:19:32.060794Z",
+"sector": "Healthcare",
+"date": "2026-12-26T09:07:09.372673Z",
 "domain": "akgun.com.tr",
 "description": "AKGÜN provides end-to-end next-generation technologies in the fields of health, telecommunications,...",
 "city": "",
@@ -81,6 +108,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWtndW4uY29tLnRyQGxvY2tiaXQ1"
 }
 ],
 "facts": {},
@@ -89,14 +120,16 @@
 "users": 14,
 "third_parties": 27,
 "total": 118
-}
+},
+"attack_date": "2026-12-26T07:38:00Z",
+"screenshot": "https://images.ransomware.live/victims/2d917d2cefb994993a0bd9e97c63b584.png"
 },
 {
 "victim": "edkmonline.com",
 "group": "lockbit5",
 "country": "India",
-"sector": "",
-"date": "2026-12-26T09:19:30.986184Z",
+"sector": "Professional Services",
+"date": "2026-12-26T09:06:28.665236Z",
 "domain": "dkmonline.com",
 "description": "DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien...",
 "city": "",
@@ -110,6 +143,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZWRrbW9ubGluZS5jb21AbG9ja2JpdDU="
 }
 ],
 "facts": {},
@@ -118,14 +155,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-26T07:41:00Z",
+"screenshot": "https://images.ransomware.live/victims/41e25d43fbdba377afb6963e9587fd57.png"
 },
 {
 "victim": "partexstargroup.com",
 "group": "lockbit5",
 "country": "Bangladesh",
-"sector": "",
-"date": "2026-12-26T09:19:29.937596Z",
+"sector": "Manufacturing",
+"date": "2026-12-26T09:04:27.486291Z",
 "domain": "partexstargroup.com",
 "description": "Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i...",
 "city": "",
@@ -139,6 +178,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cGFydGV4c3Rhcmdyb3VwLmNvbUBsb2NrYml0NQ=="
 }
 ],
 "facts": {},
@@ -147,14 +190,16 @@
 "users": 15,
 "third_parties": 0,
 "total": 20
-}
+},
+"attack_date": "2026-12-26T07:42:00Z",
+"screenshot": "https://images.ransomware.live/victims/9f4276c61e647bfb18fa2695fae65f80.png"
 },
 {
 "victim": "ctrg.co.mz",
 "group": "lockbit5",
 "country": "Mozambique",
-"sector": "",
-"date": "2026-12-26T09:19:28.891116Z",
+"sector": "Energy & Utilities",
+"date": "2026-12-26T09:02:23.287182Z",
 "domain": "ctrg.co.mz",
 "description": "CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R...",
 "city": "",
@@ -168,6 +213,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3RyZy5jby5tekBsb2NrYml0NQ=="
 }
 ],
 "facts": {},
@@ -176,7 +225,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-26T07:42:00Z",
+"screenshot": "https://images.ransomware.live/victims/ffbfc693678b8106a82519b38c8e6f58.png"
 },
 {
 "victim": "amparomercadogourmet.com",
@@ -7283,8 +7334,8 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
@@ -8467,6 +8518,29 @@
 "users": 409,
 "third_parties": 24,
 "total": 443
+}
+},
+{
+"victim": "Advantech",
+"group": "thegentlemen",
+"country": "Taiwan",
+"sector": "Technology",
+"date": "2026-12-22T12:29:21.093181Z",
+"domain": "advantech.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 23,
+"users": 1650,
+"third_parties": 69,
+"total": 1742
 }
 },
 {
@@ -10363,29 +10437,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
