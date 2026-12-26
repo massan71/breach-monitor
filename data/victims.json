@@ -1,5 +1,915 @@
 [
 {
+"victim": "LyondellBasell",
+"group": "whitearmor",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T22:56:56.500215Z",
+"domain": "lyondellbasell.com",
+"description": "LyondellBasell is a global chemical company that produces polymers like polyethylene and polypropylene, plus olefins and chemical intermediates. It's one of the world's largest polyolefin producers and a leading licensor of polyolefin technologies.\n\nWe hold LyondellBasell's full HR document management system: 259,591 files including 31,193 PDFs, OCR'd documents, employee benefit plans, parental le",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41444"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 30,
+"users": 33,
+"third_parties": 69,
+"total": 132
+}
+},
+{
+"victim": "Afirme seguros MX",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:42.311291Z",
+"domain": "afirmeseguros.com",
+"description": "VENTA | REMEMBER CORTEX | @Azazel_A01 | Documentos · 2026-12-19 · 1 prueba",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41445"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 396,
+"third_parties": 0,
+"total": 396
+}
+},
+{
+"victim": "GNP Aseguradora mexicana",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:41.310215Z",
+"domain": "gnp.com.mx",
+"description": "VENTA | REMEMBER CORTEX | @Azazel_A01 | Polizas · 2026-12-19 · 1 prueba",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41446"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 75,
+"users": 4301,
+"third_parties": 121,
+"total": 4497
+}
+},
+{
+"victim": "DTN CHIAPAS WEBSHELL",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:40.240024Z",
+"domain": "dtn",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41447"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {}
+},
+{
+"victim": "Seguros Banorte",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:39.243330Z",
+"domain": "segurosbanorte.com",
+"description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | archivos internos + pdfs · 2026-12-22 · 1 prueba",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41448"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 666,
+"third_parties": 0,
+"total": 676
+}
+},
+{
+"victim": "DOCENTES CONALEP TAMAULIPAS",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:38.226187Z",
+"domain": "conaleptamaulipas.edu.mx",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | Documentos · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41449"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "SIA CCG UNAM WEBSHELL",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:37.156300Z",
+"domain": "unam.mx",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41450"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1741,
+"users": 59963,
+"third_parties": 5192,
+"total": 66896
+}
+},
+{
+"victim": "WEBSHELL SIIA UABC",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:36.163783Z",
+"domain": "uabc.mx",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41451"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 9,
+"users": 4714,
+"third_parties": 9,
+"total": 4732
+}
+},
+{
+"victim": "WEBSHELL CONSULTADEUDA LANUS GOB ARG",
+"group": "exodus",
+"country": "Argentina",
+"sector": "",
+"date": "2026-12-26T22:33:35.183184Z",
+"domain": "lanus.gob.ar",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41452"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 19,
+"users": 2799,
+"third_parties": 14,
+"total": 2832
+}
+},
+{
+"victim": "WEBSHELL CONCURSOS UFMT BR",
+"group": "exodus",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-26T22:33:34.166982Z",
+"domain": "ufmt.br",
+"description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41453"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 80,
+"users": 5393,
+"third_parties": 165,
+"total": 5638
+}
+},
+{
+"victim": "MIA AGS",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:32.138571Z",
+"domain": "mia",
+"description": "LEAK | REMEMBER CORTEX | @dopAwap | Documento · 2026-12-23",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41455"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {}
+},
+{
+"victim": "CFDI PUEBLA Defacement",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-26T22:33:30.114992Z",
+"domain": "puebla.gob.mx",
+"description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | Server · 2026-12-24 · 1 prueba",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41457"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 18,
+"users": 3419,
+"third_parties": 151,
+"total": 3588
+}
+},
+{
+"victim": "ORIX Asia Capital Limited",
+"group": "team13",
+"country": "Hong Kong",
+"sector": "",
+"date": "2026-12-26T22:33:28.996910Z",
+"domain": "orixasiacapital.com.hk",
+"description": "Data: 1.3 TB | FULL | Published",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41458"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/team13"
+}
+],
+"facts": {
+"data": "1.3 TB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Shanghai EZI Information System",
+"group": "team13",
+"country": "China",
+"sector": "",
+"date": "2026-12-26T22:33:27.998279Z",
+"domain": "ezisys.com",
+"description": "Data: 23.3 GB | FULL | Published",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41459"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/team13"
+}
+],
+"facts": {
+"data": "23.3 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "HBN",
+"group": "team13",
+"country": "China",
+"sector": "",
+"date": "2026-12-26T22:33:26.917094Z",
+"domain": "hbn.cn",
+"description": "Revenue: $300M | Data: 6.15 TB | Part 2/4 | Published",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41460"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/team13"
+}
+],
+"facts": {
+"revenue": "$300M",
+"data": "6.15 TB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "ChemPartner",
+"group": "team13",
+"country": "China",
+"sector": "",
+"date": "2026-12-26T22:33:25.921165Z",
+"domain": "chempartner.com",
+"description": "Revenue: $183.6M | Announced",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41461"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/team13"
+}
+],
+"facts": {
+"revenue": "$183.6M"
+},
+"infostealer": {
+"employees": 1,
+"users": 1,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "Loxone",
+"group": "samurai",
+"country": "Austria",
+"sector": "",
+"date": "2026-12-26T22:33:24.844706Z",
+"domain": "loxone.com",
+"description": "Manufacturing | Austria | 201.6 GB | Negotiating | Deadline: 2026-10-22T12:00:00+02:00",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41462"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/samurai"
+}
+],
+"facts": {
+"data": "201.6 GB",
+"deadline": "2026-10-22"
+},
+"infostealer": {
+"employees": 1,
+"users": 969,
+"third_parties": 1,
+"total": 971
+}
+},
+{
+"victim": "DENTONS/SIROTE",
+"group": "rx00rx",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T22:33:23.727719Z",
+"domain": "dentons.com",
+"description": "3,881 files · 622 folders · 13.26 GB of 95 GB | Deadline: 12/29/2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41463"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rx00rx"
+}
+],
+"facts": {
+"data": "13.26 GB"
+},
+"infostealer": {
+"employees": 9,
+"users": 106,
+"third_parties": 38,
+"total": 153
+}
+},
+{
+"victim": "굿닥",
+"group": "exfs",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T22:33:22Z",
+"domain": "goodoc.co.kr",
+"description": "www.goodoc.co.kr | Leaked Data Size:3.3GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41464"
+}
+],
+"facts": {
+"data": "3.3 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 61,
+"third_parties": 0,
+"total": 61
+}
+},
+{
+"victim": "굿닥",
+"group": "exfs",
+"country": "",
+"sector": "",
+"date": "2026-12-26T22:33:22.706110Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exfs%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "법무법인(유한) 현",
+"group": "exfs",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T22:33:21Z",
+"domain": "hyunlaw.co.kr",
+"description": "www.hyunlaw.co.kr | Leaked Data Size:247GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41465"
+}
+],
+"facts": {
+"data": "247 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "법무법인(유한) 현",
+"group": "exfs",
+"country": "",
+"sector": "",
+"date": "2026-12-26T22:33:21.627104Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exfs%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "신영",
+"group": "exfs",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T22:33:20Z",
+"domain": "shym.co.kr",
+"description": "www.shym.co.kr | Leaked Data Size:5.3TB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41466"
+}
+],
+"facts": {
+"data": "5.3 TB"
+},
+"infostealer": {
+"employees": 1,
+"users": 2,
+"third_parties": 1,
+"total": 4
+}
+},
+{
+"victim": "신영",
+"group": "exfs",
+"country": "",
+"sector": "",
+"date": "2026-12-26T22:33:20.531717Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exfs%20team"
+}
+],
+"facts": {}
+},
+{
+"victim": "Jodasexpoim",
+"group": "vantacore",
+"country": "India",
+"sector": "",
+"date": "2026-12-26T22:33:19.517039Z",
+"domain": "jodasexpoim.in",
+"description": "Company documents. | Website: https://jodasexpoim.in | Revenue: 7500000 | Data: 150 GB | Employees: 160 | Published: 11 Jun 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41467"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "160",
+"data": "150 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Dnkom",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:18.507986Z",
+"domain": "dnkom.ru",
+"description": "Customer database (full names, addresses, phone numbers) and employee database. | Website: https://dnkom.ru | Revenue: 1200000 | Data: 13 GB | Employees: 59 | Published: 21 Jun 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41468"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "59",
+"data": "13 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 4,
+"third_parties": 0,
+"total": 5
+}
+},
+{
+"victim": "Comandor",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:17.503299Z",
+"domain": "sm-komandor.ru",
+"description": "Financial Documents | Website: https://sm-komandor.ru | Revenue: 20000000 | Data: 10 GB | Employees: 13000 | Published: 31 Aug 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41469"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "13000",
+"data": "10 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Sngp.com",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:16.533800Z",
+"domain": "severneftegazprom.com",
+"description": "Financial and confidential company documents. | Website: https://severneftegazprom.com | Revenue: 0 | Data: 30 GB | Employees: 1000 | Published: 08 Sep 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41470"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "1000",
+"data": "30 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Sintek-NN",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:15.510162Z",
+"domain": "sintek-nn.ru",
+"description": "Internal documents, etc. | Website: https://www.sintek-nn.ru | Revenue: 890000 | Data: 50 GB | Employees: 500 | Published: 16 Oct 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41471"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "500",
+"data": "50 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "Akom",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:14.459048Z",
+"domain": "akom.ru",
+"description": "Internal documents, etc. | Website: https://akom.ru | Revenue: 12000000 | Data: 31 GB | Employees: 500 | Published: 20 Oct 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41472"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "500",
+"data": "31 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "ASCO",
+"group": "vantacore",
+"country": "Russia",
+"sector": "",
+"date": "2026-12-26T22:33:13.307250Z",
+"domain": "asco-asu.ru",
+"description": "Internal financial documents, employee work documents, and so on. | Website: https://www.asco-asu.ru | Revenue: 900000 | Data: 587 GB | Employees: 100 | Published: 04 Nov 2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41473"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vantacore"
+}
+],
+"facts": {
+"employees": "100",
+"data": "587 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Dosher Memorial Hospital",
+"group": "osiris2026",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T22:21:16.474898Z",
+"domain": "dosher.org",
+"description": "Countdown: 6d 22:50:22\nCountry: United States\nViews: 295\nSize: 156.61GB\nDate added: 2026-12-26\nRevenue $33,800,000\nEmployees 201-500",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41474"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"facts": {
+"revenue": "$33,800,000",
+"employees": "33,800,000",
+"data": "156.61 GB"
+},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
 "victim": "Blue Cross Blue Shield of North Dakota",
 "group": "redwire",
 "country": "United States",
@@ -128,7 +1038,7 @@
 "victim": "mantiscan",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Technology",
 "date": "2026-12-26T18:19:01.014939Z",
 "domain": "mantiscan.com",
 "description": "Business Services",
@@ -143,6 +1053,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWFudGlzY2FuQHFpbGlu"
 }
 ],
 "facts": {},
@@ -151,7 +1065,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-26T00:00:00Z"
 },
 {
 "victim": "The Standard Club",
@@ -1223,7 +2138,7 @@
 "country": "Mexico",
 "sector": "Energy & Utilities",
 "date": "2026-12-26T13:36:47.337593Z",
-"domain": "",
+"domain": "aguakan.com",
 "description": "Domicilio: calle, número, código postal, zona y localidad. Identificadores: número de cliente, folio y NIA. Servicio: tipo de uso y giro comercial. Ubicación operativa: ruta y sección de suministro. Consumo: historial gráfico de consumos facturados. Infraestructura: número de medidor, lectura inicial, lectura final y consumo registrado. Información financiera: importe unitario, importe total, IVA,",
 "attack_date": "2026-12-23T00:00:00Z",
 "data_size": "",
@@ -1234,9 +2149,18 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/YWd1YWthbkBFeG9kdXM="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41454"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Poder Judicial de baja california",
@@ -1255,6 +2179,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UG9kZXIgSnVkaWNpYWwgZGUgYmFqYSBjYWxpZm9ybmlhQEV4b2R1cw=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41456"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
 }
 ],
 "facts": {},
@@ -8793,12 +9725,7 @@
 ],
 "country_src": "ransomware.live",
 "facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"infostealer": {}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -11902,6 +12829,24 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {}
 },
 {
 "victim": "Punjab Milk Foods",
