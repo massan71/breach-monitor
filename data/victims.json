@@ -1,5 +1,36 @@
 [
 {
+"victim": "Walconsultant",
+"group": "climax",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-26T01:18:32.923641Z",
+"domain": "walconsultant.com",
+"description": "Sector: Construction | Website: https://walconsultant.com/ | 11,132 files · 32.80 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41366"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {
+"data": "32.80 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
 "victim": "Ventura Securities Limited",
 "group": "ammit",
 "country": "India",
@@ -32,7 +63,7 @@
 "victim": "ESMT (https://www.esmt.com.tw/en)",
 "group": "qilin",
 "country": "Taiwan",
-"sector": "",
+"sector": "Education",
 "date": "2026-12-25T20:19:07.056841Z",
 "domain": "esmt.com.tw",
 "description": "Business Services",
@@ -47,6 +78,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu"
 }
 ],
 "facts": {},
@@ -55,7 +90,9 @@
 "users": 7,
 "third_parties": 6,
 "total": 15
-}
+},
+"attack_date": "2026-12-25T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b69d91b9d59a3a6b50ef6b99a1331ff3.png"
 },
 {
 "victim": "Big Star Transportation",
@@ -9935,29 +9972,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
