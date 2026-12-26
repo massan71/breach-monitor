@@ -1,5 +1,68 @@
 [
 {
+"victim": "Cognex Corporation",
+"group": "takahashi",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T12:19:30.069429Z",
+"domain": "cognex.com",
+"description": "462 partners · 1,257 employees · 108,198 end-user companies · 15,474 buyer contacts · 129,957 orders · 5,978-SKU price book · sample public\nFull publication: 2027-01-16T23:59:59Z",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41376"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+],
+"facts": {
+"employees": "1,257",
+"deadline": "2027-01-16"
+},
+"infostealer": {
+"employees": 9,
+"users": 2221,
+"third_parties": 10,
+"total": 2240
+}
+},
+{
+"victim": "Rheem Manufacturing Company",
+"group": "takahashi",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T12:19:28.973344Z",
+"domain": "rheem.com",
+"description": "7,965,139 homeowner registrations · 81,958 contractor organizations · 18,962 user accounts · sample public\nFull publication: 2027-01-16T23:59:59Z",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41377"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takahashi"
+}
+],
+"facts": {
+"deadline": "2027-01-16"
+},
+"infostealer": {
+"employees": 12,
+"users": 153,
+"third_parties": 39,
+"total": 204
+}
+},
+{
 "victim": "akgun.com.tr",
 "group": "lockbit5",
 "country": "Turkey",
@@ -119,8 +182,8 @@
 "victim": "amparomercadogourmet.com",
 "group": "lockbit5",
 "country": "Argentina",
-"sector": "",
-"date": "2026-12-26T09:19:27.588905Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-26T09:00:22.311941Z",
 "domain": "amparomercadogourmet.com",
 "description": "Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que...",
 "city": "",
@@ -134,6 +197,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YW1wYXJvbWVyY2Fkb2dvdXJtZXQuY29tQGxvY2tiaXQ1"
 }
 ],
 "facts": {},
@@ -142,14 +209,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-26T08:02:00Z",
+"screenshot": "https://images.ransomware.live/victims/4fde6159e0cc83cd10fd33010f33c789.png"
 },
 {
 "victim": "durq.com.tw",
 "group": "lockbit5",
 "country": "Taiwan",
-"sector": "",
-"date": "2026-12-26T09:19:26.561332Z",
+"sector": "Manufacturing",
+"date": "2026-12-26T08:58:43.024549Z",
 "domain": "durq.com.tw",
 "description": "Founded in 1989, 聖傑機器工業股份有限公司 is one of the top five DIY power tool manufacturers in Taiwan, special...",
 "city": "",
@@ -163,6 +232,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZHVycS5jb20udHdAbG9ja2JpdDU="
 }
 ],
 "facts": {},
@@ -171,14 +244,16 @@
 "users": 0,
 "third_parties": 3,
 "total": 3
-}
+},
+"attack_date": "2026-12-26T08:03:00Z",
+"screenshot": "https://images.ransomware.live/victims/182da3336db21f5af54c815380a99652.png"
 },
 {
 "victim": "southhills.edu",
 "group": "lockbit5",
 "country": "United States",
-"sector": "",
-"date": "2026-12-26T09:19:25.501590Z",
+"sector": "Education",
+"date": "2026-12-26T08:58:00.749225Z",
 "domain": "southhills.edu",
 "description": "South Hills School of Business & Technology is a Central Pennsylvania trade school that offers caree...",
 "city": "",
@@ -192,6 +267,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c291dGhoaWxscy5lZHVAbG9ja2JpdDU="
 }
 ],
 "facts": {},
@@ -200,6 +279,45 @@
 "users": 1,
 "third_parties": 14,
 "total": 24
+},
+"attack_date": "2026-12-26T08:03:00Z",
+"screenshot": "https://images.ransomware.live/victims/55e05a95abf9b0603f0cadd535447ffa.png"
+},
+{
+"victim": "arkade.in",
+"group": "blackout",
+"country": "India",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-26T08:46:52.395684Z",
+"domain": "arkade.in",
+"description": "Arkade Developers Limited is an Indian real estate developer founded in 1... Leak deadline: 2027-01-15 23:00:00 UTC",
+"attack_date": "2026-12-26T08:46:38.624383Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/037cf6266c3bbc70fac17ebaff9c86ce.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXJrYWRlLmluQGJsYWNrb3V0"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41378"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackout"
+}
+],
+"facts": {
+"deadline": "2027-01-15"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -7154,10 +7272,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Not Found",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "",
+"domain": "www.gu*****n.co.kr",
 "description": "",
 "sources": [
 {
@@ -7165,7 +7283,14 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -10238,6 +10363,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
