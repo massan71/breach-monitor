@@ -1,5 +1,150 @@
 [
 {
+"victim": "SECO Architectural Systems",
+"group": "qilin",
+"country": "United States",
+"sector": "Construction",
+"date": "2026-12-26T17:20:29.778872Z",
+"domain": "secoinc.biz",
+"description": "Construction",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41417"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Heinrich Klöcker GmbH & Co. KG",
+"group": "qilin",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-26T17:20:28.682997Z",
+"domain": "kloecker.de",
+"description": "Electricity, Oil & Gas",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41418"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "JPaulJones™",
+"group": "qilin",
+"country": "United States",
+"sector": "Manufacturing",
+"date": "2026-12-26T17:20:27.476119Z",
+"domain": "jpauljoneslp.com",
+"description": "Holding Companies & Conglomerates",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41419"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Fiba Holding A.Ş.",
+"group": "qilin",
+"country": "Turkey",
+"sector": "Diversified Conglomerate",
+"date": "2026-12-26T17:07:38.405358Z",
+"domain": "fibagroup.com",
+"description": "Finance",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41423"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
+"victim": "CITIM (Clef pour l'intégration au travail des immigrants)",
+"group": "qilin",
+"country": "Canada",
+"sector": "Non-profit Organization",
+"date": "2026-12-26T17:07:37.306038Z",
+"domain": "citim.org",
+"description": "Consumer Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41424"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 72,
+"third_parties": 6,
+"total": 78
+}
+},
+{
 "victim": "Jennings County School",
 "group": "interlock",
 "country": "United States",
@@ -796,6 +941,54 @@
 "deadline": "2026-12-26"
 },
 "infostealer": {}
+},
+{
+"victim": "aguakan",
+"group": "exodus",
+"country": "Mexico",
+"sector": "Energy & Utilities",
+"date": "2026-12-26T13:36:47.337593Z",
+"domain": "",
+"description": "Domicilio: calle, número, código postal, zona y localidad. Identificadores: número de cliente, folio y NIA. Servicio: tipo de uso y giro comercial. Ubicación operativa: ruta y sección de suministro. Consumo: historial gráfico de consumos facturados. Infraestructura: número de medidor, lectura inicial, lectura final y consumo registrado. Información financiera: importe unitario, importe total, IVA,",
+"attack_date": "2026-12-23T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWd1YWthbkBFeG9kdXM="
+}
+],
+"facts": {}
+},
+{
+"victim": "Poder Judicial de baja california",
+"group": "exodus",
+"country": "Mexico",
+"sector": "Government & Defense",
+"date": "2026-12-26T13:36:08.293421Z",
+"domain": "pjbc.gob.mx",
+"description": "hemos accedido a los servidores de el poder judicial de baja california,descargando todas sus bases de datos y documentos,incluyen documentos judiciales y tramites. feliz noche buena!!",
+"attack_date": "2026-12-24T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UG9kZXIgSnVkaWNpYWwgZGUgYmFqYSBjYWxpZm9ybmlhQEV4b2R1cw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 11,
+"users": 125,
+"third_parties": 10,
+"total": 146
+}
 },
 {
 "victim": "Cognex Corporation",
@@ -3029,6 +3222,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41436"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -3059,6 +3260,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41437"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
 "facts": {
@@ -3576,6 +3785,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjMTBAT0JTT0ZU"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
 }
 ],
 "facts": {
@@ -4389,6 +4602,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41422"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/takeover"
 }
 ],
 "facts": {},
@@ -8186,7 +8407,7 @@
 "victim": "Company #9www.c**********.org",
 "group": "obsoft",
 "country": "United States",
-"sector": "",
+"sector": "Universities",
 "date": "2026-12-22T13:50:15Z",
 "domain": "company",
 "description": "Status: Pending | Size: — | Country: United States | Updated: Dec 22, 2026 9:00 AM UTC | Deadline: 2026-12-25T09:00:00.000Z",
@@ -11351,29 +11572,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -31233,6 +31431,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/c2NobWllZGluZy5jb21Ac2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41435"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -37374,6 +37580,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RW1hYXIgUHJvcGVydGllcyBQSlNDQE9CU09GVA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41420"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
 }
 ],
 "facts": {
@@ -40427,6 +40641,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/dXByb21hbmlhLnJvQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41426"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40454,6 +40676,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/ZS1tYXJrdC1iLmRlQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41427"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40470,7 +40700,7 @@
 "country": "Israel",
 "sector": "Professional Services",
 "date": "2026-12-09T21:18:48.432498Z",
-"domain": "",
+"domain": "tiferetd.co.il",
 "description": "The office was registered as a private company in Israel on December 20, 2009, with its registered address at 50 …",
 "attack_date": "2026-12-08T07:52:14.961061Z",
 "data_size": "",
@@ -40481,9 +40711,23 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VC4gRGFtdGktS3VsbGEsIExhdyBPZmZpY2VzQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41428"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "cpm-agriculture.co.th",
@@ -40502,6 +40746,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y3BtLWFncmljdWx0dXJlLmNvLnRoQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41429"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40529,6 +40781,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/aGF1Z2xhbmRncnVwcGVuLm5vQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41430"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40556,6 +40816,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Y2NrLWNpdHluZXR3b3JrLmNvbUBzYWZlcGF5"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41431"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40583,6 +40851,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/cGEtYnJhLmRlQHNhZmVwYXk="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41432"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40637,6 +40913,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/a29rZW5zaGEuanBAc2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41433"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -40664,6 +40948,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Z2Vyc3RncmFzZXIuZGVAc2FmZXBheQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41434"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/safepay"
 }
 ],
 "facts": {},
@@ -54476,11 +54768,15 @@
 "sector": "Professional Services",
 "date": "2026-12-02T22:22:17.215505Z",
 "domain": "appraisalsny.com",
-"description": "",
+"description": "Real Estate",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41425"
 }
 ],
 "facts": {},
