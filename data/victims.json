@@ -206,8 +206,8 @@
 "victim": "ROLAND BERGER",
 "group": "sanguis",
 "country": "Germany",
-"sector": "",
-"date": "2026-12-26T08:19:27.103305Z",
+"sector": "Professional Services",
+"date": "2026-12-26T06:55:59.191378Z",
 "domain": "rolandberger.com",
 "description": "CASE-16\nStatus: open\nRecords: 1,236\nSector: Strategy consulting\nPrice: $150,000",
 "city": "",
@@ -221,6 +221,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Uk9MQU5EIEJFUkdFUkBTYW5ndWlz"
 }
 ],
 "facts": {},
@@ -229,7 +233,9 @@
 "users": 9,
 "third_parties": 16,
 "total": 28
-}
+},
+"attack_date": "2026-12-26T06:55:43.414074Z",
+"screenshot": "https://images.ransomware.live/victims/83c1c49bd69d82e29a5ad66472c0a076.png"
 },
 {
 "victim": "Hamilton Insurance Group",
@@ -7148,10 +7154,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "South Korea",
-"sector": "Not Found",
+"country": "",
+"sector": "",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "www.gu*****n.co.kr",
+"domain": "",
 "description": "",
 "sources": [
 {
@@ -7159,14 +7165,7 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -10239,29 +10238,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
