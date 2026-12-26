@@ -1,31 +1,127 @@
 [
 {
-"victim": "The Standard Club",
-"group": "qilin",
+"victim": "Blue Cross Blue Shield of North Dakota",
+"group": "redwire",
 "country": "United States",
 "sector": "",
-"date": "2026-12-26T18:19:03.313423Z",
-"domain": "standardclub.org",
-"description": "Accounting Services",
+"date": "2026-12-26T21:19:38.184453Z",
+"domain": "bcbsnd.com",
+"description": "Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+ contract and member records, and 490k+ account records covering their individual, group, and stop-loss lines, with 1k+ of the contacts carrying Social Se",
 "city": "",
 "region": "",
 "published": false,
 "sources": [
 {
 "name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41438"
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41440"
 },
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
+"url": "https://www.ransomlook.io/group/redwire"
 }
 ],
-"facts": {},
+"facts": {
+"revenue": "$1.7B"
+},
 "infostealer": {
 "employees": 0,
-"users": 2,
+"users": 15,
+"third_parties": 1,
+"total": 16
+}
+},
+{
+"victim": "Eating Recovery Center",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T21:19:37.044315Z",
+"domain": "eatingrecoverycenter.com",
+"description": "Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue)\nWe hold 3.8M+ of their records on patients treated for eating disorders, including minors: 149k+ member plan records naming 93k+ patients, 1.4M+ coverage benefit records from inpatient to outpatient care, 1.9M+ form answers with names, date",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41441"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"facts": {
+"revenue": "$183M"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
 "third_parties": 0,
-"total": 2
+"total": 0
+}
+},
+{
+"victim": "Blue KC",
+"group": "redwire",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T21:19:35.968724Z",
+"domain": "bluekc.com",
+"description": "Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue)\nWe hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of them carrying Social Security Numbers, 169k+ medical and pharmacy claims naming providers and prescription drugs, including behavioral health medications,",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41442"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"facts": {
+"revenue": "$3.3B"
+},
+"infostealer": {
+"employees": 3,
+"users": 303,
+"third_parties": 5,
+"total": 311
+}
+},
+{
+"victim": "Yonsei University",
+"group": "obsoft",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-26T21:19:32.637663Z",
+"domain": "yonsei.ac.kr",
+"description": "Website: www.yonsei.ac.kr | Status: Pending | Size: 420.86GB | Country: South Korea | Updated: Dec 24, 2026 8:31 AM UTC | Deadline: 2026-12-26T21:00:00.000Z | University",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41443"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"facts": {
+"data": "420.86 GB",
+"deadline": "2026-12-26"
+},
+"infostealer": {
+"employees": 339,
+"users": 1675,
+"third_parties": 619,
+"total": 2633
 }
 },
 {
@@ -47,6 +143,121 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "The Standard Club",
+"group": "qilin",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-26T17:49:25.831183Z",
+"domain": "standardclub.org",
+"description": "Accounting Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41438"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIFN0YW5kYXJkIENsdWJAcWlsaW4="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+},
+"attack_date": "2026-12-26T00:00:00Z"
+},
+{
+"victim": "FIBONA GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Hospitality",
+"date": "2026-12-26T17:47:55.059162Z",
+"domain": "fibona.de",
+"description": "FIBONA GmbH is a German family-owned company based in Wiesbaden, founded in 1982, specializing in real estate, hospitality, and investments. The company develops and manages real estate projects, operates the LÉGÈRE hotel brand, and provides event management services.",
+"attack_date": "2026-12-26T17:47:23.016175Z",
+"data_size": "76 GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RklCT05BIEdtYkhAcGF5bG9hZA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "RKM-Arens Anlagenbau GmbH + Uhlig Wel-Cor GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-26T17:47:04.452337Z",
+"domain": "uhlig.eu",
+"description": "RKM-Arens Anlagenbau GmbH is a German engineering and plant construction company specializing in the design, manufacturing and installation of industrial plants, piping systems, boiler equipment and steel structures.  Uhlig Wel-Cor GmbH is a German manufacturer specializing in welded and clad pipes, corrosion- and erosion-resistant coatings, and components for industrial boilers and power generati",
+"attack_date": "2026-12-26T17:46:32.586419Z",
+"data_size": "320 GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Lahntechnik GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-26T17:46:13.934407Z",
+"domain": "lahntechnik.de",
+"description": "Lahntechnik GmbH is a German industrial company founded in 1958 and headquartered in Nassau, Germany. It specializes in the design and manufacture of customized industrial cooling systems, chillers, and process cooling solutions. The company produces approximately 14,000 cooling systems annually, serving more than 30 industries, including automotive, metallurgy, chemical, and medical technology.",
+"attack_date": "2026-12-26T17:45:41.783986Z",
+"data_size": "163 GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk"
 }
 ],
 "facts": {},
@@ -2026,6 +2237,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41347"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBTdG9uZUB0aGVnZW50bGVtZW4="
 }
 ],
 "facts": {},
@@ -2034,7 +2249,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-25T16:39:53Z"
 },
 {
 "victim": "Groupe Isautier",
@@ -2052,6 +2268,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41348"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JvdXBlIElzYXV0aWVyQHRoZWdlbnRsZW1lbg=="
 }
 ],
 "facts": {},
@@ -2060,7 +2280,8 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-25T16:25:28Z"
 },
 {
 "victim": "RD Logic",
@@ -2078,6 +2299,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41349"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkQgTG9naWNAdGhlZ2VudGxlbWVu"
 }
 ],
 "facts": {},
@@ -2086,7 +2311,8 @@
 "users": 3,
 "third_parties": 0,
 "total": 3
-}
+},
+"attack_date": "2026-12-25T16:15:44Z"
 },
 {
 "victim": "Medizinisches Versorgungszentrum Laim",
@@ -2104,6 +2330,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41350"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVkaXppbmlzY2hlcyBWZXJzb3JndW5nc3plbnRydW0gTGFpbUB0aGVnZW50bGVtZW4="
 }
 ],
 "facts": {},
@@ -2112,7 +2342,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-25T16:24:52Z"
 },
 {
 "victim": "Lueder Larkin Hunter",
@@ -2133,6 +2364,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THVlZGVyIExhcmtpbiBIdW50ZXJAdGhlZ2VudGxlbWVu"
 }
 ],
 "facts": {},
@@ -2141,7 +2376,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-25T15:50:03Z"
 },
 {
 "victim": "Citrus Grande Hotel Pattaya",
@@ -2162,6 +2398,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2l0cnVzIEdyYW5kZSBIb3RlbCBQYXR0YXlhQHRoZWdlbnRsZW1lbg=="
 }
 ],
 "facts": {},
@@ -2170,7 +2410,8 @@
 "users": 1,
 "third_parties": 20,
 "total": 35
-}
+},
+"attack_date": "2026-12-25T15:51:35Z"
 },
 {
 "victim": "Calbee America",
@@ -2191,6 +2432,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FsYmVlIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
 }
 ],
 "facts": {},
@@ -2199,7 +2444,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-25T15:52:13Z"
 },
 {
 "victim": "Licking Heights Local School District",
@@ -2220,6 +2466,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGlja2luZyBIZWlnaHRzIExvY2FsIFNjaG9vbCBEaXN0cmljdEB0aGVnZW50bGVtZW4="
 }
 ],
 "facts": {
@@ -2230,7 +2480,8 @@
 "users": 4,
 "third_parties": 78,
 "total": 82
-}
+},
+"attack_date": "2026-12-25T15:38:28Z"
 },
 {
 "victim": "Secure America",
@@ -2251,6 +2502,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2VjdXJlIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
 }
 ],
 "facts": {},
@@ -2259,7 +2514,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-25T15:44:46Z"
 },
 {
 "victim": "Lumos Nigeria",
@@ -2280,6 +2536,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THVtb3MgTmlnZXJpYUB0aGVnZW50bGVtZW4="
 }
 ],
 "facts": {},
@@ -2288,7 +2548,8 @@
 "users": 1,
 "third_parties": 13,
 "total": 14
-}
+},
+"attack_date": "2026-12-25T15:45:26Z"
 },
 {
 "victim": "Melimu",
@@ -2309,6 +2570,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWVsaW11QHRoZWdlbnRsZW1lbg=="
 }
 ],
 "facts": {},
@@ -2317,7 +2582,8 @@
 "users": 3532,
 "third_parties": 0,
 "total": 3534
-}
+},
+"attack_date": "2026-12-25T15:35:38Z"
 },
 {
 "victim": "Ventec Life Systems",
@@ -11636,29 +11902,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
