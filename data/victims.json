@@ -1,5 +1,208 @@
 [
 {
+"victim": "akgun.com.tr",
+"group": "lockbit5",
+"country": "Turkey",
+"sector": "",
+"date": "2026-12-26T09:19:32.060794Z",
+"domain": "akgun.com.tr",
+"description": "AKGÜN provides end-to-end next-generation technologies in the fields of health, telecommunications,...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41369"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 77,
+"users": 14,
+"third_parties": 27,
+"total": 118
+}
+},
+{
+"victim": "edkmonline.com",
+"group": "lockbit5",
+"country": "India",
+"sector": "",
+"date": "2026-12-26T09:19:30.986184Z",
+"domain": "dkmonline.com",
+"description": "DKM Online is a leading payroll outsourcing and HR compliance partner with over 38 years of experien...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41370"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "partexstargroup.com",
+"group": "lockbit5",
+"country": "Bangladesh",
+"sector": "",
+"date": "2026-12-26T09:19:29.937596Z",
+"domain": "partexstargroup.com",
+"description": "Partex Star Group is a diversified conglomerate that offers a wide range of products and services, i...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41371"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 15,
+"third_parties": 0,
+"total": 20
+}
+},
+{
+"victim": "ctrg.co.mz",
+"group": "lockbit5",
+"country": "Mozambique",
+"sector": "",
+"date": "2026-12-26T09:19:28.891116Z",
+"domain": "ctrg.co.mz",
+"description": "CTRG is a Mozambican joint venture company that operates a 175 MW gas-fired power plant located in R...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41372"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "amparomercadogourmet.com",
+"group": "lockbit5",
+"country": "Argentina",
+"sector": "",
+"date": "2026-12-26T09:19:27.588905Z",
+"domain": "amparomercadogourmet.com",
+"description": "Amparo Mercado Gourmet es un sueño familiar hecho realidad que nació hace 44 años. Una historia que...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41373"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "durq.com.tw",
+"group": "lockbit5",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-26T09:19:26.561332Z",
+"domain": "durq.com.tw",
+"description": "Founded in 1989, 聖傑機器工業股份有限公司 is one of the top five DIY power tool manufacturers in Taiwan, special...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41374"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "southhills.edu",
+"group": "lockbit5",
+"country": "United States",
+"sector": "",
+"date": "2026-12-26T09:19:25.501590Z",
+"domain": "southhills.edu",
+"description": "South Hills School of Business & Technology is a Central Pennsylvania trade school that offers caree...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41375"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 9,
+"users": 1,
+"third_parties": 14,
+"total": 24
+}
+},
+{
 "victim": "ROLAND BERGER",
 "group": "sanguis",
 "country": "Germany",
@@ -10036,29 +10239,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
