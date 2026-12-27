@@ -913,8 +913,8 @@
 "victim": "Blue Cross Blue Shield of North Dakota",
 "group": "redwire",
 "country": "United States",
-"sector": "",
-"date": "2026-12-26T21:19:38.184453Z",
+"sector": "Healthcare",
+"date": "2026-12-26T20:29:19.072191Z",
 "domain": "bcbsnd.com",
 "description": "Blue Cross Blue Shield of North Dakota is the state's largest health insurer and its Blue Cross Blue Shield licensee (bcbsnd.com, $1.7B revenue)\nWe hold 3M+ of their records: 500k+ contact records with names, birthdates, and home addresses, 1.7M+ contract and member records, and 490k+ account records covering their individual, group, and stop-loss lines, with 1k+ of the contacts carrying Social Se",
 "city": "",
@@ -928,6 +928,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ=="
 }
 ],
 "facts": {
@@ -938,14 +942,16 @@
 "users": 15,
 "third_parties": 1,
 "total": 16
-}
+},
+"attack_date": "2026-12-26T20:29:03.881980Z",
+"screenshot": "https://images.ransomware.live/victims/eca4b4350a89866e99eafcccba43f1c9.png"
 },
 {
 "victim": "Eating Recovery Center",
 "group": "redwire",
 "country": "United States",
-"sector": "",
-"date": "2026-12-26T21:19:37.044315Z",
+"sector": "Healthcare",
+"date": "2026-12-26T20:28:43.937650Z",
 "domain": "eatingrecoverycenter.com",
 "description": "Eating Recovery Center is the nation's leading eating-disorder treatment network, operating more than 30 centers nationwide (eatingrecovery.com, $183M revenue)\nWe hold 3.8M+ of their records on patients treated for eating disorders, including minors: 149k+ member plan records naming 93k+ patients, 1.4M+ coverage benefit records from inpatient to outpatient care, 1.9M+ form answers with names, date",
 "city": "",
@@ -959,6 +965,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl"
 }
 ],
 "facts": {
@@ -969,14 +979,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-26T20:28:28.195499Z",
+"screenshot": "https://images.ransomware.live/victims/a3692598b1170e4f66d6184fe60fcc49.png"
 },
 {
 "victim": "Blue KC",
 "group": "redwire",
 "country": "United States",
-"sector": "",
-"date": "2026-12-26T21:19:35.968724Z",
+"sector": "Healthcare",
+"date": "2026-12-26T20:28:08.132390Z",
 "domain": "bluekc.com",
 "description": "Blue KC is the largest not-for-profit health insurer in the Kansas City region (bluekc.com, $3.3B revenue)\nWe hold 880k+ of their records: 710k+ member records with names, dates of birth, and plan details covering every plan they offer, 680k+ of them carrying Social Security Numbers, 169k+ medical and pharmacy claims naming providers and prescription drugs, including behavioral health medications,",
 "city": "",
@@ -990,6 +1002,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redwire"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl"
 }
 ],
 "facts": {
@@ -1000,14 +1016,16 @@
 "users": 303,
 "third_parties": 5,
 "total": 311
-}
+},
+"attack_date": "2026-12-26T20:27:52.768126Z",
+"screenshot": "https://images.ransomware.live/victims/bd5a178e77d312d07656996231c74aef.png"
 },
 {
 "victim": "Yonsei University",
 "group": "obsoft",
 "country": "South Korea",
-"sector": "",
-"date": "2026-12-26T21:19:32.637663Z",
+"sector": "Education",
+"date": "2026-12-26T20:22:55.144977Z",
 "domain": "yonsei.ac.kr",
 "description": "Website: www.yonsei.ac.kr | Status: Pending | Size: 420.86GB | Country: South Korea | Updated: Dec 24, 2026 8:31 AM UTC | Deadline: 2026-12-26T21:00:00.000Z | University",
 "city": "",
@@ -1021,6 +1039,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/obsoft"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU"
 }
 ],
 "facts": {
@@ -1032,7 +1054,10 @@
 "users": 1675,
 "third_parties": 619,
 "total": 2633
-}
+},
+"attack_date": "2026-12-24T08:31:00Z",
+"data_size": "420.86GB",
+"screenshot": "https://images.ransomware.live/victims/dad576b5515cb4ba67d933a3e19cf0e5.png"
 },
 {
 "victim": "mantiscan",
@@ -1353,6 +1378,22 @@
 }
 },
 {
+"victim": "R & M Appraisal Reports",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-26T17:07:36.208396Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "Jennings County School",
 "group": "interlock",
 "country": "United States",
@@ -1483,6 +1524,22 @@
 "third_parties": 0,
 "total": 5
 }
+},
+{
+"victim": "Bệnh viện Đa khoa Khánh Hòa leaks",
+"group": "hyflock",
+"country": "",
+"sector": "",
+"date": "2026-12-26T14:18:45.686949Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {}
 },
 {
 "victim": "Blanco &amp; Etcheverry",
@@ -12858,6 +12915,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
