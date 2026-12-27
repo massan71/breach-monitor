@@ -1,5 +1,75 @@
 [
 {
+"victim": "Carlisle High School",
+"group": "rhysida",
+"country": "",
+"sector": "",
+"date": "2026-12-27T14:15:19.923454Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {}
+},
+{
+"victim": "Onefield",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-27T14:15:16.946330Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "Premier Stoneworks",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-27T14:15:15.655393Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
+"victim": "aliribio.com",
+"group": "everstake",
+"country": "",
+"sector": "",
+"date": "2026-12-27T14:14:50.336024Z",
+"domain": "aliribio.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Tiger Analytics",
 "group": "mimori",
 "country": "United States",
@@ -232,6 +302,37 @@
 }
 },
 {
+"victim": "St Cecelia Interparochial Catholic School",
+"group": "rhysida",
+"country": "United States",
+"sector": "Education",
+"date": "2026-12-27T10:41:37.693814Z",
+"domain": "st-cecelia.org",
+"description": "St Cecelia Interparochial Catholic School St. Cecelia Interparochial Catholic School, located in Clearwater, Florida, provides an academically rigorous and globally focused education for children from PreK-3 to eighth grade.    More",
+"attack_date": "2026-12-27T10:41:13.567950Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/a09080cbe9775a927e5913e4a0fc12ed.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "T** G****",
 "group": "paradox",
 "country": "",
@@ -256,7 +357,7 @@
 "victim": "LyondellBasell",
 "group": "whitearmor",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-26T22:56:56.500215Z",
 "domain": "lyondellbasell.com",
 "description": "LyondellBasell is a global chemical company that produces polymers like polyethylene and polypropylene, plus olefins and chemical intermediates. It's one of the world's largest polyolefin producers and a leading licensor of polyolefin technologies.\n\nWe hold LyondellBasell's full HR document management system: 259,591 files including 31,193 PDFs, OCR'd documents, employee benefit plans, parental le",
@@ -271,6 +372,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THlvbmRlbGxCYXNlbGxAV2hpdGVhcm1vcg=="
 }
 ],
 "facts": {},
@@ -279,7 +384,9 @@
 "users": 33,
 "third_parties": 69,
 "total": 132
-}
+},
+"attack_date": "2026-12-25T22:43:56.452098Z",
+"data_size": "150 GB"
 },
 {
 "victim": "Afirme seguros MX",
@@ -8498,29 +8605,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13269,6 +13353,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
