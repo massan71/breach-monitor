@@ -1598,7 +1598,7 @@
 "victim": "Heinrich Klöcker GmbH & Co. KG",
 "group": "qilin",
 "country": "Germany",
-"sector": "",
+"sector": "Distribution",
 "date": "2026-12-26T17:20:28.682997Z",
 "domain": "kloecker.de",
 "description": "Electricity, Oil & Gas",
@@ -4566,29 +4566,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/deda6f1c6bb5b31e36d5662715409334.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "eclipse",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-24T19:19:33.600447Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Regard Caméra",
@@ -8482,7 +8459,7 @@
 },
 {
 "victim": "Podt Alplain Group",
-"group": "thegentlemen",
+"group": "eclipse",
 "country": "Netherlands",
 "sector": "Manufacturing",
 "date": "2026-12-22T22:24:27.425790Z",
@@ -8491,7 +8468,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
+"url": "https://www.ransomlook.io/group/eclipse"
 },
 {
 "name": "Ransomfeed",
@@ -8502,6 +8479,7 @@
 "url": "https://www.ransomware.live/id/UG9kdCBBbHBsYWluIEdyb3VwQEVjbGlwc2U="
 }
 ],
+"country_src": "ransomware.live",
 "facts": {},
 "infostealer": {
 "employees": 0,
@@ -13261,6 +13239,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
