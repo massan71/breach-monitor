@@ -5089,6 +5089,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41294"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGFycm9pcyBWaWxsZXkgTWFpbGxvdCBCcm9jaGllckBhbnViaXM="
 }
 ],
 "facts": {},
@@ -5097,7 +5101,10 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-27T09:38:43.005209Z",
+"data_size": "991 GB",
+"screenshot": "https://images.ransomware.live/victims/c820281760e99490efebd4fa1a2464f2.png"
 },
 {
 "victim": "GKSS Limited",
@@ -8489,6 +8496,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -13239,29 +13269,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
@@ -30793,7 +30800,7 @@
 "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
 "group": "anubis",
 "country": "United States",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-16T01:21:42.768165Z",
 "domain": "cbngllc.com",
 "description": "Years of financial history exposed.",
@@ -30805,6 +30812,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=40474"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz"
 }
 ],
 "facts": {},
@@ -30813,7 +30824,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T09:39:37.493607Z",
+"data_size": "101 GB",
+"screenshot": "https://images.ransomware.live/victims/4215298e18db43960b2013d6a5c0d346.png"
 },
 {
 "victim": "Grupo Prilux",
