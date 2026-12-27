@@ -29,35 +29,6 @@
 }
 },
 {
-"victim": "aeonsemi.com",
-"group": "m3rx",
-"country": "United States",
-"sector": "Semiconductor and Electronic Component Manufacturing",
-"date": "2026-12-27T15:14:43.122752Z",
-"domain": "aeonsemi.com",
-"description": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking technologies designed for applications in automotive, robotics, and intelligent machines. The compan",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41491"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/m3rx"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "DBESL",
 "group": "emperador",
 "country": "Nigeria",
@@ -82,6 +53,41 @@
 "third_parties": 0,
 "total": 349
 }
+},
+{
+"victim": "aeonsemi.com",
+"group": "m3rx",
+"country": "United States",
+"sector": "Semiconductor and Electronic Component Manufacturing",
+"date": "2026-12-27T14:08:10.397244Z",
+"domain": "aeonsemi.com",
+"description": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking technologies designed for applications in automotive, robotics, and intelligent machines. The compan",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41491"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-27T14:07:28.121005Z",
+"screenshot": "https://images.ransomware.live/victims/5fe802a28c1e7ae35606b66b7cf7e8a2.png"
 },
 {
 "victim": "Carlisle High School",
@@ -793,7 +799,7 @@
 "victim": "MIA AGS",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Water distribution and supply",
 "date": "2026-12-26T22:33:32.138571Z",
 "domain": "mia",
 "description": "LEAK | REMEMBER CORTEX | @dopAwap | Documento · 2026-12-23",
@@ -1217,7 +1223,7 @@
 "victim": "Jodasexpoim",
 "group": "vantacore",
 "country": "India",
-"sector": "",
+"sector": "Pharmacy and drugs manufacturing",
 "date": "2026-12-26T22:33:19.517039Z",
 "domain": "jodasexpoim.in",
 "description": "Company documents. | Website: https://jodasexpoim.in | Revenue: 7500000 | Data: 150 GB | Employees: 160 | Published: 11 Jun 2026",
@@ -1249,7 +1255,7 @@
 "victim": "Dnkom",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-26T22:33:18.507986Z",
 "domain": "dnkom.ru",
 "description": "Customer database (full names, addresses, phone numbers) and employee database. | Website: https://dnkom.ru | Revenue: 1200000 | Data: 13 GB | Employees: 59 | Published: 21 Jun 2026",
@@ -1281,7 +1287,7 @@
 "victim": "Comandor",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Retail Groceries",
 "date": "2026-12-26T22:33:17.503299Z",
 "domain": "sm-komandor.ru",
 "description": "Financial Documents | Website: https://sm-komandor.ru | Revenue: 20000000 | Data: 10 GB | Employees: 13000 | Published: 31 Aug 2026",
@@ -1313,7 +1319,7 @@
 "victim": "Sngp.com",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Oil and Gas",
 "date": "2026-12-26T22:33:16.533800Z",
 "domain": "severneftegazprom.com",
 "description": "Financial and confidential company documents. | Website: https://severneftegazprom.com | Revenue: 0 | Data: 30 GB | Employees: 1000 | Published: 08 Sep 2026",
@@ -1345,7 +1351,7 @@
 "victim": "Sintek-NN",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Electrical Engineering and IT Services",
 "date": "2026-12-26T22:33:15.510162Z",
 "domain": "sintek-nn.ru",
 "description": "Internal documents, etc. | Website: https://www.sintek-nn.ru | Revenue: 890000 | Data: 50 GB | Employees: 500 | Published: 16 Oct 2026",
@@ -1377,7 +1383,7 @@
 "victim": "Akom",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Automotive",
 "date": "2026-12-26T22:33:14.459048Z",
 "domain": "akom.ru",
 "description": "Internal documents, etc. | Website: https://akom.ru | Revenue: 12000000 | Data: 31 GB | Employees: 500 | Published: 20 Oct 2026",
@@ -1409,7 +1415,7 @@
 "victim": "ASCO",
 "group": "vantacore",
 "country": "Russia",
-"sector": "",
+"sector": "Electrical Engineering and IT Services",
 "date": "2026-12-26T22:33:13.307250Z",
 "domain": "asco-asu.ru",
 "description": "Internal financial documents, employee work documents, and so on. | Website: https://www.asco-asu.ru | Revenue: 900000 | Data: 587 GB | Employees: 100 | Published: 04 Nov 2026",
@@ -1441,7 +1447,7 @@
 "victim": "Dosher Memorial Hospital",
 "group": "osiris2026",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-26T22:21:16.474898Z",
 "domain": "dosher.org",
 "description": "Countdown: 6d 22:50:22\nCountry: United States\nViews: 295\nSize: 156.61GB\nDate added: 2026-12-26\nRevenue $33,800,000\nEmployees 201-500",
@@ -8825,29 +8831,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13596,6 +13579,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
