@@ -1119,6 +1119,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RklCT05BIEdtYkhAcGF5bG9hZA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41475"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
 }
 ],
 "facts": {},
@@ -1146,6 +1154,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UktNLUFyZW5zIEFubGFnZW5iYXUgR21iSCArIFVobGlnIFdlbC1Db3IgR21iSEBwYXlsb2Fk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41476"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
 }
 ],
 "facts": {},
@@ -1173,6 +1189,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TGFobnRlY2huaWsgR21iSEBwYXlsb2Fk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41477"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
 }
 ],
 "facts": {},
@@ -9725,7 +9749,12 @@
 ],
 "country_src": "ransomware.live",
 "facts": {},
-"infostealer": {}
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -12829,24 +12858,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {}
 },
 {
 "victim": "Punjab Milk Foods",
