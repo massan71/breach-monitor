@@ -3,8 +3,8 @@
 "victim": "All K Dental Group of Menifee 🇺🇸",
 "group": "bravox",
 "country": "United States",
-"sector": "",
-"date": "2026-12-27T19:14:59.598688Z",
+"sector": "Healthcare",
+"date": "2026-12-27T18:45:00.817977Z",
 "domain": "allkidsdentalgroup.com",
 "description": "Dentistry, Orthodontics and Preventive Dental Care Services.",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bravox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94"
 }
 ],
 "facts": {},
@@ -26,7 +30,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T18:44:46.056190Z",
+"screenshot": "https://images.ransomware.live/victims/6afa0e896f1dc5e45703e107c0fc0ee8.png"
 },
 {
 "victim": "Bedford Swan Hotel and Thermal Spa",
@@ -8873,6 +8879,29 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13621,29 +13650,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
