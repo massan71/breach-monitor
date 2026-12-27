@@ -1,64 +1,23 @@
 [
 {
-"victim": "Carlisle High School",
-"group": "rhysida",
-"country": "",
+"victim": "aeonsemi.com",
+"group": "m3rx",
+"country": "United States",
 "sector": "",
-"date": "2026-12-27T14:15:19.923454Z",
-"domain": "",
-"description": "",
+"date": "2026-12-27T15:14:43.122752Z",
+"domain": "aeonsemi.com",
+"description": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking technologies designed for applications in automotive, robotics, and intelligent machines. The compan",
+"city": "",
+"region": "",
+"published": false,
 "sources": [
 {
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {}
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41491"
 },
 {
-"victim": "Onefield",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-27T14:15:16.946330Z",
-"domain": "",
-"description": "",
-"sources": [
-{
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "Premier Stoneworks",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-27T14:15:15.655393Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "aliribio.com",
-"group": "everstake",
-"country": "",
-"sector": "",
-"date": "2026-12-27T14:14:50.336024Z",
-"domain": "aliribio.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everstake"
+"url": "https://www.ransomlook.io/group/m3rx"
 }
 ],
 "facts": {},
@@ -68,6 +27,133 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "DBESL",
+"group": "emperador",
+"country": "",
+"sector": "",
+"date": "2026-12-27T14:43:00Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/emperador"
+}
+],
+"facts": {}
+},
+{
+"victim": "Carlisle High School",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-27T14:15:19.923454Z",
+"domain": "carlisleindians.org",
+"description": "Carlisle High School\nCarlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.\n\n\n\nMore",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41487"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 11,
+"total": 12
+}
+},
+{
+"victim": "Onefield",
+"group": "qilin",
+"country": "France",
+"sector": "",
+"date": "2026-12-27T14:15:16.946330Z",
+"domain": "onefield.io",
+"description": "Business Services",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41488"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 13,
+"total": 15
+}
+},
+{
+"victim": "Premier Stoneworks",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-27T14:15:15.655393Z",
+"domain": "premier-stoneworks.com",
+"description": "Building Materials",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41489"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "aliribio.com",
+"group": "everstake",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-27T11:36:59.732345Z",
+"domain": "aliribio.com",
+"description": "Biotechnology",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everstake"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41490"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-27T11:36:39.285591Z",
+"data_size": "2.05 TB",
+"screenshot": "https://images.ransomware.live/victims/f25a6415bd38be8c8100bc9f01f47edd.png"
 },
 {
 "victim": "Tiger Analytics",
@@ -322,6 +408,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41486"
 }
 ],
 "facts": {},
@@ -2032,6 +2122,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ=="
 }
 ],
 "facts": {
@@ -2043,7 +2137,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T10:56:41.842167Z",
+"data_size": "1200 GB",
+"screenshot": "https://images.ransomware.live/victims/4b5958eeaec36168732a1e1daee2195d.png"
 },
 {
 "victim": "W&amp;B Technology Ltd.",
@@ -2064,6 +2161,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ=="
 }
 ],
 "facts": {
@@ -2075,7 +2176,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T10:56:41.570521Z",
+"data_size": "100 GB",
+"screenshot": "https://images.ransomware.live/victims/88b99e7782ce70f993c9de5a61f290e0.png"
 },
 {
 "victim": "AMBASSADOR TOURS &amp; TRAVELS",
@@ -2096,6 +2200,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE="
 }
 ],
 "facts": {
@@ -2107,7 +2215,10 @@
 "users": 0,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-27T10:56:41.631285Z",
+"data_size": "600 GB",
+"screenshot": "https://images.ransomware.live/victims/bd36bf05394783a390fa530c41cc6754.png"
 },
 {
 "victim": "Teuto Bauelemente GmbH",
@@ -2128,6 +2239,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGV1dG8gQmF1ZWxlbWVudGUgR21iSEBndW5yYQ=="
 }
 ],
 "facts": {
@@ -2139,7 +2254,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T10:56:42.090675Z",
+"data_size": "60 GB",
+"screenshot": "https://images.ransomware.live/victims/4f42a089a69bcfece7abb9ec1e58c609.png"
 },
 {
 "victim": "Uknowbooks",
@@ -2160,12 +2278,19 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VWtub3dib29rc0BndW5yYQ=="
 }
 ],
 "facts": {
 "revenue": "$ 5,000,000",
 "data": "500 GB"
-}
+},
+"attack_date": "2026-12-27T10:57:03.939831Z",
+"data_size": "500 GB",
+"screenshot": "https://images.ransomware.live/victims/5d661975b94cf75f8647a9d5004156ec.png"
 },
 {
 "victim": "Winnitex",
@@ -2186,6 +2311,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2lubml0ZXhAZ3VucmE="
 }
 ],
 "facts": {
@@ -2197,13 +2326,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-27T10:57:04.344421Z",
+"data_size": "100 GB",
+"screenshot": "https://images.ransomware.live/victims/9e4013bc3e109b7f3ec5647452d6c025.png"
 },
 {
 "victim": "Lucinova",
 "group": "gunra",
 "country": "South Korea",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-26T14:18:35.968713Z",
 "domain": "lucinova.com",
 "description": "Location: Korea\nRevenue: US$ 100,000,000\nIndustry: Automotive Parts Manufacturing\nData size: 1000 GB",
@@ -2218,6 +2350,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/THVjaW5vdmFAZ3VucmE="
 }
 ],
 "facts": {
@@ -2229,7 +2365,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T10:57:05.259843Z",
+"data_size": "1000 GB",
+"screenshot": "https://images.ransomware.live/victims/a1fee410986890dc53f7047241aa95e3.png"
 },
 {
 "victim": "Careernet",
@@ -2250,6 +2389,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/gunra"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FyZWVybmV0QGd1bnJh"
 }
 ],
 "facts": {
@@ -2261,7 +2404,10 @@
 "users": 645,
 "third_parties": 0,
 "total": 645
-}
+},
+"attack_date": "2026-12-27T10:57:05.813999Z",
+"data_size": "50 GB",
+"screenshot": "https://images.ransomware.live/victims/cef57dd2c0a6c04c6ce751ea75677c91.png"
 },
 {
 "victim": "Towa Elex Co., Ltd.",
@@ -3202,7 +3348,7 @@
 "sector": "Financial Services",
 "date": "2026-12-25T21:19:15.546084Z",
 "domain": "venturasecurities.com",
-"description": "",
+"description": "We own their network. Trading platform, databases, file servers, everything. Client KYC documents, signed contract notes, PAN cards, Aadhaar IDs, trading history. Employee salaries, bank details. SEBI compliance records, accounting, bank transfers, source code. All backups wiped. Nothing left to restore. Data: finance, trading, personal data, identity documents, salaries, banks, source code.",
 "city": "",
 "region": "",
 "published": false,
@@ -3214,6 +3360,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/ammit"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ="
 }
 ],
 "facts": {},
@@ -3222,7 +3372,10 @@
 "users": 1,
 "third_parties": 0,
 "total": 1
-}
+},
+"attack_date": "2026-12-27T11:17:23.539454Z",
+"data_size": "19.5 GB",
+"screenshot": "https://images.ransomware.live/victims/f24838fed874e0a48bd32e8f56bc7ec3.png"
 },
 {
 "victim": "ESMT (https://www.esmt.com.tw/en)",
@@ -3543,6 +3696,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YWdlcml0LmN6QE1lbW9yeSBIb2xl"
 }
 ],
 "facts": {},
@@ -3551,7 +3708,8 @@
 "users": 7,
 "third_parties": 0,
 "total": 7
-}
+},
+"attack_date": "2026-12-26T00:00:00Z"
 },
 {
 "victim": "biodiffusione.net",
@@ -3601,6 +3759,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/memory%20hole"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGFuZ3JhbWludC5jb21ATWVtb3J5IEhvbGU="
 }
 ],
 "facts": {},
@@ -3609,7 +3771,8 @@
 "users": 0,
 "third_parties": 3,
 "total": 5
-}
+},
+"attack_date": "2026-12-26T00:00:00Z"
 },
 {
 "victim": "V&A Inc.",
@@ -7608,7 +7771,7 @@
 {
 "victim": "Transworld Systems",
 "group": "xcorp",
-"country": "",
+"country": "United States",
 "sector": "Logistics",
 "date": "2026-12-23T14:19:24.179247Z",
 "domain": "transworld",
@@ -7628,7 +7791,8 @@
 ],
 "facts": {
 "data": "848 MB"
-}
+},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Outreach AI",
@@ -8603,6 +8767,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -13355,29 +13542,6 @@
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
 },
 {
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Punjab Milk Foods",
 "group": "moneymessage",
 "country": "India",
@@ -13424,10 +13588,10 @@
 {
 "victim": "DICKINSON WRIGHT PLLC",
 "group": "xcorp",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-21T13:10:12Z",
-"domain": "",
+"domain": "dwlaw.com",
 "description": "",
 "sources": [
 {
@@ -13435,7 +13599,14 @@
 "url": "https://www.ransomlook.io/group/x%20corp"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Momentum Textiles & Wallcovering",
