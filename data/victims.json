@@ -1,9 +1,38 @@
 [
 {
+"victim": "Bedford Swan Hotel and Thermal Spa",
+"group": "rhysida",
+"country": "United Kingdom",
+"sector": "Hotel",
+"date": "2026-12-27T17:15:07.905531Z",
+"domain": "bedfordswanhotel.co.uk",
+"description": "Bedford Swan Hotel and Thermal Spa\nBedford Swan Hotel and Thermal Spa is a 4-star, Grade II* listed riverside hotel on The Embankment overlooking the Great Ouse River in Bedford, England, pairing 1794 coaching-inn roots with an on-site thermal spa and British dining. \n\n\n\nMore",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41493"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "aeonsemi.com",
 "group": "m3rx",
 "country": "United States",
-"sector": "",
+"sector": "Semiconductor and Electronic Component Manufacturing",
 "date": "2026-12-27T15:14:43.122752Z",
 "domain": "aeonsemi.com",
 "description": "+1(650) 308-9669  , Aeonsemi specializes in high-performance mixed-signal and DSP-centric communication integrated circuits, focusing on innovations in Ethernet networking and timing solutions. Their product offerings include multi-gigabit Ethernet PHYs, silicon oscillators, and advanced networking technologies designed for applications in automotive, robotics, and intelligent machines. The compan",
@@ -32,7 +61,7 @@
 "victim": "DBESL",
 "group": "emperador",
 "country": "Nigeria",
-"sector": "",
+"sector": "Oil and Gas",
 "date": "2026-12-27T14:43:00Z",
 "domain": "dbesl.com",
 "description": "Deep Blue Energy Services Limited (DBESL) \nNigeria, Lagos\n\nThe company declares the following areas of activity: \n- Engineering services for the oil and gas industry. \n- Project management. \n- Equipment supply and procurement. \n- Selection and provision of technical personnel. \n- IT and data management. \n- Technical training.\nPublication scheduled: 2027-01-10 14:43:58 UTC\nSize: 209.0 MB\nSectors: C",
@@ -58,8 +87,8 @@
 "victim": "Carlisle High School",
 "group": "rhysida",
 "country": "United States",
-"sector": "",
-"date": "2026-12-27T14:15:19.923454Z",
+"sector": "Education",
+"date": "2026-12-27T13:19:47.826502Z",
 "domain": "carlisleindians.org",
 "description": "Carlisle High School\nCarlisle Indians is an educational institution that provides a range of services including food services, nursing, and fine arts programs.\n\n\n\nMore",
 "sources": [
@@ -70,6 +99,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41487"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ=="
 }
 ],
 "facts": {},
@@ -78,14 +111,16 @@
 "users": 0,
 "third_parties": 11,
 "total": 12
-}
+},
+"attack_date": "2026-12-27T13:19:26.237855Z",
+"screenshot": "https://images.ransomware.live/victims/74aa8c020ca229b681e1432c77a47052.png"
 },
 {
 "victim": "Onefield",
 "group": "qilin",
 "country": "France",
-"sector": "",
-"date": "2026-12-27T14:15:16.946330Z",
+"sector": "Technology",
+"date": "2026-12-27T13:18:56.600104Z",
 "domain": "onefield.io",
 "description": "Business Services",
 "sources": [
@@ -96,6 +131,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41488"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4="
 }
 ],
 "facts": {},
@@ -104,14 +143,15 @@
 "users": 2,
 "third_parties": 13,
 "total": 15
-}
+},
+"attack_date": "2026-12-27T00:00:00Z"
 },
 {
 "victim": "Premier Stoneworks",
 "group": "qilin",
 "country": "United States",
-"sector": "",
-"date": "2026-12-27T14:15:15.655393Z",
+"sector": "Manufacturing",
+"date": "2026-12-27T13:17:34.337363Z",
 "domain": "premier-stoneworks.com",
 "description": "Building Materials",
 "sources": [
@@ -122,6 +162,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41489"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJlbWllciBTdG9uZXdvcmtzQHFpbGlu"
 }
 ],
 "facts": {},
@@ -130,7 +174,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-27T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/e5a0a062487ec14db3b91d81489b9a18.png"
 },
 {
 "victim": "aliribio.com",
@@ -169,7 +215,7 @@
 "victim": "Tiger Analytics",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "IT Services and IT Consulting",
 "date": "2026-12-27T11:34:43.120346Z",
 "domain": "tigeranalytics.com",
 "description": "Tiger Analytics specializes in AI and advanced analytics solutions tailored for enterprises, addressing complex challenges with clarity and actionable insights. Their services encompass strategy and advisory, data modernization, AI engineering, and operationalizing insights across various industries including retail, healthcare, and manufacturing. The company aims to empower clients through innova",
@@ -198,7 +244,7 @@
 "victim": "Focus Partners",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Wealth Management",
 "date": "2026-12-27T11:34:41.795579Z",
 "domain": "focuspartners.com",
 "description": "Focus Partners Wealth is a premier independent Registered Investment Advisor (RIA) that provides comprehensive, fiduciary-led wealth management and financial planning services for individual investors, high-net-worth families, and institutional clients. Recognized as a leader in the industry and featured on the Barron's 2025 Top 100 RIA Firms' Mega List, the firm distinguishes itself through a per",
@@ -227,7 +273,7 @@
 "victim": "Blank Rome",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-27T11:34:40.778003Z",
 "domain": "blankrome.com",
 "description": "What started in 1946 as two lawyers practicing together in one city has grown into an Am Law 100 firm with 750 attorneys working collaboratively to serve clients in 16 offices across the United States and internationally. Nearly 80 years later, we remain committed to our clients and communities, to discovering opportunity amid change, and to making history together.",
@@ -256,7 +302,7 @@
 "victim": "GRSM",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-27T11:34:39.644117Z",
 "domain": "grsm.com",
 "description": "Offered $35.000 for deletion of files. GRSM50 is a company that operates in the Law Firms & Legal Services industry. It employs 1000to4999 people and has 250Mto500M of revenue. The company is headquartered in San Francisco, California.",
@@ -285,7 +331,7 @@
 "victim": "Williams Mullen",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-27T11:34:38.553874Z",
 "domain": "williamsmullen.com",
 "description": "Founded in 1909 and headquartered in Richmond, Virginia, Williams Mullen is a full-service law firm that provides legal services, ranging from antitrust and business expansion to petroleum and trusts and estates administration.",
@@ -314,7 +360,7 @@
 "victim": "Best Best & Krieger LLP",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-27T11:34:37.460634Z",
 "domain": "bbklaw.com",
 "description": "Established in 1891, Best Best & Krieger is a law firm. They are headquartered in Riverside, California.",
@@ -343,7 +389,7 @@
 "victim": "Apex Group",
 "group": "mimori",
 "country": "Bermuda",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-27T11:34:36.403469Z",
 "domain": "apexgroup.com",
 "description": "Apex Group Ltd., established in Bermuda in 2003, is a global financial services provider. Apex delivers an extensive range of services to asset managers, capital markets, private clients and family offices. The Group has continually improved and evolved its capabilities to offer a single-source solution through establishing the broadest range of services in the industry; including fund services, d",
@@ -372,7 +418,7 @@
 "victim": "Steptoe & Johnson",
 "group": "mimori",
 "country": "United States",
-"sector": "",
+"sector": "Legal Services",
 "date": "2026-12-27T11:34:35.362141Z",
 "domain": "steptoe.com",
 "description": "StepTechToe is an AI, Data & Digital Regulation Blog that provides insights and analysis on the regulatory frameworks governing digital services, including data protection, privacy, and cybersecurity. The blog covers developments in the United States, European Union, United Kingdom, and globally, helping clients navigate the complexities of legal challenges in the digital landscape. It aims to kee",
@@ -492,7 +538,7 @@
 "victim": "Afirme seguros MX",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-26T22:33:42.311291Z",
 "domain": "afirmeseguros.com",
 "description": "VENTA | REMEMBER CORTEX | @Azazel_A01 | Documentos · 2026-12-19 · 1 prueba",
@@ -521,7 +567,7 @@
 "victim": "GNP Aseguradora mexicana",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-26T22:33:41.310215Z",
 "domain": "gnp.com.mx",
 "description": "VENTA | REMEMBER CORTEX | @Azazel_A01 | Polizas · 2026-12-19 · 1 prueba",
@@ -573,7 +619,7 @@
 "victim": "Seguros Banorte",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-26T22:33:39.243330Z",
 "domain": "segurosbanorte.com",
 "description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | archivos internos + pdfs · 2026-12-22 · 1 prueba",
@@ -602,7 +648,7 @@
 "victim": "DOCENTES CONALEP TAMAULIPAS",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Schools",
 "date": "2026-12-26T22:33:38.226187Z",
 "domain": "conaleptamaulipas.edu.mx",
 "description": "VENTA | REMEMBER CORTEX | @soysalvaje | Documentos · 2026-12-22",
@@ -631,7 +677,7 @@
 "victim": "SIA CCG UNAM WEBSHELL",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Universities",
 "date": "2026-12-26T22:33:37.156300Z",
 "domain": "unam.mx",
 "description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
@@ -660,7 +706,7 @@
 "victim": "WEBSHELL SIIA UABC",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Universities",
 "date": "2026-12-26T22:33:36.163783Z",
 "domain": "uabc.mx",
 "description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
@@ -689,7 +735,7 @@
 "victim": "WEBSHELL CONSULTADEUDA LANUS GOB ARG",
 "group": "exodus",
 "country": "Argentina",
-"sector": "",
+"sector": "Local administrations",
 "date": "2026-12-26T22:33:35.183184Z",
 "domain": "lanus.gob.ar",
 "description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
@@ -718,7 +764,7 @@
 "victim": "WEBSHELL CONCURSOS UFMT BR",
 "group": "exodus",
 "country": "Brazil",
-"sector": "",
+"sector": "Universities",
 "date": "2026-12-26T22:33:34.166982Z",
 "domain": "ufmt.br",
 "description": "VENTA | REMEMBER CORTEX | @soysalvaje | RCE · 2026-12-22",
@@ -770,7 +816,7 @@
 "victim": "CFDI PUEBLA Defacement",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
+"sector": "Government and administrations",
 "date": "2026-12-26T22:33:30.114992Z",
 "domain": "puebla.gob.mx",
 "description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | Server · 2026-12-24 · 1 prueba",
@@ -951,7 +997,7 @@
 "victim": "Loxone",
 "group": "samurai",
 "country": "Austria",
-"sector": "",
+"sector": "Automation Machinery Manufacturing",
 "date": "2026-12-26T22:33:24.844706Z",
 "domain": "loxone.com",
 "description": "Manufacturing | Austria | 201.6 GB | Negotiating | Deadline: 2026-10-22T12:00:00+02:00",
@@ -8779,6 +8825,29 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13527,29 +13596,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
