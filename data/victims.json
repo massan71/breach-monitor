@@ -1,5 +1,77 @@
 [
 {
+"victim": "stoneridgeinsurance.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-28T22:14:55.402511Z",
+"domain": "stoneridgeinsurance.ca",
+"description": "StoneRidge Insurance — DATA BREACH. 17.75 GB of data was leaked, including 38,631 files: policy documents, financial data, internal strategies, and audit records. If you think yo...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41561"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {
+"data": "17.75 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Zebu Share And Wealth Managements Private Limited",
+"group": "medusalocker",
+"country": "India",
+"sector": "",
+"date": "2026-12-28T22:14:53Z",
+"domain": "zebuetrade.com",
+"description": "Indian stockbroking and wealth management company serving clients across equity, futures and options, and commodity segments on the NSE, BSE and MCX exchanges with CDSL depository services. The archive holds client statements of accounts, contract notes, bill and debit summaries, margin and collateral status reports, delivery and fixed-deposit alerts, open position and allocation workings, demat h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41562"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 142,
+"third_parties": 3,
+"total": 145
+}
+},
+{
+"victim": "Zebu Share And Wealth Managements Private Limited",
+"group": "bavacai",
+"country": "",
+"sector": "",
+"date": "2026-12-28T22:14:53.777640Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bavacai"
+}
+],
+"facts": {}
+},
+{
 "victim": "Deloitte",
 "group": "wasp",
 "country": "United Kingdom",
@@ -10896,6 +10968,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
