@@ -77,6 +77,34 @@ def threatfox():
                     "tags": ", ".join(t for t in (r.get("tags") or []) if isinstance(t, str))[:200]})
     return out
 
+# Platforms where anyone can open a page: a single malicious name on them is fine, the platform itself is not.
+SHARED_HOSTS = {"blogspot.com", "cloudfront.net", "discord.com", "discord.gg", "discordapp.com", "duckdns.org", "firebaseapp.com", "github.io", "gitlab.com", "gitlab.io",
+                "bitbucket.org", "herokuapp.com", "netlify.app", "ngrok.io", "ngrok-free.app", "no-ip.org", "ddns.net", "hopto.org", "zapto.org", "pages.dev", "workers.dev", "r2.dev",
+                "trycloudflare.com", "vercel.app", "web.app", "weebly.com", "wixsite.com", "wordpress.com", "azurewebsites.net", "windows.net", "amazonaws.com", "googleapis.com",
+                "pastebin.com", "telegram.org", "t.me", "steamcommunity.com", "mediafire.com", "mega.nz", "transfer.sh", "webhook.site", "onrender.com", "glitch.me", "replit.app",
+                "archive.org", "youtu.be", "bit.ly", "tinyurl.com", "x.com", "twitter.com", "instagram.com", "linkedin.com", "reddit.com", "whatsapp.com", "slack.com", "notion.site"}
+DOMAIN = re.compile(r"(?=.{4,253}\Z)([a-z0-9_]([a-z0-9_-]{0,61}[a-z0-9_])?\.)+[a-z][a-z0-9-]{0,61}[a-z0-9]")
+
+def threatfox_domains(min_confidence=75):
+    """{domain: malware} seen by ThreatFox in the last 7 days, for the domain blocklist. Not a list of IoCs for the
+    dashboard: only names, only with a high confidence, never a shared platform or a well-known site."""
+    if not ABUSE_KEY:
+        return {}
+    d = json.loads(get("https://threatfox-api.abuse.ch/api/v1/", headers={"Auth-Key": ABUSE_KEY, "Content-Type": "application/json"},
+                       data=json.dumps({"query": "get_iocs", "days": 7}).encode()))
+    out = {}
+    for r in d.get("data") or []:
+        if not isinstance(r, dict) or r.get("ioc_type") != "domain" or r.get("is_compromised") in (True, 1, "1", "true"):
+            continue  # a hacked legitimate site is not a malicious domain
+        v = str(r.get("ioc") or "").strip().lower().rstrip(".")
+        try:
+            sure = int(r.get("confidence_level") or 0) >= min_confidence
+        except (TypeError, ValueError):
+            sure = False
+        if sure and DOMAIN.fullmatch(v) and v.removeprefix("www.") not in SHARED_HOSTS:
+            out[v] = str(r.get("malware_printable") or "")
+    return out
+
 @source("URLhaus", kind="iocs", url="https://urlhaus.abuse.ch", key_env="ABUSECH_AUTH_KEY")
 def urlhaus():
     if not ABUSE_KEY:

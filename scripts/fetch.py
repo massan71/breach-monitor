@@ -15,7 +15,7 @@ from connectors.core import (meta_of, UA, NOW, errors, CVE_RE, get, get_json, is
 from connectors.ransomware import (ransomware_live, ransomfeed, ransomlook, ecrime)
 from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_pocs, exploitdb, nvd, circl_sightings, osv_recent, epss_scores)
 from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
-from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, urlhaus, malwarebazaar, openphish, phishtank)
+from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, threatfox_domains, urlhaus, malwarebazaar, openphish, phishtank)
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
@@ -1908,6 +1908,16 @@ def drop_benign_iocs(iocs):
         print(f"[warn] IoCs: dropped {len(iocs) - len(keep)} private or well-known indicators", file=sys.stderr)
     return keep
 
+def write_blocklist(domains, outdir, generated):
+    """api/domains.txt: malicious domains for a DNS filter (EzyOpn, OPNsense, AdGuard Home, Pi-hole...), one "*.domain" per line."""
+    names = sorted(d for d in domains if not benign_ioc({"type": "domain", "ioc": d}))
+    if not names:
+        return 0  # better no file than an empty one: who downloads it keeps the last good copy
+    with open(os.path.join(outdir, "api", "domains.txt"), "w", encoding="utf-8") as f:
+        f.write(f"# Red Pill: malware domains seen by ThreatFox (abuse.ch) in the last 7 days, confidence 75 or more\n# Generated: {generated}\n# Entries: {len(names)}\n")
+        f.write("".join(f"*.{d}\n" for d in names))
+    return len(names)
+
 def csv_cell(x):
     """CSV value that a spreadsheet will not run as a formula."""
     x = "" if x is None else str(x)
@@ -1999,7 +2009,7 @@ def write_exports(data, outdir):
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
     json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
-               "exports": {"iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
+               "exports": {"domain_blocklist": base + "api/domains.txt", "iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
                            "attack_matrix": base + "attack.json", "misp_feed": base + "misp/manifest.json", "attack_navigator_layer": base + "api/attack/active-groups.json"},
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
@@ -2686,6 +2696,11 @@ def main(outpath):
         print(f"[error] ATT&CK matrix: {e}", file=sys.stderr)
     data["mitre"].pop("catalog", None)
     write_exports(data, os.path.dirname(outpath) or ".")
+    try:  # domain blocklist: an extra, never blocks the update
+        print(f'[ok] Domain blocklist: {write_blocklist(threatfox_domains(), os.path.dirname(outpath) or ".", data["generated"])}', file=sys.stderr)
+    except Exception as e:
+        errors.append(f"Domain blocklist: {e}")
+        print(f"[error] Domain blocklist: {e}", file=sys.stderr)
     try:  # MISP feed: an extra, never blocks the update
         write_misp(data, os.path.dirname(outpath) or ".")
     except Exception as e:
