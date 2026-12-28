@@ -29,39 +29,6 @@
 }
 },
 {
-"victim": "Burns & Bynum",
-"group": "osiris2026",
-"country": "United States",
-"sector": "",
-"date": "2026-12-28T14:19:22.812655Z",
-"domain": "burnsbynum.com",
-"description": "Countdown: 3d 22:01:42\nCountry: United States\nViews: 673\nSize: 80.08GB\nDate added: 2026-12-28\nRevenue $5,000,000\nEmployees 11-50",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41523"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/osiris2026"
-}
-],
-"facts": {
-"revenue": "$5,000,000",
-"employees": "5,000,000",
-"data": "80.08 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "BMB Gesellschaft für Materialprüfung mbH",
 "group": "payload",
 "country": "Germany",
@@ -76,64 +43,6 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41518"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "NIPAL",
-"group": "payload",
-"country": "Italy",
-"sector": "",
-"date": "2026-12-28T13:15:40.665503Z",
-"domain": "nipal.eu",
-"description": "NIPAL is an Italian company founded in 1972 in Florence, specializing in premium leather garments, jackets, down jackets, and textile products. The company combines traditional Italian craftsmanship, handmade production, and modern technologies, managing its own brands, including Fontanelli, AFG1972, and Stilnology.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41519"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Silbersiepe Immobilien",
-"group": "payload",
-"country": "Germany",
-"sector": "",
-"date": "2026-12-28T13:15:39.674970Z",
-"domain": "silbersiepe.de",
-"description": "Silbersiepe Immobilien is a German real estate company based in Hagen, specializing in property services. Its activities include property sales, rentals, property management, and real estate valuation.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41520"
 },
 {
 "name": "RansomLook",
@@ -205,6 +114,117 @@
 "third_parties": 0,
 "total": 6
 }
+},
+{
+"victim": "NIPAL",
+"group": "payload",
+"country": "Italy",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-28T11:46:40.424798Z",
+"domain": "nipal.eu",
+"description": "NIPAL is an Italian company founded in 1972 in Florence, specializing in premium leather garments, jackets, down jackets, and textile products. The company combines traditional Italian craftsmanship, handmade production, and modern technologies, managing its own brands, including Fontanelli, AFG1972, and Stilnology.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41519"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-28T11:45:37.096431Z",
+"data_size": "13 GB",
+"screenshot": "https://images.ransomware.live/victims/0185cd8025e9acbed936f8a75ec3661f.png"
+},
+{
+"victim": "Silbersiepe Immobilien",
+"group": "payload",
+"country": "Germany",
+"sector": "Other",
+"date": "2026-12-28T11:45:18.517989Z",
+"domain": "silbersiepe.de",
+"description": "Silbersiepe Immobilien is a German real estate company based in Hagen, specializing in property services. Its activities include property sales, rentals, property management, and real estate valuation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41520"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-28T11:43:57.097932Z",
+"data_size": "60 GB",
+"screenshot": "https://images.ransomware.live/victims/fcbb9e8e43f57d99e493a2053ba5f8b4.png"
+},
+{
+"victim": "Burns & Bynum",
+"group": "osiris2026",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-28T11:43:37.504453Z",
+"domain": "burnsbynum.com",
+"description": "Countdown: 3d 22:01:42\nCountry: United States\nViews: 673\nSize: 80.08GB\nDate added: 2026-12-28\nRevenue $5,000,000\nEmployees 11-50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41523"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QnVybnMgJiBCeW51bUBvc2lyaXM="
+}
+],
+"facts": {
+"revenue": "$5,000,000",
+"employees": "5,000,000",
+"data": "80.08 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-28T00:00:00Z",
+"data_size": "80.08GB"
 },
 {
 "victim": "C******* C***********",
@@ -10081,29 +10101,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
