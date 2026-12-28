@@ -1,5 +1,121 @@
 [
 {
+"victim": "BMB Gesellschaft für Materialprüfung mbH",
+"group": "payload",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-28T13:15:41.657746Z",
+"domain": "bmb-ndt.de",
+"description": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection methods, including X-ray testing, computed tomography (CT), and ultrasonic testing, serving industries such as automotive, aerospace, and rail. BMB also provides technical consulting, testing equipmen",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41518"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "NIPAL",
+"group": "payload",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-28T13:15:40.665503Z",
+"domain": "nipal.eu",
+"description": "NIPAL is an Italian company founded in 1972 in Florence, specializing in premium leather garments, jackets, down jackets, and textile products. The company combines traditional Italian craftsmanship, handmade production, and modern technologies, managing its own brands, including Fontanelli, AFG1972, and Stilnology.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41519"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Silbersiepe Immobilien",
+"group": "payload",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-28T13:15:39.674970Z",
+"domain": "silbersiepe.de",
+"description": "Silbersiepe Immobilien is a German real estate company based in Hagen, specializing in property services. Its activities include property sales, rentals, property management, and real estate valuation.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41520"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "REMASA",
+"group": "payload",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-28T13:15:38.621395Z",
+"domain": "remasa.es",
+"description": "REMASA is a Spanish family-owned construction and property development company based in Almería, established in 1969. The company specializes in residential construction, building renovation and refurbishment, commercial property rentals, and the development of its own residential projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41521"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "QS Informatica",
 "group": "payload",
 "country": "Italy",
@@ -9884,29 +10000,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -14663,6 +14756,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
