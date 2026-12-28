@@ -1,5 +1,333 @@
 [
 {
+"victim": "Amkor Technology",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T21:01:31Z",
+"domain": "amkor.com",
+"description": "Amkor Technology (NASDAQ: AMKR) of Tempe, Arizona, founded in 1968, is the largest US-based chip packaging and test contractor and the world's No. 2 OSAT, with about 30,800 staff and plants in Korea, Taiwan, China, Malaysia, Vietnam, Japan and Portugal. CEO Kevin Engel, in post since January 2026, and CFO Megan Faust run it; the Kim family holds 49.5%. 2025 revenue was $6.71bn (+6%) with",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41543"
+}
+],
+"facts": {
+"revenue": "$6.71bn"
+},
+"infostealer": {
+"employees": 41,
+"users": 102,
+"third_parties": 65,
+"total": 208
+}
+},
+{
+"victim": "ASE Technology Holding",
+"group": "thegentlemen",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-28T21:01:30Z",
+"domain": "aseglobal.com",
+"description": "ASE Technology Holding (TWSE: 3711, NYSE: ASX) of Kaohsiung, Taiwan, formed in 2018 from the merger of ASE and SPIL, is the world's largest chip packaging and test company, with about 119,000 employees across Taiwan, China, Korea, Japan, Malaysia and Vietnam. Chairman Jason C.S. Chang, president Richard H.P. Chang and COO Tien Wu run it with CFO Joseph Tung; insiders hold about a qu",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41544"
+}
+],
+"facts": {
+"employees": "119,000"
+},
+"infostealer": {
+"employees": 9,
+"users": 192,
+"third_parties": 31,
+"total": 232
+}
+},
+{
+"victim": "IBM",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T21:01:29Z",
+"domain": "ibm.com",
+"description": "IBM (NYSE: IBM), founded in 1911 and based in Armonk, New York, is led by chairman and CEO Arvind Krishna with CFO James Kavanaugh and employs 264,300 people in over 175 countries. 2025 revenue was $67.5bn (+8%), with free cash flow of $14.7bn and operating EPS of $11.59; Software was 44% of revenue, Consulting 31% and Infrastructure 23%. Q3 2026 revenue rose 5% to $17.1bn as Software grew",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41545"
+}
+],
+"facts": {
+"revenue": "$67.5bn"
+},
+"infostealer": {
+"employees": 4236,
+"users": 250415,
+"third_parties": 2847,
+"total": 257498
+}
+},
+{
+"victim": "ams OSRAM",
+"group": "thegentlemen",
+"country": "Austria",
+"sector": "",
+"date": "2026-12-28T21:01:28Z",
+"domain": "ams-osram.com",
+"description": "ams OSRAM (SIX: AMS), based in Premstätten, Austria with co-headquarters in Munich, fuses the 1981-founded ams with OSRAM, whose brand turns 120 in 2026; Aldo Kamper is CEO and Rainer Irle CFO, and it employs about 18,500 people. 2025 revenue was €3.32bn (-3%) with an 18.3% adjusted EBITDA margin; Q3 2026 revenue was €829m with a 16.3% margin, while the €372m gain on selling the non-",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41546"
+}
+],
+"facts": {
+"revenue": "€3.32bn"
+},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 48,
+"total": 49
+}
+},
+{
+"victim": "Siliconware Precision Industries",
+"group": "thegentlemen",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-28T21:01:27Z",
+"domain": "spil.com.tw",
+"description": "Siliconware Precision Industries (SPIL) of Taichung, founded in May 1984, has been a wholly owned unit of ASE Technology Holding since the 2018 share exchange that delisted it from Taipei and Nasdaq; chairman and CEO C.W. Tsai leads 32,000 employees. It operates plants in Taichung, Changhua, Yunlin, Hsinchu and Tainan and stopped publishing standalone results in March 2024; its last pu",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41547"
+}
+],
+"facts": {
+"employees": "32,000"
+},
+"infostealer": {
+"employees": 6,
+"users": 48,
+"third_parties": 19,
+"total": 73
+}
+},
+{
+"victim": "Advanced Micro Devices",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T20:48:26.734543Z",
+"domain": "amd.com",
+"description": "Advanced Micro Devices (NASDAQ: AMD), founded in 1969 and based in Santa Clara, is led by chair and CEO Lisa Su with CFO Jean Hu; it employs about 31,000 people and closed 2025 with revenue of $34.6bn (+34%), non-GAAP EPS of $4.17 and $10.6bn of cash and investments. Q3 2026 revenue hit a record $13.4bn (+45%) with Data Center at $8.5bn (+97%), and Q4 guidance of about $17bn implies roughl",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41548"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"revenue": "$34.6bn"
+},
+"infostealer": {
+"employees": 790,
+"users": 31503,
+"third_parties": 170,
+"total": 32463
+}
+},
+{
+"victim": "Viewit",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-28T20:14:56.060090Z",
+"domain": "viewit",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41549"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Televere Systems",
+"group": "play",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T20:14:54.986951Z",
+"domain": "televeresystems.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41550"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Law Offices EJS",
+"group": "play",
+"country": "",
+"sector": "",
+"date": "2026-12-28T20:14:53.864219Z",
+"domain": "law",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41551"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {}
+},
+{
+"victim": "Backer Landscaping",
+"group": "play",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T20:14:52.758505Z",
+"domain": "backerlandscaping.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41552"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Advision Development",
+"group": "play",
+"country": "Costa Rica",
+"sector": "",
+"date": "2026-12-28T20:14:51.642733Z",
+"domain": "advisiondevelopment.com",
+"description": "",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41553"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/play"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 7,
+"users": 0,
+"third_parties": 6,
+"total": 13
+}
+},
+{
+"victim": "samsung data public part samples",
+"group": "hyflock",
+"country": "South Korea",
+"sector": "",
+"date": "2026-12-28T20:14:29.179085Z",
+"domain": "samsung.com",
+"description": "Samsung has been refusing to get in touch, so we'll make some of the data public to show that we really do have it.\n@Checkpoint, since you guys like studying me so much, come check out Samsung's data, and you can see for yourself if it's true?see the links of leaks data @Samsung, this is just part of the data. If you don't want all the data leaked, come talk to us quickly.,http://yhgphvfgaecacgtlb",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41554"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4480,
+"users": 2532915,
+"third_parties": 2204,
+"total": 2539599
+}
+},
+{
 "victim": "Mercer County Sheriff's Office",
 "group": "wasp",
 "country": "United States",
@@ -62,7 +390,7 @@
 "group": "qilin",
 "country": "United States",
 "sector": "Diversified Conglomerate",
-"date": "2026-12-28T16:18:47.734465Z",
+"date": "2026-12-28T16:16:46.206243Z",
 "domain": "rosewd.com",
 "description": "Business Services",
 "city": "",
@@ -76,6 +404,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhlIFJvc2V3b29kIENvcm9wb3JhdGlvbkBxaWxpbg=="
 }
 ],
 "facts": {},
@@ -84,7 +416,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-28T00:00:00Z"
 },
 {
 "victim": "Fronius",
@@ -10364,6 +10697,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
