@@ -1,5 +1,67 @@
 [
 {
+"victim": "Klinikk Hausken",
+"group": "whitearmor",
+"country": "Norway",
+"sector": "",
+"date": "2026-12-28T14:19:28.051872Z",
+"domain": "klinikkhausken.no",
+"description": "Klinikk Hausken, established in 2006, is a private Norwegian clinic specializing in fertility care and women’s health. It provides fertility assessments, IVF and other assisted-reproduction treatments, gynecological services, and pregnancy ultrasounds at clinics in Oslo, Bergen, Stavanger, and Haugesund. The clinic says it creates individualized treatment plans for couples and single people seekin",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41522"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 4,
+"third_parties": 0,
+"total": 4
+}
+},
+{
+"victim": "Burns & Bynum",
+"group": "osiris2026",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T14:19:22.812655Z",
+"domain": "burnsbynum.com",
+"description": "Countdown: 3d 22:01:42\nCountry: United States\nViews: 673\nSize: 80.08GB\nDate added: 2026-12-28\nRevenue $5,000,000\nEmployees 11-50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41523"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"facts": {
+"revenue": "$5,000,000",
+"employees": "5,000,000",
+"data": "80.08 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "BMB Gesellschaft für Materialprüfung mbH",
 "group": "payload",
 "country": "Germany",
@@ -143,6 +205,27 @@
 "third_parties": 0,
 "total": 6
 }
+},
+{
+"victim": "C******* C***********",
+"group": "falcon",
+"country": "",
+"sector": "",
+"date": "2026-12-28T10:53:07.095711Z",
+"domain": "",
+"description": "You have now been given a final deadline.",
+"attack_date": "2026-12-28T10:52:06.236487Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QyoqKioqKiogQyoqKioqKioqKioqQEZhbGNvbg=="
+}
+],
+"facts": {}
 },
 {
 "victim": "175 Hospital",
@@ -10000,6 +10083,29 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -14756,29 +14862,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
