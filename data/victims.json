@@ -2,242 +2,392 @@
 {
 "victim": "175 Hospital",
 "group": "n0n",
-"country": "",
+"country": "Vietnam",
 "sector": "",
 "date": "2026-12-28T03:16:23.560557Z",
-"domain": "",
-"description": "",
+"domain": "benhvien175.vn",
+"description": "military hospital · Vietnam",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41501"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 125,
+"third_parties": 7,
+"total": 132
+}
 },
 {
 "victim": "Hospital Adventista de Belém",
 "group": "n0n",
-"country": "",
+"country": "Brazil",
 "sector": "",
 "date": "2026-12-28T03:16:22.492118Z",
-"domain": "",
-"description": "",
+"domain": "hab.org.br",
+"description": "hospital · Brazil",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41502"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 13,
+"users": 150,
+"third_parties": 13,
+"total": 176
+}
 },
 {
 "victim": "Addington Hospital",
 "group": "n0n",
-"country": "",
+"country": "South Africa",
 "sector": "",
 "date": "2026-12-28T03:16:21.477770Z",
-"domain": "",
-"description": "",
+"domain": "kznhealth.gov.za",
+"description": "public hospital · South Africa",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41503"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 25,
+"users": 85,
+"third_parties": 23,
+"total": 133
+}
 },
 {
 "victim": "AAA Northeast",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:20.376929Z",
-"domain": "",
-"description": "",
+"domain": "aaa.com",
+"description": "motor club and insurance · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41504"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 18,
+"users": 23703,
+"third_parties": 696,
+"total": 24417
+}
 },
 {
 "victim": "Hospital Italiano de Buenos Aires",
 "group": "n0n",
-"country": "",
+"country": "Argentina",
 "sector": "",
 "date": "2026-12-28T03:16:19.364174Z",
-"domain": "",
-"description": "",
+"domain": "hospitalitaliano.org.ar",
+"description": "university hospital system · Argentina",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41505"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 238,
+"users": 9769,
+"third_parties": 298,
+"total": 10305
+}
 },
 {
 "victim": "Geisinger",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:18.284559Z",
-"domain": "",
-"description": "",
+"domain": "geisinger.org",
+"description": "regional health system · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41506"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 14,
+"users": 867,
+"third_parties": 0,
+"total": 881
+}
 },
 {
 "victim": "AG Insurance",
 "group": "n0n",
-"country": "",
+"country": "Belgium",
 "sector": "",
 "date": "2026-12-28T03:16:17.289809Z",
-"domain": "",
-"description": "",
+"domain": "ag.be",
+"description": "insurance company · Belgium",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41507"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "BIG direkt gesund (Actimonda BKK)",
 "group": "n0n",
-"country": "",
+"country": "Germany",
 "sector": "",
 "date": "2026-12-28T03:16:16.262622Z",
-"domain": "",
-"description": "",
+"domain": "big-direkt.de",
+"description": "statutory health insurer · Germany",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41508"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 321,
+"third_parties": 1,
+"total": 322
+}
 },
 {
 "victim": "St. Elizabeth Healthcare",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:10.062645Z",
-"domain": "",
-"description": "",
+"domain": "stelizabeth.com",
+"description": "regional hospital system · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41509"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 6,
+"users": 278,
+"third_parties": 12,
+"total": 296
+}
 },
 {
 "victim": "Med Center Health",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:09.040291Z",
-"domain": "",
-"description": "",
+"domain": "medcenterhealth.org",
+"description": "regional hospital system · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41510"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "CentraState Healthcare System",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:08.021040Z",
-"domain": "",
-"description": "",
+"domain": "centrastate.com",
+"description": "regional hospital system · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41511"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 17,
+"third_parties": 1,
+"total": 19
+}
 },
 {
 "victim": "Antidote Health Plan of Arizona",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:06.960526Z",
-"domain": "",
-"description": "",
+"domain": "antidotehealth.com",
+"description": "health insurance · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41512"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
 },
 {
 "victim": "Abbott Northwestern Hospital",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:05.844248Z",
-"domain": "",
-"description": "",
+"domain": "allinahealth.org",
+"description": "regional hospital system · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41513"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 17,
+"users": 804,
+"third_parties": 0,
+"total": 821
+}
 },
 {
 "victim": "AvMed",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:04.801529Z",
-"domain": "",
-"description": "",
+"domain": "avmed.org",
+"description": "health insurance · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41514"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 344,
+"third_parties": 1,
+"total": 348
+}
 },
 {
 "victim": "Alliant Health Plans",
 "group": "n0n",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-28T03:16:03.729123Z",
-"domain": "",
-"description": "",
+"domain": "alliantplans.com",
+"description": "health insurance · United States",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41515"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 68,
+"third_parties": 0,
+"total": 68
+}
 },
 {
 "victim": "GC Biopharma",
@@ -9658,29 +9808,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -14429,6 +14556,29 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
+},
+{
+"victim": "Stillman Law Office",
+"group": "insomnia",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-21T14:19:10.580994Z",
+"domain": "www.stillmanlaw.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Punjab Milk Foods",
