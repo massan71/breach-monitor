@@ -1,5 +1,245 @@
 [
 {
+"victim": "175 Hospital",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:23.560557Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hospital Adventista de Belém",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:22.492118Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Addington Hospital",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:21.477770Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "AAA Northeast",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:20.376929Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Hospital Italiano de Buenos Aires",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:19.364174Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Geisinger",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:18.284559Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "AG Insurance",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:17.289809Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "BIG direkt gesund (Actimonda BKK)",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:16.262622Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "St. Elizabeth Healthcare",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:10.062645Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Med Center Health",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:09.040291Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "CentraState Healthcare System",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:08.021040Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Antidote Health Plan of Arizona",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:06.960526Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Abbott Northwestern Hospital",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:05.844248Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "AvMed",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:04.801529Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Alliant Health Plans",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-28T03:16:03.729123Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
 "victim": "GC Biopharma",
 "group": "incransom",
 "country": "South Korea",
@@ -9418,6 +9658,29 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -14166,29 +14429,6 @@
 },
 "attack_date": "2026-12-21T19:45:42.133522Z",
 "screenshot": "https://images.ransomware.live/victims/61b2b215e982e7f2130e12b773b6451b.png"
-},
-{
-"victim": "Stillman Law Office",
-"group": "insomnia",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-21T14:19:10.580994Z",
-"domain": "www.stillmanlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/insomnia"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Punjab Milk Foods",
