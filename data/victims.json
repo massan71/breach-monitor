@@ -1,5 +1,109 @@
 [
 {
+"victim": "Mercer County Sheriff's Office",
+"group": "wasp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T17:04:48Z",
+"domain": "mercercountysheriffohio.gov",
+"description": "Website: https://mercercountysheriffohio.gov | Posted: Dec 24, 2026 | Publication deadline Jan 10, 2027, 01:07 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41524"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Armac Locação, Logística e Serviços S.A.",
+"group": "wasp",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-28T17:04:45Z",
+"domain": "armac.com.br",
+"description": "Website: https://armac.com.br | Posted: Dec 24, 2026 | Publication deadline Jan 10, 2027, 01:07 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41525"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 119,
+"third_parties": 43,
+"total": 164
+}
+},
+{
+"victim": "Fronius",
+"group": "wasp",
+"country": "Austria",
+"sector": "",
+"date": "2026-12-28T17:03:59Z",
+"domain": "fronius.com",
+"description": "Website: https://www.fronius.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 00:55 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41540"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 32,
+"users": 8701,
+"third_parties": 25,
+"total": 8758
+}
+},
+{
+"victim": "The Rosewood Coroporation",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T16:18:47.734465Z",
+"domain": "rosewd.com",
+"description": "Business Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41541"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Klinikk Hausken",
 "group": "whitearmor",
 "country": "Norway",
@@ -29,40 +133,11 @@
 }
 },
 {
-"victim": "BMB Gesellschaft für Materialprüfung mbH",
-"group": "payload",
-"country": "Germany",
-"sector": "",
-"date": "2026-12-28T13:15:41.657746Z",
-"domain": "bmb-ndt.de",
-"description": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection methods, including X-ray testing, computed tomography (CT), and ultrasonic testing, serving industries such as automotive, aerospace, and rail. BMB also provides technical consulting, testing equipmen",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41518"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "REMASA",
 "group": "payload",
 "country": "Spain",
-"sector": "",
-"date": "2026-12-28T13:15:38.621395Z",
+"sector": "Manufacturing",
+"date": "2026-12-28T12:59:27.284552Z",
 "domain": "remasa.es",
 "description": "REMASA is a Spanish family-owned construction and property development company based in Almería, established in 1969. The company specializes in residential construction, building renovation and refurbishment, commercial property rentals, and the development of its own residential projects.",
 "city": "",
@@ -76,6 +151,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ="
 }
 ],
 "facts": {},
@@ -84,14 +163,17 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-28T12:58:19.826575Z",
+"data_size": "100 GB",
+"screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
 },
 {
 "victim": "QS Informatica",
 "group": "payload",
 "country": "Italy",
-"sector": "",
-"date": "2026-12-28T12:15:23.898740Z",
+"sector": "Technology",
+"date": "2026-12-28T11:49:24.093432Z",
 "domain": "qsinformatica.it",
 "description": "QS Informatica is an independent Italian IT company founded in 1994, specializing in software development for mechanical engineering and industrial design. It develops CAD plugins and software solutions for platforms such as AutoCAD, Autodesk Inventor, BricsCAD, and SolidWorks, as well as PDM/PLM data management systems. The company provides custom software development, technical support, consulti",
 "city": "",
@@ -105,6 +187,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UVMgSW5mb3JtYXRpY2FAcGF5bG9hZA=="
 }
 ],
 "facts": {},
@@ -113,7 +199,46 @@
 "users": 6,
 "third_parties": 0,
 "total": 6
+},
+"attack_date": "2026-12-28T11:48:22.038517Z",
+"data_size": "54 GB",
+"screenshot": "https://images.ransomware.live/victims/8ec03df34b9f8f79e758c800dbe4d56b.png"
+},
+{
+"victim": "BMB Gesellschaft für Materialprüfung mbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-28T11:48:03.334356Z",
+"domain": "bmb-ndt.de",
+"description": "BMB Gesellschaft für Materialprüfung mbH is a German company specializing in non-destructive testing (NDT) of materials and industrial components, established in 1985. It offers a range of inspection methods, including X-ray testing, computed tomography (CT), and ultrasonic testing, serving industries such as automotive, aerospace, and rail. BMB also provides technical consulting, testing equipmen",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41518"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ="
 }
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-28T11:46:59.026568Z",
+"data_size": "16 GB",
+"screenshot": "https://images.ransomware.live/victims/217e4719c5bc69e4155bc63430004c63.png"
 },
 {
 "victim": "NIPAL",
@@ -232,7 +357,7 @@
 "country": "",
 "sector": "",
 "date": "2026-12-28T10:53:07.095711Z",
-"domain": "",
+"domain": "c",
 "description": "You have now been given a final deadline.",
 "attack_date": "2026-12-28T10:52:06.236487Z",
 "data_size": "",
@@ -243,6 +368,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/QyoqKioqKiogQyoqKioqKioqKioqQEZhbGNvbg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41542"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/falcon"
 }
 ],
 "facts": {}
@@ -862,6 +995,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41526"
 }
 ],
 "facts": {},
@@ -889,6 +1026,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41527"
 }
 ],
 "facts": {},
@@ -916,6 +1057,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41528"
 }
 ],
 "facts": {},
@@ -943,6 +1088,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41529"
 }
 ],
 "facts": {},
@@ -970,6 +1119,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41530"
 }
 ],
 "facts": {},
@@ -997,6 +1150,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2FzaG9lIENvdW50eUBXYXNw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41531"
 }
 ],
 "facts": {},
@@ -1024,6 +1181,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/WEVGSSBHcmFuZCBMeW9uIFNBU0BXYXNw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41532"
 }
 ],
 "facts": {},
@@ -1051,6 +1212,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TW9udGdvbWVyeSBDb3VudHlAV2FzcA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41533"
 }
 ],
 "facts": {},
@@ -1078,6 +1243,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2lyY2xlIEhlYWx0aCBHcm91cEBXYXNw"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41534"
 }
 ],
 "facts": {},
@@ -1105,6 +1274,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41535"
 }
 ],
 "facts": {},
@@ -1132,6 +1305,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41536"
 }
 ],
 "facts": {},
@@ -1159,6 +1336,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41537"
 }
 ],
 "facts": {},
@@ -1186,6 +1367,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41538"
 }
 ],
 "facts": {},
@@ -1213,6 +1398,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41539"
 }
 ],
 "facts": {},
@@ -10101,6 +10290,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
