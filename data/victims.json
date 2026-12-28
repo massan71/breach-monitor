@@ -1,10 +1,189 @@
 [
 {
+"victim": "Deloitte",
+"group": "wasp",
+"country": "United Kingdom",
+"sector": "",
+"date": "2026-12-28T21:40:15.864636Z",
+"domain": "deloitte.com",
+"description": "Website: https://www.deloitte.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:01 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41555"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1008,
+"users": 32060,
+"third_parties": 2523,
+"total": 35591
+}
+},
+{
+"victim": "Krka Pharma India",
+"group": "wasp",
+"country": "India",
+"sector": "",
+"date": "2026-12-28T21:40:12.579051Z",
+"domain": "krkapharmaindia.com",
+"description": "Website: https://krkapharmaindia.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:11 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41556"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Franklin Street",
+"group": "atlas",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T21:20:35.211366Z",
+"domain": "franklinst.com",
+"description": "Our extraction includes the complete group P&L with every general-ledger account to five digits, segment margins, summary dashboards and three years of budget-to-actual variance; the unpublished five-year strategic plan with headcount ramp and twelve departmental P&Ls; the board presentation with growth by line of business and named line-item variance drivers; third-party client engagements at ful",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41557"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/atlas"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Alkeme Insurance Services",
+"group": "atlas",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T21:19:57.331761Z",
+"domain": "alkemeins.com",
+"description": "Our extraction includes a live M&A deal room with financial due diligence reports, quality-of-earnings databooks, deal workbooks, working capital statements, funds flows and advisor fee schedules for multiple concurrent agency acquisitions; per-agency trust accounting with trust deposits, trust ledgers, trust payment summaries, trust reconciliation bank records, operating deposits, trust payables",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41558"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/atlas"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Vishay",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T21:13:16.779238Z",
+"domain": "vishay.com",
+"description": "Vishay Intertechnology (NYSE: VSH), founded in 1962 by Felix Zandman, makes discrete semiconductors and passive components and employs 22,600 people; Joel Smejkal has led since 2023 and the Zandman family holds 44% of the voting power. 2025 revenue was $3.07bn (+4.5%) but gross margin fell to 19.4% with a $9m net loss; 9M 2026 revenue rose 19% to $2.71bn and Q3 set a record $979m, up 24",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41559"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"revenue": "$3.07bn"
+},
+"infostealer": {
+"employees": 18,
+"users": 226,
+"third_parties": 28,
+"total": 272
+}
+},
+{
+"victim": "TSMC",
+"group": "thegentlemen",
+"country": "Taiwan",
+"sector": "",
+"date": "2026-12-28T21:13:15.571918Z",
+"domain": "tsmc.com",
+"description": "TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue was $122.4bn (+36%) with a 59.9% gross margin and $55.2bn net income; Q3 2026 revenue jumped 41% to $46.7bn, with 2nm at 8% of wafer sales, HPC at 68% of revenue and a 51.1% net margin. Q4 guidance is $",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41560"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"revenue": "$122.4bn",
+"employees": "90,557"
+},
+"infostealer": {
+"employees": 7,
+"users": 1146,
+"third_parties": 52,
+"total": 1205
+}
+},
+{
 "victim": "Amkor Technology",
 "group": "thegentlemen",
 "country": "United States",
 "sector": "",
-"date": "2026-12-28T21:01:31Z",
+"date": "2026-12-28T21:01:31.939385Z",
 "domain": "amkor.com",
 "description": "Amkor Technology (NASDAQ: AMKR) of Tempe, Arizona, founded in 1968, is the largest US-based chip packaging and test contractor and the world's No. 2 OSAT, with about 30,800 staff and plants in Korea, Taiwan, China, Malaysia, Vietnam, Japan and Portugal. CEO Kevin Engel, in post since January 2026, and CFO Megan Faust run it; the Kim family holds 49.5%. 2025 revenue was $6.71bn (+6%) with",
 "city": "",
@@ -14,6 +193,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41543"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "facts": {
@@ -31,7 +214,7 @@
 "group": "thegentlemen",
 "country": "Taiwan",
 "sector": "",
-"date": "2026-12-28T21:01:30Z",
+"date": "2026-12-28T21:01:30.944224Z",
 "domain": "aseglobal.com",
 "description": "ASE Technology Holding (TWSE: 3711, NYSE: ASX) of Kaohsiung, Taiwan, formed in 2018 from the merger of ASE and SPIL, is the world's largest chip packaging and test company, with about 119,000 employees across Taiwan, China, Korea, Japan, Malaysia and Vietnam. Chairman Jason C.S. Chang, president Richard H.P. Chang and COO Tien Wu run it with CFO Joseph Tung; insiders hold about a qu",
 "city": "",
@@ -41,6 +224,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41544"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "facts": {
@@ -58,7 +245,7 @@
 "group": "thegentlemen",
 "country": "United States",
 "sector": "",
-"date": "2026-12-28T21:01:29Z",
+"date": "2026-12-28T21:01:29.925034Z",
 "domain": "ibm.com",
 "description": "IBM (NYSE: IBM), founded in 1911 and based in Armonk, New York, is led by chairman and CEO Arvind Krishna with CFO James Kavanaugh and employs 264,300 people in over 175 countries. 2025 revenue was $67.5bn (+8%), with free cash flow of $14.7bn and operating EPS of $11.59; Software was 44% of revenue, Consulting 31% and Infrastructure 23%. Q3 2026 revenue rose 5% to $17.1bn as Software grew",
 "city": "",
@@ -68,6 +255,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41545"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "facts": {
@@ -85,7 +276,7 @@
 "group": "thegentlemen",
 "country": "Austria",
 "sector": "",
-"date": "2026-12-28T21:01:28Z",
+"date": "2026-12-28T21:01:28.905501Z",
 "domain": "ams-osram.com",
 "description": "ams OSRAM (SIX: AMS), based in Premstätten, Austria with co-headquarters in Munich, fuses the 1981-founded ams with OSRAM, whose brand turns 120 in 2026; Aldo Kamper is CEO and Rainer Irle CFO, and it employs about 18,500 people. 2025 revenue was €3.32bn (-3%) with an 18.3% adjusted EBITDA margin; Q3 2026 revenue was €829m with a 16.3% margin, while the €372m gain on selling the non-",
 "city": "",
@@ -95,6 +286,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41546"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "facts": {
@@ -112,7 +307,7 @@
 "group": "thegentlemen",
 "country": "Taiwan",
 "sector": "",
-"date": "2026-12-28T21:01:27Z",
+"date": "2026-12-28T21:01:27.808834Z",
 "domain": "spil.com.tw",
 "description": "Siliconware Precision Industries (SPIL) of Taichung, founded in May 1984, has been a wholly owned unit of ASE Technology Holding since the 2018 share exchange that delisted it from Taipei and Nasdaq; chairman and CEO C.W. Tsai leads 32,000 employees. It operates plants in Taichung, Changhua, Yunlin, Hsinchu and Tainan and stopped publishing standalone results in March 2024; its last pu",
 "city": "",
@@ -122,6 +317,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41547"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
 "facts": {
@@ -10697,29 +10896,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
