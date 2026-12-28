@@ -3,8 +3,8 @@
 "victim": "Mercer County Sheriff's Office",
 "group": "wasp",
 "country": "United States",
-"sector": "",
-"date": "2026-12-28T17:04:48Z",
+"sector": "Local administrations",
+"date": "2026-12-28T17:04:48.959948Z",
 "domain": "mercercountysheriffohio.gov",
 "description": "Website: https://mercercountysheriffohio.gov | Posted: Dec 24, 2026 | Publication deadline Jan 10, 2027, 01:07 UTC",
 "city": "",
@@ -14,6 +14,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41524"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -28,8 +32,8 @@
 "victim": "Armac Locação, Logística e Serviços S.A.",
 "group": "wasp",
 "country": "Brazil",
-"sector": "",
-"date": "2026-12-28T17:04:45Z",
+"sector": "Business Services",
+"date": "2026-12-28T17:04:45.895051Z",
 "domain": "armac.com.br",
 "description": "Website: https://armac.com.br | Posted: Dec 24, 2026 | Publication deadline Jan 10, 2027, 01:07 UTC",
 "city": "",
@@ -39,6 +43,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41525"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -53,8 +61,8 @@
 "victim": "Fronius",
 "group": "wasp",
 "country": "Austria",
-"sector": "",
-"date": "2026-12-28T17:03:59Z",
+"sector": "Manufacturing",
+"date": "2026-12-28T17:03:59.735928Z",
 "domain": "fronius.com",
 "description": "Website: https://www.fronius.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 00:55 UTC",
 "city": "",
@@ -64,6 +72,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41540"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -78,7 +90,7 @@
 "victim": "The Rosewood Coroporation",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Diversified Conglomerate",
 "date": "2026-12-28T16:18:47.734465Z",
 "domain": "rosewd.com",
 "description": "Business Services",
@@ -107,7 +119,7 @@
 "victim": "Klinikk Hausken",
 "group": "whitearmor",
 "country": "Norway",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T14:19:28.051872Z",
 "domain": "klinikkhausken.no",
 "description": "Klinikk Hausken, established in 2006, is a private Norwegian clinic specializing in fertility care and women’s health. It provides fertility assessments, IVF and other assisted-reproduction treatments, gynecological services, and pregnancy ultrasounds at clinics in Oslo, Bergen, Stavanger, and Haugesund. The clinic says it creates individualized treatment plans for couples and single people seekin",
@@ -384,7 +396,7 @@
 "victim": "175 Hospital",
 "group": "n0n",
 "country": "Vietnam",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T03:16:23.560557Z",
 "domain": "benhvien175.vn",
 "description": "military hospital · Vietnam",
@@ -410,7 +422,7 @@
 "victim": "Hospital Adventista de Belém",
 "group": "n0n",
 "country": "Brazil",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T03:16:22.492118Z",
 "domain": "hab.org.br",
 "description": "hospital · Brazil",
@@ -436,7 +448,7 @@
 "victim": "Addington Hospital",
 "group": "n0n",
 "country": "South Africa",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T03:16:21.477770Z",
 "domain": "kznhealth.gov.za",
 "description": "public hospital · South Africa",
@@ -462,7 +474,7 @@
 "victim": "AAA Northeast",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Automotive",
 "date": "2026-12-28T03:16:20.376929Z",
 "domain": "aaa.com",
 "description": "motor club and insurance · United States",
@@ -488,7 +500,7 @@
 "victim": "Hospital Italiano de Buenos Aires",
 "group": "n0n",
 "country": "Argentina",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T03:16:19.364174Z",
 "domain": "hospitalitaliano.org.ar",
 "description": "university hospital system · Argentina",
@@ -514,7 +526,7 @@
 "victim": "Geisinger",
 "group": "n0n",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare services",
 "date": "2026-12-28T03:16:18.284559Z",
 "domain": "geisinger.org",
 "description": "regional health system · United States",
@@ -999,6 +1011,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41526"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1030,6 +1046,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41527"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1061,6 +1081,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41528"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1092,6 +1116,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41529"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1123,6 +1151,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41530"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1154,6 +1186,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41531"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1185,6 +1221,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41532"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1216,6 +1256,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41533"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1247,6 +1291,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41534"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1278,6 +1326,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41535"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1309,6 +1361,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41536"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1340,6 +1396,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41537"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1371,6 +1431,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41538"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -1402,6 +1466,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41539"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
 }
 ],
 "facts": {},
@@ -10290,29 +10358,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
