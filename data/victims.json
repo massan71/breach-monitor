@@ -58,35 +58,6 @@
 }
 },
 {
-"victim": "Fronius",
-"group": "wasp",
-"country": "Austria",
-"sector": "Manufacturing",
-"date": "2026-12-28T17:03:59.735928Z",
-"domain": "fronius.com",
-"description": "Website: https://www.fronius.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 00:55 UTC",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41540"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wasp"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 32,
-"users": 8701,
-"third_parties": 25,
-"total": 8758
-}
-},
-{
 "victim": "The Rosewood Coroporation",
 "group": "qilin",
 "country": "United States",
@@ -114,6 +85,41 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "Fronius",
+"group": "wasp",
+"country": "Austria",
+"sector": "Manufacturing",
+"date": "2026-12-28T15:59:41.536071Z",
+"domain": "fronius.com",
+"description": "Website: https://www.fronius.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 00:55 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41540"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnJvbml1c0BXYXNw"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 32,
+"users": 8701,
+"third_parties": 25,
+"total": 8758
+},
+"attack_date": "2026-12-28T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/7633508b723616d45e4725e0bed8f0ae.png"
 },
 {
 "victim": "Klinikk Hausken",
@@ -10358,29 +10364,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
