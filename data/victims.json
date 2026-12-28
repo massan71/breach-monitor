@@ -552,7 +552,7 @@
 "victim": "AG Insurance",
 "group": "n0n",
 "country": "Belgium",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-28T03:16:17.289809Z",
 "domain": "ag.be",
 "description": "insurance company · Belgium",
@@ -578,7 +578,7 @@
 "victim": "BIG direkt gesund (Actimonda BKK)",
 "group": "n0n",
 "country": "Germany",
-"sector": "",
+"sector": "Insurance",
 "date": "2026-12-28T03:16:16.262622Z",
 "domain": "big-direkt.de",
 "description": "statutory health insurer · Germany",
@@ -864,7 +864,7 @@
 "victim": "Teadit North America",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-28T00:36:31.554018Z",
 "domain": "teadit.com",
 "description": "Teadit North America, the Pasadena, Texas arm of the Brazilian-owned Teadit Group, makes gaskets, compression packing and sealing products at a 190,000 sq ft plant plus a Geismar, Louisiana service center, both ISO 9001 certified. The group began in Rio de Janeiro in 1958 and today runs six plants, in Brazil, the United States, Austria, Argentina and India, with 59,000 m² under roof, mo",
@@ -890,7 +890,7 @@
 "victim": "Sagrada Família",
 "group": "thegentlemen",
 "country": "Spain",
-"sector": "",
+"sector": "Church",
 "date": "2026-12-28T00:36:30.517652Z",
 "domain": "sagradafamilia.org",
 "description": "Sagrada Família Catholic minor basilica in Barcelona's Eixample, begun in 1882 and designed by Antoni Gaudí from 1883, built without government funding by the Junta Constructora foundation. Its tower of Jesus Christ reached 172.5 m on 20 February 2026 and was blessed by Pope Leo XIV on 10 June, making it the world's tallest church, with 14 of 18 planned towers standing and the G",
@@ -916,7 +916,7 @@
 "victim": "Abaco Systems",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Computer Hardware Manufacturing",
 "date": "2026-12-28T00:25:28.975812Z",
 "domain": "abaco.com",
 "description": "Abaco Systems of Huntsville, Alabama, traces back to VMIC in 1985 and the Radstone, SBS and Condor units GE folded into GE Intelligent Platforms, bought by Veritas Capital in 2015 and renamed. AMETEK paid $1.35 billion for the company in 2021 at about $325 million of annual sales, and runs it as a business unit of its Electronic Instruments Group. Alessandro Guarino became president in F",
@@ -942,7 +942,7 @@
 "victim": "Apunto Reformas",
 "group": "thegentlemen",
 "country": "Spain",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-28T00:25:27.949877Z",
 "domain": "apuntoreformas.com",
 "description": "Apunto Reformas, the trade name of Apunto Proyectos y Reformas S.L. (NIF B87680864), was founded in Madrid on 7 November 2016 by architects Alicia Martín García and Carlos Rodríguez Díez, who run it as joint administrators. The studio designs, builds and decorates flats and commercial premises in Madrid, makes its own kitchens, distributes Miele, Bosch, Balay and Siemens applian",
@@ -968,7 +968,7 @@
 "victim": "AGB Ingeniería",
 "group": "thegentlemen",
 "country": "Spain",
-"sector": "",
+"sector": "Engineering consulting",
 "date": "2026-12-28T00:25:26.839316Z",
 "domain": "agbingenieria.com",
 "description": "AGB Ingeniería, legally Asistencia Global de Ingeniería S.L. (CIF B45880549, founded 14 September 2017 in Toledo), works from Madrid as a structural and MEP engineering consultancy with 14 staff. Antonio García de Blas Iglesias and Emilio Sánchez-Horneros, TASH's general manager, serve as joint administrators since July 2023; TASH uses AGB as its main engineering arm. Services sp",
@@ -10358,6 +10358,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
