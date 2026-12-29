@@ -31,50 +31,68 @@
 {
 "victim": "Company #435",
 "group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-29T08:15:23.992282Z",
+"country": "France",
+"sector": "Technology",
+"date": "2026-12-29T07:26:20.491500Z",
 "domain": "",
-"description": "",
+"description": "AI proposal and questionnaire platform · France | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM1QE4wbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T07:26:06.407827Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #434",
 "group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-29T08:15:22.871213Z",
+"country": "Czechia",
+"sector": "Hospitality",
+"date": "2026-12-29T07:25:47.835725Z",
 "domain": "",
-"description": "",
+"description": "gaming centre and esports venue · Czechia | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM0QE4wbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T07:25:34.081086Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #433",
 "group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-29T08:15:21.807895Z",
+"country": "Greece",
+"sector": "Healthcare",
+"date": "2026-12-29T07:25:15.183041Z",
 "domain": "",
-"description": "",
+"description": "medical practice records and IT hosting · Greece | [PENDING EXPOSURE]",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDMzQE4wbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T07:24:59.359267Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "V.K.D. Transport Limited",
@@ -11487,29 +11505,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13144,10 +13139,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "South Korea",
-"sector": "Not Found",
+"country": "",
+"sector": "",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "www.gu*****n.co.kr",
+"domain": "",
 "description": "",
 "sources": [
 {
@@ -13155,14 +13150,7 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
