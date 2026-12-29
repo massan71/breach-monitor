@@ -1,5 +1,57 @@
 [
 {
+"victim": "SIRA KVINA",
+"group": "sanguis",
+"country": "Norway",
+"sector": "",
+"date": "2026-12-29T13:15:33.434740Z",
+"domain": "sirakvina.no",
+"description": "CASE-17\nStatus: open\nRecords: 172,591\nSector: Hydropower / SCADA",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41587"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sanguis"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "First Presbyterian Church",
+"group": "qilin",
+"country": "",
+"sector": "",
+"date": "2026-12-29T13:15:30.061882Z",
+"domain": "first",
+"description": "Non-Profit & Charitable Organizations",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41588"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {}
+},
+{
 "victim": "QuickFee",
 "group": "syntax",
 "country": "Australia",
@@ -11628,29 +11680,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13275,29 +13304,6 @@
 ],
 "country_src": "ransomware.live",
 "facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Company 2",
-"group": "kn0tt",
-"country": "South Korea",
-"sector": "Not Found",
-"date": "2026-12-22T13:50:15.965677Z",
-"domain": "www.gu*****n.co.kr",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/kn0tt"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
 "infostealer": {
 "employees": 0,
 "users": 0,
@@ -64061,21 +64067,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "Foxxcon",
-"group": "whitearmor",
-"country": "",
-"sector": "",
-"date": "2026-11-29T13:19:10.616966Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-}
-],
-"facts": {}
 }
 ]
