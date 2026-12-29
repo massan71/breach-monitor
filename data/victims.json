@@ -1,9 +1,69 @@
 [
 {
+"victim": "Pinewood Inc",
+"group": "booba",
+"country": "United States",
+"sector": "Human Services",
+"date": "2026-12-29T17:15:42.271821Z",
+"domain": "pinewoodinc.com",
+"description": "Consumer Services\nWebsite:\nwww.pinewoodinc.com\nStolen data: 6.5 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41595"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+}
+],
+"facts": {
+"data": "6.5 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "PLOMBIER.IN",
+"group": "alduin",
+"country": "France",
+"sector": "",
+"date": "2026-12-29T17:15:40.114449Z",
+"domain": "plombier.in",
+"description": "Date: 29 December 2026\nORCHID NETWORK / equipe.art (operating the multi-tenant web-core platform from Lacanau, Gironde, with plombier.in as the master site), a provider of websites and lead-generation tools for local French service businesses (plumbers, electricians, locksmiths and similar trades), reportedly had a leaked archive containing platform-wide credentials (global admin PIN hashes resolv",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41596"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/alduin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Dalian BJB Infotech Co",
 "group": "shiba",
 "country": "China",
-"sector": "",
+"sector": "IT Services",
 "date": "2026-12-29T16:15:38.225361Z",
 "domain": "dbridge.com.cn",
 "description": "Software - China\nDalian BJB Information Technology Co., Ltd. (DJB) was founded in 2005. Its website is covered in awards: \"High-Tech Enterprise\", \"Double Software Enterprise\", \"Liaoning Gazelle Enterprise\", \"Dalian Top 100 Software Company\". It obtained PIPA personal-information-protection certification and CMMI3 back in 2007. The group employs nearly 800 people, with 300+ in Dalian. Its clients a",
@@ -32,7 +92,7 @@
 "victim": "Montview Boulevard Presbyterian Church",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Church",
 "date": "2026-12-29T16:15:08.778581Z",
 "domain": "montview.org",
 "description": "Religious Institutions\nWebsite:\nwww.montview.org\nStolen data: 18 GB.",
@@ -63,7 +123,7 @@
 "victim": "Greenwich House",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Non-profit Organization",
 "date": "2026-12-29T16:15:07.815692Z",
 "domain": "greenwichhouse.org",
 "description": "Civic and Social Organizations\nWebsite:\nwww.greenwichhouse.org\nStolen data: 35 GB.",
@@ -94,7 +154,7 @@
 "victim": "Southwest Water Authority",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Water distribution and supply",
 "date": "2026-12-29T16:15:06.684427Z",
 "domain": "swwater.com",
 "description": "Utilities\nWebsite:\nwww.swwater.com\nStolen data: 73 GB.",
@@ -125,7 +185,7 @@
 "victim": "Galax Police Dept",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Local administrations",
 "date": "2026-12-29T16:15:05.582381Z",
 "domain": "galaxva.com",
 "description": "Law Enforcement\nWebsite:\nwww.galaxva.com\nStolen data: 24 GB.",
@@ -156,7 +216,7 @@
 "victim": "ELECTRONIC PROCESSING SERVICES LLC",
 "group": "booba",
 "country": "United States",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-29T16:15:04.519905Z",
 "domain": "epsagain.com",
 "description": "Finance\nWebsite:\nwww.epsagain.com\nStolen data: 1 GB.",
@@ -186,9 +246,9 @@
 {
 "victim": "First Presbyterian Church",
 "group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-29T13:15:30.061882Z",
+"country": "United States",
+"sector": "Other",
+"date": "2026-12-29T13:05:58.296350Z",
 "domain": "first",
 "description": "Non-Profit & Charitable Organizations",
 "city": "",
@@ -202,9 +262,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Rmlyc3QgUHJlc2J5dGVyaWFuIENodXJjaEBxaWxpbg=="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b3fc55ec505aa8fcb145da3fcbc0f405.png"
 },
 {
 "victim": "SIRA KVINA",
@@ -280,7 +346,7 @@
 "victim": "Resource One",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Business Services",
 "date": "2026-12-29T11:31:42.735282Z",
 "domain": "resource-1.com",
 "description": "Business Services",
@@ -868,7 +934,7 @@
 "victim": "Zebu Share And Wealth Managements Private Limited",
 "group": "medusalocker",
 "country": "India",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-28T22:14:53Z",
 "domain": "zebuetrade.com",
 "description": "Indian stockbroking and wealth management company serving clients across equity, futures and options, and commodity segments on the NSE, BSE and MCX exchanges with CDSL depository services. The archive holds client statements of accounts, contract notes, bill and debit summaries, margin and collateral status reports, delivery and fixed-deposit alerts, open position and allocation workings, demat h",
@@ -909,7 +975,7 @@
 "victim": "Deloitte",
 "group": "wasp",
 "country": "United Kingdom",
-"sector": "",
+"sector": "Consulting",
 "date": "2026-12-28T21:40:15.864636Z",
 "domain": "deloitte.com",
 "description": "Website: https://www.deloitte.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:01 UTC",
@@ -1031,7 +1097,7 @@
 "victim": "Vishay",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Semiconductor and Electronic Component Manufacturing",
 "date": "2026-12-28T21:13:16.779238Z",
 "domain": "vishay.com",
 "description": "Vishay Intertechnology (NYSE: VSH), founded in 1962 by Felix Zandman, makes discrete semiconductors and passive components and employs 22,600 people; Joel Smejkal has led since 2023 and the Zandman family holds 44% of the voting power. 2025 revenue was $3.07bn (+4.5%) but gross margin fell to 19.4% with a $9m net loss; 9M 2026 revenue rose 19% to $2.71bn and Q3 set a record $979m, up 24",
@@ -1062,7 +1128,7 @@
 "victim": "TSMC",
 "group": "thegentlemen",
 "country": "Taiwan",
-"sector": "",
+"sector": "Semiconductor and Electronic Component Manufacturing",
 "date": "2026-12-28T21:13:15.571918Z",
 "domain": "tsmc.com",
 "description": "TSMC (TWSE: 2330, NYSE: TSM), founded in 1987 in Hsinchu by Morris Chang and led by chairman and CEO C.C. Wei, is the world's largest contract chipmaker with 90,557 employees. 2025 revenue was $122.4bn (+36%) with a 59.9% gross margin and $55.2bn net income; Q3 2026 revenue jumped 41% to $46.7bn, with 2nm at 8% of wafer sales, HPC at 68% of revenue and a 51.1% net margin. Q4 guidance is $",
@@ -11908,6 +11974,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -64236,29 +64325,6 @@
 "sector": "Technology",
 "date": "2026-11-29T20:17:12.260459Z",
 "domain": "dss.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Illinois Telephone",
-"group": "qilin",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-11-29T17:21:37.284251Z",
-"domain": "illinoistelephone.com",
 "description": "",
 "sources": [
 {
