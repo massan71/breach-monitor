@@ -90,7 +90,7 @@ Every update also publishes, next to the dashboard:
 - `iocs.csv` and `iocs.stix.json` (STIX 2.1 bundle of indicators)
 - `graph.json` and `api/graph.stix.json`: the knowledge graph (groups, malware, CVEs, sectors, countries and their relationships) as JSON and as a STIX 2.1 bundle
 - `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them); each technique carries its sources (MITRE ATT&CK or the reports that print it)
-- `misp/`: MISP feed (`manifest.json`, one event per day for IoCs, ransomware claims and KEV additions, `hashes.csv`), with TLP and Admiralty tags. Add it in MISP as a *MISP Feed* from the network
+- `misp/`: MISP feed (`manifest.json`, one event per day for IoCs, ransomware claims, KEV additions and addresses seen by the honeypot (`ip-src`), `hashes.csv`), with TLP and Admiralty tags. Add it in MISP as a *MISP Feed* from the network
 - `api/domains.txt`: malware domains for a DNS filter (ThreatFox, last 7 days, confidence 75 or more, no shared platforms), one `*.domain` per line. Needs `ABUSECH_AUTH_KEY`
 - `api/trap.txt`: addresses that attacked an [EzyOpn](https://github.com/massan71/ezyopn) honeypot in the last 30 days (exploit attempts, password guessing, AI agents; port scans and Tor exits left out), one per line, for a firewall alias
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes

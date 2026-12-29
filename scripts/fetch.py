@@ -2087,7 +2087,10 @@ def write_misp(data, outdir, days=7):
             continue
         typ, cat, val = m
         src = ", ".join([i.get("source") or ""] + list(i.get("also") or []))
-        events[("iocs", day)].append({"type": typ, "category": cat, "value": val, "to_ids": not i.get("tor"),
+        trap = i.get("source") == "Red Pill trap"
+        if trap and typ == "ip-dst":  # it connected to the honeypot: a source of attacks, not a place malware calls home to
+            typ = "ip-src"
+        events[("trap" if trap else "iocs", day)].append({"type": typ, "category": cat, "value": val, "to_ids": not i.get("tor"),
             "comment": f'{i.get("malware") or "malicious"} · {src}' + (f' · {i["url"]}' if i.get("url") else ""),
             "timestamp": ts(i.get("date")), "Tag": tags(i)})
     for v in data.get("ransomware", []):
@@ -2109,7 +2112,8 @@ def write_misp(data, outdir, days=7):
         events[("kev", day)].append({"type": "vulnerability", "category": "External analysis", "value": k["id"], "to_ids": False,
             "comment": f'{k.get("vendor")} {k.get("product")}: {k.get("title") or ""}' + (" · known ransomware use" if k.get("ransomware") else ""),
             "timestamp": ts(k.get("date")), "Tag": tags(k)})
-    INFO = {"iocs": "Red Pill: indicators of compromise", "ransomware": "Red Pill: ransomware leak-site claims", "kev": "Red Pill: known exploited vulnerabilities added"}
+    INFO = {"iocs": "Red Pill: indicators of compromise", "ransomware": "Red Pill: ransomware leak-site claims", "kev": "Red Pill: known exploited vulnerabilities added",
+            "trap": "Red Pill: addresses that attacked an EzyOpn honeypot"}
     manifest, hashes = {}, []
     for (kind, day), attrs in sorted(events.items()):
         eu = str(uuid.uuid5(NS, f"misp-{kind}-{day}"))
@@ -2124,7 +2128,9 @@ def write_misp(data, outdir, days=7):
             for part in a["value"].split("|"):
                 hashes.append(f'{hashlib.md5(part.encode()).hexdigest()},{eu}')
         ev_tags = [{"name": "tlp:clear"}]
-        ev = {"uuid": eu, "info": f"{INFO[kind]} {day}", "date": day, "threat_level_id": "1" if kind == "kev" else "2", "analysis": "2",
+        if kind == "trap":  # one sensor, and addresses change hands
+            ev_tags += [{"name": 'honeypot-basic:interaction-level="low"'}, {"name": 'honeypot-basic:role="server"'}]
+        ev = {"uuid": eu, "info": f"{INFO[kind]} {day}", "date": day, "threat_level_id": {"kev": "1", "trap": "3"}.get(kind, "2"), "analysis": "2",
               "distribution": "3", "published": True, "timestamp": max([a["timestamp"] for a in A] or [gen_ts]), "publish_timestamp": gen_ts,
               "Orgc": org, "Tag": ev_tags, "Attribute": A}
         with open(os.path.join(d, eu + ".json"), "w", encoding="utf-8") as f:
