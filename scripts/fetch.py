@@ -15,7 +15,7 @@ from connectors.core import (meta_of, UA, NOW, errors, CVE_RE, get, get_json, is
 from connectors.ransomware import (ransomware_live, ransomfeed, ransomlook, ecrime)
 from connectors.vulns import (KEV_ALL, cisa_kev, vulncheck_kev, ghsa, github_pocs, exploitdb, nvd, circl_sightings, osv_recent, epss_scores)
 from connectors.feeds import (PHISHING, BREACH_NEWS, INTEL, news, hn_security, advisories, otx)
-from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, tor_exits, feodo, threatfox, threatfox_domains, urlhaus, malwarebazaar, openphish, phishtank)
+from connectors.iocs import (sslbl, spamhaus_drop, c2_intel, trap, tor_exits, feodo, threatfox, threatfox_domains, urlhaus, malwarebazaar, openphish, phishtank)
 from connectors.breaches import (certificates, hibp)
 from connectors.groupintel import (tool_matrix, vuln_matrix, read_reports)
 from connectors.isc import isc_data, research_scanner
@@ -1918,6 +1918,17 @@ def write_blocklist(domains, outdir, generated):
         f.write("".join(f"*.{d}\n" for d in names))
     return len(names)
 
+def write_trap_list(iocs, outdir, generated):
+    """api/trap.txt: addresses that attacked the honeypot, one per line, for a firewall alias. Tor exits are shared by many people: left out."""
+    ips = sorted({i["ioc"] for i in iocs if i.get("source") == "Red Pill trap" and not i.get("tor")})
+    if not ips:
+        return 0  # better no file than an empty one: who downloads it keeps the last good copy
+    with open(os.path.join(outdir, "api", "trap.txt"), "w", encoding="utf-8") as f:
+        f.write(f"# Red Pill: addresses that attacked an EzyOpn honeypot in the last 30 days (exploits, password guessing, AI agents)\n"
+                f"# One honeypot, one point of view: an address can change hands. Entries expire after 30 days.\n# Generated: {generated}\n# Entries: {len(ips)}\n")
+        f.write("".join(ip + "\n" for ip in ips))
+    return len(ips)
+
 def csv_cell(x):
     """CSV value that a spreadsheet will not run as a formula."""
     x = "" if x is None else str(x)
@@ -2009,7 +2020,7 @@ def write_exports(data, outdir):
         json.dump({"generated": gen, "count": len(v), "data": v}, open(os.path.join(outdir, "api", k + ".json"), "w"),
                   ensure_ascii=False, separators=(",", ":"))
     json.dump({"generated": gen, "endpoints": {k: f"{base}api/{k}.json" for k in api},
-               "exports": {"domain_blocklist": base + "api/domains.txt", "iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
+               "exports": {"domain_blocklist": base + "api/domains.txt", "trap_blocklist": base + "api/trap.txt", "iocs_csv": base + "iocs.csv", "iocs_stix": base + "iocs.stix.json", "graph_stix": base + "api/graph.stix.json", "graph": base + "graph.json", "rss": base + "feed.xml",
                            "attack_matrix": base + "attack.json", "misp_feed": base + "misp/manifest.json", "attack_navigator_layer": base + "api/attack/active-groups.json"},
                "license": "Code MIT; data belongs to each source (see about.html)"},
               open(os.path.join(outdir, "api", "index.json"), "w"), indent=1)
@@ -2567,7 +2578,7 @@ def main(outpath):
         "exploits": exploits,
         "phishing": sorted(recent(news(PHISHING), 30), key=lambda x: x.get("date") or "", reverse=True),
         "certs": certificates(load_lines("domains.txt")),
-        "iocs": sorted(openattacks_iocs(OA) + offensive_iocs(OFF) + feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + spamhaus_drop(),
+        "iocs": sorted(openattacks_iocs(OA) + offensive_iocs(OFF) + feodo() + threatfox() + urlhaus() + malwarebazaar() + openphish() + phishtank() + sslbl() + c2_intel() + trap() + spamhaus_drop(),
                        key=lambda x: x.get("date") or "", reverse=True),
         "breaches": sorted(hibp()[:40] + [dict(b, name=b["title"], domain="", breach_date="", count=None, data=[])
                                           for b in recent(news(BREACH_NEWS), 30)],
@@ -2701,6 +2712,11 @@ def main(outpath):
     except Exception as e:
         errors.append(f"Domain blocklist: {e}")
         print(f"[error] Domain blocklist: {e}", file=sys.stderr)
+    try:  # honeypot blocklist: an extra, never blocks the update
+        print(f'[ok] Trap blocklist: {write_trap_list(data["iocs"], os.path.dirname(outpath) or ".", data["generated"])}', file=sys.stderr)
+    except Exception as e:
+        errors.append(f"Trap blocklist: {e}")
+        print(f"[error] Trap blocklist: {e}", file=sys.stderr)
     try:  # MISP feed: an extra, never blocks the update
         write_misp(data, os.path.dirname(outpath) or ".")
     except Exception as e:

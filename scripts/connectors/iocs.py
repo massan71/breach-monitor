@@ -1,5 +1,5 @@
 """Indicators of compromise and blocklists (abuse.ch, C2 trackers, phishing, Spamhaus, Tor)."""
-import json, os, re, sys, time, gzip, io, csv, datetime as dt, urllib.parse
+import ipaddress, json, os, re, sys, time, gzip, io, csv, datetime as dt, urllib.error, urllib.parse
 import xml.etree.ElementTree as ET
 from .core import get, get_json, iso, pick, source, recent, load_lines, errors, NOW, DAYS, CVE_RE
 
@@ -43,6 +43,34 @@ def c2_intel():
         out.append({"type": "ip", "ioc": ip.strip(), "malware": tool or "C2", "date": None, "country": "", "status": "C2 server",
                     "source": "C2IntelFeeds", "url": "https://github.com/drb-ra/C2IntelFeeds"})
     return out[:1500]
+
+TRAP_URL = "https://raw.githubusercontent.com/massan71/redpill-trap/main/trap.json"
+TRAP_SAW = {"ai-agent": "AI attack agent", "exploit": "exploit attempts", "password-guessing": "password guessing"}
+
+@source("Red Pill trap", kind="iocs", url="https://github.com/massan71/redpill-trap", reliability="C")
+def trap():
+    """Addresses that attacked an EzyOpn honeypot in the last 30 days. The file comes from a home network: everything is
+    checked again here, and nothing but an address, a day and words chosen by Red Pill gets through."""
+    try:
+        raw = get(TRAP_URL, max_bytes=5_000_000)
+    except urllib.error.HTTPError as e:
+        if e.code == 404:  # the list is optional and may not exist yet
+            return []
+        raise
+    out, edge = {}, (NOW - dt.timedelta(days=30)).isoformat()[:10]
+    for r in json.loads(raw).get("entries") or []:
+        try:
+            ip = ipaddress.ip_address(str(r["ip"]))
+            day = dt.date.fromisoformat(str(r["last"])).isoformat()
+        except (ValueError, KeyError, TypeError):
+            continue
+        saw = [TRAP_SAW[k] for k in TRAP_SAW if k in (r.get("seen") or [])]
+        if not ip.is_global or ip.is_multicast or not saw or not edge <= day <= NOW.isoformat()[:10]:
+            continue
+        cves = [c for c in r.get("cve") or [] if isinstance(c, str) and CVE_RE.fullmatch(c)][:5]
+        out[str(ip)] = {"type": "ip", "ioc": str(ip), "malware": ", ".join(saw) + (f" ({', '.join(cves)})" if cves else ""), "date": day,
+                        "country": "", "status": "attacked a honeypot", "source": "Red Pill trap", "url": "https://github.com/massan71/redpill-trap"}
+    return list(out.values())[:5000]
 
 @source("Tor exit nodes", kind="iocs", url="https://check.torproject.org/torbulkexitlist", reliability="A")
 def tor_exits():

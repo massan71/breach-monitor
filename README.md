@@ -28,7 +28,7 @@ No server, no accounts, no tracking: a GitHub Action rebuilds a static site ever
 | **Exploits & PoCs** | Exploit-DB, public proof-of-concept repositories on GitHub, CIRCL Vulnerability-Lookup sightings |
 | **Agencies & advisories** | CSIRT Italia/ACN, CISA (incl. ICS, #StopRansomware filter), FBI IC3 (PSA, FLASH, PIN), NCSC UK, CERT-FR, CERT-Bund, CERT-EU, NCSC NL, CERT Polska, NCSC-FI, CCCS, JPCERT, NCSC NZ, KrCERT, HKCERT, Europol; vendor advisories (Microsoft incl. the MSRC CVRF API, Fortinet, Cisco, Palo Alto, Ivanti, Oracle, SonicWall, Citrix, VMware/Broadcom, Atlassian, SAP, Apple, Adobe, Siemens, Schneider Electric, Android, Chrome, Mozilla, Juniper, F5, Progress, SolarWinds, Zyxel, Veeam), Zero Day Initiative, GitHub Advisories, OSV |
 | **Phishing** | CERT-AGID and Cofense campaigns, OpenPhish and PhishTank URLs |
-| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL (C2 certificates); C2IntelFeeds (Cobalt Strike, Sliver, Metasploit and other C2 servers); Spamhaus DROP; Tor exit nodes tagged |
+| **IoCs** | abuse.ch Feodo Tracker, ThreatFox, URLhaus, MalwareBazaar, SSLBL (C2 certificates); C2IntelFeeds (Cobalt Strike, Sliver, Metasploit and other C2 servers); Spamhaus DROP; the [Red Pill trap](https://github.com/massan71/redpill-trap), addresses that attacked an EzyOpn honeypot; Tor exit nodes tagged |
 | **Data breaches** | [Have I Been Pwned](https://haveibeenpwned.com) and DataBreaches.net |
 | **Certificates** | New certificates on crt.sh for the domains in `domains.txt` |
 | **Threat groups** | MITRE ATT&CK, Malpedia and RansomLook profiles of active ransomware groups, plus techniques, tools and exploited CVEs taken from public reports about each group (CISA #StopRansomware, vendor research, the [Ransomware Tool Matrix](https://github.com/BushidoUK/Ransomware-Tool-Matrix) and [Ransomware Vulnerability Matrix](https://github.com/BushidoUK/Ransomware-Vulnerability-Matrix)); every link keeps its reports, with confidence and Admiralty code |
@@ -92,6 +92,7 @@ Every update also publishes, next to the dashboard:
 - `attack.json` and `api/attack/<group>.json`: ATT&CK matrix data and one ATT&CK Navigator layer per group (`api/attack/active-groups.json` for all of them); each technique carries its sources (MITRE ATT&CK or the reports that print it)
 - `misp/`: MISP feed (`manifest.json`, one event per day for IoCs, ransomware claims and KEV additions, `hashes.csv`), with TLP and Admiralty tags. Add it in MISP as a *MISP Feed* from the network
 - `api/domains.txt`: malware domains for a DNS filter (ThreatFox, last 7 days, confidence 75 or more, no shared platforms), one `*.domain` per line. Needs `ABUSECH_AUTH_KEY`
+- `api/trap.txt`: addresses that attacked an [EzyOpn](https://github.com/massan71/ezyopn) honeypot in the last 30 days (exploit attempts, password guessing, AI agents; port scans and Tor exits left out), one per line, for a firewall alias
 - `feed.xml`: RSS of new ransomware victims, new KEV entries and spikes
 - `api/index.json`: JSON API index (`victims`, `cves`, `kev`, `iocs`, `advisories`, `patch-first`, `trends`, `groups`, `takedowns`, `top-cves`, `trending`, `forecast`, `patch-tuesday`)
 
