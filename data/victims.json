@@ -1,34 +1,5 @@
 [
 {
-"victim": "SIRA KVINA",
-"group": "sanguis",
-"country": "Norway",
-"sector": "",
-"date": "2026-12-29T13:15:33.434740Z",
-"domain": "sirakvina.no",
-"description": "CASE-17\nStatus: open\nRecords: 172,591\nSector: Hydropower / SCADA",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41587"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/sanguis"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "First Presbyterian Church",
 "group": "qilin",
 "country": "",
@@ -52,42 +23,46 @@
 "facts": {}
 },
 {
-"victim": "QuickFee",
-"group": "syntax",
-"country": "Australia",
-"sector": "",
-"date": "2026-12-29T12:15:30.932318Z",
-"domain": "quickfee.com",
-"description": "an Australian-founded payments and financing company serving accounting, legal, and other professional-services firms, helping them collect invoices, offer client payment plans, and improve cash flow.\nStatus: Live\nSize: 50MB\nRecords: 60k+",
+"victim": "SIRA KVINA",
+"group": "sanguis",
+"country": "Norway",
+"sector": "Energy & Utilities",
+"date": "2026-12-29T11:56:47.521879Z",
+"domain": "sirakvina.no",
+"description": "CASE-17\nStatus: open\nRecords: 172,591\nSector: Hydropower / SCADA",
 "city": "",
 "region": "",
 "published": false,
 "sources": [
 {
 "name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41582"
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41587"
 },
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/syntax"
+"url": "https://www.ransomlook.io/group/sanguis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U0lSQSBLVklOQUBTYW5ndWlz"
 }
 ],
-"facts": {
-"data": "50 MB"
-},
+"facts": {},
 "infostealer": {
 "employees": 0,
-"users": 6,
+"users": 0,
 "third_parties": 0,
-"total": 6
-}
+"total": 0
+},
+"attack_date": "2026-12-29T11:56:28.120506Z",
+"screenshot": "https://images.ransomware.live/victims/346e9076267a4b1bfc02e494cdcce314.png"
 },
 {
 "victim": "Marcali",
 "group": "rhysida",
 "country": "Colombia",
-"sector": "",
-"date": "2026-12-29T12:15:28.986284Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-29T11:35:20.535661Z",
 "domain": "marcali.com",
 "description": "Marcali\nFiles: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amount and financing bank. Verified by streaming parse on 04.12.2026: 21,149 records in TBL_Pedidos_Acumulado for 2025-2026 (11,816 quotations, 5,657 orders, 626 invoices, 2,442 cancellations, 488 assign",
 "city": "",
@@ -101,6 +76,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh"
 }
 ],
 "facts": {},
@@ -109,14 +88,16 @@
 "users": 5,
 "third_parties": 7,
 "total": 12
-}
+},
+"attack_date": "2026-12-29T11:34:55.169424Z",
+"screenshot": "https://images.ransomware.live/victims/7602c9e616507c3fef12bdaf8df13719.png"
 },
 {
 "victim": "Resource One",
 "group": "qilin",
 "country": "United States",
 "sector": "",
-"date": "2026-12-29T12:15:23.728572Z",
+"date": "2026-12-29T11:31:42.735282Z",
 "domain": "resource-1.com",
 "description": "Business Services",
 "city": "",
@@ -130,6 +111,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmVzb3VyY2UgT25lQHFpbGlu"
 }
 ],
 "facts": {},
@@ -138,7 +123,68 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/5bb09962e0208447e39bdc51d776f62e.png"
+},
+{
+"victim": "QuickFee",
+"group": "syntax",
+"country": "Australia",
+"sector": "Financial Services",
+"date": "2026-12-29T10:59:18.501179Z",
+"domain": "quickfee.com",
+"description": "an Australian-founded payments and financing company serving accounting, legal, and other professional-services firms, helping them collect invoices, offer client payment plans, and improve cash flow.\nStatus: Live\nSize: 50MB\nRecords: 60k+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41582"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UXVpY2tGZWVAU3ludGF4"
 }
+],
+"facts": {
+"data": "50 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+},
+"attack_date": "2026-12-29T10:59:02.844744Z",
+"data_size": "50MB",
+"screenshot": "https://images.ransomware.live/victims/d5aa0e5212964c088113df5ffbfda846.png"
+},
+{
+"victim": "Company #437",
+"group": "n0n",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-29T10:55:03.764073Z",
+"domain": "",
+"description": "county public health department · United States | [PENDING EXPOSURE]",
+"attack_date": "2026-12-29T10:54:50.186158Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM3QE4wbg=="
+}
+],
+"facts": {}
 },
 {
 "victim": "Company #436",
@@ -11678,29 +11724,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -59852,11 +59875,17 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41584"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jLkBxaWxpbg=="
 }
 ],
 "facts": {},
 "country_src": "ransomware.live",
-"infostealer": {}
+"infostealer": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/bcd182cb8a237c64b8dbf0662bbe3797.png"
 },
 {
 "victim": "Palestine Ministry of Transportation",
@@ -63426,6 +63455,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41585"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q3J1ZSBVbml2ZXJzaWRhZGVzIEVzcGHDsW9sYXNAcWlsaW4="
 }
 ],
 "facts": {},
@@ -63435,7 +63468,9 @@
 "users": 68,
 "third_parties": 0,
 "total": 68
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/ca1951a9767daafb0b4a435c10d21248.png"
 },
 {
 "victim": "H... F...",
