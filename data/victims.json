@@ -11011,6 +11011,22 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "",
+"sector": "",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -12645,10 +12661,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "South Korea",
-"sector": "Not Found",
+"country": "",
+"sector": "",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "www.gu*****n.co.kr",
+"domain": "",
 "description": "",
 "sources": [
 {
@@ -12656,14 +12672,7 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
+"facts": {}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
