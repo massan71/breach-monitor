@@ -3,8 +3,8 @@
 "victim": "Standard Insurance",
 "group": "wasp",
 "country": "Philippines",
-"sector": "",
-"date": "2026-12-29T01:40:16.070035Z",
+"sector": "Financial Services",
+"date": "2026-12-29T01:02:34.582101Z",
 "domain": "standard-insurance.com",
 "description": "Website: https://www.standard-insurance.com | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 00:11 UTC",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3RhbmRhcmQgSW5zdXJhbmNlQFdhc3A="
 }
 ],
 "facts": {},
@@ -26,7 +30,9 @@
 "users": 266,
 "third_parties": 19,
 "total": 286
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/9d934e836aeaca4fbba8f1a8b7ee4bea.png"
 },
 {
 "victim": "KKR",
@@ -11128,6 +11134,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
