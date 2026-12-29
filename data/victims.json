@@ -1,5 +1,69 @@
 [
 {
+"victim": "Company #435",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T08:15:23.992282Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #434",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T08:15:22.871213Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #433",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T08:15:21.807895Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #432",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T07:15:08.575967Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
 "victim": "V.K.D. Transport Limited",
 "group": "emperador",
 "country": "",
@@ -70,8 +134,8 @@
 {
 "victim": "Company #431",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-29T05:15:10.190318Z",
 "domain": "",
 "description": "",
@@ -81,13 +145,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #430",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Canada",
+"sector": "Technology",
 "date": "2026-12-29T05:15:09.182529Z",
 "domain": "",
 "description": "",
@@ -97,13 +162,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #429",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Financial Services",
 "date": "2026-12-29T05:15:08.155563Z",
 "domain": "",
 "description": "",
@@ -113,13 +179,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #428",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "Chile",
+"sector": "Healthcare",
 "date": "2026-12-29T05:15:07.154265Z",
 "domain": "",
 "description": "",
@@ -129,13 +196,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #427",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Healthcare",
 "date": "2026-12-29T05:15:06.167995Z",
 "domain": "",
 "description": "",
@@ -145,13 +213,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #426",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "South Africa",
+"sector": "Healthcare",
 "date": "2026-12-29T05:15:05.108115Z",
 "domain": "",
 "description": "",
@@ -161,13 +230,14 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Company #425",
 "group": "n0n",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-29T05:15:04.013383Z",
 "domain": "",
 "description": "",
@@ -177,7 +247,8 @@
 "url": "https://www.ransomlook.io/group/n0n"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live"
 },
 {
 "victim": "Standard Insurance",
@@ -11314,29 +11385,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
