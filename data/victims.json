@@ -77,23 +77,6 @@
 "facts": {}
 },
 {
-"victim": "Company #432",
-"group": "n0n",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-29T07:15:08.575967Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
 "victim": "V.K.D. Transport Limited",
 "group": "emperador",
 "country": "Trinidad and Tobago",
@@ -170,6 +153,29 @@
 "third_parties": 16,
 "total": 447
 }
+},
+{
+"victim": "Company #432",
+"group": "n0n",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-29T05:54:57.203299Z",
+"domain": "",
+"description": "intellectual property law firm · United States | [PENDING EXPOSURE]",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDMyQE4wbg=="
+}
+],
+"facts": {},
+"country_src": "ransomware.live",
+"attack_date": "2026-12-29T05:54:41.437737Z",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png"
 },
 {
 "victim": "Company #431",
@@ -11467,29 +11473,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
