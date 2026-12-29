@@ -1,5 +1,149 @@
 [
 {
+"victim": "CCDRC",
+"group": "wasp",
+"country": "",
+"sector": "",
+"date": "2026-12-29T06:40:13.728249Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {}
+},
+{
+"victim": "TriHealth",
+"group": "wasp",
+"country": "",
+"sector": "",
+"date": "2026-12-29T06:40:10.625474Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #431",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:10.190318Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #430",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:09.182529Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #429",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:08.155563Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #428",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:07.154265Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #427",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:06.167995Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #426",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:05.108115Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
+"victim": "Company #425",
+"group": "n0n",
+"country": "",
+"sector": "",
+"date": "2026-12-29T05:15:04.013383Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {}
+},
+{
 "victim": "Standard Insurance",
 "group": "wasp",
 "country": "Philippines",
@@ -11134,29 +11278,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
