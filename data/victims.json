@@ -1,10 +1,120 @@
 [
 {
+"victim": "QuickFee",
+"group": "syntax",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-29T12:15:30.932318Z",
+"domain": "quickfee.com",
+"description": "an Australian-founded payments and financing company serving accounting, legal, and other professional-services firms, helping them collect invoices, offer client payment plans, and improve cash flow.\nStatus: Live\nSize: 50MB\nRecords: 60k+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41582"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/syntax"
+}
+],
+"facts": {
+"data": "50 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+}
+},
+{
+"victim": "Marcali",
+"group": "rhysida",
+"country": "Colombia",
+"sector": "",
+"date": "2026-12-29T12:15:28.986284Z",
+"domain": "marcali.com",
+"description": "Marcali\nFiles: 692,276, 393.48 GB1. The full customer base: a Quiter database dump with orders and invoices holding name, cedula, phone, mobile, e-mail, date of birth, city, model, price, financed amount and financing bank. Verified by streaming parse on 04.12.2026: 21,149 records in TBL_Pedidos_Acumulado for 2025-2026 (11,816 quotations, 5,657 orders, 626 invoices, 2,442 cancellations, 488 assign",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41583"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 7,
+"total": 12
+}
+},
+{
+"victim": "Resource One",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T12:15:23.728572Z",
+"domain": "resource-1.com",
+"description": "Business Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41586"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Company #436",
+"group": "n0n",
+"country": "India",
+"sector": "Healthcare",
+"date": "2026-12-29T08:24:24.151842Z",
+"domain": "",
+"description": "healthcare technology and clinical care platform · India | [PENDING EXPOSURE]",
+"attack_date": "2026-12-29T08:24:07.136989Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/cd9319ce146401b8763e0b86ae1f7407.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM2QE4wbg=="
+}
+],
+"facts": {}
+},
+{
 "victim": "Chewy, Inc",
 "group": "falcon",
 "country": "United States",
-"sector": "",
-"date": "2026-12-29T09:14:54.921980Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-29T08:22:33.549471Z",
 "domain": "chewy.com",
 "description": "4d 22:48:48",
 "city": "",
@@ -18,6 +128,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/falcon"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hld3ksIEluY0BGYWxjb24="
 }
 ],
 "facts": {},
@@ -26,7 +140,9 @@
 "users": 29175,
 "third_parties": 25,
 "total": 29216
-}
+},
+"attack_date": "2026-12-29T08:22:14.647599Z",
+"screenshot": "https://images.ransomware.live/victims/03f39658ecbb926523351b091d58f18b.png"
 },
 {
 "victim": "Company #435",
@@ -98,7 +214,7 @@
 "victim": "V.K.D. Transport Limited",
 "group": "emperador",
 "country": "Trinidad and Tobago",
-"sector": "",
+"sector": "Transportation",
 "date": "2026-12-29T06:45:00Z",
 "domain": "v.k.d",
 "description": ". Transport Limited \nTrinidad and Tobago\nYear founded: 2001\nActivities: \n- Transportation of fuel and cement\n- Transportation of bulk cargo \n- Warehouse logistics \n- Supply chain management\nThe archive mainly contains financial documents (about 4,000 files)\nPublication scheduled: 2027-01-12 06:45:32 UTC\nSize: 406.0 MB\nSectors: Transportation",
@@ -110,6 +226,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41578"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Vi5LLkQuIFRyYW5zcG9ydCBMaW1pdGVkQGVtcGVyYWRvcg=="
 }
 ],
 "facts": {},
@@ -118,7 +238,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T06:45:00Z",
+"data_size": "406.0 MB",
+"screenshot": "https://images.ransomware.live/victims/484c98e15c0c43e5fb48538e329462cd.png"
 },
 {
 "victim": "CCDRC",
@@ -11505,6 +11628,29 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -13139,10 +13285,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Not Found",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "",
+"domain": "www.gu*****n.co.kr",
 "description": "",
 "sources": [
 {
@@ -13150,7 +13296,14 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
@@ -59661,11 +59814,15 @@
 "sector": "Professional Services",
 "date": "2026-12-02T15:21:21.593862Z",
 "domain": "panbrothers.com",
-"description": "",
+"description": "Business Services",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41584"
 }
 ],
 "facts": {},
@@ -63231,11 +63388,15 @@
 "sector": "Education",
 "date": "2026-11-30T19:23:28.442735Z",
 "domain": "crue.org",
-"description": "",
+"description": "Education",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41585"
 }
 ],
 "facts": {},
