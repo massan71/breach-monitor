@@ -106,8 +106,8 @@
 "victim": "CCDRC",
 "group": "wasp",
 "country": "Portugal",
-"sector": "",
-"date": "2026-12-29T06:40:13.728249Z",
+"sector": "Government & Defense",
+"date": "2026-12-29T06:05:06.957714Z",
 "domain": "ccdrc.pt",
 "description": "Website: https://www.ccdrc.pt | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 05:12 UTC",
 "sources": [
@@ -118,6 +118,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41572"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q0NEUkNAV2FzcA=="
 }
 ],
 "facts": {},
@@ -126,14 +130,16 @@
 "users": 20,
 "third_parties": 1,
 "total": 32
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/942784c4a355b1d92401a7c9558691f2.png"
 },
 {
 "victim": "TriHealth",
 "group": "wasp",
 "country": "United States",
-"sector": "",
-"date": "2026-12-29T06:40:10.625474Z",
+"sector": "Healthcare",
+"date": "2026-12-29T06:04:36.063705Z",
 "domain": "trihealth.com",
 "description": "Website: https://www.trihealth.com | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 05:08 UTC",
 "sources": [
@@ -144,6 +150,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41573"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VHJpSGVhbHRoQFdhc3A="
 }
 ],
 "facts": {},
@@ -152,7 +162,9 @@
 "users": 416,
 "third_parties": 16,
 "total": 447
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/cf02e1321491157f57807e915f253825.png"
 },
 {
 "victim": "Company #432",
@@ -11473,6 +11485,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
