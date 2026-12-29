@@ -1,5 +1,21 @@
 [
 {
+"victim": "Company #11www.**b*.com",
+"group": "obsoft",
+"country": "",
+"sector": "",
+"date": "2026-12-29T20:16:07.539661Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"facts": {}
+},
+{
 "victim": "Quinault Indian Nation",
 "group": "rhysida",
 "country": "United States",
@@ -61,8 +77,8 @@
 "victim": "PLOMBIER.IN",
 "group": "alduin",
 "country": "France",
-"sector": "",
-"date": "2026-12-29T17:15:40.114449Z",
+"sector": "Professional Services",
+"date": "2026-12-29T16:50:17.685579Z",
 "domain": "plombier.in",
 "description": "Date: 29 December 2026\nORCHID NETWORK / equipe.art (operating the multi-tenant web-core platform from Lacanau, Gironde, with plombier.in as the master site), a provider of websites and lead-generation tools for local French service businesses (plumbers, electricians, locksmiths and similar trades), reportedly had a leaked archive containing platform-wide credentials (global admin PIN hashes resolv",
 "city": "",
@@ -76,6 +92,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/alduin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu"
 }
 ],
 "facts": {},
@@ -84,7 +104,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T00:00:00Z"
 },
 {
 "victim": "Pinewood Inc",
@@ -525,6 +546,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM3QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -546,6 +571,10 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDM2QE4wbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {}
@@ -12136,6 +12165,29 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
+},
+{
+"victim": "Podt Alplain Group",
+"group": "thegentlemen",
+"country": "Netherlands",
+"sector": "Manufacturing",
+"date": "2026-12-22T22:24:27.425790Z",
+"domain": "pagroup.nl",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -64428,47 +64480,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "High Rise Financial LLC",
-"group": "qilin",
-"country": "United States",
-"sector": "Financial Services",
-"date": "2026-11-29T20:17:13.234176Z",
-"domain": "linkedin.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Digital Software & Solutions",
-"group": "qilin",
-"country": "Spain",
-"sector": "Technology",
-"date": "2026-11-29T20:17:12.260459Z",
-"domain": "dss.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
 }
 ],
 "facts": {},
