@@ -1,5 +1,63 @@
 [
 {
+"victim": "Greater Miami Convention & Visitors Bureau",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T21:15:51.514313Z",
+"domain": "miamiandbeaches.com",
+"description": "Greater Miami Convention & Visitors Bureau\n8 Exchange OST files, more than 17,000 messagesextracted from five mailboxes (Dec 2025 - Dec 2026)2 live SQL databases, 5 Sage system databasesSage 300 ERP, 466 tables, 594,230 general ledger lines,147,647 supplier invoices, 58,465 customer invoices,21,871 unique cheques.\n\n\n\nMore",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41600"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+}
+},
+{
+"victim": "Vertex",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T21:15:48.562476Z",
+"domain": "vertexinc.com",
+"description": "Software",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41601"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 48,
+"third_parties": 7,
+"total": 59
+}
+},
+{
 "victim": "Company #11www.**b*.com",
 "group": "obsoft",
 "country": "",
@@ -14,35 +72,6 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Quinault Indian Nation",
-"group": "rhysida",
-"country": "United States",
-"sector": "",
-"date": "2026-12-29T18:20:10.700458Z",
-"domain": "quinaultindiannation.com",
-"description": "Quinault Indian Nation\n712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and vendor licensing, sealed-machine and access logs, and the badge database with 2,290 employee records (128 with SSN, 83 with date of birth, 417 with home address) and 550 badge photographs.Finance: 426",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41597"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "KENSTONE",
@@ -72,6 +101,41 @@
 "third_parties": 5,
 "total": 9
 }
+},
+{
+"victim": "Quinault Indian Nation",
+"group": "rhysida",
+"country": "United States",
+"sector": "Government & Defense",
+"date": "2026-12-29T17:27:49.818432Z",
+"domain": "quinaultindiannation.com",
+"description": "Quinault Indian Nation\n712.897 files, 1.25 TBTGA (Tribal Gaming Agency): 130,688 files - 2025-2026 WSGC audits, the casino incident register with about 3,000 cases, surveillance reports, employee and vendor licensing, sealed-machine and access logs, and the badge database with 2,290 employee records (128 with SSN, 83 with date of birth, 417 with home address) and 550 badge photographs.Finance: 426",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41597"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-29T17:27:26.638829Z",
+"screenshot": "https://images.ransomware.live/victims/7602c9e616507c3fef12bdaf8df13719.png"
 },
 {
 "victim": "PLOMBIER.IN",
@@ -12165,29 +12229,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
