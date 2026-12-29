@@ -29,6 +29,27 @@
 }
 },
 {
+"victim": "KKR",
+"group": "paradox",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-29T00:25:33.003582Z",
+"domain": "",
+"description": "Final strike to meet our demands.",
+"attack_date": "2026-12-29T00:25:17.793962Z",
+"data_size": "144.54 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/8b9216f79600405ac30f13eb43f05fa8.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g="
+}
+],
+"facts": {}
+},
+{
 "victim": "iTalk Global Communications (iTalkBB)",
 "group": "wasp",
 "country": "United States",
@@ -11107,29 +11128,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
