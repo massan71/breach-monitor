@@ -1,5 +1,34 @@
 [
 {
+"victim": "Standard Insurance",
+"group": "wasp",
+"country": "Philippines",
+"sector": "",
+"date": "2026-12-29T01:40:16.070035Z",
+"domain": "standard-insurance.com",
+"description": "Website: https://www.standard-insurance.com | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 00:11 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41564"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 266,
+"third_parties": 19,
+"total": 286
+}
+},
+{
 "victim": "iTalk Global Communications (iTalkBB)",
 "group": "wasp",
 "country": "United States",
@@ -26,37 +55,6 @@
 "users": 509,
 "third_parties": 0,
 "total": 510
-}
-},
-{
-"victim": "stoneridgeinsurance.ca",
-"group": "braincipher",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-28T22:14:55.402511Z",
-"domain": "stoneridgeinsurance.ca",
-"description": "StoneRidge Insurance — DATA BREACH. 17.75 GB of data was leaked, including 38,631 files: policy documents, financial data, internal strategies, and audit records. If you think yo...",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41561"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/brain%20cipher"
-}
-],
-"facts": {
-"data": "17.75 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
 }
 },
 {
@@ -133,7 +131,7 @@
 "victim": "Krka Pharma India",
 "group": "wasp",
 "country": "India",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-28T21:40:12.579051Z",
 "domain": "krkapharmaindia.com",
 "description": "Website: https://krkapharmaindia.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:11 UTC",
@@ -148,6 +146,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA=="
 }
 ],
 "facts": {},
@@ -156,7 +158,67 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+},
+"attack_date": "2026-12-28T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/705fd40e539aea7fc51c2903a803c7b5.png"
+},
+{
+"victim": "Publications",
+"group": "ivyglimmer",
+"country": "",
+"sector": "Professional Services",
+"date": "2026-12-28T21:24:34.537021Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, specific information about a company named simply \"Publications.\" This appears to be either a generic term rather than a specific company name, or it refers to a company I cannot verify with confidence. Providing fabricated details about industry, operations, or country would risk inaccuracy. If you have additional context—such as a full legal name, locat",
+"attack_date": "2026-12-28T21:24:19.538440Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b829af0bc4f9dcff4736053cdbcd6c98.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHVibGljYXRpb25zQEl2eSBHbGltbWVy"
 }
+],
+"facts": {}
+},
+{
+"victim": "stoneridgeinsurance.ca",
+"group": "braincipher",
+"country": "Canada",
+"sector": "Financial Services",
+"date": "2026-12-28T21:21:12.522274Z",
+"domain": "stoneridgeinsurance.ca",
+"description": "StoneRidge Insurance — DATA BREACH. 17.75 GB of data was leaked, including 38,631 files: policy documents, financial data, internal strategies, and audit records. If you think yo...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41561"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3RvbmVyaWRnZWluc3VyYW5jZS5jYUBCcmFpbkNpcGhlcg=="
+}
+],
+"facts": {
+"data": "17.75 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-28T21:20:56.509832Z",
+"screenshot": "https://images.ransomware.live/victims/40bf8a3af58cfa47f02c1b4960a7d04a.png"
 },
 {
 "victim": "Vishay",
@@ -11013,10 +11075,10 @@
 {
 "victim": "Podt Alplain Group",
 "group": "thegentlemen",
-"country": "",
-"sector": "",
+"country": "Netherlands",
+"sector": "Manufacturing",
 "date": "2026-12-22T22:24:27.425790Z",
-"domain": "",
+"domain": "pagroup.nl",
 "description": "",
 "sources": [
 {
@@ -11024,7 +11086,14 @@
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "Paul Bunyan Technologies",
@@ -12661,10 +12730,10 @@
 {
 "victim": "Company 2",
 "group": "kn0tt",
-"country": "",
-"sector": "",
+"country": "South Korea",
+"sector": "Not Found",
 "date": "2026-12-22T13:50:15.965677Z",
-"domain": "",
+"domain": "www.gu*****n.co.kr",
 "description": "",
 "sources": [
 {
@@ -12672,7 +12741,14 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {}
+"facts": {},
+"country_src": "ransomware.live",
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
 },
 {
 "victim": "West & Feinberg, P.C. (WFLAW)",
