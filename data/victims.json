@@ -472,11 +472,11 @@
 {
 "victim": "Viewit",
 "group": "play",
-"country": "",
+"country": "Canada",
 "sector": "",
 "date": "2026-12-28T20:14:56.060090Z",
 "domain": "viewit",
-"description": "",
+"description": "Canada",
 "city": "",
 "region": "",
 "published": false,
@@ -488,9 +488,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Vmlld2l0QHBsYXk="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-28T22:11:04.569511Z",
+"screenshot": "https://images.ransomware.live/victims/e3ffb720d074d834fee48a68820865ce.png"
 },
 {
 "victim": "Televere Systems",
@@ -499,7 +505,7 @@
 "sector": "",
 "date": "2026-12-28T20:14:54.986951Z",
 "domain": "televeresystems.com",
-"description": "",
+"description": "United States",
 "city": "",
 "region": "",
 "published": false,
@@ -511,6 +517,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGVsZXZlcmUgU3lzdGVtc0BwbGF5"
 }
 ],
 "facts": {},
@@ -519,16 +529,18 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-28T22:10:31.130452Z",
+"screenshot": "https://images.ransomware.live/victims/a35f745aa093c579f5f09ac19b0b1180.png"
 },
 {
 "victim": "Law Offices EJS",
 "group": "play",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Professional Services",
 "date": "2026-12-28T20:14:53.864219Z",
 "domain": "law",
-"description": "",
+"description": "United States",
 "city": "",
 "region": "",
 "published": false,
@@ -540,18 +552,24 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TGF3IE9mZmljZXMgRUpTQHBsYXk="
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-28T22:09:56.675119Z",
+"screenshot": "https://images.ransomware.live/victims/8bb332cb38bac2f7fd4491c990f79308.png"
 },
 {
 "victim": "Backer Landscaping",
 "group": "play",
 "country": "United States",
-"sector": "",
+"sector": "Other",
 "date": "2026-12-28T20:14:52.758505Z",
 "domain": "backerlandscaping.com",
-"description": "",
+"description": "United States",
 "city": "",
 "region": "",
 "published": false,
@@ -563,6 +581,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmFja2VyIExhbmRzY2FwaW5nQHBsYXk="
 }
 ],
 "facts": {},
@@ -571,7 +593,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-28T22:09:23.045262Z",
+"screenshot": "https://images.ransomware.live/victims/331ede3a58875edf841551500df79306.png"
 },
 {
 "victim": "Advision Development",
@@ -580,7 +604,7 @@
 "sector": "",
 "date": "2026-12-28T20:14:51.642733Z",
 "domain": "advisiondevelopment.com",
-"description": "",
+"description": "Costa Rica",
 "city": "",
 "region": "",
 "published": false,
@@ -592,6 +616,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/play"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWR2aXNpb24gRGV2ZWxvcG1lbnRAcGxheQ=="
 }
 ],
 "facts": {},
@@ -600,7 +628,9 @@
 "users": 0,
 "third_parties": 6,
 "total": 13
-}
+},
+"attack_date": "2026-12-28T22:08:48.166594Z",
+"screenshot": "https://images.ransomware.live/victims/c670f5dd3f944e734ec8cae993a8ab6a.png"
 },
 {
 "victim": "samsung data public part samples",
@@ -11073,29 +11103,6 @@
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
 },
 {
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Paul Bunyan Technologies",
 "group": "thegentlemen",
 "country": "United States",
@@ -12741,8 +12748,8 @@
 "url": "https://www.ransomlook.io/group/kn0tt"
 }
 ],
-"facts": {},
 "country_src": "ransomware.live",
+"facts": {},
 "infostealer": {
 "employees": 0,
 "users": 0,
