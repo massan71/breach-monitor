@@ -1,5 +1,34 @@
 [
 {
+"victim": "iTalk Global Communications (iTalkBB)",
+"group": "wasp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-28T23:40:09.698510Z",
+"domain": "italkbb.com",
+"description": "Website: https://www.italkbb.com | Posted: Dec 28, 2026 | Publication deadline Jan 11, 2027, 20:29 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41563"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 509,
+"third_parties": 0,
+"total": 510
+}
+},
+{
 "victim": "stoneridgeinsurance.ca",
 "group": "braincipher",
 "country": "Canada",
@@ -119,64 +148,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Franklin Street",
-"group": "atlas",
-"country": "United States",
-"sector": "",
-"date": "2026-12-28T21:20:35.211366Z",
-"domain": "franklinst.com",
-"description": "Our extraction includes the complete group P&L with every general-ledger account to five digits, segment margins, summary dashboards and three years of budget-to-actual variance; the unpublished five-year strategic plan with headcount ramp and twelve departmental P&Ls; the board presentation with growth by line of business and named line-item variance drivers; third-party client engagements at ful",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41557"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/atlas"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Alkeme Insurance Services",
-"group": "atlas",
-"country": "United States",
-"sector": "",
-"date": "2026-12-28T21:19:57.331761Z",
-"domain": "alkemeins.com",
-"description": "Our extraction includes a live M&A deal room with financial due diligence reports, quality-of-earnings databooks, deal workbooks, working capital statements, funds flows and advisor fee schedules for multiple concurrent agency acquisitions; per-agency trust accounting with trust deposits, trust ledgers, trust payment summaries, trust reconciliation bank records, operating deposits, trust payables",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41558"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/atlas"
 }
 ],
 "facts": {},
@@ -597,6 +568,76 @@
 "third_parties": 2204,
 "total": 2539599
 }
+},
+{
+"victim": "Franklin Street",
+"group": "atlas",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-28T19:43:06.475844Z",
+"domain": "franklinst.com",
+"description": "Our extraction includes the complete group P&L with every general-ledger account to five digits, segment margins, summary dashboards and three years of budget-to-actual variance; the unpublished five-year strategic plan with headcount ramp and twelve departmental P&Ls; the board presentation with growth by line of business and named line-item variance drivers; third-party client engagements at ful",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41557"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/atlas"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RnJhbmtsaW4gU3RyZWV0QEF0bGFz"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-25T00:00:00Z",
+"data_size": "40.7 GB"
+},
+{
+"victim": "Alkeme Insurance Services",
+"group": "atlas",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-28T19:42:46.018744Z",
+"domain": "alkemeins.com",
+"description": "Our extraction includes a live M&A deal room with financial due diligence reports, quality-of-earnings databooks, deal workbooks, working capital statements, funds flows and advisor fee schedules for multiple concurrent agency acquisitions; per-agency trust accounting with trust deposits, trust ledgers, trust payment summaries, trust reconciliation bank records, operating deposits, trust payables",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41558"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/atlas"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QWxrZW1lIEluc3VyYW5jZSBTZXJ2aWNlc0BBdGxhcw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-25T00:00:00Z",
+"data_size": "23.7 GB"
 },
 {
 "victim": "Mercer County Sheriff's Office",
@@ -10968,29 +11009,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
