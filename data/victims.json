@@ -1,5 +1,125 @@
 [
 {
+"victim": "blendresorts.com",
+"group": "m3rx",
+"country": "Egypt",
+"sector": "",
+"date": "2026-12-29T22:16:08.413764Z",
+"domain": "blendresorts.com",
+"description": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests'",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41602"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Oliva & Associates CPAs",
+"group": "insomnia",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T22:15:50.151735Z",
+"domain": "olivacpa.com",
+"description": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41603"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/insomnia"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Howard McCray",
+"group": "darkproject",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T22:15:46.070890Z",
+"domain": "howardmccray.com",
+"description": "The company Howard McCray fell victim to a cyberattack, resulting in the theft of more than 247 GB of confidential data. The stolen data includes confidential documents, financial information, personal data, and other important information about the company.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41604"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {
+"data": "247 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Dorsey Trailer",
+"group": "darkproject",
+"country": "United States",
+"sector": "",
+"date": "2026-12-29T22:15:44.973926Z",
+"domain": "dorseytrailer.net",
+"description": "Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees  documents, company's customers data, bank and financial information  documents. About 248,975 files are not secured by Dorsey Trailer for now.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41605"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/dark%20project"
+}
+],
+"facts": {
+"data": "154 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Greater Miami Convention & Visitors Bureau",
 "group": "rhysida",
 "country": "United States",
