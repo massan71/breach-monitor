@@ -58,37 +58,6 @@
 }
 },
 {
-"victim": "Pinewood Inc",
-"group": "booba",
-"country": "United States",
-"sector": "Human Services",
-"date": "2026-12-29T17:15:42.271821Z",
-"domain": "pinewoodinc.com",
-"description": "Consumer Services\nWebsite:\nwww.pinewoodinc.com\nStolen data: 6.5 GB.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41595"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {
-"data": "6.5 GB"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "PLOMBIER.IN",
 "group": "alduin",
 "country": "France",
@@ -118,11 +87,47 @@
 }
 },
 {
+"victim": "Pinewood Inc",
+"group": "booba",
+"country": "United States",
+"sector": "Human Services",
+"date": "2026-12-29T15:51:13.096663Z",
+"domain": "pinewoodinc.com",
+"description": "Consumer Services\nWebsite:\nwww.pinewoodinc.com\nStolen data: 6.5 GB.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41595"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGluZXdvb2QgSW5jQEJvb2JhIFByb2plY3Q="
+}
+],
+"facts": {
+"data": "6.5 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-29T15:22:01.279000Z"
+},
+{
 "victim": "Dalian BJB Infotech Co",
 "group": "shiba",
 "country": "China",
 "sector": "IT Services",
-"date": "2026-12-29T16:15:38.225361Z",
+"date": "2026-12-29T15:30:49.302070Z",
 "domain": "dbridge.com.cn",
 "description": "Software - China\nDalian BJB Information Technology Co., Ltd. (DJB) was founded in 2005. Its website is covered in awards: \"High-Tech Enterprise\", \"Double Software Enterprise\", \"Liaoning Gazelle Enterprise\", \"Dalian Top 100 Software Company\". It obtained PIPA personal-information-protection certification and CMMI3 back in 2007. The group employs nearly 800 people, with 300+ in Dalian. Its clients a",
 "city": "",
@@ -136,6 +141,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shiba"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGFsaWFuIEJKQiBJbmZvdGVjaCBDb0BTaGliYQ=="
 }
 ],
 "facts": {},
@@ -144,14 +153,15 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T15:30:48.332382Z"
 },
 {
 "victim": "Montview Boulevard Presbyterian Church",
 "group": "booba",
 "country": "United States",
 "sector": "Church",
-"date": "2026-12-29T16:15:08.778581Z",
+"date": "2026-12-29T15:22:20.324813Z",
 "domain": "montview.org",
 "description": "Religious Institutions\nWebsite:\nwww.montview.org\nStolen data: 18 GB.",
 "city": "",
@@ -165,6 +175,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW9udHZpZXcgQm91bGV2YXJkIFByZXNieXRlcmlhbiBDaHVyY2hAQm9vYmEgUHJvamVjdA=="
 }
 ],
 "facts": {
@@ -175,14 +189,15 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T14:28:32.492000Z"
 },
 {
 "victim": "Greenwich House",
 "group": "booba",
 "country": "United States",
 "sector": "Non-profit Organization",
-"date": "2026-12-29T16:15:07.815692Z",
+"date": "2026-12-29T15:21:59.707259Z",
 "domain": "greenwichhouse.org",
 "description": "Civic and Social Organizations\nWebsite:\nwww.greenwichhouse.org\nStolen data: 35 GB.",
 "city": "",
@@ -196,6 +211,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JlZW53aWNoIEhvdXNlQEJvb2JhIFByb2plY3Q="
 }
 ],
 "facts": {
@@ -206,14 +225,15 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-29T14:40:43.705000Z"
 },
 {
 "victim": "Southwest Water Authority",
 "group": "booba",
 "country": "United States",
 "sector": "Water distribution and supply",
-"date": "2026-12-29T16:15:06.684427Z",
+"date": "2026-12-29T15:21:39.084175Z",
 "domain": "swwater.com",
 "description": "Utilities\nWebsite:\nwww.swwater.com\nStolen data: 73 GB.",
 "city": "",
@@ -227,6 +247,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U291dGh3ZXN0IFdhdGVyIEF1dGhvcml0eUBCb29iYSBQcm9qZWN0"
 }
 ],
 "facts": {
@@ -237,14 +261,15 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T14:42:28.988000Z"
 },
 {
 "victim": "Galax Police Dept",
 "group": "booba",
 "country": "United States",
 "sector": "Local administrations",
-"date": "2026-12-29T16:15:05.582381Z",
+"date": "2026-12-29T15:21:18.554891Z",
 "domain": "galaxva.com",
 "description": "Law Enforcement\nWebsite:\nwww.galaxva.com\nStolen data: 24 GB.",
 "city": "",
@@ -258,6 +283,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R2FsYXggUG9saWNlIERlcHRAQm9vYmEgUHJvamVjdA=="
 }
 ],
 "facts": {
@@ -268,14 +297,15 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T14:45:05.989000Z"
 },
 {
 "victim": "ELECTRONIC PROCESSING SERVICES LLC",
 "group": "booba",
 "country": "United States",
 "sector": "Financial Services",
-"date": "2026-12-29T16:15:04.519905Z",
+"date": "2026-12-29T15:20:57.691107Z",
 "domain": "epsagain.com",
 "description": "Finance\nWebsite:\nwww.epsagain.com\nStolen data: 1 GB.",
 "city": "",
@@ -289,6 +319,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/booba%20team"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0"
 }
 ],
 "facts": {
@@ -299,7 +333,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T14:57:21.184000Z"
 },
 {
 "victim": "First Presbyterian Church",
@@ -12101,29 +12136,6 @@
 },
 "attack_date": "2026-12-24T00:00:00Z",
 "screenshot": "https://images.ransomware.live/victims/11ba4c759252401cdaf6118c97fe4b22.png"
-},
-{
-"victim": "Podt Alplain Group",
-"group": "thegentlemen",
-"country": "Netherlands",
-"sector": "Manufacturing",
-"date": "2026-12-22T22:24:27.425790Z",
-"domain": "pagroup.nl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Paul Bunyan Technologies",
