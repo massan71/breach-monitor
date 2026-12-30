@@ -1,5 +1,65 @@
 [
 {
+"victim": "Waller County Sheriff Office",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T15:15:12.602440Z",
+"domain": "wallercountytexassheriff.org",
+"description": "Waller County Sheriff Office\n7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468 stops JMS: 16,468 bonds worth $30.25M, 3,163 incidents, 19 deaths MDIS: 2,015,831 mes",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41631"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {
+"employees": "161"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Carmel Catholic High School",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T15:15:09.683435Z",
+"domain": "carmelhs.org",
+"description": "Education",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41632"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 9,
+"total": 9
+}
+},
+{
 "victim": "RJ-007 Redacted",
 "group": "redjohn",
 "country": "",
@@ -65140,54 +65200,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "Terme di Tabiano",
-"group": "akira",
-"country": "Italy",
-"sector": "Hospitality",
-"date": "2026-11-30T15:22:12.691591Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Uovo Art",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-11-30T15:22:11.766119Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Slifko & Associates",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-11-30T15:22:10.796007Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
 }
 ]
