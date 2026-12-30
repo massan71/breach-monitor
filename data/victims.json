@@ -1,10 +1,39 @@
 [
 {
+"victim": "UNIS LLC (part 1)",
+"group": "majinahanashi",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T07:15:04.752240Z",
+"domain": "unisco.com",
+"description": "PENDING\nPublication scheduled: 2027-01-01T05:19:00Z\nAttachments: 1",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41617"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/majinahanashi"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 8,
+"third_parties": 8,
+"total": 19
+}
+},
+{
 "victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
-"sector": "",
-"date": "2026-12-30T04:15:26.580246Z",
+"sector": "Healthcare",
+"date": "2026-12-30T03:25:55.301849Z",
 "domain": "bcbsil.com",
 "description": "health insurance · United States",
 "city": "",
@@ -18,6 +47,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu"
 }
 ],
 "facts": {},
@@ -26,7 +59,9 @@
 "users": 2253,
 "third_parties": 24,
 "total": 2277
-}
+},
+"attack_date": "2026-12-30T03:25:37.241747Z",
+"screenshot": "https://images.ransomware.live/victims/d3dbef917c231df1cef7735feaf8142f.png"
 },
 {
 "victim": "S___ L__",
@@ -64904,28 +64939,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Walmart, Inc.",
-"group": "inception",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-11-30T07:16:24.193953Z",
-"domain": "walmart.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inception"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 101,
-"users": 341671,
-"third_parties": 0,
-"total": 341772
-}
 }
 ]
