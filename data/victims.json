@@ -1,11 +1,11 @@
 [
 {
-"victim": "Blue Cross Blue Shield of Arizona",
+"victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
 "sector": "",
-"date": "2026-12-30T02:15:52.119078Z",
-"domain": "azblue.com",
+"date": "2026-12-30T04:15:26.580246Z",
+"domain": "bcbsil.com",
 "description": "health insurance · United States",
 "city": "",
 "region": "",
@@ -13,7 +13,7 @@
 "sources": [
 {
 "name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41611"
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41615"
 },
 {
 "name": "RansomLook",
@@ -22,10 +22,10 @@
 ],
 "facts": {},
 "infostealer": {
-"employees": 10,
-"users": 736,
-"third_parties": 1,
-"total": 747
+"employees": 0,
+"users": 2253,
+"third_parties": 24,
+"total": 2277
 }
 },
 {
@@ -57,6 +57,146 @@
 "users": 1361,
 "third_parties": 274,
 "total": 1673
+}
+},
+{
+"victim": "Blue Cross Blue Shield of Arizona",
+"group": "n0n",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T00:25:51.131584Z",
+"domain": "azblue.com",
+"description": "health insurance · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41611"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBBcml6b25hQE4wbg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 736,
+"third_parties": 1,
+"total": 747
+},
+"attack_date": "2026-12-30T00:25:30.385512Z",
+"screenshot": "https://images.ransomware.live/victims/16dbe1f1a5293370a8ed443dd7145e1d.png"
+},
+{
+"victim": "Blue Cross and Blue Shield of Texas",
+"group": "n0n",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T00:25:11.722135Z",
+"domain": "bcbstx.com",
+"description": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID, group and plan; A preferred contact record with email address, mobile phone and full street address; A medical claim with provider, NPI, CPT-coded service lines and amounts, the Explanation of Benefits document and the health history document; Member portal login cre",
+"attack_date": "2026-12-30T00:24:54.621062Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/71fd9c912b03d4a93f8c2bab3864c191.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgVGV4YXNATjBu"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41612"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 3033,
+"third_parties": 6,
+"total": 3041
+}
+},
+{
+"victim": "Blue Cross Blue Shield of Oklahoma",
+"group": "n0n",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T00:24:36.025944Z",
+"domain": "bcbsok.com",
+"description": "health insurance · United States | A member record of a health insurer including full name, date of birth, member ID, subscriber ID and plan details; 40 claim records with claim type, providers, NPIs, service dates and billed and paid amounts; A health history summary and document with 28 medications and the reported condition Asthma; Member portal login credentials captured on the organization's",
+"attack_date": "2026-12-30T00:24:18.694896Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/6dd1a870dd7a15eedfd5cf23581577dc.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBPa2xhaG9tYUBOMG4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41613"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 361,
+"third_parties": 1,
+"total": 362
+}
+},
+{
+"victim": "Blue Cross and Blue Shield of Montana",
+"group": "n0n",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T00:24:00.073717Z",
+"domain": "bcbsmt.com",
+"description": "health insurance · United States | Member records of a health insurer including full names, dates of birth, member ID numbers, group numbers and postal addresses; Medical claim records with provider names and NPIs, service dates and amounts; Explanation of Benefits and health history documents naming conditions, medications and providers; Member ID card records with barcode and deductible details;",
+"attack_date": "2026-12-30T00:23:43.195665Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c9b2f2f68e2c68717914967bf701ef81.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgTW9udGFuYUBOMG4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41614"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 82,
+"third_parties": 1,
+"total": 83
 }
 },
 {
