@@ -1,5 +1,34 @@
 [
 {
+"victim": "US Conec",
+"group": "rhysida",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T20:15:39.355835Z",
+"domain": "usconec.com",
+"description": "US Conec\n3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR files.Doctor notes, garnishment orders, severance agreements, offer letters, payroll registers.4. Customer da",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41638"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Inner Net",
 "group": "qilin",
 "country": "United States",
@@ -1737,6 +1766,41 @@
 },
 "attack_date": "2026-12-29T11:34:55.169424Z",
 "screenshot": "https://images.ransomware.live/victims/7602c9e616507c3fef12bdaf8df13719.png"
+},
+{
+"victim": "Crue Universidades Españolas",
+"group": "qilin",
+"country": "Spain",
+"sector": "Education",
+"date": "2026-12-29T11:33:05.424939Z",
+"domain": "crue.org",
+"description": "Education",
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ca1951a9767daafb0b4a435c10d21248.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q3J1ZSBVbml2ZXJzaWRhZGVzIEVzcGHDsW9sYXNAcWlsaW4="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41585"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 68,
+"third_parties": 0,
+"total": 68
+}
 },
 {
 "victim": "Resource One",
@@ -6585,6 +6649,29 @@
 "users": 72,
 "third_parties": 6,
 "total": 78
+}
+},
+{
+"victim": "Adorsys",
+"group": "qilin",
+"country": "Germany",
+"sector": "Professional Services",
+"date": "2026-12-26T17:07:35.043747Z",
+"domain": "www.adorsys.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -65070,39 +65157,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "ICO ASIAPCIFIC / ICO International Group",
-"group": "panzer",
-"country": "Singapore",
-"sector": "Other",
-"date": "2026-11-30T20:17:45.764539Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/panzer"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Accenture, Inc.",
-"group": "blackx",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-11-30T20:17:18.006460Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/black%20x"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
