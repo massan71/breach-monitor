@@ -29,35 +29,6 @@
 }
 },
 {
-"victim": "studiodechiara.eu",
-"group": "lockbit5",
-"country": "Italy",
-"sector": "",
-"date": "2026-12-30T01:20:15.684687Z",
-"domain": "studiodechiara.eu",
-"description": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci...",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41609"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Fujifilm",
 "group": "climax",
 "country": "Japan",
@@ -89,11 +60,46 @@
 }
 },
 {
+"victim": "studiodechiara.eu",
+"group": "lockbit5",
+"country": "Italy",
+"sector": "Professional Services",
+"date": "2026-12-29T23:52:02.802289Z",
+"domain": "studiodechiara.eu",
+"description": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41609"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-29T23:12:00Z",
+"screenshot": "https://images.ransomware.live/victims/118ed264f5c31401541f45a4f6a5f409.png"
+},
+{
 "victim": "Co-op Kyushu",
 "group": "wasp",
 "country": "Japan",
-"sector": "",
-"date": "2026-12-30T00:40:10.034740Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-29T23:29:36.568844Z",
 "domain": "kyushu.coop",
 "description": "Website: https://kyushu.coop | Posted: Dec 29, 2026 | Publication deadline Jan 12, 2027, 22:40 UTC",
 "city": "",
@@ -107,6 +113,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A="
 }
 ],
 "facts": {},
@@ -115,14 +125,16 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/4e4b31a41743c4c7278b58609b214250.png"
 },
 {
 "victim": "mccabes.com",
 "group": "2027dataleaks",
 "country": "United States",
-"sector": "",
-"date": "2026-12-30T00:15:14.025393Z",
+"sector": "Retail & E-Commerce",
+"date": "2026-12-29T23:20:58.863110Z",
 "domain": "mccabes.com",
 "description": "More info soon\nIt seems like leadership decided not to continue discussions after holidays...\nCountdown: 167h left",
 "city": "",
@@ -136,6 +148,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M="
 }
 ],
 "facts": {},
@@ -144,14 +160,16 @@
 "users": 4,
 "third_parties": 0,
 "total": 4
-}
+},
+"attack_date": "2026-12-29T23:20:42.769616Z",
+"screenshot": "https://images.ransomware.live/victims/8c05892735786766d3bb8337bd97581b.png"
 },
 {
 "victim": "gpdgroup.com",
 "group": "2027dataleaks",
 "country": "United States",
-"sector": "",
-"date": "2026-12-30T00:15:12.998821Z",
+"sector": "Professional Services",
+"date": "2026-12-29T23:20:22.780303Z",
 "domain": "gpdgroup.com",
 "description": "1392 files. Disclosure would expose client project information, receivables, contractual arrangements, vendor relationships and employee access information. That could damage client confidence and attract scrutiny from clients, contractors, employees and competitors.\nCountdown: 167h left",
 "city": "",
@@ -165,6 +183,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/2027%20dataleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz"
 }
 ],
 "facts": {},
@@ -173,7 +195,9 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2026-12-29T23:20:06.533132Z",
+"screenshot": "https://images.ransomware.live/victims/0c1d2e596f015988d2e1ec71c4c6cb6c.png"
 },
 {
 "victim": "Oliva & Associates CPAs",
