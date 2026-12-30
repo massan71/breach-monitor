@@ -3,7 +3,7 @@
 "victim": "RJ-007 Redacted",
 "group": "redjohn",
 "country": "",
-"sector": "",
+"sector": "Other",
 "date": "2026-12-30T09:44:03.757983Z",
 "domain": "rj-007",
 "description": "Safety / Compliance · Undisclosed",
@@ -18,15 +18,21 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-28T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/dcd15a2b802df9b3ee17a27d4c539a08.png"
 },
 {
 "victim": "RJ-013 Redacted",
 "group": "redjohn",
 "country": "",
-"sector": "",
+"sector": "Professional Services",
 "date": "2026-12-30T09:44:02.672853Z",
 "domain": "rj-013",
 "description": "Accounting Software · Undisclosed",
@@ -41,15 +47,21 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/6959156ed76884df19d70209b6156c58.png"
 },
 {
 "victim": "RJ-014 Redacted",
 "group": "redjohn",
 "country": "",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-30T09:44:01.689194Z",
 "domain": "rj-014",
 "description": "Title Insurance / Escrow · Undisclosed",
@@ -64,15 +76,21 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/cd6c73a95f83fe2902bf4dccf57c8b9c.png"
 },
 {
 "victim": "RJ-015 Redacted",
 "group": "redjohn",
 "country": "",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-30T09:44:00.634107Z",
 "domain": "rj-015",
 "description": "Wealth Management · Undisclosed",
@@ -87,15 +105,21 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/bdd21fbb42d7e0ac534dd31d464fe0b5.png"
 },
 {
 "victim": "RJ-008 Profex",
 "group": "redjohn",
 "country": "China",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-30T09:43:59.655973Z",
 "domain": "profex.com",
 "description": "Pharmaceutical · 27.3 MB",
@@ -110,6 +134,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu"
 }
 ],
 "facts": {
@@ -120,13 +148,16 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "27.3 MB",
+"screenshot": "https://images.ransomware.live/victims/84e90a0841963b18efc183ec0a558b90.png"
 },
 {
 "victim": "RJ-009 Chiesi",
 "group": "redjohn",
 "country": "Italy",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-30T09:43:58.592895Z",
 "domain": "chiesi.com",
 "description": "Pharmaceutical · 35.3 MB",
@@ -141,6 +172,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu"
 }
 ],
 "facts": {
@@ -151,13 +186,16 @@
 "users": 175,
 "third_parties": 61,
 "total": 246
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "35.3 MB",
+"screenshot": "https://images.ransomware.live/victims/3c55945d0d375631465a9842717f2ed4.png"
 },
 {
 "victim": "RJ-011 Takeda",
 "group": "redjohn",
 "country": "Japan",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-30T09:43:56.456343Z",
 "domain": "takeda.com",
 "description": "Pharmaceutical · 12.0 MB",
@@ -172,6 +210,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu"
 }
 ],
 "facts": {
@@ -182,13 +224,16 @@
 "users": 89,
 "third_parties": 187,
 "total": 304
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "12.0 MB",
+"screenshot": "https://images.ransomware.live/victims/5f0a14794b8d320c3101be85e57707d4.png"
 },
 {
 "victim": "RJ-012 Sanofi",
 "group": "redjohn",
 "country": "France",
-"sector": "",
+"sector": "Healthcare",
 "date": "2026-12-30T09:43:55.397287Z",
 "domain": "sanofi.com",
 "description": "Pharmaceutical · 24.7 MB",
@@ -203,6 +248,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu"
 }
 ],
 "facts": {
@@ -213,13 +262,16 @@
 "users": 557,
 "third_parties": 684,
 "total": 1318
-}
+},
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "24.7 MB",
+"screenshot": "https://images.ransomware.live/victims/47d8d3ca8301b2956aae8d34b11de4e6.png"
 },
 {
 "victim": "moveciti.com",
 "group": "kodot",
 "country": "Brazil",
-"sector": "",
+"sector": "Transportation",
 "date": "2026-12-30T09:43:54.390082Z",
 "domain": "moveciti.com",
 "description": "is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services through mobile applications, including public bus route information, schedules, real-time bus tracking, nearby bus stop locations, and private ride-hailing services. The platform also offers a dedica",
@@ -234,6 +286,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kodot"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90"
 }
 ],
 "facts": {},
@@ -242,13 +298,14 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-28T00:00:00Z"
 },
 {
 "victim": "interior.gov.kh",
 "group": "kodot",
 "country": "Cambodia",
-"sector": "",
+"sector": "Government & Defense",
 "date": "2026-12-30T09:43:53.322946Z",
 "domain": "interior.gov.kh",
 "description": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public administration. It serves as an online platform connecting citizens with the Ministry and its public services.",
@@ -263,6 +320,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kodot"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90"
 }
 ],
 "facts": {},
@@ -271,13 +332,14 @@
 "users": 38,
 "third_parties": 1,
 "total": 44
-}
+},
+"attack_date": "2026-12-28T00:00:00Z"
 },
 {
 "victim": "mpwt.gov.kh",
 "group": "kodot",
 "country": "Cambodia",
-"sector": "",
+"sector": "Government & Defense",
 "date": "2026-12-30T09:43:52.205330Z",
 "domain": "mpwt.gov.kh",
 "description": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public works.",
@@ -292,6 +354,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/kodot"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q="
 }
 ],
 "facts": {},
@@ -300,7 +366,8 @@
 "users": 1434,
 "third_parties": 6,
 "total": 1440
-}
+},
+"attack_date": "2026-12-28T00:00:00Z"
 },
 {
 "victim": "MIBA College",
@@ -59688,6 +59755,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inception"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4="
 }
 ],
 "facts": {
@@ -59700,7 +59771,10 @@
 "third_parties": 276,
 "total": 931
 },
-"country_src": "ransomware.live"
+"country_src": "ransomware.live",
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "4.2 MB",
+"screenshot": "https://images.ransomware.live/victims/6810f26989e355ea995f71e555a3787c.png"
 },
 {
 "victim": "AbbVie Inc.",
@@ -65115,51 +65189,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "grupodapsa.com",
-"group": "lockbit5",
-"country": "Spain",
-"sector": "Manufacturing",
-"date": "2026-11-30T14:22:09.002606Z",
-"domain": "grupodapsa.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 2,
-"total": 2
-}
-},
-{
-"victim": "directenergy.com",
-"group": "lockbit5",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-11-30T14:22:08.061610Z",
-"domain": "directenergy.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lockbit5"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 17,
-"users": 1547,
-"third_parties": 5,
-"total": 1569
-}
 }
 ]
