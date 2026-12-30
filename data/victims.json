@@ -194,6 +194,35 @@
 "facts": {}
 },
 {
+"victim": "Company #11",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-29T19:23:49.616661Z",
+"domain": "**b*.com",
+"description": "Status: Pending\nU.S. Behavioral health insurance organization 1,856,831 Members with PII 478,374 Members with PHI 312 Mental health types 70,732 Mental health records 130,228 Substance addiction treatment 23,639 Substance addiction readmissions\nDeadline: 2027-01-02T18:00:00.000Z",
+"attack_date": "2026-12-29T18:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/c2e7b189d370f82f1f7d6944f3cd9a67.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q29tcGFueSAjMTFAT0JTT0ZU"
+}
+],
+"facts": {
+"deadline": "2027-01-02"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "KENSTONE",
 "group": "qilin",
 "country": "Taiwan",
