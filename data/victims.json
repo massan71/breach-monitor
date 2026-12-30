@@ -1,5 +1,65 @@
 [
 {
+"victim": "studiodechiara.eu",
+"group": "lockbit5",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-30T01:20:15.684687Z",
+"domain": "studiodechiara.eu",
+"description": "Studio di consulenza fiscale,del lavoro , finanza agevolata e startup. I servizi sono rivolti a soci...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41609"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Fujifilm",
+"group": "climax",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-30T01:19:52.455551Z",
+"domain": "fujifilm.com",
+"description": "Sector: Manufacturer | Website: https://global.fujifilm.com/ | 10 files · 17.5 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41610"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/climax"
+}
+],
+"facts": {
+"data": "17.5 GB"
+},
+"infostealer": {
+"employees": 38,
+"users": 1361,
+"third_parties": 274,
+"total": 1673
+}
+},
+{
 "victim": "Co-op Kyushu",
 "group": "wasp",
 "country": "Japan",
@@ -148,8 +208,8 @@
 "victim": "Dorsey Trailer",
 "group": "darkproject",
 "country": "United States",
-"sector": "",
-"date": "2026-12-29T22:15:44.973926Z",
+"sector": "Manufacturing",
+"date": "2026-12-29T21:21:37.680531Z",
 "domain": "dorseytrailer.net",
 "description": "Due to cyberattack on Dorsey Trailer more than 154 Gb of company personal data was stolen. Leakage contains big amount of sensitive data such as personal employees  documents, company's customers data, bank and financial information  documents. About 248,975 files are not secured by Dorsey Trailer for now.",
 "city": "",
@@ -163,6 +223,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/dark%20project"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0"
 }
 ],
 "facts": {
@@ -173,7 +237,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-29T20:42:51.994334Z",
+"screenshot": "https://images.ransomware.live/victims/81eef8e66e182ad9c3d0c7b616b300bd.png"
 },
 {
 "victim": "Howard McCray",
@@ -64698,91 +64764,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Foxconn",
-"group": "whitearmor",
-"country": "Taiwan",
-"sector": "Manufacturing",
-"date": "2026-11-30T01:18:03.790750Z",
-"domain": "foxconn.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 61,
-"users": 849,
-"third_parties": 213,
-"total": 1123
-}
-},
-{
-"victim": "NeedThese",
-"group": "incransom",
-"country": "United States",
-"sector": "",
-"date": "2026-11-30T01:17:38.639745Z",
-"domain": "needthese.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Koba Kensetsu Co., Ltd.",
-"group": "incransom",
-"country": "Japan",
-"sector": "Manufacturing",
-"date": "2026-11-30T01:17:37.755011Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Myler & Szczypka",
-"group": "incransom",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-11-30T01:17:36.819456Z",
-"domain": "mspccpa.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 }
 ]
