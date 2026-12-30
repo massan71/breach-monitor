@@ -65231,45 +65231,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Universal Medical Products",
-"group": "nightspire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-11-30T10:17:48.281786Z",
-"domain": "universal.md",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/nightspire"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Porter Engigoneering",
-"group": "incransom",
-"country": "Canada",
-"sector": "Manufacturing",
-"date": "2026-11-30T10:17:27.242785Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
