@@ -1,5 +1,337 @@
 [
 {
+"victim": "RJ-007 Redacted",
+"group": "redjohn",
+"country": "",
+"sector": "",
+"date": "2026-12-30T09:44:03.757983Z",
+"domain": "rj-007",
+"description": "Safety / Compliance · Undisclosed",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41618"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {}
+},
+{
+"victim": "RJ-013 Redacted",
+"group": "redjohn",
+"country": "",
+"sector": "",
+"date": "2026-12-30T09:44:02.672853Z",
+"domain": "rj-013",
+"description": "Accounting Software · Undisclosed",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41619"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {}
+},
+{
+"victim": "RJ-014 Redacted",
+"group": "redjohn",
+"country": "",
+"sector": "",
+"date": "2026-12-30T09:44:01.689194Z",
+"domain": "rj-014",
+"description": "Title Insurance / Escrow · Undisclosed",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41620"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {}
+},
+{
+"victim": "RJ-015 Redacted",
+"group": "redjohn",
+"country": "",
+"sector": "",
+"date": "2026-12-30T09:44:00.634107Z",
+"domain": "rj-015",
+"description": "Wealth Management · Undisclosed",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41621"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {}
+},
+{
+"victim": "RJ-008 Profex",
+"group": "redjohn",
+"country": "China",
+"sector": "",
+"date": "2026-12-30T09:43:59.655973Z",
+"domain": "profex.com",
+"description": "Pharmaceutical · 27.3 MB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41622"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {
+"data": "27.3 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "RJ-009 Chiesi",
+"group": "redjohn",
+"country": "Italy",
+"sector": "",
+"date": "2026-12-30T09:43:58.592895Z",
+"domain": "chiesi.com",
+"description": "Pharmaceutical · 35.3 MB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41623"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {
+"data": "35.3 MB"
+},
+"infostealer": {
+"employees": 10,
+"users": 175,
+"third_parties": 61,
+"total": 246
+}
+},
+{
+"victim": "RJ-011 Takeda",
+"group": "redjohn",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-30T09:43:56.456343Z",
+"domain": "takeda.com",
+"description": "Pharmaceutical · 12.0 MB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41625"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {
+"data": "12.0 MB"
+},
+"infostealer": {
+"employees": 28,
+"users": 89,
+"third_parties": 187,
+"total": 304
+}
+},
+{
+"victim": "RJ-012 Sanofi",
+"group": "redjohn",
+"country": "France",
+"sector": "",
+"date": "2026-12-30T09:43:55.397287Z",
+"domain": "sanofi.com",
+"description": "Pharmaceutical · 24.7 MB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41626"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {
+"data": "24.7 MB"
+},
+"infostealer": {
+"employees": 77,
+"users": 557,
+"third_parties": 684,
+"total": 1318
+}
+},
+{
+"victim": "moveciti.com",
+"group": "kodot",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-30T09:43:54.390082Z",
+"domain": "moveciti.com",
+"description": "is a digital urban mobility and transportation technology platform designed to make everyday travel more convenient, accessible, and efficient. It provides transportation-related services through mobile applications, including public bus route information, schedules, real-time bus tracking, nearby bus stop locations, and private ride-hailing services. The platform also offers a dedica",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41627"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "interior.gov.kh",
+"group": "kodot",
+"country": "Cambodia",
+"sector": "",
+"date": "2026-12-30T09:43:53.322946Z",
+"domain": "interior.gov.kh",
+"description": "Cambodia’s Ministry of Interior, providing public access to government information, official announcements, administrative services, and updates on national security, local governance, and public administration. It serves as an online platform connecting citizens with the Ministry and its public services.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41628"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 5,
+"users": 38,
+"third_parties": 1,
+"total": 44
+}
+},
+{
+"victim": "mpwt.gov.kh",
+"group": "kodot",
+"country": "Cambodia",
+"sector": "",
+"date": "2026-12-30T09:43:52.205330Z",
+"domain": "mpwt.gov.kh",
+"description": "Cambodia’s Ministry of Public Works and Transport. It provides information, news, and online services related to vehicle registration, driving licenses, transportation, road infrastructure, and public works.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41629"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1434,
+"third_parties": 6,
+"total": 1440
+}
+},
+{
+"victim": "Softok2",
+"group": "exodus",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-30T09:15:09.515515Z",
+"domain": "softok2.com",
+"description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | Defacement · 2026-12-30 · 1 prueba",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41630"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/exodus"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
 "victim": "UNIS LLC (part 1)",
 "group": "majinahanashi",
 "country": "United States",
