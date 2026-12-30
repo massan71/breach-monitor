@@ -1,9 +1,125 @@
 [
 {
+"victim": "Inner Net",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T18:15:39.259503Z",
+"domain": "innernetinc.com",
+"description": "Business Services",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41634"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Berger Logistik",
+"group": "qilin",
+"country": "Austria",
+"sector": "",
+"date": "2026-12-30T18:15:38.186838Z",
+"domain": "berger-logistik.com",
+"description": "Manufacturing",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41635"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "Amerilodge Group",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T18:15:37.182192Z",
+"domain": "amerilodgegroup.com",
+"description": "Hospitality",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41636"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 3,
+"total": 3
+}
+},
+{
+"victim": "National Beverage",
+"group": "qilin",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T18:15:35.982775Z",
+"domain": "nationalbeverage.com",
+"description": "Food & Beverage",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41637"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
 "victim": "RJ-016 Exodus",
 "group": "redjohn",
 "country": "United States",
-"sector": "",
+"sector": "Financial Technology",
 "date": "2026-12-30T17:14:58.391104Z",
 "domain": "exodus.com",
 "description": "Cryptocurrency Exchange · 591.7 MB",
@@ -34,7 +150,7 @@
 "victim": "Waller County Sheriff Office",
 "group": "rhysida",
 "country": "United States",
-"sector": "",
+"sector": "Local administrations",
 "date": "2026-12-30T15:15:12.602440Z",
 "domain": "wallercountytexassheriff.org",
 "description": "Waller County Sheriff Office\n7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468 stops JMS: 16,468 bonds worth $30.25M, 3,163 incidents, 19 deaths MDIS: 2,015,831 mes",
@@ -65,7 +181,7 @@
 "victim": "Carmel Catholic High School",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Schools",
 "date": "2026-12-30T15:15:09.683435Z",
 "domain": "carmelhs.org",
 "description": "Education",
@@ -525,7 +641,7 @@
 "victim": "UNIS LLC (part 1)",
 "group": "majinahanashi",
 "country": "United States",
-"sector": "",
+"sector": "Logistics",
 "date": "2026-12-30T07:15:04.752240Z",
 "domain": "unisco.com",
 "description": "PENDING\nPublication scheduled: 2027-01-01T05:19:00Z\nAttachments: 1",
@@ -610,7 +726,7 @@
 "victim": "Fujifilm",
 "group": "climax",
 "country": "Japan",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-30T01:19:52.455551Z",
 "domain": "fujifilm.com",
 "description": "Sector: Manufacturer | Website: https://global.fujifilm.com/ | 10 files · 17.5 GB",
@@ -921,7 +1037,7 @@
 "victim": "Oliva & Associates CPAs",
 "group": "insomnia",
 "country": "United States",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-29T22:15:50.151735Z",
 "domain": "olivacpa.com",
 "description": "Oliva & Associates is a San Diego CPA firm offering personalized tax planning, financial consulting, and business services. They provide tax prep, IRS audit help, estate planning, and QuickBooks support with tailored, proactive service.",
@@ -1173,7 +1289,7 @@
 "victim": "KENSTONE",
 "group": "qilin",
 "country": "Taiwan",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-29T18:20:07.380011Z",
 "domain": "kenstone.com.tw",
 "description": "Manufacturing",
@@ -65129,21 +65245,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "H****n",
-"group": "payoutsking",
-"country": "",
-"sector": "",
-"date": "2026-11-30T18:18:04.614453Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payoutsking"
-}
-],
-"facts": {}
 }
 ]
