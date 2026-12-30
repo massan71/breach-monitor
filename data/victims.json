@@ -1,5 +1,34 @@
 [
 {
+"victim": "Blue Cross Blue Shield of Arizona",
+"group": "n0n",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T02:15:52.119078Z",
+"domain": "azblue.com",
+"description": "health insurance · United States",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41611"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/n0n"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 10,
+"users": 736,
+"third_parties": 1,
+"total": 747
+}
+},
+{
 "victim": "studiodechiara.eu",
 "group": "lockbit5",
 "country": "Italy",
@@ -147,35 +176,6 @@
 }
 },
 {
-"victim": "blendresorts.com",
-"group": "m3rx",
-"country": "Egypt",
-"sector": "",
-"date": "2026-12-29T22:16:08.413764Z",
-"domain": "blendresorts.com",
-"description": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests'",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41602"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/m3rx"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
-},
-{
 "victim": "Oliva & Associates CPAs",
 "group": "insomnia",
 "country": "United States",
@@ -203,6 +203,41 @@
 "third_parties": 0,
 "total": 0
 }
+},
+{
+"victim": "blendresorts.com",
+"group": "m3rx",
+"country": "Egypt",
+"sector": "Hospitality",
+"date": "2026-12-29T22:05:54.985540Z",
+"domain": "blendresorts.com",
+"description": "+20 221812828  , Blend Hotels and Resorts offers a diverse range of vacation experiences across multiple resorts, catering to families, couples, and wellness seekers. Their properties feature exceptional services, delightful cuisine, and a variety of activities, including water sports and spa treatments. With a focus on creating memorable moments, they provide tailored packages to enhance guests'",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41602"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+},
+"attack_date": "2026-12-29T22:05:07.582867Z",
+"screenshot": "https://images.ransomware.live/victims/1643c165de65e8ca20eee16e23a8b448.png"
 },
 {
 "victim": "Dorsey Trailer",
@@ -64730,39 +64765,5 @@
 "third_parties": 0,
 "total": 1
 }
-},
-{
-"victim": "Sakurai Trading Co., Ltd.",
-"group": "incransom",
-"country": "Japan",
-"sector": "Other",
-"date": "2026-11-30T02:17:36.006602Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Arrows Corporation Co., Ltd.",
-"group": "incransom",
-"country": "Japan",
-"sector": "Manufacturing",
-"date": "2026-11-30T02:17:35.044121Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
