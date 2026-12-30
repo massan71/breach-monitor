@@ -29,6 +29,27 @@
 }
 },
 {
+"victim": "S___ L__",
+"group": "subrosa",
+"country": "",
+"sector": "",
+"date": "2026-12-30T02:45:58.942328Z",
+"domain": "",
+"description": "[AI generated] N/A\n\nI don't have reliable, verifiable information about a specific company referred to only as \"S___ L__\" since this appears to be a redacted or placeholder name. To provide an accurate factual description covering its business activities, industry, and country of operation, I would need the actual, complete company name. Please provide the full name of the company you'd like me to",
+"attack_date": "2026-12-30T02:45:56.441158Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U19fXyBMX19AU3ViLVJvc2E="
+}
+],
+"facts": {}
+},
+{
 "victim": "Fujifilm",
 "group": "climax",
 "country": "Japan",
@@ -64905,29 +64926,6 @@
 "users": 341671,
 "third_parties": 0,
 "total": 341772
-}
-},
-{
-"victim": "Servertize",
-"group": "nightspire",
-"country": "Turkey",
-"sector": "Technology",
-"date": "2026-11-30T06:20:15.296707Z",
-"domain": "servertize.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/nightspire"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 0,
-"total": 1
 }
 }
 ]
