@@ -90,7 +90,7 @@
 "victim": "Berger Logistik",
 "group": "qilin",
 "country": "Austria",
-"sector": "",
+"sector": "Transportation",
 "date": "2026-12-30T18:15:38.186838Z",
 "domain": "berger-logistik.com",
 "description": "Manufacturing",
@@ -105,6 +105,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QmVyZ2VyIExvZ2lzdGlrQHFpbGlu"
 }
 ],
 "facts": {},
@@ -113,13 +117,15 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/6fc1e4440883c995e321c475a63af0e2.png"
 },
 {
 "victim": "Amerilodge Group",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Hospitality",
 "date": "2026-12-30T18:15:37.182192Z",
 "domain": "amerilodgegroup.com",
 "description": "Hospitality",
@@ -134,6 +140,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QW1lcmlsb2RnZSBHcm91cEBxaWxpbg=="
 }
 ],
 "facts": {},
@@ -142,13 +152,15 @@
 "users": 0,
 "third_parties": 3,
 "total": 3
-}
+},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/04f87ac7b46fc6ed3318bcdf2cd733e2.png"
 },
 {
 "victim": "National Beverage",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "Retail & E-Commerce",
 "date": "2026-12-30T18:15:35.982775Z",
 "domain": "nationalbeverage.com",
 "description": "Food & Beverage",
@@ -163,6 +175,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/qilin"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4="
 }
 ],
 "facts": {},
@@ -171,7 +187,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/4eba202aadcfa943ab37af5696c66072.png"
 },
 {
 "victim": "RJ-016 Exodus",
@@ -192,6 +210,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/red%20john"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu"
 }
 ],
 "facts": {
@@ -202,7 +224,10 @@
 "users": 93,
 "third_parties": 8,
 "total": 101
-}
+},
+"attack_date": "2026-12-30T00:00:00Z",
+"data_size": "591.7 MB",
+"screenshot": "https://images.ransomware.live/victims/beaf3b5476c743cf963d28c61adcb777.png"
 },
 {
 "victim": "Carmel Catholic High School",
@@ -65115,40 +65140,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Whiting-Turner Contracting Company",
-"group": "takahashi",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-11-30T22:32:04.922557Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/takahashi"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Aimbridge",
-"group": "qilin",
-"country": "United States",
-"sector": "Hospitality",
-"date": "2026-11-30T22:17:25.387486Z",
-"domain": "aimbridgehospitality.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
