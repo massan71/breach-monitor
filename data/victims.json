@@ -147,37 +147,6 @@
 }
 },
 {
-"victim": "Waller County Sheriff Office",
-"group": "rhysida",
-"country": "United States",
-"sector": "Local administrations",
-"date": "2026-12-30T15:15:12.602440Z",
-"domain": "wallercountytexassheriff.org",
-"description": "Waller County Sheriff Office\n7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468 stops JMS: 16,468 bonds worth $30.25M, 3,163 incidents, 19 deaths MDIS: 2,015,831 mes",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41631"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/rhysida"
-}
-],
-"facts": {
-"employees": "161"
-},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Carmel Catholic High School",
 "group": "qilin",
 "country": "United States",
@@ -205,6 +174,43 @@
 "third_parties": 9,
 "total": 9
 }
+},
+{
+"victim": "Waller County Sheriff Office",
+"group": "rhysida",
+"country": "United States",
+"sector": "Local administrations",
+"date": "2026-12-30T15:03:25.426975Z",
+"domain": "wallercountytexassheriff.org",
+"description": "Waller County Sheriff Office\n7,897 inmates,  11,131 arrests 5,735 SSNs, 6,630 DLs, 24,522 mugshots 161 employees: personal cells, home addresses, TCOLE 133,471 911 records: name, phone, address, geolocation 238,707 traffic-stop persons, 51,273 DLsAVL: 212,927,948 GPS points, 2010�2026 CAD: 315,820 calls � 111,468 stops JMS: 16,468 bonds worth $30.25M, 3,163 incidents, 19 deaths MDIS: 2,015,831 mes",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41631"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh"
+}
+],
+"facts": {
+"employees": "161"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-30T15:03:02.058530Z",
+"screenshot": "https://images.ransomware.live/victims/7665f1fab85829bb36da624299ea347d.png"
 },
 {
 "victim": "RJ-007 Redacted",
@@ -65094,153 +65100,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/black%20x"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "adorsys",
-"group": "qilin",
-"country": "Germany",
-"sector": "Professional Services",
-"date": "2026-11-30T19:23:31.764962Z",
-"domain": "adorsys.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "CD GROUP LTD",
-"group": "qilin",
-"country": "United Kingdom",
-"sector": "Other",
-"date": "2026-11-30T19:23:30.638047Z",
-"domain": "cd-group.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 4,
-"third_parties": 0,
-"total": 4
-}
-},
-{
-"victim": "Convertech S.A.",
-"group": "qilin",
-"country": "Chile",
-"sector": "",
-"date": "2026-11-30T19:23:29.616916Z",
-"domain": "convertech.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Crue Universidades Españolas Information",
-"group": "qilin",
-"country": "Spain",
-"sector": "Education",
-"date": "2026-11-30T19:23:28.442735Z",
-"domain": "crue.org",
-"description": "Education",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41585"
-},
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/Q3J1ZSBVbml2ZXJzaWRhZGVzIEVzcGHDsW9sYXNAcWlsaW4="
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 68,
-"third_parties": 0,
-"total": 68
-},
-"attack_date": "2026-12-29T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/ca1951a9767daafb0b4a435c10d21248.png"
-},
-{
-"victim": "H... F...",
-"group": "leakeddata",
-"country": "",
-"sector": "",
-"date": "2026-11-30T19:23:08.784551Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
-}
-],
-"facts": {}
-},
-{
-"victim": "Interior Specialists",
-"group": "aoqinleaks",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-11-30T19:22:58.214079Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aoqin%20leaks"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Dunn Solutions",
-"group": "aoqinleaks",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-11-30T19:22:56.951839Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aoqin%20leaks"
 }
 ],
 "facts": {},
