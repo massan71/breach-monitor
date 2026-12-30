@@ -306,8 +306,8 @@
 "victim": "Softok2",
 "group": "exodus",
 "country": "Mexico",
-"sector": "",
-"date": "2026-12-30T09:15:09.515515Z",
+"sector": "Technology",
+"date": "2026-12-30T07:53:04.355735Z",
 "domain": "softok2.com",
 "description": "LEAK | REMEMBER CORTEX | @Azazel_A01 | Defacement · 2026-12-30 · 1 prueba",
 "city": "",
@@ -321,6 +321,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/exodus"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U29mdG9rMkBFeG9kdXM="
 }
 ],
 "facts": {},
@@ -329,7 +333,8 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-30T00:00:00Z"
 },
 {
 "victim": "UNIS LLC (part 1)",
@@ -65191,45 +65196,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Tozin International Co., Ltd. Data Breach",
-"group": "hyflock",
-"country": "South Korea",
-"sector": "Manufacturing",
-"date": "2026-11-30T11:16:51.258600Z",
-"domain": "tozzhin.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "private(negotiating)",
-"group": "blackx",
-"country": "Iran",
-"sector": "",
-"date": "2026-11-30T11:16:44.742920Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/black%20x"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
