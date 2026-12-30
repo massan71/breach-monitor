@@ -303,6 +303,33 @@
 }
 },
 {
+"victim": "MIBA College",
+"group": "nothing",
+"country": "MM",
+"sector": "Education",
+"date": "2026-12-30T09:38:03.557411Z",
+"domain": "mibacollege.com",
+"description": "NOTHING operation compromising MIBA College (MIBA) student accounts, exposing personal information, academic records, and financial data.\n- 693 user records — full PII: name, email, phone, NRC, DOB, father name, address\n- 312 student records • 690 enrollments (courses, intakes, registration numbers)\n- 213 registration form dumps — incl. NRC front/back & payment proof filenames\n- 337 profile photos",
+"attack_date": "2026-12-30T09:38:03.037155Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Softok2",
 "group": "exodus",
 "country": "Mexico",
@@ -65133,52 +65160,6 @@
 "users": 1547,
 "third_parties": 5,
 "total": 1569
-}
-},
-{
-"victim": "Serena",
-"group": "thegentlemen",
-"country": "Italy",
-"sector": "",
-"date": "2026-11-30T13:24:23.887473Z",
-"domain": "serenaservizi.it",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Ziebart",
-"group": "thegentlemen",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-11-30T13:24:22.942456Z",
-"domain": "ziebart.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
 }
 }
 ]
