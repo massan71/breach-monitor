@@ -1,5 +1,36 @@
 [
 {
+"victim": "RJ-016 Exodus",
+"group": "redjohn",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T17:14:58.391104Z",
+"domain": "exodus.com",
+"description": "Cryptocurrency Exchange · 591.7 MB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41633"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {
+"data": "591.7 MB"
+},
+"infostealer": {
+"employees": 0,
+"users": 93,
+"third_parties": 8,
+"total": 101
+}
+},
+{
 "victim": "Waller County Sheriff Office",
 "group": "rhysida",
 "country": "United States",
@@ -65114,28 +65145,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "amerifreightsystems.com",
-"group": "eraleign(apt73)",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-11-30T17:21:39.028367Z",
-"domain": "amerifreightsystems.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/eraleign%20%28apt73%29"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 1,
-"users": 4,
-"third_parties": 0,
-"total": 5
-}
 }
 ]
