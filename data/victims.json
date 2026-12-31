@@ -3,8 +3,8 @@
 "victim": "Mr.Hi Smart+",
 "group": "everest",
 "country": "Thailand",
-"sector": "",
-"date": "2026-12-31T04:15:19.824414Z",
+"sector": "Technology",
+"date": "2026-12-31T04:05:46.033836Z",
 "domain": "misterhiwashdry.com",
 "description": "0 posts",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/everest"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q="
 }
 ],
 "facts": {},
@@ -26,7 +30,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-31T03:04:12.698339Z",
+"screenshot": "https://images.ransomware.live/victims/f00e296d4e6d6a6cf8757318f13ea007.png"
 },
 {
 "victim": "health and life AG",
@@ -323,7 +329,8 @@
 "total": 1
 },
 "attack_date": "2026-12-30T20:50:57.903783Z",
-"screenshot": "https://images.ransomware.live/victims/62bbdd3d8d31eed590c015a29d80837b.png"
+"screenshot": "https://images.ransomware.live/victims/62bbdd3d8d31eed590c015a29d80837b.png",
+"data_size": "1+ TB"
 },
 {
 "victim": "US Conec",
@@ -2916,7 +2923,8 @@
 "total": 0
 },
 "attack_date": "2026-12-28T21:20:56.509832Z",
-"screenshot": "https://images.ransomware.live/victims/40bf8a3af58cfa47f02c1b4960a7d04a.png"
+"screenshot": "https://images.ransomware.live/victims/40bf8a3af58cfa47f02c1b4960a7d04a.png",
+"data_size": "17.75 GB"
 },
 {
 "victim": "Vishay",
@@ -65226,39 +65234,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #288",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-01T08:20:00.275386Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "blackhillsroofing leaks",
-"group": "hyflock",
-"country": "",
-"sector": "",
-"date": "2026-12-01T08:19:39.236218Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
 }
 ],
 "facts": {}
