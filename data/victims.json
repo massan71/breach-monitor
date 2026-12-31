@@ -1,5 +1,62 @@
 [
 {
+"victim": "rogers",
+"group": "blackledger",
+"country": "Canada",
+"sector": "",
+"date": "2026-12-31T20:14:35.380871Z",
+"domain": "rogers.com",
+"description": "Site URL: https://www.rogers.com\r\n\r\nTotal Size: 20.90 GB\r\n\r\nTotal Files: 4,324\r\n\r\nData Obtained: 4m records, Customer PII, Employee PII, Names, Email addresses, Phone numbers, Service addresses, Account and subscription data, Device identifiers, Service plans and activation dates, Work orders, Transaction records, Authentication and session data",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41656"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackledger"
+}
+],
+"facts": {
+"data": "20.90 GB"
+},
+"infostealer": {}
+},
+{
+"victim": "ShopWeDo",
+"group": "blackledger",
+"country": "Belgium",
+"sector": "",
+"date": "2026-12-31T20:13:10.884379Z",
+"domain": "shopwedo.com",
+"description": "Site URL: https://www.shopwedo.com\r\n\r\nTotal Size: 3.32 GB\r\n\r\nTotal Files: 5\r\n\r\nData Obtained: Customer PII, Business information, Billing and delivery data, Order history, Payment metadata (no card number), Purchased items, Shipping and tracking, Product catalog",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41657"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackledger"
+}
+],
+"facts": {
+"data": "3.32 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 29,
+"third_parties": 0,
+"total": 29
+}
+},
+{
 "victim": "medsimple.com",
 "group": "kodot",
 "country": "Brazil",
@@ -64848,32 +64905,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Praxis EMR",
-"group": "pear",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-01T20:18:10.690857Z",
-"domain": "praxisemr.com",
-"description": "Leading provider of electronic medical records (EMR) and electronic health records (EHR) software",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/pear"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=40102"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 }
 ]
