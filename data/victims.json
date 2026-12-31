@@ -1,5 +1,36 @@
 [
 {
+"victim": "tdk.com",
+"group": "braincipher",
+"country": "Japan",
+"sector": "",
+"date": "2026-12-31T09:15:03.887125Z",
+"domain": "tdk.com",
+"description": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41651"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/brain%20cipher"
+}
+],
+"facts": {
+"data": "315 GB"
+},
+"infostealer": {
+"employees": 8,
+"users": 224,
+"third_parties": 31,
+"total": 263
+}
+},
+{
 "victim": "Mr.Hi Smart+",
 "group": "everest",
 "country": "Thailand",
