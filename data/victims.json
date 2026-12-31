@@ -1,5 +1,483 @@
 [
 {
+"victim": "Lockton",
+"group": "whitearmor",
+"country": "United States",
+"sector": "",
+"date": "2026-12-31T22:15:35.658270Z",
+"domain": "lockton.com",
+"description": "Lockton is the world's largest privately held insurance broker — family-owned, headquartered in Kansas City, with 140+ offices globally. It places commercial, employee benefits, and personal lines coverage without underwriting risk itself; revenue comes from brokerage fees and consulting.\n\nWe hold Lockton's policyholder and corporate data: 701 automobile insurance ID cards harvested from their pdf",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41659"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 12,
+"users": 2,
+"third_parties": 45,
+"total": 59
+}
+},
+{
+"victim": "soothingspotspa",
+"group": "bluewhale",
+"country": "Uganda",
+"sector": "",
+"date": "2026-12-31T22:14:49.157409Z",
+"domain": "soothingspotspa.com",
+"description": "Shop • 50000 • 15",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41662"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "yur6xbell",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:48.085558Z",
+"domain": "yur6xbell",
+"description": "VDS over Raspberry Pİ • 1000 • 50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41663"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {}
+},
+{
+"victim": "summmmer.com",
+"group": "bluewhale",
+"country": "China",
+"sector": "",
+"date": "2026-12-31T22:14:47.098773Z",
+"domain": "summmmer.com",
+"description": "Chinese Online Clothing İndustry • 500000 • 50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41664"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "XXX科技",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:46.095216Z",
+"domain": "xxx",
+"description": "Technology • ¥100,000 • 10",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41665"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {}
+},
+{
+"victim": "Gryphana.com",
+"group": "bluewhale",
+"country": "Poland",
+"sector": "",
+"date": "2026-12-31T22:14:45.116171Z",
+"domain": "gryphana.com",
+"description": "CloudIDE/VibeCode • 500000$ • 15",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41666"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "turbouniverse.net",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:44.120746Z",
+"domain": "turbouniverse.net",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "straphaelsindore.in",
+"group": "bluewhale",
+"country": "India",
+"sector": "",
+"date": "2026-12-31T22:14:43.107244Z",
+"domain": "straphaelsindore.in",
+"description": "Private School • 5.000.000$ • 24",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41668"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 10,
+"third_parties": 0,
+"total": 10
+}
+},
+{
+"victim": "johnxxiii.co.in",
+"group": "bluewhale",
+"country": "India",
+"sector": "",
+"date": "2026-12-31T22:14:42.048498Z",
+"domain": "johnxxiii.co.in",
+"description": "School • 90000$ • 15",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41669"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 11,
+"total": 11
+}
+},
+{
+"victim": "github\\shahnachiketdipak-coder",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:40.970063Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {}
+},
+{
+"victim": "Population Foundation of India (PFI) nrhmcommunityaction.org",
+"group": "bluewhale",
+"country": "India",
+"sector": "",
+"date": "2026-12-31T22:14:39.978861Z",
+"domain": "populationfoundation.in",
+"description": "Population Foundation of India (PFI) • 150000000$ • 300+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41671"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 5,
+"third_parties": 1,
+"total": 6
+}
+},
+{
+"victim": "sddpf.org.cn",
+"group": "bluewhale",
+"country": "China",
+"sector": "",
+"date": "2026-12-31T22:14:38.887861Z",
+"domain": "sddpf.org.cn",
+"description": "Cyber Security • 1000000$ • 10",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41672"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "OxydoMC - Minecraft Server",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:37.840588Z",
+"domain": "oxydomc",
+"description": "Minecraft Server • 100000$ • 5+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41673"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {}
+},
+{
+"victim": "Law Firm – malacas.pt",
+"group": "bluewhale",
+"country": "Portugal",
+"sector": "",
+"date": "2026-12-31T22:14:36.774470Z",
+"domain": "malacas.pt",
+"description": "Legal Consultancy and Legal Services • 350000 • 20+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41674"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Mainware Technologies - mainware.co.za",
+"group": "bluewhale",
+"country": "South Africa",
+"sector": "",
+"date": "2026-12-31T22:14:35.769557Z",
+"domain": "mainware.co.za",
+"description": "Enterprize Device Management • 1500000$ • 15+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41675"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "MagnitTeam",
+"group": "bluewhale",
+"country": "",
+"sector": "",
+"date": "2026-12-31T22:14:34.742799Z",
+"domain": "magnitteam",
+"description": "(M)SaaS over Telegram • 45000$ • 3+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41676"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {}
+},
+{
+"victim": "Textil Firm - grabasa.mx",
+"group": "bluewhale",
+"country": "Mexico",
+"sector": "",
+"date": "2026-12-31T22:14:33.751385Z",
+"domain": "grabasa.mx",
+"description": "Textil Firm • 750000$ • 100+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41677"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
+},
+{
+"victim": "icomuni.cat - ICOMUNICAT",
+"group": "bluewhale",
+"country": "Spain",
+"sector": "",
+"date": "2026-12-31T22:14:32.715786Z",
+"domain": "icomuni.cat",
+"description": "Shop • 1000000$ • 25+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41678"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/bluewhale"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 0,
+"third_parties": 2,
+"total": 4
+}
+},
+{
 "victim": "freshedgefood",
 "group": "iah647",
 "country": "United States",
@@ -17447,10 +17925,10 @@
 {
 "victim": "TAKKION",
 "group": "vortex",
-"country": "",
+"country": "United States",
 "sector": "",
 "date": "2026-12-21T22:36:19.272271Z",
-"domain": "",
+"domain": "takkion.com",
 "description": "Deadline: 2026-12-24T21:26:14Z",
 "attack_date": "2026-12-21T22:36:04.744712Z",
 "data_size": "",
@@ -17461,10 +17939,24 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41660"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
 }
 ],
 "facts": {
 "deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
 }
 },
 {
@@ -17473,7 +17965,7 @@
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-21T22:35:46.022981Z",
-"domain": "",
+"domain": "castlebiosciences.com",
 "description": "Deadline: 2026-12-24T21:26:14Z",
 "attack_date": "2026-12-21T22:35:17.687682Z",
 "data_size": "",
@@ -17484,10 +17976,24 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/Q2FzdGxlIEJpb3NjaWVuY2VzLCBJbmMuQFZvcnRleA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41661"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/vortex"
 }
 ],
 "facts": {
 "deadline": "2026-12-24"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
