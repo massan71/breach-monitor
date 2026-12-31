@@ -1,5 +1,63 @@
 [
 {
+"victim": "Dieckhoff Textilsysteme",
+"group": "payload",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-31T00:16:15.876416Z",
+"domain": "dieckhoff-textil.de",
+"description": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom manufacturing, branding, consulting, and logistics services.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41644"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 0,
+"total": 1
+}
+},
+{
+"victim": "Süße Schachtel Manufaktur",
+"group": "payload",
+"country": "Germany",
+"sector": "",
+"date": "2026-12-31T00:16:14.733086Z",
+"domain": "suesse-schachtel.de",
+"description": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser engraving, primarily for business customers.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41645"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Origin Cranes Group Pty Ltd (Australia)",
 "group": "nullset",
 "country": "Australia",
@@ -148,7 +206,7 @@
 "victim": "US Conec",
 "group": "rhysida",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2026-12-30T20:15:39.355835Z",
 "domain": "usconec.com",
 "description": "US Conec\n3,787,887, 4.3 TB1. Employee PII.Full names, Social Security numbers, dates of birth, home addresses, salaries, gender, and bonus targets.2. Identity documents.I-9 forms, W-4 forms, copies of driver licenses and Social Security cards, passports, marriage licenses.3. Medical and HR files.Doctor notes, garnishment orders, severance agreements, offer letters, payroll registers.4. Customer da",
@@ -163,6 +221,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/rhysida"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VVMgQ29uZWNAcmh5c2lkYQ=="
 }
 ],
 "facts": {},
@@ -171,7 +233,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-30T20:39:16.728249Z",
+"screenshot": "https://images.ransomware.live/victims/7665f1fab85829bb36da624299ea347d.png"
 },
 {
 "victim": "Inner Net",
@@ -65191,22 +65255,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "Hirschler Fleischer",
-"group": "leakeddata",
-"country": "Germany",
-"sector": "Professional Services",
-"date": "2026-12-01T00:23:58.461539Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
