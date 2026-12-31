@@ -3,8 +3,8 @@
 "victim": "tdk.com",
 "group": "braincipher",
 "country": "Japan",
-"sector": "",
-"date": "2026-12-31T09:15:03.887125Z",
+"sector": "Manufacturing",
+"date": "2026-12-31T08:21:19.602610Z",
 "domain": "tdk.com",
 "description": "TDK CORP DATA BREACH. 315GB of European operations data leaked including employee emails, salary records, client pricing for Bosch and Continental, intercompany financial transacti...",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg=="
 }
 ],
 "facts": {
@@ -28,7 +32,10 @@
 "users": 224,
 "third_parties": 31,
 "total": 263
-}
+},
+"attack_date": "2026-12-31T08:21:03.370438Z",
+"data_size": "315 GB",
+"screenshot": "https://images.ransomware.live/victims/e23a8faf6d0e1a7e02a64e25c4698b7b.png"
 },
 {
 "victim": "Mr.Hi Smart+",
