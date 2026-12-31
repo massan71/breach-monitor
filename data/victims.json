@@ -64875,21 +64875,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "B... P...",
-"group": "leakeddata",
-"country": "",
-"sector": "",
-"date": "2026-12-01T19:17:36.675422Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
-}
-],
-"facts": {}
 }
 ]
