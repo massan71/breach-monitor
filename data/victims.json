@@ -1,5 +1,34 @@
 [
 {
+"victim": "Palm Beach County",
+"group": "wasp",
+"country": "United States",
+"sector": "",
+"date": "2026-12-31T03:40:28.561762Z",
+"domain": "pbcgov.org",
+"description": "Website: https://www.pbcgov.org | Posted: Dec 31, 2026 | Publication deadline Jan 14, 2027, 02:10 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41647"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 11,
+"users": 38,
+"third_parties": 9,
+"total": 58
+}
+},
+{
 "victim": "Origin Cranes Group Pty Ltd (Australia)",
 "group": "nullset",
 "country": "Australia",
@@ -65204,23 +65233,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Costco Wholesale Corporation",
-"group": "inception",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-01T03:17:41.879183Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inception"
 }
 ],
 "facts": {},
