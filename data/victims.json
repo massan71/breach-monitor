@@ -1,5 +1,63 @@
 [
 {
+"victim": "Mr.Hi Smart+",
+"group": "everest",
+"country": "Thailand",
+"sector": "",
+"date": "2026-12-31T04:15:19.824414Z",
+"domain": "misterhiwashdry.com",
+"description": "0 posts",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41648"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "health and life AG",
+"group": "everest",
+"country": "Switzerland",
+"sector": "",
+"date": "2026-12-31T04:15:18.676144Z",
+"domain": "health-and-life.ch",
+"description": "2 posts - 1h",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41649"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/everest"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Palm Beach County",
 "group": "wasp",
 "country": "United States",
