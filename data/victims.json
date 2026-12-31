@@ -23384,6 +23384,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41650"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/sub-rosa"
 }
 ],
 "facts": {},
@@ -65260,40 +65268,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "Baya Data Breach",
-"group": "hyflock",
-"country": "France",
-"sector": "Technology",
-"date": "2026-12-01T05:17:47.004934Z",
-"domain": "baya-solution.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Ningbo Gaofa",
-"group": "aoqinleaks",
-"country": "China",
-"sector": "Manufacturing",
-"date": "2026-12-01T05:17:40.156324Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aoqin%20leaks"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
