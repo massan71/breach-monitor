@@ -3,7 +3,7 @@
 "victim": "Thrustmaster",
 "group": "whitearmor",
 "country": "France",
-"sector": "",
+"sector": "Computer Hardware Manufacturing",
 "date": "2026-12-31T16:15:31.878613Z",
 "domain": "thrustmaster.com",
 "description": "Thrustmaster is an American designer, developer and manufacturer of joysticks, game controllers, and steering wheels for PCs and video gaming consoles. It has licensing agreements with third party brands including Airbus, Boeing, Ferrari, Gran Turismo, and the U.S. Air Force and it licenses some products under Sony's PlayStation and Microsoft's Xbox licenses, the company originally being founded i",
@@ -32,8 +32,8 @@
 "victim": "WorkWell",
 "group": "spirals",
 "country": "United States",
-"sector": "",
-"date": "2026-12-31T13:16:10.486675Z",
+"sector": "Healthcare",
+"date": "2026-12-31T13:03:16.513362Z",
 "domain": "workwellphysicians.com",
 "description": "WorkWell provides comprehensive occupational medicine solutions.",
 "city": "",
@@ -47,6 +47,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/spirals"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/V29ya1dlbGxAU3BpcmFscw=="
 }
 ],
 "facts": {},
@@ -55,7 +59,8 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-31T13:03:15.026186Z"
 },
 {
 "victim": "profileproducts.com.au",
@@ -239,7 +244,7 @@
 "victim": "Origin Cranes Group Pty Ltd (Australia)",
 "group": "nullset",
 "country": "Australia",
-"sector": "",
+"sector": "Construction",
 "date": "2026-12-30T23:15:35.469935Z",
 "domain": "origincranes.com.au",
 "description": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia",
@@ -297,7 +302,7 @@
 "victim": "Sotheby's",
 "group": "cuckleaks",
 "country": "United States",
-"sector": "",
+"sector": "Luxury",
 "date": "2026-12-30T23:15:06.531544Z",
 "domain": "sothebys.com",
 "description": "Sotheby's is a British multinational corporation and one of the world's oldest and largest brokers of fine and decorative art, jewellery, and collectibles",
@@ -502,7 +507,7 @@
 "victim": "Inner Net",
 "group": "qilin",
 "country": "United States",
-"sector": "",
+"sector": "IT Services",
 "date": "2026-12-30T18:15:39.259503Z",
 "domain": "innernetinc.com",
 "description": "Business Services",
@@ -64891,120 +64896,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "The Dureco AG",
-"group": "booba",
-"country": "Switzerland",
-"sector": "Manufacturing",
-"date": "2026-12-01T17:21:29.007028Z",
-"domain": "dureco.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Biological Dynamics",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-01T17:21:28.086842Z",
-"domain": "biologicaldynamics.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "CSI Engineering, Inc.",
-"group": "booba",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-01T17:21:27.153308Z",
-"domain": "csie.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "DIECOM",
-"group": "booba",
-"country": "DO",
-"sector": "Manufacturing",
-"date": "2026-12-01T17:21:26.141626Z",
-"domain": "diecom.gob.do",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 6,
-"users": 1,
-"third_parties": 11,
-"total": 18
-}
-},
-{
-"victim": "SDI Diagnostic Imaging",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-01T17:21:25.172706Z",
-"domain": "sdirad.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 }
 ]
