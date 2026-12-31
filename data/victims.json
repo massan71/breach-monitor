@@ -177,8 +177,8 @@
 "victim": "arnamarketing.com",
 "group": "braincipher",
 "country": "United States",
-"sector": "",
-"date": "2026-12-30T21:15:08.090787Z",
+"sector": "Professional Services",
+"date": "2026-12-30T20:51:20.641543Z",
 "domain": "arnamarketing.com",
 "description": "ARNA MARKETING DATA BREACH. 1+ TB of healthcare operations data leaked including 160K+ PHI records, medical decision documents, employee salary history, client pricing for Aetna an...",
 "city": "",
@@ -192,6 +192,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/brain%20cipher"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YXJuYW1hcmtldGluZy5jb21AQnJhaW5DaXBoZXI="
 }
 ],
 "facts": {},
@@ -200,7 +204,9 @@
 "users": 0,
 "third_parties": 1,
 "total": 1
-}
+},
+"attack_date": "2026-12-30T20:50:57.903783Z",
+"screenshot": "https://images.ransomware.live/victims/62bbdd3d8d31eed590c015a29d80837b.png"
 },
 {
 "victim": "US Conec",
@@ -65201,59 +65207,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "ampex.com",
-"group": "incransom",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-01T01:17:38.328766Z",
-"domain": "ampex.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "familydaycare.com",
-"group": "incransom",
-"country": "Canada",
-"sector": "Healthcare",
-"date": "2026-12-01T01:17:37.414855Z",
-"domain": "familydaycare.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Instrumetrics Engineering Ltd 🇮🇱",
-"group": "bravox",
-"country": "Israel",
-"sector": "Manufacturing",
-"date": "2026-12-01T01:17:30.927246Z",
-"domain": "instrumetrics.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/bravox"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
