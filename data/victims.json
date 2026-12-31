@@ -1,5 +1,121 @@
 [
 {
+"victim": "Origin Cranes Group Pty Ltd (Australia)",
+"group": "nullset",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-30T23:15:35.469935Z",
+"domain": "origincranes.com.au",
+"description": "Origin Cranes Group Pty Ltd — crane hire / lifting — Australia",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41640"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nullset"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "N.A.B Accounting and Tax Services Texas USA",
+"group": "nullset",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T23:15:34.343078Z",
+"domain": "nabtaxservices.com",
+"description": "N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41641"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nullset"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Openly",
+"group": "cuckleaks",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T23:15:07.625003Z",
+"domain": "openly.com",
+"description": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41642"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/cuckleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 39,
+"third_parties": 0,
+"total": 39
+}
+},
+{
+"victim": "Sotheby's",
+"group": "cuckleaks",
+"country": "United States",
+"sector": "",
+"date": "2026-12-30T23:15:06.531544Z",
+"domain": "sothebys.com",
+"description": "Sotheby's is a British multinational corporation and one of the world's oldest and largest brokers of fine and decorative art, jewellery, and collectibles",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41643"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/cuckleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 2173,
+"third_parties": 7,
+"total": 2184
+}
+},
+{
 "victim": "arnamarketing.com",
 "group": "braincipher",
 "country": "United States",
@@ -65092,53 +65208,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "https://www.afg.aero/",
-"group": "termite",
-"country": "",
-"sector": "",
-"date": "2026-11-30T23:22:37.554680Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/termite"
-}
-],
-"facts": {}
-},
-{
-"victim": "https://www.nationalfoodnw.com/",
-"group": "termite",
-"country": "",
-"sector": "",
-"date": "2026-11-30T23:22:36.646969Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/termite"
-}
-],
-"facts": {}
-},
-{
-"victim": "Burns White",
-"group": "leakeddata",
-"country": "",
-"sector": "",
-"date": "2026-11-30T23:22:14.206484Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
-}
-],
-"facts": {}
 }
 ]
