@@ -65017,28 +65017,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "Acutran Transformers",
-"group": "thegentlemen",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-01T15:36:37.080704Z",
-"domain": "acutran.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 0,
-"total": 1
-}
 }
 ]
