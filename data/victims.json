@@ -1,5 +1,34 @@
 [
 {
+"victim": "medsimple.com",
+"group": "kodot",
+"country": "Brazil",
+"sector": "",
+"date": "2026-12-31T18:14:49.055331Z",
+"domain": "medsimple.com",
+"description": "is a Brazilian medical education platform that provides study resources for medical students, including question banks, flashcards, recorded lectures, and exam preparation materials. It focuses on helping students learn medical subjects and prepare for residency exams.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41655"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 0,
+"total": 6
+}
+},
+{
 "victim": "Thrustmaster",
 "group": "whitearmor",
 "country": "France",
@@ -273,7 +302,7 @@
 "victim": "N.A.B Accounting and Tax Services Texas USA",
 "group": "nullset",
 "country": "United States",
-"sector": "",
+"sector": "Financial Services",
 "date": "2026-12-30T23:15:34.343078Z",
 "domain": "nabtaxservices.com",
 "description": "N.A.B Accounting and Tax Services LLC — cpa / tax prep — Texas, USA",
@@ -64862,39 +64891,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Integra Chile",
-"group": "wallstreet",
-"country": "Chile",
-"sector": "Other",
-"date": "2026-12-01T18:17:14.006865Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Gulf Agency Company",
-"group": "wallstreet",
-"country": "UAE",
-"sector": "Other",
-"date": "2026-12-01T18:17:13.070415Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/wallstreet"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
