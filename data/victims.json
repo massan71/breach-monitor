@@ -1,5 +1,63 @@
 [
 {
+"victim": "WorkWell",
+"group": "spirals",
+"country": "United States",
+"sector": "",
+"date": "2026-12-31T13:16:10.486675Z",
+"domain": "workwellphysicians.com",
+"description": "WorkWell provides comprehensive occupational medicine solutions.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41652"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/spirals"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "profileproducts.com.au",
+"group": "m3rx",
+"country": "Australia",
+"sector": "",
+"date": "2026-12-31T13:16:03.736181Z",
+"domain": "profileproducts.com.au",
+"description": "+61 294764568  , Profile Australia is the leading online destination for photo frames, albums, and wall art in Australia, established in 1977. The company specializes in high-quality timber photo frames and offers a wide range of products including various styles of frames, photo albums, and decorative wall art. Their products are designed to help customers cherish and display their precious memor",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41653"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/m3rx"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 1,
+"third_parties": 1,
+"total": 2
+}
+},
+{
 "victim": "tdk.com",
 "group": "braincipher",
 "country": "Japan",
@@ -65119,161 +65177,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Queensway Carleton Hospital",
-"group": "thegentlemen",
-"country": "Canada",
-"sector": "Healthcare",
-"date": "2026-12-01T14:00:23.198296Z",
-"domain": "qch.on.ca",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Aria Systems",
-"group": "play",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-01T13:19:30.812451Z",
-"domain": "ariasystems.biz",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Signworx LLC",
-"group": "play",
-"country": "",
-"sector": "",
-"date": "2026-12-01T13:19:29.896376Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {}
-},
-{
-"victim": "Allied Media",
-"group": "play",
-"country": "New Zealand",
-"sector": "Other",
-"date": "2026-12-01T13:19:29.008960Z",
-"domain": "alliedmedia.co.nz",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Kirby, Mathews & Walrath",
-"group": "play",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-01T13:19:28.088235Z",
-"domain": "kmwenergylaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Canadian Music Centre",
-"group": "play",
-"country": "Canada",
-"sector": "Education",
-"date": "2026-12-01T13:19:27.160448Z",
-"domain": "musiccentre.ca",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/play"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Gen Lab del Perú SAC",
-"group": "akira",
-"country": "Peru",
-"sector": "Healthcare",
-"date": "2026-12-01T13:18:59.202660Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Master Chemical",
-"group": "akira",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-01T13:18:58.245402Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Dim**** ******* de *******",
-"group": "thegentlemen",
-"country": "",
-"sector": "",
-"date": "2026-12-01T13:12:32.636354Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
 }
 ]
