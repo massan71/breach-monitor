@@ -1,63 +1,5 @@
 [
 {
-"victim": "Dieckhoff Textilsysteme",
-"group": "payload",
-"country": "Germany",
-"sector": "",
-"date": "2026-12-31T00:16:15.876416Z",
-"domain": "dieckhoff-textil.de",
-"description": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom manufacturing, branding, consulting, and logistics services.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41644"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 0,
-"third_parties": 0,
-"total": 1
-}
-},
-{
-"victim": "Süße Schachtel Manufaktur",
-"group": "payload",
-"country": "Germany",
-"sector": "",
-"date": "2026-12-31T00:16:14.733086Z",
-"domain": "suesse-schachtel.de",
-"description": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser engraving, primarily for business customers.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41645"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payload"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Origin Cranes Group Pty Ltd (Australia)",
 "group": "nullset",
 "country": "Australia",
@@ -116,35 +58,6 @@
 }
 },
 {
-"victim": "Openly",
-"group": "cuckleaks",
-"country": "United States",
-"sector": "",
-"date": "2026-12-30T23:15:07.625003Z",
-"domain": "openly.com",
-"description": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41642"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/cuckleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 39,
-"third_parties": 0,
-"total": 39
-}
-},
-{
 "victim": "Sotheby's",
 "group": "cuckleaks",
 "country": "United States",
@@ -172,6 +85,111 @@
 "third_parties": 7,
 "total": 2184
 }
+},
+{
+"victim": "Dieckhoff Textilsysteme",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-30T22:52:19.866179Z",
+"domain": "dieckhoff-textil.de",
+"description": "Dieckhoff Textilsysteme is a German family-owned company founded in 1931, specializing in professional textiles for hospitals, clinics, nursing homes, hotels, and restaurants. Its product range includes medical clothing, bed linen, towels, and other textile products, complemented by custom manufacturing, branding, consulting, and logistics services.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41644"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RGllY2tob2ZmIFRleHRpbHN5c3RlbWVAcGF5bG9hZA=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 0,
+"total": 1
+},
+"attack_date": "2026-12-30T22:50:57.322565Z",
+"data_size": "50 GB",
+"screenshot": "https://images.ransomware.live/victims/69967104a251ede601334ef7bff06fce.png"
+},
+{
+"victim": "Süße Schachtel Manufaktur",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2026-12-30T22:50:38.566530Z",
+"domain": "suesse-schachtel.de",
+"description": "Süße Schachtel Manufaktur is a German company specializing in the production of high-quality cardboard packaging and boxes for chocolates, sweets, and confectionery products. It offers both standard and customized packaging solutions, including personalized printing, embossing, and laser engraving, primarily for business customers.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41645"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U8O8w59lIFNjaGFjaHRlbCBNYW51ZmFrdHVyQHBheWxvYWQ="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+},
+"attack_date": "2026-12-30T22:50:06.310577Z",
+"data_size": "100 GB"
+},
+{
+"victim": "Openly",
+"group": "cuckleaks",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2026-12-30T22:31:21.027244Z",
+"domain": "openly.com",
+"description": "Openly is a Boston-based home insurance company founded in 2017 that offers homeowners policies through independent insurance agents. It is privately held and partners with unaffiliated insurers that underwrite its policies.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41642"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/cuckleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/T3Blbmx5QEN1Y2tMZWFrcw=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 39,
+"third_parties": 0,
+"total": 39
+},
+"attack_date": "2026-12-30T22:31:20.040223Z"
 },
 {
 "victim": "arnamarketing.com",
