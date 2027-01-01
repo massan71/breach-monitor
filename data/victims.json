@@ -29,6 +29,31 @@
 }
 },
 {
+"victim": "Yingli Green Energy Spain, S.L.U",
+"group": "osiris",
+"country": "Spain",
+"sector": "Energy & Utilities",
+"date": "2027-01-01T03:10:10.460849Z",
+"domain": "",
+"description": "Status: Countdown (publication 2027-01-08T02:15:03+00:00) | Country: Spain | Revenue: $30,000,000 | Employees: 11-50",
+"attack_date": "2027-01-01T00:00:00Z",
+"data_size": "1.34TB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz"
+}
+],
+"facts": {
+"revenue": "$30,000,000",
+"employees": "11",
+"deadline": "2027-01-08"
+}
+},
+{
 "victim": "Carter Ledyard & Milburn",
 "group": "paradox",
 "country": "United States",
@@ -4581,6 +4606,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
+}
 },
 {
 "victim": "QS Informatica",
@@ -64031,252 +64079,5 @@
 "third_parties": 45,
 "total": 64
 }
-},
-{
-"victim": "ACORD",
-"group": "thegentlemen",
-"country": "Poland",
-"sector": "Professional Services",
-"date": "2026-12-02T07:48:22.547646Z",
-"domain": "acord.pl",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "K3 Learning",
-"group": "thegentlemen",
-"country": "United States",
-"sector": "Education",
-"date": "2026-12-02T07:36:24.063239Z",
-"domain": "k3learn.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Médicos de Olhos SA",
-"group": "thegentlemen",
-"country": "Brazil",
-"sector": "Healthcare",
-"date": "2026-12-02T07:36:23.008461Z",
-"domain": "medicosdeolhos.com.br",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 28,
-"third_parties": 4,
-"total": 32
-}
-},
-{
-"victim": "Usina Porto Rico",
-"group": "thegentlemen",
-"country": "Brazil",
-"sector": "Energy & Utilities",
-"date": "2026-12-02T07:36:22.033334Z",
-"domain": "grupoolivaltenorio.com.br",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "AMTRAM",
-"group": "thegentlemen",
-"country": "Argentina",
-"sector": "Transportation",
-"date": "2026-12-02T07:24:26.759869Z",
-"domain": "amtram.org.ar",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Montfrisa",
-"group": "thegentlemen",
-"country": "Spain",
-"sector": "Agriculture and Food Production",
-"date": "2026-12-02T07:24:25.805181Z",
-"domain": "montfrisa.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Avis Mexico",
-"group": "thegentlemen",
-"country": "Mexico",
-"sector": "Transportation",
-"date": "2026-12-02T07:24:24.804262Z",
-"domain": "avis.mx",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Praxis Stutz",
-"group": "thegentlemen",
-"country": "Germany",
-"sector": "Other",
-"date": "2026-12-02T07:24:23.815251Z",
-"domain": "praxis-stuetz.de",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "PROTEKO",
-"group": "thegentlemen",
-"country": "Italy",
-"sector": "Technology",
-"date": "2026-12-02T07:24:22.792695Z",
-"domain": "proteko.it",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "First Stem Cell and Genomics Laboratory",
-"group": "thegentlemen",
-"country": "",
-"sector": "",
-"date": "2026-12-02T07:24:21.838841Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
-},
-{
-"victim": "CROZ",
-"group": "thegentlemen",
-"country": "Croatia",
-"sector": "Technology",
-"date": "2026-12-02T07:24:20.875228Z",
-"domain": "croz.net",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Markus Knappe Innovative Elektrotechnik",
-"group": "thegentlemen",
-"country": "Switzerland",
-"sector": "Manufacturing",
-"date": "2026-12-02T07:24:19.921376Z",
-"domain": "knappe.ch",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Scott County Hospital & Big South Fork Medical Center",
-"group": "darkproject",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T07:16:53.477868Z",
-"domain": "scotthospital.net",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/dark%20project"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
