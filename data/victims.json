@@ -1,5 +1,98 @@
 [
 {
+"victim": "CEVA Logistics",
+"group": "blackledger",
+"country": "France",
+"sector": "",
+"date": "2027-01-01T10:39:49.269009Z",
+"domain": "cevalogistics.com",
+"description": "https://cevalogistics.com · 10.3 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41687"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackledger"
+}
+],
+"facts": {
+"data": "10.3 GB"
+},
+"infostealer": {
+"employees": 351,
+"users": 1529,
+"third_parties": 357,
+"total": 2237
+}
+},
+{
+"victim": "Dachser",
+"group": "blackledger",
+"country": "Germany",
+"sector": "",
+"date": "2027-01-01T10:39:48.155832Z",
+"domain": "dachser.com",
+"description": "https://dachser.com · 2.2 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41688"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackledger"
+}
+],
+"facts": {
+"data": "2.2 GB"
+},
+"infostealer": {
+"employees": 26,
+"users": 397,
+"third_parties": 41,
+"total": 464
+}
+},
+{
+"victim": "EasyShip",
+"group": "blackledger",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T10:39:47.023600Z",
+"domain": "easyship.com",
+"description": "https://easyship.com · 20.76 GB",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41689"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/blackledger"
+}
+],
+"facts": {
+"data": "20.76 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 4373,
+"third_parties": 0,
+"total": 4373
+}
+},
+{
 "victim": "Yingli Green Energy Spain, S.L.U",
 "group": "osiris2026",
 "country": "Spain",
@@ -208,7 +301,7 @@
 "country": "United States",
 "sector": "Professional Services",
 "date": "2027-01-01T01:28:51.663354Z",
-"domain": "",
+"domain": "clm.com",
 "description": "Meet our demands or it gets published.",
 "attack_date": "2027-01-01T01:28:36.063812Z",
 "data_size": "11.97 GB",
@@ -221,7 +314,13 @@
 "url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g="
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 7,
+"third_parties": 8,
+"total": 15
+}
 },
 {
 "victim": "Volvo Car Retail Solutions (TACDIS)",
@@ -777,8 +876,8 @@
 "victim": "freshedgefood",
 "group": "iah647",
 "country": "United States",
-"sector": "",
-"date": "2026-12-31T21:15:58.305698Z",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-31T20:57:26.989197Z",
 "domain": "freshedgefoods.com",
 "description": "size: 349.6 GiB | status: public | hosting: preparing…",
 "city": "",
@@ -792,6 +891,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/iah647"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3"
 }
 ],
 "facts": {},
@@ -800,7 +903,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2026-12-31T20:57:10.238981Z",
+"screenshot": "https://images.ransomware.live/victims/719988e3432186b2e6d08a6cf2d58709.png"
 },
 {
 "victim": "freshedgefood",
@@ -63685,80 +63790,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Laser Mechanisms",
-"group": "qilin",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-02T10:23:33.893139Z",
-"domain": "lasermech.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Kramer Ausenco",
-"group": "qilin",
-"country": "Germany",
-"sector": "Professional Services",
-"date": "2026-12-02T10:23:32.898117Z",
-"domain": "kramerausenco.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Tech+IP Advisory",
-"group": "qilin",
-"country": "AI",
-"sector": "Professional Services",
-"date": "2026-12-02T10:23:31.951007Z",
-"domain": "techip.ai",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Trueway Insurance",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-02T10:23:30.851259Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
 }
 ]
