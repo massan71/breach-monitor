@@ -61,7 +61,7 @@
 "victim": "AXA Sigorta",
 "group": "wasp",
 "country": "Turkey",
-"sector": "",
+"sector": "Financial Services",
 "date": "2027-01-01T18:40:23.191906Z",
 "domain": "axasigorta.com.tr",
 "description": "Website: https://www.axasigorta.com.tr | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 17:00 UTC",
@@ -76,6 +76,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA=="
 }
 ],
 "facts": {},
@@ -84,7 +88,9 @@
 "users": 1209,
 "third_parties": 12,
 "total": 1226
-}
+},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/a3df51fb8010f157e1e5893882ab6860.png"
 },
 {
 "victim": "islandsmilesdental.com",
@@ -63823,32 +63829,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "R & M Appraisal Reports",
-"group": "qilin",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T22:22:17.215505Z",
-"domain": "appraisalsny.com",
-"description": "Real Estate",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41425"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 }
 ]
