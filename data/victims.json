@@ -1107,6 +1107,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VGhydXN0bWFzdGVyQFdoaXRlYXJtb3I="
 }
 ],
 "facts": {},
@@ -1115,7 +1119,9 @@
 "users": 7566,
 "third_parties": 1,
 "total": 7591
-}
+},
+"attack_date": "2026-12-29T21:06:43.535560Z",
+"data_size": "34 GB"
 },
 {
 "victim": "WorkWell",
@@ -63446,57 +63452,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Zimmer + Rohde",
-"group": "ransomhouse",
-"country": "",
-"sector": "",
-"date": "2026-12-02T14:16:19.166557Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ransomhouse"
-}
-],
-"facts": {}
-},
-{
-"victim": "TESSIVAL S.R.L.",
-"group": "qilin",
-"country": "Romania",
-"sector": "Other",
-"date": "2026-12-02T14:16:17.807811Z",
-"domain": "tessival.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "EquipmentShare",
-"group": "thegentlemen",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-02T14:12:20.454616Z",
-"domain": "equipmentshare.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
