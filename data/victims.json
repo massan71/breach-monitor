@@ -1,5 +1,94 @@
 [
 {
+"victim": "islandsmilesdental.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2027-01-01T17:18:41.077752Z",
+"domain": "islandsmilesdental.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 6,
+"third_parties": 1,
+"total": 7
+}
+},
+{
+"victim": "tokengroup.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2027-01-01T17:18:39.967521Z",
+"domain": "tokengroup.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+}
+},
+{
+"victim": "posteitaliane.it",
+"group": "lockbit5",
+"country": "Italy",
+"sector": "",
+"date": "2027-01-01T17:18:38.902038Z",
+"domain": "posteitaliane.it",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"country_src": "domain",
+"facts": {},
+"infostealer": {
+"employees": 719,
+"users": 338,
+"third_parties": 386,
+"total": 1443
+}
+},
+{
+"victim": "elmobadara.com",
+"group": "lockbit5",
+"country": "",
+"sector": "",
+"date": "2027-01-01T17:18:37.808541Z",
+"domain": "elmobadara.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/lockbit5"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "4633517D196712BB",
 "group": "redpipe",
 "country": "",
@@ -2662,6 +2751,29 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
+}
+},
+{
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -63699,23 +63811,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/aoqin%20leaks"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "McLane",
-"group": "whitearmor",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-02T17:24:04.217011Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
 }
 ],
 "facts": {},
