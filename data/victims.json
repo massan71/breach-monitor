@@ -3,8 +3,8 @@
 "victim": "Volvo Car Retail Solutions (TACDIS)",
 "group": "wasp",
 "country": "Sweden",
-"sector": "",
-"date": "2027-01-01T01:40:16.657206Z",
+"sector": "Transportation",
+"date": "2027-01-01T00:31:36.837402Z",
 "domain": "volvocarretailsolutions.com",
 "description": "Website: https://www.volvocarretailsolutions.com | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 00:17 UTC",
 "city": "",
@@ -18,6 +18,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA=="
 }
 ],
 "facts": {},
@@ -26,7 +30,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/7ad579bf63138734e6e7b400f8261fa7.png"
 },
 {
 "victim": "Stryker",
@@ -309,12 +315,16 @@
 "country": "",
 "sector": "",
 "date": "2026-12-31T22:14:40.970063Z",
-"domain": "",
-"description": "",
+"domain": "github",
+"description": "SaaS • 150000$ • 3",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bluewhale"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41670"
 }
 ],
 "facts": {}
@@ -64374,454 +64384,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Zillow Group",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T04:17:12.997295Z",
-"domain": "zillowgroup.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 4,
-"users": 36,
-"third_parties": 24,
-"total": 64
-}
-},
-{
-"victim": "Williams-Sonoma, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-02T04:17:12.075325Z",
-"domain": "williams-sonomainc.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 103,
-"third_parties": 0,
-"total": 103
-}
-},
-{
-"victim": "Sebela Pharmaceuticals Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T04:17:11.162768Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Outlook Therapeutics, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T04:17:09.002084Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "N Brown Group plc",
-"group": "n0n",
-"country": "United Kingdom",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-02T04:17:08.116569Z",
-"domain": "nbrown.co.uk",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 1,
-"users": 8,
-"third_parties": 6,
-"total": 15
-}
-},
-{
-"victim": "Mertin Financial",
-"group": "n0n",
-"country": "Canada",
-"sector": "Financial Services",
-"date": "2026-12-02T04:17:07.239798Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Your CFO Advisory Group",
-"group": "n0n",
-"country": "Canada",
-"sector": "Professional Services",
-"date": "2026-12-02T04:17:06.330569Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "The Kroger Co.",
-"group": "n0n",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-02T04:17:05.375501Z",
-"domain": "krogerfamilycareers.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "ironSource Ltd. (a Unity company)",
-"group": "n0n",
-"country": "Israel",
-"sector": "Technology",
-"date": "2026-12-02T04:17:04.451183Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "International Purchase Systems",
-"group": "n0n",
-"country": "United States",
-"sector": "Other",
-"date": "2026-12-02T04:17:03.557858Z",
-"domain": "internationalpurchasesystems.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Home Box",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-02T04:17:02.634879Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Gilead Sciences, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T04:17:01.681737Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Executive Programs",
-"group": "n0n",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T04:17:00.770758Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Dynavax Technologies Corporation",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T04:16:59.841565Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Criteo",
-"group": "n0n",
-"country": "France",
-"sector": "Technology",
-"date": "2026-12-02T04:16:58.933669Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Brinet Financial",
-"group": "n0n",
-"country": "Canada",
-"sector": "Financial Services",
-"date": "2026-12-02T04:16:58.042219Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Black Swan Data Ltd",
-"group": "n0n",
-"country": "United Kingdom",
-"sector": "Technology",
-"date": "2026-12-02T04:16:57.112360Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Autodesk, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-02T04:16:56.132530Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "AudienceProject A/S",
-"group": "n0n",
-"country": "Denmark",
-"sector": "Technology",
-"date": "2026-12-02T04:16:55.243542Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "hear.com GmbH",
-"group": "n0n",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-02T04:16:54.275195Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Smart Detect ANPR platform (Flow Analytics)",
-"group": "n0n",
-"country": "United Kingdom",
-"sector": "Transportation",
-"date": "2026-12-02T04:16:53.362991Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "American Eagle Outfitters, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-02T04:16:52.448283Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Winchester, Sellers, Foster & Steele",
-"group": "lamashtu",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T04:16:34.974549Z",
-"domain": "wsfs-law.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lamashtu"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Contrologic",
-"group": "lamashtu",
-"country": "Thailand",
-"sector": "Manufacturing",
-"date": "2026-12-02T04:16:34.040742Z",
-"domain": "contrologic.co.th",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lamashtu"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 9,
-"users": 5,
-"third_parties": 4,
-"total": 18
-}
 }
 ]
