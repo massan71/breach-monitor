@@ -64823,45 +64823,5 @@
 "third_parties": 4,
 "total": 18
 }
-},
-{
-"victim": "WCG Clinical Research Services, Inc.",
-"group": "vortex",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T03:17:09.422095Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "HUTNÍ PROJEKT",
-"group": "lamashtu",
-"country": "Czechia",
-"sector": "Manufacturing",
-"date": "2026-12-02T03:16:46.366853Z",
-"domain": "hpfm.cz",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/lamashtu"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 1,
-"total": 2
-}
 }
 ]
