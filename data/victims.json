@@ -1,5 +1,307 @@
 [
 {
+"victim": "4633517D196712BB",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:32.802693Z",
+"domain": "4633517d196712bb",
+"description": "· Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41692"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "7E9DD91DDB8AAF78",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:31.697936Z",
+"domain": "7e9dd91ddb8aaf78",
+"description": "· Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41693"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "A3D8FD4BC8938BA6",
+"group": "redpipe",
+"country": "Russia",
+"sector": "",
+"date": "2027-01-01T15:29:30.597260Z",
+"domain": "a3d8fd4bc8938ba6",
+"description": "· Russia",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41694"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "E4342E54E11C9AA7",
+"group": "redpipe",
+"country": "Italy",
+"sector": "",
+"date": "2027-01-01T15:29:29.601333Z",
+"domain": "e4342e54e11c9aa7",
+"description": "· Italy",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41695"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "mi***ru",
+"group": "redpipe",
+"country": "Russia",
+"sector": "",
+"date": "2027-01-01T15:29:28.501508Z",
+"domain": "mi",
+"description": "A16A4CFA99D8F94A · Russia",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41696"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "B9822EE71B488F56",
+"group": "redpipe",
+"country": "Russia",
+"sector": "",
+"date": "2027-01-01T15:29:27.496767Z",
+"domain": "b9822ee71b488f56",
+"description": "· Russia",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41697"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "wa***nl",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:26.443636Z",
+"domain": "wa",
+"description": "2D4C863E2DD7A623 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41698"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "ws***al",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:25.455659Z",
+"domain": "ws",
+"description": "3573EF65BE1179EE · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41699"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "gr***al",
+"group": "redpipe",
+"country": "Greece",
+"sector": "",
+"date": "2027-01-01T15:29:24.456081Z",
+"domain": "gr",
+"description": "6A4B6F8436CF9975 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41700"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"country_src": "domain",
+"facts": {}
+},
+{
+"victim": "cr***al",
+"group": "redpipe",
+"country": "Costa Rica",
+"sector": "",
+"date": "2027-01-01T15:29:23.372086Z",
+"domain": "cr",
+"description": "B8D472F4181C8B28 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41701"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"country_src": "domain",
+"facts": {}
+},
+{
+"victim": "ba***om",
+"group": "redpipe",
+"country": "Bosnia and Herzegovina",
+"sector": "",
+"date": "2027-01-01T15:29:22.340945Z",
+"domain": "ba",
+"description": "DA5AF217D6C86836 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41702"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"country_src": "domain",
+"facts": {}
+},
+{
+"victim": "TD***RU",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:21.305144Z",
+"domain": "td",
+"description": "DBF5FD1E54323E56 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41703"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
+"victim": "hy***al",
+"group": "redpipe",
+"country": "",
+"sector": "",
+"date": "2027-01-01T15:29:20.201137Z",
+"domain": "hy",
+"description": "767BBF31D126B687 · Unknown",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41704"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redpipe"
+}
+],
+"facts": {}
+},
+{
 "victim": "Rishabh Instruments Pvt",
 "group": "eclipse",
 "country": "India",
@@ -56,6 +358,27 @@
 "third_parties": 2,
 "total": 138
 }
+},
+{
+"victim": "T***",
+"group": "paradox",
+"country": "",
+"sector": "",
+"date": "2027-01-01T10:56:49.189524Z",
+"domain": "",
+"description": "Meet our demands or the data gets published.",
+"attack_date": "2027-01-01T10:56:33.923870Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/ee51d047a760adb715ad477a9c0d786b.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VCoqKkBQYXJhZG94"
+}
+],
+"facts": {}
 },
 {
 "victim": "CEVA Logistics",
@@ -23095,7 +23418,7 @@
 "country": "",
 "sector": "",
 "date": "2026-12-19T00:24:18.189063Z",
-"domain": "",
+"domain": "redacted",
 "description": "Redacted\nIndustry: Redacted\nStatus: Leaked",
 "attack_date": "2026-12-19T00:23:59.168397Z",
 "data_size": "",
@@ -23106,6 +23429,14 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41708"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
 ],
 "facts": {}
@@ -39298,7 +39629,7 @@
 "country": "Brazil",
 "sector": "Government & Defense",
 "date": "2026-12-15T05:56:52.088185Z",
-"domain": "",
+"domain": "salvador.ba.gov.br",
 "description": "Prefeitura Municipal de Salvador is the municipal government of Salvador, the capital of the state of Bahia and Brazil's fourth-largest city (population ~2.9 million). It's a mayor–council system with 18 secretariats covering health, education, infrastructure, culture, finance, and more.\nIndustry: Governance\nStatus: Leaked",
 "attack_date": "2026-12-15T05:56:34.894206Z",
 "data_size": "",
@@ -39309,9 +39640,23 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/TXVuaWNpcGFsaXR5IG9mIFNhbHZhZG9yQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41705"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 64,
+"users": 9715,
+"third_parties": 84,
+"total": 9863
+}
 },
 {
 "victim": "FusionConnect",
@@ -39319,7 +39664,7 @@
 "country": "United States",
 "sector": "Technology",
 "date": "2026-12-15T05:56:16.346451Z",
-"domain": "",
+"domain": "fusionconnect.com",
 "description": "Fusion Connect is a US-based managed communications service provider headquartered in Atlanta, Georgia, founded in 1997. Serving around 12,000 business customers—including Chipotle, Jiffy Lube, and Shake Shack—with a single-source portfolio of cloud communications (UCaaS, CCaaS, Microsoft Teams Calling, Cisco Webex)\nIndustry: IT Infrastructure\nStatus: Leaked",
 "attack_date": "2026-12-15T05:55:59.064594Z",
 "data_size": "",
@@ -39330,9 +39675,23 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/RnVzaW9uQ29ubmVjdEBIYW5kc29tZSBCb3kgSGFja2luZyBDbHVi"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41706"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 3,
+"users": 62,
+"third_parties": 23,
+"total": 88
+}
 },
 {
 "victim": "William Blair & Company",
@@ -39340,7 +39699,7 @@
 "country": "United States",
 "sector": "Financial Services",
 "date": "2026-12-15T05:55:40.467810Z",
-"domain": "",
+"domain": "williamblair.com",
 "description": "William Blair & Company is an American multinational independent investment bank and financial services company focusing on investment banking, investment management, and private wealth management.\nIndustry: Investment banking\nStatus: Leaked",
 "attack_date": "2026-12-15T05:55:22.985195Z",
 "data_size": "",
@@ -39351,9 +39710,23 @@
 {
 "name": "ransomware.live",
 "url": "https://www.ransomware.live/id/V2lsbGlhbSBCbGFpciAmIENvbXBhbnlASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41707"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/handsome%20boy%20hacking%20club"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 10,
+"third_parties": 5,
+"total": 16
+}
 },
 {
 "victim": "Fannie Mae",
@@ -63322,135 +63695,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "Poly Tech Talent",
-"group": "qilin",
-"country": "",
-"sector": "",
-"date": "2026-12-02T15:21:22.595953Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {}
-},
-{
-"victim": "Pan Brothers Associates Inc",
-"group": "qilin",
-"country": "Philippines",
-"sector": "Professional Services",
-"date": "2026-12-02T15:21:21.593862Z",
-"domain": "panbrothers.com",
-"description": "Business Services",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-},
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41584"
-},
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jLkBxaWxpbg=="
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {},
-"attack_date": "2026-12-29T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/bcd182cb8a237c64b8dbf0662bbe3797.png"
-},
-{
-"victim": "Palestine Ministry of Transportation",
-"group": "qilin",
-"country": "Palestine",
-"sector": "Transportation",
-"date": "2026-12-02T15:21:20.649823Z",
-"domain": "mot.gov.ps",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Jan Girouard & Associates LLC",
-"group": "qilin",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T15:21:19.669075Z",
-"domain": "jangirouard.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "OMLAW.COM",
-"group": "clop",
-"country": "",
-"sector": "",
-"date": "2026-12-02T15:20:52.725166Z",
-"domain": "omlaw.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/clop"
-}
-],
-"facts": {},
-"infostealer": {}
-},
-{
-"victim": "Julander Brown Bollard, LLP",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-02T15:20:48.061807Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "GRANZOTTO - Industrial Systemsfor Liquids, IGITECH SRL",
-"group": "akira",
-"country": "Italy",
-"sector": "Manufacturing",
-"date": "2026-12-02T15:20:47.108907Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
