@@ -536,6 +536,27 @@
 }
 },
 {
+"victim": "freshedgefood",
+"group": "iah6477",
+"country": "United States",
+"sector": "Agriculture and Food Production",
+"date": "2026-12-31T20:57:26.989197Z",
+"domain": "",
+"description": "Size: 349.6 GiB",
+"attack_date": "2026-12-31T20:57:10.238981Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/719988e3432186b2e6d08a6cf2d58709.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZnJlc2hlZGdlZm9vZEBpYWg2NDc3"
+}
+],
+"facts": {}
+},
+{
 "victim": "rogers",
 "group": "blackledger",
 "country": "Canada",
@@ -65346,130 +65367,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Axsome",
-"group": "vortex",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T00:22:30.348541Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Glaukos Corporation",
-"group": "vortex",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T00:22:29.435789Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Naterra",
-"group": "vortex",
-"country": "",
-"sector": "",
-"date": "2026-12-02T00:22:28.493950Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {}
-},
-{
-"victim": "Henry Schein, Inc.",
-"group": "vortex",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T00:22:27.592707Z",
-"domain": "henryschein.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 94,
-"users": 824,
-"third_parties": 40,
-"total": 958
-}
-},
-{
-"victim": "The Hoffman Company",
-"group": "vortex",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-02T00:22:26.632695Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "MiMedx",
-"group": "vortex",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T00:22:25.709583Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vortex"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Shook, Hardy & Bacon",
-"group": "leakeddata",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T00:22:03.413201Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
 }
 ],
 "facts": {},
