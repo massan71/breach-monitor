@@ -305,7 +305,7 @@
 "victim": "Rishabh Instruments Pvt",
 "group": "eclipse",
 "country": "India",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2027-01-01T12:14:50.625242Z",
 "domain": "rishabh.co.in",
 "description": "Rishabh Instruments Limited is a global leader in energy efficiency solutions, specializing in electrical automation, metering, and instrumentation devices. The company is renowned for its analog panel meters and is a top manufacturer of low-voltage current transformers. With a strong global presence supported by over 350 authorized dealers and operations in more than 100 countries, Rishabh serves",
@@ -320,6 +320,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UmlzaGFiaCBJbnN0cnVtZW50cyBQdnRARWNsaXBzZQ=="
 }
 ],
 "facts": {},
@@ -328,13 +332,15 @@
 "users": 43,
 "third_parties": 9,
 "total": 56
-}
+},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/1a2e6741f1986ba9404aac91a50b2d49.png"
 },
 {
 "victim": "YTI",
 "group": "eclipse",
 "country": "United States",
-"sector": "",
+"sector": "Transportation",
 "date": "2027-01-01T12:14:49.432521Z",
 "domain": "yti.com",
 "description": "Yusen Terminals LLC (YTI) operates a marine cargo container terminal at the Port of Los Angeles, handling the loading, unloading, storage, and landside transfer of international shipping containers.",
@@ -349,6 +355,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WVRJQEVjbGlwc2U="
 }
 ],
 "facts": {},
@@ -357,7 +367,9 @@
 "users": 136,
 "third_parties": 2,
 "total": 138
-}
+},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/6515b20820342002bbe9f2796460d475.png"
 },
 {
 "victim": "T***",
@@ -3717,6 +3729,37 @@
 },
 "attack_date": "2026-12-29T11:34:55.169424Z",
 "screenshot": "https://images.ransomware.live/victims/7602c9e616507c3fef12bdaf8df13719.png"
+},
+{
+"victim": "Pan Brothers Associates Inc.",
+"group": "qilin",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-29T11:34:25.724484Z",
+"domain": "panbrothers.com",
+"description": "",
+"attack_date": "2026-12-29T00:00:00Z",
+"data_size": "",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/bcd182cb8a237c64b8dbf0662bbe3797.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jLkBxaWxpbg=="
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 1,
+"total": 1
+}
 },
 {
 "victim": "Crue Universidades Españolas",
@@ -23419,7 +23462,7 @@
 "sector": "",
 "date": "2026-12-19T00:24:18.189063Z",
 "domain": "redacted",
-"description": "Redacted\nIndustry: Redacted\nStatus: Leaked",
+"description": "Industry: Redacted\nStatus: Leaked",
 "attack_date": "2026-12-19T00:23:59.168397Z",
 "data_size": "",
 "ransom": "",
@@ -63677,23 +63720,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Shanghai Pharmaceuticals (SPH)",
-"group": "ransomhouse",
-"country": "China",
-"sector": "Healthcare",
-"date": "2026-12-02T16:18:30.809158Z",
-"domain": "shaphar.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/ransomhouse"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
