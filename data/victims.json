@@ -1,5 +1,63 @@
 [
 {
+"victim": "Rishabh Instruments Pvt",
+"group": "eclipse",
+"country": "India",
+"sector": "",
+"date": "2027-01-01T12:14:50.625242Z",
+"domain": "rishabh.co.in",
+"description": "Rishabh Instruments Limited is a global leader in energy efficiency solutions, specializing in electrical automation, metering, and instrumentation devices. The company is renowned for its analog panel meters and is a top manufacturer of low-voltage current transformers. With a strong global presence supported by over 350 authorized dealers and operations in more than 100 countries, Rishabh serves",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41690"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 4,
+"users": 43,
+"third_parties": 9,
+"total": 56
+}
+},
+{
+"victim": "YTI",
+"group": "eclipse",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T12:14:49.432521Z",
+"domain": "yti.com",
+"description": "Yusen Terminals LLC (YTI) operates a marine cargo container terminal at the Port of Los Angeles, handling the loading, unloading, storage, and landside transfer of international shipping containers.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41691"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/eclipse"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 136,
+"third_parties": 2,
+"total": 138
+}
+},
+{
 "victim": "CEVA Logistics",
 "group": "blackledger",
 "country": "France",
