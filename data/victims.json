@@ -1,5 +1,34 @@
 [
 {
+"victim": "Volvo Car Retail Solutions (TACDIS)",
+"group": "wasp",
+"country": "Sweden",
+"sector": "",
+"date": "2027-01-01T01:40:16.657206Z",
+"domain": "volvocarretailsolutions.com",
+"description": "Website: https://www.volvocarretailsolutions.com | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 00:17 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41680"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Stryker",
 "group": "whitearmor",
 "country": "United States",
@@ -197,11 +226,15 @@
 "sector": "",
 "date": "2026-12-31T22:14:44.120746Z",
 "domain": "turbouniverse.net",
-"description": "",
+"description": "Minecraft Server • 1000$ • 5",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/bluewhale"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41667"
 }
 ],
 "facts": {},
@@ -64928,445 +64961,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/byod"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #313",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:49.385803Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #312",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:48.451504Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #311",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:47.516089Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #310",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:46.584259Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #309",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:45.663685Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #308",
-"group": "n0n",
-"country": "United Kingdom",
-"sector": "",
-"date": "2026-12-02T01:17:44.778412Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #307",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-02T01:17:43.889558Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #306",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-02T01:17:42.994178Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #305",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:42.058969Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #304",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:41.156233Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #303",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:40.257219Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #302",
-"group": "n0n",
-"country": "",
-"sector": "",
-"date": "2026-12-02T01:17:39.336871Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {}
-},
-{
-"victim": "Company #301",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:38.372625Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #300",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:37.474845Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #299",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:36.545114Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #298",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:35.645171Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #297",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:34.736132Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #296",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:33.821667Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #295",
-"group": "n0n",
-"country": "United Kingdom",
-"sector": "",
-"date": "2026-12-02T01:17:32.833704Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #294",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:31.906845Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #293",
-"group": "n0n",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-02T01:17:30.982645Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #292",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:30.052818Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #291",
-"group": "n0n",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-02T01:17:29.125833Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #290",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:28.154431Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Company #289",
-"group": "n0n",
-"country": "United States",
-"sector": "",
-"date": "2026-12-02T01:17:27.218022Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Accenture",
-"group": "incransom",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T01:17:05.422135Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
 }
 ],
 "facts": {},
