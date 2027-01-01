@@ -1,5 +1,63 @@
 [
 {
+"victim": "rupp.edu.kh",
+"group": "kodot",
+"country": "Cambodia",
+"sector": "",
+"date": "2027-01-01T20:17:27.774856Z",
+"domain": "rupp.edu.kh",
+"description": "Royal University of Phnom Penh (RUPP), Cambodia's oldest and largest public university, established in 1960. It provides information about academic programs, admissions, scholarships, research, university news, and student services. The university offers undergraduate and postgraduate programs in science, engineering, education, humanities, social sciences, and foreign languages.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41714"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 36,
+"users": 28,
+"third_parties": 1527,
+"total": 1591
+}
+},
+{
+"victim": "*****.gouv.fr",
+"group": "kodot",
+"country": "France",
+"sector": "",
+"date": "2027-01-01T20:17:26.706331Z",
+"domain": "gouv.fr",
+"description": "French Ministry...",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41715"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/kodot"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 119,
+"users": 78221,
+"third_parties": 13,
+"total": 78353
+}
+},
+{
 "victim": "AXA Sigorta",
 "group": "wasp",
 "country": "Turkey",
@@ -33,7 +91,7 @@
 "group": "lockbit5",
 "country": "United States",
 "sector": "Healthcare services",
-"date": "2027-01-01T17:18:41.077752Z",
+"date": "2027-01-01T16:20:16.809358Z",
 "domain": "islandsmilesdental.com",
 "description": "Island Smiles Dental Care\nWhere Your Smile Becomes Our Passion!\nAt Island Smiles Dental Care, we d...",
 "sources": [
@@ -44,6 +102,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41709"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aXNsYW5kc21pbGVzZGVudGFsLmNvbUBsb2NrYml0NQ=="
 }
 ],
 "facts": {},
@@ -52,14 +114,16 @@
 "users": 6,
 "third_parties": 1,
 "total": 7
-}
+},
+"attack_date": "2027-01-01T15:23:00Z",
+"screenshot": "https://images.ransomware.live/victims/556a992e21f50cef2932142a2b09a3eb.png"
 },
 {
 "victim": "tokengroup.com",
 "group": "lockbit5",
 "country": "China",
 "sector": "Semiconductor and Electronic Component Manufacturing",
-"date": "2027-01-01T17:18:39.967521Z",
+"date": "2027-01-01T16:18:17.188670Z",
 "domain": "tokengroup.com",
 "description": "Wuhu Token Sciences Co. Ltd, founded in 2000 and headquartered in Wuhu, Anhui, China, is a publicly...",
 "sources": [
@@ -70,6 +134,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41710"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/dG9rZW5ncm91cC5jb21AbG9ja2JpdDU="
 }
 ],
 "facts": {},
@@ -78,14 +146,16 @@
 "users": 0,
 "third_parties": 1,
 "total": 2
-}
+},
+"attack_date": "2027-01-01T15:24:00Z",
+"screenshot": "https://images.ransomware.live/victims/cfa9f30c6b93d83050371eb4fbd19ae0.png"
 },
 {
 "victim": "posteitaliane.it",
 "group": "lockbit5",
 "country": "Italy",
 "sector": "Logistics",
-"date": "2027-01-01T17:18:38.902038Z",
+"date": "2027-01-01T16:16:21.043981Z",
 "domain": "posteitaliane.it",
 "description": "Poste Italiane is an integrated omni-channel services platform headquartered in Rome. Listed on the...",
 "sources": [
@@ -96,6 +166,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41711"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/cG9zdGVpdGFsaWFuZS5pdEBsb2NrYml0NQ=="
 }
 ],
 "country_src": "domain",
@@ -105,14 +179,16 @@
 "users": 338,
 "third_parties": 386,
 "total": 1443
-}
+},
+"attack_date": "2027-01-01T15:26:00Z",
+"screenshot": "https://images.ransomware.live/victims/2d95048c389a1e9f2a6b6e6334699fd2.png"
 },
 {
 "victim": "elmobadara.com",
 "group": "lockbit5",
 "country": "Egypt",
 "sector": "Non-Governmental Organizations (NGOs)",
-"date": "2027-01-01T17:18:37.808541Z",
+"date": "2027-01-01T16:14:22.090117Z",
 "domain": "elmobadara.com",
 "description": "Elmobadara is a friendly nonprofit organization that helps small business owners in Egypt turn their...",
 "sources": [
@@ -123,6 +199,10 @@
 {
 "name": "Ransomfeed",
 "url": "https://ransomfeed.it/index.php?page=post_details&id_post=41712"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/ZWxtb2JhZGFyYS5jb21AbG9ja2JpdDU="
 }
 ],
 "facts": {},
@@ -131,7 +211,9 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2027-01-01T15:25:00Z",
+"screenshot": "https://images.ransomware.live/victims/1eb2aa5c8c337816a50ddca52f0f3cc2.png"
 },
 {
 "victim": "4633517D196712BB",
@@ -1555,7 +1637,8 @@
 "third_parties": 0,
 "total": 6
 },
-"attack_date": "2026-12-31T16:53:40.507529Z"
+"attack_date": "2026-12-31T16:53:40.507529Z",
+"screenshot": "https://images.ransomware.live/victims/01b8a3507283fd6ca652eab7d1e86c09.png"
 },
 {
 "victim": "Thrustmaster",
@@ -5436,29 +5519,6 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
-},
-{
-"victim": "CommonSpirit Health",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-28T12:15:26.708694Z",
-"domain": "commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 170,
-"total": 679
-}
 },
 {
 "victim": "QS Informatica",
@@ -16201,8 +16261,8 @@
 }
 },
 {
-"victim": "CommonSpirit",
-"group": "obsoft",
+"victim": "CommonSpirit Health",
+"group": "redwire",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16211,7 +16271,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
+"url": "https://www.ransomlook.io/group/redwire"
 },
 {
 "name": "ransomware.live",
@@ -16228,10 +16288,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -63758,23 +63818,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "Toschi Sidran Collins & Doyle",
-"group": "qilin",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T20:21:29.063797Z",
-"domain": "tcdlegal.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
 }
 ]
