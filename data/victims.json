@@ -1,5 +1,26 @@
 [
 {
+"victim": "Carter Ledyard & Milburn",
+"group": "paradox",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2027-01-01T01:28:51.663354Z",
+"domain": "",
+"description": "Meet our demands or it gets published.",
+"attack_date": "2027-01-01T01:28:36.063812Z",
+"data_size": "11.97 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/243286b4bd16398d59aa4326914c529a.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g="
+}
+],
+"facts": {}
+},
+{
 "victim": "Volvo Car Retail Solutions (TACDIS)",
 "group": "wasp",
 "country": "Sweden",
@@ -932,6 +953,23 @@
 "screenshot": "https://images.ransomware.live/victims/c2260bb68a2eeef83888358659799f73.png"
 },
 {
+"victim": "N.A.B Accounting and Tax Services Texas USA (Access Code:SQKW6Z32)",
+"group": "nullset",
+"country": "United States",
+"sector": "",
+"date": "2026-12-31T02:16:12.724931Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/nullset"
+}
+],
+"country_src": "text",
+"facts": {}
+},
+{
 "victim": "Origin Cranes Group Pty Ltd (Australia)",
 "group": "nullset",
 "country": "Australia",
@@ -1625,6 +1663,22 @@
 "screenshot": "https://images.ransomware.live/victims/3c55945d0d375631465a9842717f2ed4.png"
 },
 {
+"victim": "RJ-010 AstraZeneca",
+"group": "redjohn",
+"country": "",
+"sector": "",
+"date": "2026-12-30T09:43:57.537107Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/red%20john"
+}
+],
+"facts": {}
+},
+{
 "victim": "RJ-011 Takeda",
 "group": "redjohn",
 "country": "Japan",
@@ -1890,6 +1944,29 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
+}
+},
+{
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
