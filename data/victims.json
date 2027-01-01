@@ -349,9 +349,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Qjk4MjJFRTcxQjQ4OEY1NkBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-29T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/a4babeff97aea99b8d01fa810ae6809b.png"
 },
 {
 "victim": "wa***nl",
@@ -372,9 +378,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d2EqKipubEBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/2c41b669ea7e46eaa7e05aa9fe8afcc1.png"
 },
 {
 "victim": "ws***al",
@@ -395,9 +407,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/d3MqKiphbEBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/2092d59fe34fc1014d3cf00bfe1e1be8.png"
 },
 {
 "victim": "gr***al",
@@ -418,10 +436,16 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Z3IqKiphbEBSZWRwaXBl"
 }
 ],
 "country_src": "domain",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/22a886a41ee75234d44c3f3ef6982059.png"
 },
 {
 "victim": "cr***al",
@@ -442,10 +466,16 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Y3IqKiphbEBSZWRwaXBl"
 }
 ],
 "country_src": "domain",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/90bdac9865452aab5101a031afe979f0.png"
 },
 {
 "victim": "ba***om",
@@ -466,10 +496,16 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/YmEqKipvbUBSZWRwaXBl"
 }
 ],
 "country_src": "domain",
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/7dc7b7768cfd8d562c07e7901e04777e.png"
 },
 {
 "victim": "TD***RU",
@@ -490,9 +526,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VEQqKipSVUBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2026-12-30T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/a5bd51d363e6f4de6c2122058ffab83c.png"
 },
 {
 "victim": "hy***al",
@@ -513,9 +555,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aHkqKiphbEBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/967b21fb1d33a1b2685c3cc0245c4bdc.png"
 },
 {
 "victim": "Rishabh Instruments Pvt",
@@ -63802,21 +63850,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "Anning-Johnson Company",
-"group": "payoutsking",
-"country": "",
-"sector": "",
-"date": "2026-12-02T21:17:15.028201Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payoutsking"
-}
-],
-"facts": {}
 }
 ]
