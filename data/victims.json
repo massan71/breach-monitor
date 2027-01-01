@@ -220,7 +220,7 @@
 "victim": "API Healthcare (Symplr)",
 "group": "wasp",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare",
 "date": "2027-01-01T08:40:16.014078Z",
 "domain": "apihealthcare.com",
 "description": "Website: https://www.apihealthcare.com | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 05:45 UTC",
@@ -235,6 +235,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/wasp"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA=="
 }
 ],
 "facts": {},
@@ -243,13 +247,15 @@
 "users": 402,
 "third_parties": 0,
 "total": 402
-}
+},
+"attack_date": "2027-01-01T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/7da3adec8ca26d46b3d9bfb677e88a1b.png"
 },
 {
 "victim": "DFD Russell Medical",
 "group": "incransom",
 "country": "United States",
-"sector": "",
+"sector": "Healthcare",
 "date": "2027-01-01T08:14:58.125056Z",
 "domain": "dfdrussell.org",
 "description": "DFD Russell Medical Centers provides comprehensive, patient-centered healthcare services including adult and pediatric primary care, women's and men's health, integrated behavioral health, and diabetes management. They aim to serve individuals and families in their community, welcoming new patients and offering a range of wellness programs and assistance. The centers are recognized for their quali",
@@ -264,6 +270,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/inc%20ransom"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20="
 }
 ],
 "facts": {},
@@ -272,7 +282,8 @@
 "users": 2,
 "third_parties": 0,
 "total": 2
-}
+},
+"attack_date": "2027-01-01T06:53:00Z"
 },
 {
 "victim": "FPM Heat Treating",
@@ -63482,249 +63493,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "TransUnion",
-"group": "n0n",
-"country": "United States",
-"sector": "Financial Services",
-"date": "2026-12-02T13:18:15.952370Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Avant, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Financial Services",
-"date": "2026-12-02T13:18:15.021554Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Regional Cardiology Associates",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T13:18:14.078334Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Affinity Heart Care",
-"group": "n0n",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-02T13:18:13.078573Z",
-"domain": "affinityheartcare.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Siebert Industrieelektronik GmbH",
-"group": "n0n",
-"country": "Germany",
-"sector": "Manufacturing",
-"date": "2026-12-02T13:18:12.091360Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Unternehmensgruppe Gross",
-"group": "n0n",
-"country": "Germany",
-"sector": "Other",
-"date": "2026-12-02T13:18:11.142282Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Hager Group",
-"group": "n0n",
-"country": "Germany",
-"sector": "Manufacturing",
-"date": "2026-12-02T13:18:10.212626Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Douglas E. Whitton, CPA, Inc.",
-"group": "n0n",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-02T13:18:09.244687Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Comune di Rosignano Marittimo",
-"group": "n0n",
-"country": "Italy",
-"sector": "Government & Defense",
-"date": "2026-12-02T13:18:08.285687Z",
-"domain": "rosignano.livorno.it",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "reha gmbh",
-"group": "n0n",
-"country": "Germany",
-"sector": "Healthcare",
-"date": "2026-12-02T13:18:07.350286Z",
-"domain": "reha-gmbh.de",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "Unigen Corporation",
-"group": "n0n",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-02T13:18:06.398822Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Eviny",
-"group": "n0n",
-"country": "Norway",
-"sector": "Energy & Utilities",
-"date": "2026-12-02T13:18:05.448869Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Airwavz Solutions",
-"group": "n0n",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-02T13:18:04.473078Z",
-"domain": "airwavz.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "GulfMark Energy",
-"group": "n0n",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-12-02T13:18:03.469462Z",
-"domain": "gulfmarkenergy.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/n0n"
 }
 ],
 "facts": {},
