@@ -1,5 +1,129 @@
 [
 {
+"victim": "Yingli Green Energy Spain, S.L.U",
+"group": "osiris2026",
+"country": "Spain",
+"sector": "",
+"date": "2027-01-01T08:58:55.349154Z",
+"domain": "yinglisolar.com",
+"description": "Countdown: 6d 18:15:46\nCountry: Spain\nViews: 642\nSize: 1.34TB\nDate added: 2027-01-01\nRevenue $30,000,000\nEmployees 11-50",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41683"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"facts": {
+"revenue": "$30,000,000",
+"employees": "30,000,000",
+"data": "1.34 TB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Carrington Colleges Group",
+"group": "osiris2026",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T08:58:54.206211Z",
+"domain": "carrington.edu",
+"description": "Countdown: 6d 20:01:09\nCountry: United States\nViews: 1,223\nSize: 1.74GB\nDate added: 2027-01-01\nRevenue $95,800,000\nEmployees 10001+",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41684"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/osiris2026"
+}
+],
+"facts": {
+"revenue": "$95,800,000",
+"employees": "95,800,000",
+"data": "1.74 GB"
+},
+"infostealer": {
+"employees": 6,
+"users": 56,
+"third_parties": 68,
+"total": 130
+}
+},
+{
+"victim": "API Healthcare (Symplr)",
+"group": "wasp",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T08:40:16.014078Z",
+"domain": "apihealthcare.com",
+"description": "Website: https://www.apihealthcare.com | Posted: Jan 1, 2027 | Publication deadline Jan 15, 2027, 05:45 UTC",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41685"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/wasp"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 402,
+"third_parties": 0,
+"total": 402
+}
+},
+{
+"victim": "DFD Russell Medical",
+"group": "incransom",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T08:14:58.125056Z",
+"domain": "dfdrussell.org",
+"description": "DFD Russell Medical Centers provides comprehensive, patient-centered healthcare services including adult and pediatric primary care, women's and men's health, integrated behavioral health, and diabetes management. They aim to serve individuals and families in their community, welcoming new patients and offering a range of wellness programs and assistance. The centers are recognized for their quali",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41686"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/inc%20ransom"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 2,
+"third_parties": 0,
+"total": 2
+}
+},
+{
 "victim": "FPM Heat Treating",
 "group": "anubis",
 "country": "United States",
@@ -26,6 +150,31 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
+}
+},
+{
+"victim": "Carrington Colleges Group",
+"group": "osiris",
+"country": "United States",
+"sector": "Education",
+"date": "2027-01-01T04:39:12.781774Z",
+"domain": "",
+"description": "Status: Countdown (publication 2027-01-08T04:00:26+00:00) | Country: United States | Revenue: $95,800,000 | Employees: 10001+",
+"attack_date": "2027-01-01T00:00:00Z",
+"data_size": "1.74GB",
+"ransom": "",
+"screenshot": "",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM="
+}
+],
+"facts": {
+"revenue": "$95,800,000",
+"employees": "10001",
+"deadline": "2027-01-08"
 }
 },
 {
@@ -4606,29 +4755,6 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
-},
-{
-"victim": "CommonSpirit Health",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-28T12:15:26.708694Z",
-"domain": "commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 170,
-"total": 679
-}
 },
 {
 "victim": "QS Informatica",
@@ -15371,8 +15497,8 @@
 }
 },
 {
-"victim": "CommonSpirit",
-"group": "obsoft",
+"victim": "CommonSpirit Health",
+"group": "redwire",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -15381,7 +15507,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
+"url": "https://www.ransomlook.io/group/redwire"
 },
 {
 "name": "ransomware.live",
@@ -15398,10 +15524,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -63789,295 +63915,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "iBUYPOWER",
-"group": "takahashi",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-02T08:40:47.334883Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/takahashi"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "HEB Construction",
-"group": "takahashi",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:46.366910Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/takahashi"
-}
-],
-"facts": {}
-},
-{
-"victim": "dmf.med.sa",
-"group": "blackeris",
-"country": "Saudi Arabia",
-"sector": "",
-"date": "2026-12-02T08:40:45.419820Z",
-"domain": "dmf.med.sa",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/black%20eris"
-}
-],
-"facts": {},
-"country_src": "domain",
-"infostealer": {
-"employees": 0,
-"users": 37,
-"third_parties": 32,
-"total": 69
-}
-},
-{
-"victim": "dmf.med.sa/Update: Response to \"Limited Breach\" Statement",
-"group": "blackeris",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:44.497075Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/black%20eris"
-}
-],
-"facts": {}
-},
-{
-"victim": "Jordan India Fertilizer Company",
-"group": "netrunner",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:43.533328Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/netrunner"
-}
-],
-"facts": {}
-},
-{
-"victim": "Harman Fitness",
-"group": "netrunner",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:42.621203Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/netrunner"
-}
-],
-"facts": {}
-},
-{
-"victim": "Nippon Medical School Musashi Kosugi Hospital",
-"group": "netrunner",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:41.717933Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/netrunner"
-}
-],
-"facts": {}
-},
-{
-"victim": "Shiraume Hospital",
-"group": "netrunner",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:40.787934Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/netrunner"
-}
-],
-"facts": {}
-},
-{
-"victim": "GEG Telecomunicazioni",
-"group": "netrunner",
-"country": "",
-"sector": "",
-"date": "2026-12-02T08:40:39.815223Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/netrunner"
-}
-],
-"facts": {}
-},
-{
-"victim": "Sci-Bono Discovery Centre NPC",
-"group": "thegentlemen",
-"country": "South Africa",
-"sector": "Education",
-"date": "2026-12-02T08:36:58.684220Z",
-"domain": "sci-bono.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Starwood Furniture Indonesia",
-"group": "thegentlemen",
-"country": "Indonesia",
-"sector": "Manufacturing",
-"date": "2026-12-02T08:24:27.872139Z",
-"domain": "starwood-furniture.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "JKS Architects Engineers",
-"group": "thegentlemen",
-"country": "UAE",
-"sector": "Professional Services",
-"date": "2026-12-02T08:12:30.219665Z",
-"domain": "jksae.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Abu Dhabi National Industrial Projects",
-"group": "thegentlemen",
-"country": "UAE",
-"sector": "Manufacturing",
-"date": "2026-12-02T08:12:29.281027Z",
-"domain": "adnip.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
-},
-{
-"victim": "Hino Motors Sales Sdn Bhd",
-"group": "thegentlemen",
-"country": "Malaysia",
-"sector": "Transportation",
-"date": "2026-12-02T08:12:28.279434Z",
-"domain": "hino.com.my",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 11,
-"third_parties": 2,
-"total": 13
-}
-},
-{
-"victim": "TV9 Naveena",
-"group": "thegentlemen",
-"country": "India",
-"sector": "Other",
-"date": "2026-12-02T08:12:27.351288Z",
-"domain": "tv9.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 15,
-"users": 4,
-"third_parties": 45,
-"total": 64
-}
 }
 ]
