@@ -514,7 +514,7 @@
 "domain": "",
 "description": "Meet our demands or the data gets published.",
 "attack_date": "2027-01-01T10:56:33.923870Z",
-"data_size": "",
+"data_size": "420.01 GB",
 "ransom": "",
 "screenshot": "https://images.ransomware.live/victims/ee51d047a760adb715ad477a9c0d786b.png",
 "press": [],
@@ -1977,7 +1977,8 @@
 "total": 0
 },
 "attack_date": "2026-12-30T22:50:06.310577Z",
-"data_size": "100 GB"
+"data_size": "100 GB",
+"screenshot": "https://images.ransomware.live/victims/0962f205d4db6e0d26e84725cb364f82.png"
 },
 {
 "victim": "Openly",
@@ -5435,6 +5436,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
+}
 },
 {
 "victim": "QS Informatica",
@@ -63752,22 +63776,5 @@
 "facts": {},
 "country_src": "ransomware.live",
 "infostealer": {}
-},
-{
-"victim": "Hospital Albert Einstein",
-"group": "whitearmor",
-"country": "Brazil",
-"sector": "Healthcare",
-"date": "2026-12-02T19:22:02.224640Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/whitearmor"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
