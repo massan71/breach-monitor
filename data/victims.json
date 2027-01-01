@@ -1,5 +1,34 @@
 [
 {
+"victim": "Stryker",
+"group": "whitearmor",
+"country": "United States",
+"sector": "",
+"date": "2026-12-31T23:16:24.544139Z",
+"domain": "stryker.com",
+"description": "Stryker is a Fortune 500 American medical technology company — the world's largest orthopaedic implant maker alongside surgical equipment, neurovascular devices, and hospital communication systems (Vocera). It employs 56,000 people and sells to hospitals and surgeons in over 100 countries.\n\nWe hold Stryker's medical device and hospital infrastructure data: 62,864 SmartMedic ICU device records (ser",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41679"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 173,
+"users": 39,
+"third_parties": 301,
+"total": 513
+}
+},
+{
 "victim": "Lockton",
 "group": "whitearmor",
 "country": "United States",
