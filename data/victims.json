@@ -1,5 +1,63 @@
 [
 {
+"victim": "Clayton Homes",
+"group": "whitearmor",
+"country": "United States",
+"sector": "",
+"date": "2027-01-02T03:18:25.213353Z",
+"domain": "claytonhomes.com",
+"description": "Clayton Homes is a leading American homebuilding company specializing in manufactured, modular, and site-built homes. Founded in 1956, the company focuses on providing affordable, high-quality housing with customizable designs and modern features. Clayton Homes is committed to making homeownership more accessible through innovative construction methods, customer-focused services, and a wide range",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41725"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 7,
+"users": 185,
+"third_parties": 11,
+"total": 203
+}
+},
+{
+"victim": "GreenFi",
+"group": "cuckleaks",
+"country": "United States",
+"sector": "",
+"date": "2027-01-02T03:17:57.429110Z",
+"domain": "greenfi.com",
+"description": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41726"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/cuckleaks"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 87,
+"third_parties": 0,
+"total": 87
+}
+},
+{
 "victim": "Movement Mortgage",
 "group": "thegentlemen",
 "country": "United States",
@@ -36,8 +94,8 @@
 "victim": "Sovos",
 "group": "whitearmor",
 "country": "United States",
-"sector": "",
-"date": "2027-01-02T01:18:40.703626Z",
+"sector": "Professional Services",
+"date": "2027-01-01T23:29:02.290485Z",
 "domain": "sovos.com",
 "description": "Sovos is a global tax compliance and regulatory technology (RegTech) company that provides cloud-based software to help businesses automate tax calculations, e-invoicing, tax reporting and regulatory compliance. Operating across approximately 200 countries, Sovos serves multinational corporations and large enterprises, helping them navigate complex and evolving tax regulations while reducing compl",
 "city": "",
@@ -51,6 +109,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg=="
 }
 ],
 "facts": {},
@@ -59,7 +121,8 @@
 "users": 531,
 "third_parties": 27,
 "total": 566
-}
+},
+"attack_date": "2027-01-01T22:14:02.865349Z"
 },
 {
 "victim": "ISOGROUPE",
@@ -94,8 +157,8 @@
 "victim": "Chartwell Law",
 "group": "paradox",
 "country": "United States",
-"sector": "",
-"date": "2027-01-01T23:18:07.466289Z",
+"sector": "Professional Services",
+"date": "2027-01-01T22:55:42.335181Z",
 "domain": "chartwelllaw.com",
 "description": "No contact. Time wasted. Full publication.",
 "city": "",
@@ -109,6 +172,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/paradox"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94"
 }
 ],
 "facts": {},
@@ -117,7 +184,10 @@
 "users": 0,
 "third_parties": 2,
 "total": 2
-}
+},
+"attack_date": "2027-01-01T22:55:26.138324Z",
+"data_size": "97.97 GB",
+"screenshot": "https://images.ransomware.live/victims/3dcbb159857b1b412b8716de3abb1bea.png"
 },
 {
 "victim": "Y.CO (moodboard PII + gated inventory exposure)",
@@ -3204,6 +3274,29 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
+}
+},
+{
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -64028,22 +64121,5 @@
 "facts": {},
 "country_src": "domain",
 "infostealer": {}
-},
-{
-"victim": "Saia Transportation/logistics",
-"group": "emperador",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-03T03:59:00Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/emperador"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
