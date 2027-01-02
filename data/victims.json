@@ -3277,29 +3277,6 @@
 }
 },
 {
-"victim": "CommonSpirit",
-"group": "obsoft",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-30T06:15:28.325667Z",
-"domain": "www.commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
 "victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
@@ -16701,8 +16678,8 @@
 }
 },
 {
-"victim": "CommonSpirit Health",
-"group": "redwire",
+"victim": "CommonSpirit",
+"group": "obsoft",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16711,7 +16688,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
+"url": "https://www.ransomlook.io/group/obsoft"
 },
 {
 "name": "ransomware.live",
@@ -16728,10 +16705,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 170,
-"total": 679
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
