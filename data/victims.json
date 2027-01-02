@@ -29,35 +29,6 @@
 }
 },
 {
-"victim": "GreenFi",
-"group": "cuckleaks",
-"country": "United States",
-"sector": "",
-"date": "2027-01-02T03:17:57.429110Z",
-"domain": "greenfi.com",
-"description": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change.",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41726"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/cuckleaks"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 87,
-"third_parties": 0,
-"total": 87
-}
-},
-{
 "victim": "Movement Mortgage",
 "group": "thegentlemen",
 "country": "United States",
@@ -89,6 +60,40 @@
 "third_parties": 53,
 "total": 695
 }
+},
+{
+"victim": "GreenFi",
+"group": "cuckleaks",
+"country": "United States",
+"sector": "Financial Services",
+"date": "2027-01-02T01:51:03.947022Z",
+"domain": "greenfi.com",
+"description": "GreenFi is a climate-focused financial technology company offering checking, savings, and debit card services through Coastal Community Bank, an FDIC-member bank. Its features include cash back, optional purchase round-ups for tree planting, and savings interest; rates and terms can change.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41726"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/cuckleaks"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/R3JlZW5GaUBDdWNrTGVha3M="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 87,
+"third_parties": 0,
+"total": 87
+},
+"attack_date": "2027-01-02T01:51:02.941747Z"
 },
 {
 "victim": "Sovos",
@@ -5913,6 +5918,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
+}
 },
 {
 "victim": "QS Informatica",
