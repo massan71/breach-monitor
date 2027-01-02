@@ -4,7 +4,7 @@
 "group": "redpipe",
 "country": "",
 "sector": "",
-"date": "2027-01-02T10:17:23.043499Z",
+"date": "2027-01-02T09:24:20.861000Z",
 "domain": "ne",
 "description": "46A969F8CEC6EBC1 · Unknown",
 "city": "",
@@ -18,9 +18,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/bmUqKiphbEBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2027-01-02T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/70efc2745e715bb678c26b59a2b30c40.png"
 },
 {
 "victim": "MarineMax.com & Boatyard.com | PII exposure",
@@ -5975,6 +5981,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 171,
+"total": 680
+}
 },
 {
 "victim": "QS Informatica",
