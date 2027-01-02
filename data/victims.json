@@ -1,5 +1,26 @@
 [
 {
+"victim": "Experto Electrical Installations",
+"group": "panzer",
+"country": "",
+"sector": "Energy & Utilities",
+"date": "2027-01-02T11:54:12.720937Z",
+"domain": "",
+"description": "Our family business has been operating since 2005. We started from general construction services to soon specialize in electrical. Thanks to this, we know the specifics of the process of implementing large investments at every stage of construction. We have several dozen people a team of proven electricians. We perform subcontracting on large projects construction sites or comprehensive projects f",
+"attack_date": "2027-01-02T11:39:25Z",
+"data_size": "554GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/b7806861b25b52c35d213020628f9b94.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RXhwZXJ0byBFbGVjdHJpY2FsIEluc3RhbGxhdGlvbnNAUGFuemVy"
+}
+],
+"facts": {}
+},
+{
 "victim": "ne***al",
 "group": "redpipe",
 "country": "",
@@ -3339,6 +3360,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/majinahanashi"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/VU5JUyBMTENATWFqaW5haGFuYXNoaQ=="
 }
 ],
 "facts": {},
@@ -3347,6 +3372,32 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
+},
+"attack_date": "2026-12-30T00:00:00Z",
+"data_size": "39.3 GB",
+"screenshot": "https://images.ransomware.live/victims/d8eae841681a47cefeceae9e65e5870e.png"
+},
+{
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -63640,28 +63691,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "HESQUANDOR",
-"group": "soul",
-"country": "United States",
-"sector": "",
-"date": "2026-12-03T15:17:15.239998Z",
-"domain": "hesquandor.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/soul"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 }
 ]
