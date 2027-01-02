@@ -5954,6 +5954,29 @@
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
 },
 {
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
+}
+},
+{
 "victim": "QS Informatica",
 "group": "payload",
 "country": "Italy",
@@ -64040,21 +64063,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "willa*****?",
-"group": "thegentlemen",
-"country": "",
-"sector": "",
-"date": "2026-12-03T09:24:23.057924Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
 }
 ]
