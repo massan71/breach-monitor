@@ -62,64 +62,6 @@
 }
 },
 {
-"victim": "Y.CO (moodboard PII + gated inventory exposure)",
-"group": "h4x0rlaab",
-"country": "Principaut de Monaco",
-"sector": "",
-"date": "2027-01-02T00:18:00.978562Z",
-"domain": "y.co",
-"description": "Status: EXPOSED\nDomain: y.co\nSector: Luxury Yachting — Monaco (Monaco)\nAffected individuals: ~452*\nRecords exposed: 4,207\nData categories: 4\nGeographic scope: MC · UK · US · NZ\nData period: 2025–2026",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41721"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/h4x0r%20laab"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 5,
-"third_parties": 20,
-"total": 26
-}
-},
-{
-"victim": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
-"group": "h4x0rlaab",
-"country": "Italy",
-"sector": "",
-"date": "2027-01-02T00:17:59.940616Z",
-"domain": "sanlorenzoyacht.com",
-"description": "Status: EXPOSED\nDomain: sanlorenzoyacht.com\nSector: Luxury Yachting — Ameglia (Italy)\nAffected individuals: ~5,216*\nRecords exposed: 6,017\nData categories: 7\nGeographic scope: IT · DE · FR · 40+ countries\nData period: 2020–2025",
-"city": "",
-"region": "",
-"published": false,
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41722"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/h4x0r%20laab"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 1,
-"users": 0,
-"third_parties": 1,
-"total": 2
-}
-},
-{
 "victim": "ISOGROUPE",
 "group": "payload",
 "country": "Luxembourg",
@@ -176,6 +118,74 @@
 "third_parties": 2,
 "total": 2
 }
+},
+{
+"victim": "Y.CO (moodboard PII + gated inventory exposure)",
+"group": "h4x0rlaab",
+"country": "Principaut de Monaco",
+"sector": "Hospitality",
+"date": "2027-01-01T22:06:23.567768Z",
+"domain": "y.co",
+"description": "Status: EXPOSED\nDomain: y.co\nSector: Luxury Yachting — Monaco (Monaco)\nAffected individuals: ~452*\nRecords exposed: 4,207\nData categories: 4\nGeographic scope: MC · UK · US · NZ\nData period: 2025–2026",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41721"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/h4x0r%20laab"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 5,
+"third_parties": 20,
+"total": 26
+},
+"attack_date": "2027-01-01T22:06:22.651562Z"
+},
+{
+"victim": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+"group": "h4x0rlaab",
+"country": "Italy",
+"sector": "Hospitality",
+"date": "2027-01-01T22:06:03.827693Z",
+"domain": "sanlorenzoyacht.com",
+"description": "Status: EXPOSED\nDomain: sanlorenzoyacht.com\nSector: Luxury Yachting — Ameglia (Italy)\nAffected individuals: ~5,216*\nRecords exposed: 6,017\nData categories: 7\nGeographic scope: IT · DE · FR · 40+ countries\nData period: 2020–2025",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41722"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/h4x0r%20laab"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U2FubG9yZW56b3lhY2h0LmNvbSAoQXBwZGVhbGVyIGN1c3RvbWVyIHJlY29yZHMgKyBTdGFmZilAaDR4MHIgTEFhQg=="
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 1,
+"users": 0,
+"third_parties": 1,
+"total": 2
+},
+"attack_date": "2027-01-01T22:06:02.683926Z"
 },
 {
 "victim": "rupp.edu.kh",
@@ -5833,29 +5843,6 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
-},
-{
-"victim": "CommonSpirit Health",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-28T12:15:26.708694Z",
-"domain": "commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 170,
-"total": 679
-}
 },
 {
 "victim": "QS Informatica",
@@ -16621,8 +16608,8 @@
 }
 },
 {
-"victim": "CommonSpirit",
-"group": "obsoft",
+"victim": "CommonSpirit Health",
+"group": "redwire",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16631,7 +16618,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
+"url": "https://www.ransomlook.io/group/redwire"
 },
 {
 "name": "ransomware.live",
@@ -16648,10 +16635,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
