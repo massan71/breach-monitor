@@ -2,18 +2,28 @@
 {
 "victim": "The Evaluation Company",
 "group": "shiba",
-"country": "",
-"sector": "",
+"country": "United States",
+"sector": "Business Services",
 "date": "2027-01-02T16:21:33.805117Z",
-"domain": "",
-"description": "",
+"domain": "evalcompany.com",
+"description": "Credential evaluation / relocation services - United States of America\nFounded in 1982, based in New York City, New York, The Evaluation Company human expertise and industry-leading technology to provide credential evaluations, expert opinions, and verifications that unlock opportunities around the world",
 "sources": [
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/shiba"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41729"
 }
 ],
-"facts": {}
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 37,
+"third_parties": 0,
+"total": 37
+}
 },
 {
 "victim": "Experto Electrical Installations",
@@ -69,7 +79,7 @@
 "victim": "MarineMax.com & Boatyard.com | PII exposure",
 "group": "h4x0rlaab",
 "country": "United States",
-"sector": "",
+"sector": "Retail",
 "date": "2027-01-02T08:17:20.137610Z",
 "domain": "marinemax.com",
 "description": "Status: EXPOSED\nDomain: marinemax.com\nSector: Marine retail & marine SaaS — Oldsmar / Fort Lauderdale, FL (USA)\nAffected individuals: ~360*\nRecords exposed: 543\nData categories: 6\nGeographic scope: US · CA · +7\nData period: N/D",
@@ -238,7 +248,7 @@
 "victim": "ISOGROUPE",
 "group": "payload",
 "country": "Luxembourg",
-"sector": "",
+"sector": "Construction",
 "date": "2027-01-01T23:18:10.672264Z",
 "domain": "isogroupe.lu",
 "description": "ISOGROUPE is a Luxembourg-based group of seven specialised companies providing services in construction, renovation, building maintenance, electrical works, cleaning, landscaping and visual communications. Based in Soleuvre, Luxembourg, the group employs over 200 people and offers integrated solutions for a wide range of projects.",
@@ -6037,6 +6047,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 171,
+"total": 680
+}
 },
 {
 "victim": "QS Informatica",
@@ -63558,99 +63591,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "semper solaris",
-"group": "incransom",
-"country": "United States",
-"sector": "Energy & Utilities",
-"date": "2026-12-03T17:21:52.333668Z",
-"domain": "sempersolaris.com",
-"description": "300gb",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39641"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {
-"data": "300 GB"
-},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Russell Bedford Colombia",
-"group": "everest",
-"country": "Colombia",
-"sector": "Professional Services",
-"date": "2026-12-03T17:21:50.023994Z",
-"domain": "russellbedford.com.co",
-"description": "2 posts - 1h",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39642"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everest"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 1,
-"third_parties": 2,
-"total": 3
-},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Roosevelt & Cross",
-"group": "everest",
-"country": "United States",
-"sector": "",
-"date": "2026-12-03T17:21:49.055140Z",
-"domain": "roosevelt-cross.com",
-"description": "2 posts - 1h",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39643"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everest"
-}
-],
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 3,
-"third_parties": 0,
-"total": 3
-}
-},
-{
-"victim": "Cobo Group",
-"group": "everest",
-"country": "Italy",
-"sector": "Technology",
-"date": "2026-12-03T17:21:48.055268Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/everest"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
