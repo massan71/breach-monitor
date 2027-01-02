@@ -1,5 +1,21 @@
 [
 {
+"victim": "The Evaluation Company",
+"group": "shiba",
+"country": "",
+"sector": "",
+"date": "2027-01-02T16:21:33.805117Z",
+"domain": "",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/shiba"
+}
+],
+"facts": {}
+},
+{
 "victim": "Experto Electrical Installations",
 "group": "panzer",
 "country": "",
@@ -1343,6 +1359,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/anubis"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/RlBNIEhlYXQgVHJlYXRpbmdAYW51Ymlz"
 }
 ],
 "facts": {},
@@ -1351,7 +1371,10 @@
 "users": 0,
 "third_parties": 0,
 "total": 0
-}
+},
+"attack_date": "2027-01-02T12:09:45.270861Z",
+"data_size": "235 GB",
+"screenshot": "https://images.ransomware.live/victims/1e146a2c8c7e8821e8d76294b998b9c6.png"
 },
 {
 "victim": "Carrington Colleges Group",
@@ -3376,29 +3399,6 @@
 "attack_date": "2026-12-30T00:00:00Z",
 "data_size": "39.3 GB",
 "screenshot": "https://images.ransomware.live/victims/d8eae841681a47cefeceae9e65e5870e.png"
-},
-{
-"victim": "CommonSpirit",
-"group": "obsoft",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-30T06:15:28.325667Z",
-"domain": "www.commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Blue Cross and Blue Shield of Illinois",
@@ -16802,8 +16802,8 @@
 }
 },
 {
-"victim": "CommonSpirit Health",
-"group": "redwire",
+"victim": "CommonSpirit",
+"group": "obsoft",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16812,7 +16812,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
+"url": "https://www.ransomlook.io/group/obsoft"
 },
 {
 "name": "ransomware.live",
@@ -16829,10 +16829,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 171,
-"total": 680
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -63652,44 +63652,5 @@
 ],
 "facts": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Di Gennaro",
-"group": "qilin",
-"country": "Germany",
-"sector": "Other",
-"date": "2026-12-03T16:17:11.136114Z",
-"domain": "digennaro.de",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "WVU Medicine - Final Warning",
-"group": "byod",
-"country": "",
-"sector": "",
-"date": "2026-12-03T16:16:42.791570Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/byod"
-}
-],
-"facts": {}
 }
 ]
