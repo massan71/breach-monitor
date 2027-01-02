@@ -95,7 +95,7 @@
 "victim": "Movement Mortgage",
 "group": "thegentlemen",
 "country": "United States",
-"sector": "",
+"sector": "Financial Services",
 "date": "2027-01-02T02:00:49.780421Z",
 "domain": "movement.com",
 "description": "Revenue $1.8 Billion. We have taken critical 242215 files/324GB DATA! Movement Mortgage, LLC of Indian Land, SC, founded in 2008 by Casey Crawford, who remains CEO, is a top-10 US retail mortgage lender (NMLS 39179) with more than 3,500 employees and 775-plus locations; Steve Smith is president and CFO. In 2025 it funded $20.4bn for 59,914 families, about $19.9bn and 57,781 loans on H",
@@ -110,6 +110,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/TW92ZW1lbnQgTW9ydGdhZ2VAdGhlZ2VudGxlbWVu"
 }
 ],
 "facts": {
@@ -122,7 +126,8 @@
 "users": 633,
 "third_parties": 53,
 "total": 695
-}
+},
+"attack_date": "2027-01-02T00:55:55Z"
 },
 {
 "victim": "GreenFi",
@@ -5981,29 +5986,6 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
-},
-{
-"victim": "CommonSpirit Health",
-"group": "redwire",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-28T12:15:26.708694Z",
-"domain": "commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 171,
-"total": 680
-}
 },
 {
 "victim": "QS Informatica",
@@ -16769,8 +16751,8 @@
 }
 },
 {
-"victim": "CommonSpirit",
-"group": "obsoft",
+"victim": "CommonSpirit Health",
+"group": "redwire",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16779,7 +16761,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
+"url": "https://www.ransomlook.io/group/redwire"
 },
 {
 "name": "ransomware.live",
@@ -16796,10 +16778,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
+"employees": 2,
+"users": 507,
+"third_parties": 171,
+"total": 680
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -63681,301 +63663,5 @@
 "third_parties": 0,
 "total": 0
 }
-},
-{
-"victim": "Effico Servicios",
-"group": "qilin",
-"country": "Spain",
-"sector": "Professional Services",
-"date": "2026-12-03T14:17:14.962148Z",
-"domain": "efficoservicios.es",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 4,
-"total": 4
-}
-},
-{
-"victim": "Newcon Builders",
-"group": "qilin",
-"country": "India",
-"sector": "Manufacturing",
-"date": "2026-12-03T14:17:14.007912Z",
-"domain": "newconbuilders.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 3,
-"total": 3
-}
-},
-{
-"victim": "The NATIVE Project",
-"group": "booba",
-"country": "United States",
-"sector": "Other",
-"date": "2026-12-03T14:16:45.135761Z",
-"domain": "nativeproject.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "St Francis Borgia Catholic",
-"group": "booba",
-"country": "United States",
-"sector": "Education",
-"date": "2026-12-03T14:16:44.145916Z",
-"domain": "saintfrancisborgia.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "City of Robinson",
-"group": "booba",
-"country": "United States",
-"sector": "Government & Defense",
-"date": "2026-12-03T14:16:43.204038Z",
-"domain": "robinsontexas.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 1,
-"total": 1
-}
-},
-{
-"victim": "Lincoln Pediatric Dentistry",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-03T14:16:42.250982Z",
-"domain": "lincolnpediatricdentistry.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Dover Township, York County, PA",
-"group": "booba",
-"country": "United States",
-"sector": "Government & Defense",
-"date": "2026-12-03T14:16:41.293691Z",
-"domain": "dovertownship.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Curtis Optometry Clinic",
-"group": "booba",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-03T14:16:40.323799Z",
-"domain": "visionsource-curtisoptometry.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Commercial Mechanical Inc.",
-"group": "booba",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-03T14:16:39.293282Z",
-"domain": "cmipiping.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Harney County",
-"group": "booba",
-"country": "United States",
-"sector": "Government & Defense",
-"date": "2026-12-03T14:16:38.367517Z",
-"domain": "harneycountyor.gov",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/booba%20team"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Phoenix Business Solutions",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-03T14:16:35.995070Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Capsida",
-"group": "akira",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-03T14:16:35.051705Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Benson's Auto Group",
-"group": "akira",
-"country": "",
-"sector": "",
-"date": "2026-12-03T14:16:34.099602Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {}
-},
-{
-"victim": "Montelle Intimates",
-"group": "akira",
-"country": "United States",
-"sector": "Retail & E-Commerce",
-"date": "2026-12-03T14:16:33.058228Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/akira"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
 }
 ]
