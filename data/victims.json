@@ -1,9 +1,38 @@
 [
 {
+"victim": "MarineMax.com & Boatyard.com | PII exposure",
+"group": "h4x0rlaab",
+"country": "United States",
+"sector": "",
+"date": "2027-01-02T08:17:20.137610Z",
+"domain": "marinemax.com",
+"description": "Status: EXPOSED\nDomain: marinemax.com\nSector: Marine retail & marine SaaS — Oldsmar / Fort Lauderdale, FL (USA)\nAffected individuals: ~360*\nRecords exposed: 543\nData categories: 6\nGeographic scope: US · CA · +7\nData period: N/D",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41727"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/h4x0r%20laab"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 6,
+"users": 24,
+"third_parties": 9,
+"total": 39
+}
+},
+{
 "victim": "Clayton Homes",
 "group": "whitearmor",
 "country": "United States",
-"sector": "",
+"sector": "Manufacturing",
 "date": "2027-01-02T03:18:25.213353Z",
 "domain": "claytonhomes.com",
 "description": "Clayton Homes is a leading American homebuilding company specializing in manufactured, modular, and site-built homes. Founded in 1956, the company focuses on providing affordable, high-quality housing with customizable designs and modern features. Clayton Homes is committed to making homeownership more accessible through innovative construction methods, customer-focused services, and a wide range",
@@ -18,6 +47,10 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/whitearmor"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y"
 }
 ],
 "facts": {},
@@ -26,7 +59,8 @@
 "users": 185,
 "third_parties": 11,
 "total": 203
-}
+},
+"attack_date": "2027-01-02T00:47:04.316494Z"
 },
 {
 "victim": "Movement Mortgage",
@@ -3279,29 +3313,6 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
-}
-},
-{
-"victim": "CommonSpirit",
-"group": "obsoft",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-30T06:15:28.325667Z",
-"domain": "www.commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
 }
 },
 {
@@ -16706,8 +16717,8 @@
 }
 },
 {
-"victim": "CommonSpirit Health",
-"group": "redwire",
+"victim": "CommonSpirit",
+"group": "obsoft",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16716,7 +16727,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
+"url": "https://www.ransomlook.io/group/obsoft"
 },
 {
 "name": "ransomware.live",
@@ -16733,10 +16744,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 170,
-"total": 679
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -64042,51 +64053,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/the%20gentlemen"
-}
-],
-"facts": {}
-},
-{
-"victim": "CsBe – ICT Ausbildungszentrum Bern 🇨🇭",
-"group": "bravox",
-"country": "Switzerland",
-"sector": "Education",
-"date": "2026-12-03T08:33:19.570815Z",
-"domain": "csbe.ch",
-"description": "ICT Education, Vocational Training and Professional IT Development.",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/bravox"
-},
-{
-"name": "ransomware.live",
-"url": "https://www.ransomware.live/id/Q3NCZSDigJMgSUNUIEF1c2JpbGR1bmdzemVudHJ1bSBCZXJuQGJyYXZveA=="
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 5,
-"third_parties": 7,
-"total": 12
-},
-"attack_date": "2026-12-09T00:00:00Z",
-"screenshot": "https://images.ransomware.live/victims/b0271b69924002e3001841009b5ed401.png"
-},
-{
-"victim": "ULTIMATUM NOTICE",
-"group": "hyflock",
-"country": "",
-"sector": "",
-"date": "2026-12-03T08:17:30.971335Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/hyflock"
 }
 ],
 "facts": {}
