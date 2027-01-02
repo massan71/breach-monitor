@@ -1,5 +1,63 @@
 [
 {
+"victim": "ISOGROUPE",
+"group": "payload",
+"country": "Luxembourg",
+"sector": "",
+"date": "2027-01-01T23:18:10.672264Z",
+"domain": "isogroupe.lu",
+"description": "ISOGROUPE is a Luxembourg-based group of seven specialised companies providing services in construction, renovation, building maintenance, electrical works, cleaning, landscaping and visual communications. Based in Soleuvre, Luxembourg, the group employs over 200 people and offers integrated solutions for a wide range of projects.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41716"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Chartwell Law",
+"group": "paradox",
+"country": "United States",
+"sector": "",
+"date": "2027-01-01T23:18:07.466289Z",
+"domain": "chartwelllaw.com",
+"description": "No contact. Time wasted. Full publication.",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41719"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/paradox"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 2,
+"total": 2
+}
+},
+{
 "victim": "rupp.edu.kh",
 "group": "kodot",
 "country": "Cambodia",
@@ -55,6 +113,76 @@
 "users": 78221,
 "third_parties": 13,
 "total": 78353
+}
+},
+{
+"victim": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2027-01-01T19:13:22.032089Z",
+"domain": "rump.de",
+"description": "RUMP STRAHLANLAGEN GmbH & Co. KG is a German family-owned engineering company founded in 1969 and based in Salzkotten, Germany. The company specializes in the design and manufacture of industrial shot blasting equipment and systems for surface cleaning, finishing, and strengthening of metal components.",
+"attack_date": "2027-01-01T19:12:50.090519Z",
+"data_size": "53 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/31c93ff7f1cbdedb68058521344cd021.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA=="
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41717"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
+"victim": "Springer GmbH",
+"group": "payload",
+"country": "Germany",
+"sector": "Manufacturing",
+"date": "2027-01-01T19:12:31.312247Z",
+"domain": "springer-gmbh.de",
+"description": "Springer GmbH is a German manufacturing and trading company specializing in the production and supply of stainless steel pipe fittings, flanges, bends, valves, and other industrial components. The company serves industrial clients and wholesale distributors across Europe, with production and warehousing facilities in Germany and ISO 9001:2015 certification.",
+"attack_date": "2027-01-01T19:11:59.218483Z",
+"data_size": "70 GB",
+"ransom": "",
+"screenshot": "https://images.ransomware.live/victims/fa5d826c35d2112ba0a40a241347135e.png",
+"press": [],
+"sources": [
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/U3ByaW5nZXIgR21iSEBwYXlsb2Fk"
+},
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41718"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/payload"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -2934,6 +3062,29 @@
 "users": 8,
 "third_parties": 8,
 "total": 19
+}
+},
+{
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
@@ -8916,6 +9067,29 @@
 "users": 72,
 "third_parties": 6,
 "total": 78
+}
+},
+{
+"victim": "R & M Appraisal Reports",
+"group": "qilin",
+"country": "United States",
+"sector": "Professional Services",
+"date": "2026-12-26T17:07:36.208396Z",
+"domain": "www.appraisalsny.com",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/qilin"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 }
 },
 {
