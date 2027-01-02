@@ -1,5 +1,67 @@
 [
 {
+"victim": "Movement Mortgage",
+"group": "thegentlemen",
+"country": "United States",
+"sector": "",
+"date": "2027-01-02T02:00:49.780421Z",
+"domain": "movement.com",
+"description": "Revenue $1.8 Billion. We have taken critical 242215 files/324GB DATA! Movement Mortgage, LLC of Indian Land, SC, founded in 2008 by Casey Crawford, who remains CEO, is a top-10 US retail mortgage lender (NMLS 39179) with more than 3,500 employees and 775-plus locations; Steve Smith is president and CFO. In 2025 it funded $20.4bn for 59,914 families, about $19.9bn and 57,781 loans on H",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41723"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/the%20gentlemen"
+}
+],
+"facts": {
+"revenue": "$1.8 Billion",
+"employees": "3,500",
+"data": "324 GB"
+},
+"infostealer": {
+"employees": 9,
+"users": 633,
+"third_parties": 53,
+"total": 695
+}
+},
+{
+"victim": "Sovos",
+"group": "whitearmor",
+"country": "United States",
+"sector": "",
+"date": "2027-01-02T01:18:40.703626Z",
+"domain": "sovos.com",
+"description": "Sovos is a global tax compliance and regulatory technology (RegTech) company that provides cloud-based software to help businesses automate tax calculations, e-invoicing, tax reporting and regulatory compliance. Operating across approximately 200 countries, Sovos serves multinational corporations and large enterprises, helping them navigate complex and evolving tax regulations while reducing compl",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41724"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/whitearmor"
+}
+],
+"facts": {},
+"infostealer": {
+"employees": 8,
+"users": 531,
+"third_parties": 27,
+"total": 566
+}
+},
+{
 "victim": "Y.CO (moodboard PII + gated inventory exposure)",
 "group": "h4x0rlaab",
 "country": "Principaut de Monaco",
@@ -5771,6 +5833,29 @@
 "attack_date": "2026-12-28T12:58:19.826575Z",
 "data_size": "100 GB",
 "screenshot": "https://images.ransomware.live/victims/46d0264b45b7508f46a1915dbb0d5102.png"
+},
+{
+"victim": "CommonSpirit Health",
+"group": "redwire",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-28T12:15:26.708694Z",
+"domain": "commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/redwire"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 2,
+"users": 507,
+"third_parties": 170,
+"total": 679
+}
 },
 {
 "victim": "QS Informatica",
