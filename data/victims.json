@@ -1,10 +1,41 @@
 [
 {
+"victim": "Comune di Paratico",
+"group": "hyflock",
+"country": "Italy",
+"sector": "",
+"date": "2027-01-02T20:16:53.674782Z",
+"domain": "comune.paratico.bs.it",
+"description": "We stole more then 529gb data ,But they are lying to peoples we didn't stole any data ,we have too much sensitive data and also full records",
+"city": "",
+"region": "",
+"published": false,
+"sources": [
+{
+"name": "Ransomfeed",
+"url": "https://ransomfeed.it/index.php?page=post_details&id_post=41731"
+},
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/hyflock"
+}
+],
+"facts": {
+"data": "529 GB"
+},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "in***ru",
 "group": "redpipe",
 "country": "Russia",
 "sector": "",
-"date": "2027-01-02T18:17:14.966178Z",
+"date": "2027-01-02T16:24:18.281456Z",
 "domain": "in",
 "description": "8BAD5D42898E481A · Russia",
 "city": "",
@@ -18,9 +49,15 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/redpipe"
+},
+{
+"name": "ransomware.live",
+"url": "https://www.ransomware.live/id/aW4qKipydUBSZWRwaXBl"
 }
 ],
-"facts": {}
+"facts": {},
+"attack_date": "2027-01-02T00:00:00Z",
+"screenshot": "https://images.ransomware.live/victims/b31b0bbf603d23f7641c4824a52e2e5e.png"
 },
 {
 "victim": "The Evaluation Company",
@@ -3437,29 +3474,6 @@
 "attack_date": "2026-12-30T00:00:00Z",
 "data_size": "39.3 GB",
 "screenshot": "https://images.ransomware.live/victims/d8eae841681a47cefeceae9e65e5870e.png"
-},
-{
-"victim": "CommonSpirit",
-"group": "obsoft",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-30T06:15:28.325667Z",
-"domain": "www.commonspirit.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/obsoft"
-}
-],
-"country_src": "ransomware.live",
-"facts": {},
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
 },
 {
 "victim": "Blue Cross and Blue Shield of Illinois",
@@ -16863,8 +16877,8 @@
 }
 },
 {
-"victim": "CommonSpirit Health",
-"group": "redwire",
+"victim": "CommonSpirit",
+"group": "obsoft",
 "country": "United States",
 "sector": "Healthcare",
 "date": "2026-12-22T21:31:45.963217Z",
@@ -16873,7 +16887,7 @@
 "sources": [
 {
 "name": "RansomLook",
-"url": "https://www.ransomlook.io/group/redwire"
+"url": "https://www.ransomlook.io/group/obsoft"
 },
 {
 "name": "ransomware.live",
@@ -16890,10 +16904,10 @@
 "deadline": "2026-12-24"
 },
 "infostealer": {
-"employees": 2,
-"users": 507,
-"third_parties": 171,
-"total": 680
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
 },
 "attack_date": "2026-12-22T21:31:22.527853Z",
 "screenshot": "https://images.ransomware.live/victims/a150e606101ab53a64cdcf7f79280dc5.png"
@@ -63420,89 +63434,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/lamashtu"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Central Transport",
-"group": "emperador",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-03T20:55:00Z",
-"domain": "centraltransport.com",
-"description": "Central Transport is a top-ten US LTL carrier running 200-plus facilities. We hold 81,582 of their production shipment records.\n\nEach one carries the shipper company, shipper street address, city, state and ZIP, the consignee name and full address, the BOL number, the PO number, weight, pieces and delivery status.\n\n24,915 distinct shippers and 42,237 distinct consignees. That is the customer map o",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39657"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/emperador"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Quarles & Brady",
-"group": "leakeddata",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-03T20:21:10.629276Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/leakeddata"
-}
-],
-"facts": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Cedar Graphics, Inc",
-"group": "interlock",
-"country": "United States",
-"sector": "Manufacturing",
-"date": "2026-12-03T20:21:08.792031Z",
-"domain": "cedargraphicsinc.com",
-"description": "www.cedargraphicsinc.com\n\t\t\t\t\t\t\t\t\tCedar Graphics, Inc. is a digital printing company with 40 years of experience and numerous clients across various regions and industries. However, they were negligent in security matters and failed to properly secure client data. As a result, their clients' personal information, including identification numbers, Social Security numbers, and email addresses, was c",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39646"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/interlock"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Daytonfreight",
-"group": "emperador",
-"country": "United States",
-"sector": "Transportation",
-"date": "2026-12-03T20:16:00Z",
-"domain": "daytonfreight.com",
-"description": "Dayton Freight runs 60-plus terminals across the Midwest. We hold their production shipment and customer data.\n\n92,374 shipment records: PRO numbers, scan city and state, delivery events and timestamps, delivery windows, the servicing terminal and its direct line, partner carrier PROs, and the name of whoever signed for the freight.\n\n7,551 named customer contacts: full name, job title, employer, w",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39658"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/emperador"
 }
 ],
 "facts": {},
