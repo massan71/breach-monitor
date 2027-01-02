@@ -3439,6 +3439,29 @@
 "screenshot": "https://images.ransomware.live/victims/d8eae841681a47cefeceae9e65e5870e.png"
 },
 {
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
@@ -63485,116 +63508,5 @@
 "facts": {},
 "infostealer": {},
 "country_src": "ransomware.live"
-},
-{
-"victim": "Tactive Software Systems",
-"group": "vexy",
-"country": "India",
-"sector": "Technology",
-"date": "2026-12-03T19:16:42.642751Z",
-"domain": "tactivesoft.com",
-"description": "Tactive Software Systems Pvt. Ltd. is an India-based software company specialising in Construction ERP solutions that help construction and infrastructure businesses manage projects, finance, procurement, inventory and operations efficiently.",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39647"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vexy"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "CEPAM Lab",
-"group": "vexy",
-"country": "Brazil",
-"sector": "Other",
-"date": "2026-12-03T19:16:41.684212Z",
-"domain": "laboratoriocepam.com.br",
-"description": "Pathology laboratory specializing in anatomopathological, cytopathological, and immunohistochemical exams, based in Vilhena/RO with a unit in Porto Velho, Brazil.",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39648"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/vexy"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Genpact",
-"group": "takahashi",
-"country": "United States",
-"sector": "Professional Services",
-"date": "2026-12-03T19:16:40.406818Z",
-"domain": "genpact.com",
-"description": "55,124 employees · 50,578 SSNs · 50,402 DOB · 11,358 salary records · sample public\nFull publication: 2026-12-19T23:59:59Z",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39649"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/takahashi"
-}
-],
-"facts": {
-"employees": "55,124",
-"deadline": "2026-12-19"
-},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "Tebra",
-"group": "qilin",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-03T19:16:36.945946Z",
-"domain": "tebra.com",
-"description": "Healthcare Services",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39650"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/qilin"
-}
-],
-"facts": {},
-"infostealer": {},
-"country_src": "ransomware.live"
-},
-{
-"victim": "N****p",
-"group": "payoutsking",
-"country": "",
-"sector": "",
-"date": "2026-12-03T19:16:35.572818Z",
-"domain": "",
-"description": "",
-"sources": [
-{
-"name": "Ransomfeed",
-"url": "https://ransomfeed.it/index.php?page=post_details&id_post=39651"
-},
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/payoutsking"
-}
-],
-"facts": {}
 }
 ]
