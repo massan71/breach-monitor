@@ -3339,6 +3339,29 @@
 }
 },
 {
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
@@ -64007,52 +64030,6 @@
 {
 "name": "RansomLook",
 "url": "https://www.ransomlook.io/group/eclipse"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Colerain Community Improvement",
-"group": "pear",
-"country": "United States",
-"sector": "Other",
-"date": "2026-12-03T11:17:48.072385Z",
-"domain": "colerain.org",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/pear"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {
-"employees": 0,
-"users": 0,
-"third_parties": 0,
-"total": 0
-}
-},
-{
-"victim": "Innovations Surgery Center",
-"group": "pear",
-"country": "United States",
-"sector": "Healthcare",
-"date": "2026-12-03T11:17:47.079641Z",
-"domain": "innovationsasc.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/pear"
 }
 ],
 "facts": {},
