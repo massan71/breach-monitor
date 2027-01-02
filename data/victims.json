@@ -3282,6 +3282,29 @@
 }
 },
 {
+"victim": "CommonSpirit",
+"group": "obsoft",
+"country": "United States",
+"sector": "Healthcare",
+"date": "2026-12-30T06:15:28.325667Z",
+"domain": "www.commonspirit.org",
+"description": "",
+"sources": [
+{
+"name": "RansomLook",
+"url": "https://www.ransomlook.io/group/obsoft"
+}
+],
+"country_src": "ransomware.live",
+"facts": {},
+"infostealer": {
+"employees": 0,
+"users": 0,
+"third_parties": 0,
+"total": 0
+}
+},
+{
 "victim": "Blue Cross and Blue Shield of Illinois",
 "group": "n0n",
 "country": "United States",
@@ -64067,41 +64090,5 @@
 }
 ],
 "facts": {}
-},
-{
-"victim": "nvidia.com",
-"group": "incransom",
-"country": "United States",
-"sector": "Technology",
-"date": "2026-12-03T07:17:23.065647Z",
-"domain": "nvidia.com",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/inc%20ransom"
-}
-],
-"facts": {},
-"country_src": "ransomware.live",
-"infostealer": {}
-},
-{
-"victim": "prairielube.ca",
-"group": "aoqinleaks",
-"country": "Canada",
-"sector": "",
-"date": "2026-12-03T07:17:15.732583Z",
-"domain": "prairielube.ca",
-"description": "",
-"sources": [
-{
-"name": "RansomLook",
-"url": "https://www.ransomlook.io/group/aoqin%20leaks"
-}
-],
-"facts": {},
-"country_src": "domain",
-"infostealer": {}
 }
 ]
